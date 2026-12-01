@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: 590b61966da05ad4e91ad04f9f81abe2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1978849561181494337
+    second: light_rays_sheet_0
+  - first:
+      213: -1912496942441794732
+    second: light_rays_sheet_1
+  - first:
+      213: 1288513017251355976
+    second: light_rays_sheet_2
+  - first:
+      213: 2324537929410432698
+    second: light_rays_sheet_3
+  - first:
+      213: 5209588174530962816
+    second: light_rays_sheet_4
+  - first:
+      213: -4022767698619206044
+    second: light_rays_sheet_5
+  - first:
+      213: 3010124143635898084
+    second: light_rays_sheet_6
+  - first:
+      213: -8712925573374354729
+    second: light_rays_sheet_7
+  - first:
+      213: -7712499418097928137
+    second: light_rays_sheet_8
+  - first:
+      213: 4318041319048109629
+    second: light_rays_sheet_9
+  - first:
+      213: -1755927202226455444
+    second: light_rays_sheet_10
+  - first:
+      213: 189372194295912944
+    second: light_rays_sheet_11
+  - first:
+      213: 2780723321455878442
+    second: light_rays_sheet_12
+  - first:
+      213: 8698839125229020663
+    second: light_rays_sheet_13
+  - first:
+      213: 3741117603752388687
+    second: light_rays_sheet_14
+  - first:
+      213: 5195721867996375002
+    second: light_rays_sheet_15
+  - first:
+      213: 4697985606040221541
+    second: light_rays_sheet_16
+  - first:
+      213: -1132151711222976495
+    second: light_rays_sheet_17
+  - first:
+      213: -4139820391256533806
+    second: light_rays_sheet_18
+  - first:
+      213: 4842819849029443999
+    second: light_rays_sheet_19
+  - first:
+      213: 3441187757522091405
+    second: light_rays_sheet_20
+  - first:
+      213: -8731845149627787341
+    second: light_rays_sheet_21
+  - first:
+      213: -7296997509306204899
+    second: light_rays_sheet_22
+  - first:
+      213: 8368607711238077518
+    second: light_rays_sheet_23
+  - first:
+      213: -8440034584043102255
+    second: light_rays_sheet_24
+  - first:
+      213: -601404674202626182
+    second: light_rays_sheet_25
+  - first:
+      213: -2505788780098195035
+    second: light_rays_sheet_26
+  - first:
+      213: -4099084054509377493
+    second: light_rays_sheet_27
+  - first:
+      213: 7405924426521038974
+    second: light_rays_sheet_28
+  - first:
+      213: -1524839025807415161
+    second: light_rays_sheet_29
+  - first:
+      213: 3398766172568353570
+    second: light_rays_sheet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: light_rays_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d32fe62217acb4eb4e947ca7c9f0fb
+      internalID: 1978849561181494337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e662b522922de9479fc6b94a5d2d67a
+      internalID: -1912496942441794732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9466572c99b4f346a573d344d713fc7
+      internalID: 1288513017251355976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734ec2d887b455c4ab9dd77b0ba0a268
+      internalID: 2324537929410432698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1519ae12881e4b44b902ca746331a39
+      internalID: 5209588174530962816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f71f9bba99c4541900b6dc046137a8
+      internalID: -4022767698619206044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0bbfd61630ec4b4f9f95a61e38d9fd9
+      internalID: 3010124143635898084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: light_rays_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 0
+        width: 480
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e173abcabadf14f920cb6e6417c616
+      internalID: -8712925573374354729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 675730e1260b0e542a66029c5ff4fb33
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      light_rays_sheet_0: 1978849561181494337
+      light_rays_sheet_1: -1912496942441794732
+      light_rays_sheet_2: 1288513017251355976
+      light_rays_sheet_3: 2324537929410432698
+      light_rays_sheet_4: 5209588174530962816
+      light_rays_sheet_5: -4022767698619206044
+      light_rays_sheet_6: 3010124143635898084
+      light_rays_sheet_7: -8712925573374354729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

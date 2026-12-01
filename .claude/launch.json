@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gauntlet-watch",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["C:/Users/User/pocketfish/character_gauntlet/scripts/watch_server.py"],
+      "port": 8765
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a39b2e0eff286a41a00c0c9b102655d, type: 3}
+  m_Name: SpeciesRegistry
+  m_EditorClassIdentifier: Assembly-CSharp::SpeciesRegistry
+  common:
+  - {fileID: 4086831866423875326, guid: 8c536bc397f9db147a587985f7834320, type: 3}
+  - {fileID: 4086831866423875326, guid: 35375fd2377d79e4da1a75049477b229, type: 3}
+  - {fileID: 4086831866423875326, guid: 888d45055d696e24397cc97a0c21a2a9, type: 3}
+  - {fileID: 4086831866423875326, guid: 7fc229522f04330468a72e9d69d07cc7, type: 3}
+  - {fileID: 4086831866423875326, guid: cfe4bd692e6ca684ea4619c5a50762a2, type: 3}
+  - {fileID: 4086831866423875326, guid: d37848912a996ba4b8de4427894785a2, type: 3}
+  - {fileID: 4086831866423875326, guid: 755bdbef74c935b469a982b7f077fcee, type: 3}
+  - {fileID: 4086831866423875326, guid: 195fc03feaf00c14ab7a88dbfbb6bc5c, type: 3}
+  - {fileID: 4086831866423875326, guid: 84036ed138fb93b488a66b7a5e157bc2, type: 3}
+  - {fileID: 4086831866423875326, guid: 78b62a0ffa5c8b745bdb34a49573f0b1, type: 3}
+  rare:
+  - {fileID: 4086831866423875326, guid: 7b8ed2be5100cbc4f803b4e78457ecb9, type: 3}

@@ -1,0 +1,63 @@
+{
+  "bones": 18,
+  "clips": {
+    "Idle": {
+      "frames": [
+        1,
+        91
+      ],
+      "loop": true,
+      "endpoint_matrix_error": 2.388061329453853e-18
+    },
+    "Swim": {
+      "frames": [
+        1,
+        49
+      ],
+      "loop": true,
+      "endpoint_matrix_error": 6.613092689631274e-18
+    },
+    "FastSwim": {
+      "frames": [
+        1,
+        31
+      ],
+      "loop": true,
+      "endpoint_matrix_error": 2.351321771675065e-17
+    },
+    "EatNibble": {
+      "frames": [
+        1,
+        61
+      ],
+      "loop": true,
+      "endpoint_matrix_error": 4.7761226589077056e-17
+    },
+    "StartledDart": {
+      "frames": [
+        1,
+        37
+      ],
+      "loop": false,
+      "endpoint_matrix_error": 3.159588734085945e-17
+    },
+    "Rest": {
+      "frames": [
+        1,
+        121
+      ],
+      "loop": true,
+      "endpoint_matrix_error": 8.817455816600881e-19
+    },
+    "Turn": {
+      "frames": [
+        1,
+        61
+      ],
+      "loop": false,
+      "endpoint_matrix_error": 3.411905288696289
+    }
+  },
+  "meshes": 13,
+  "triangles": 34100
+}

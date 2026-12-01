@@ -1,0 +1,93 @@
+{
+  "teacherVersion": "FINPALS-Teacher-1.0",
+  "settingsVersion": "UtilitySettings-1.0-Phase5.1",
+  "observationSchemaVersion": "FishObservation-1.0-Phase5",
+  "memorySchemaVersion": "FishMemory-1.0-Phase2",
+  "relationshipSchemaVersion": "FishRelationship-1.0-Phase2",
+  "saveSchemaVersion": 3,
+  "supportedActions": [
+    "Explore",
+    "Rest",
+    "SeekFood",
+    "Flee",
+    "ApproachPlayer",
+    "Socialize",
+    "InspectLocation",
+    "InspectObject"
+  ],
+  "settingsJson": "{\"foodWeight\":0.9800000190734863,\"foodStress\":0.03999999910593033,\"restWeight\":0.8999999761581421,\"restHunger\":0.20000000298023225,\"nightRest\":0.03999999910593033,\"exploreBase\":0.11999999731779099,\"exploreCuriosity\":0.25,\"exploreBold\":0.15000000596046449,\"exploreHunger\":0.5,\"exploreFatigue\":0.10000000149011612,\"inspectBase\":0.05000000074505806,\"inspectCuriosity\":0.5,\"inspectBold\":0.11999999731779099,\"inspectHunger\":0.6000000238418579,\"inspectFatigue\":0.20000000298023225,\"ordinaryStress\":0.3499999940395355,\"boldStressResistance\":0.6000000238418579,\"inspectionDistancePenalty\":0.25,\"landmarkInterestRange\":3.5,\"objectInterestRange\":1.5,\"objectBoldCuriosityRange\":4.0,\"socialBase\":0.10000000149011612,\"socialAffinity\":0.3499999940395355,\"socialFamiliarity\":0.15000000596046449,\"socialRivalry\":0.5,\"socialHunger\":0.5,\"socialFatigue\":0.3499999940395355,\"playerTrust\":0.44999998807907107,\"playerSocial\":0.15000000596046449,\"playerStress\":0.5,\"playerHunger\":0.6499999761581421,\"playerFatigue\":0.25,\"memoryModifier\":0.07999999821186066,\"memoryHalfLifeSeconds\":120.0,\"competitiveMargin\":0.029999999329447748,\"clearMargin\":0.15000000596046449}",
+  "sources": [
+    {
+      "path": "Assets/Scripts/UtilityBehaviorBrain.cs",
+      "sha256": "ECF733EC84AAAC19DD44D2B625A9C65E6726FAAE0B9A76CF3AAF4ACE11BEB5FC"
+    },
+    {
+      "path": "Assets/Scripts/FishUtilitySettings.cs",
+      "sha256": "70655EFFC78EAFA77C7BF382F43B9F5BA17CCEDADFB0347DFB3653BC6EF41667"
+    },
+    {
+      "path": "Assets/Scripts/FishUtilityEvaluation.cs",
+      "sha256": "D71701019F5BD0966A8CBEBB49EC9077EABE8BC5E3A9DE056DE5DA00C22AA2FC"
+    },
+    {
+      "path": "Assets/Scripts/FishCapabilities.cs",
+      "sha256": "288EE8EF228029EEE8866812459C8FDF7C204E02F28AB620AD5210B6BEAA1C8F"
+    },
+    {
+      "path": "Assets/Scripts/FishActionRestrictions.cs",
+      "sha256": "2A8AE5D7AB5A5D141E58CF312AB01FF42E7E00732A7243A5A3FB78BE752CFFBC"
+    },
+    {
+      "path": "Assets/Scripts/FishBehaviorBrain.cs",
+      "sha256": "3A186DE4ECDAC12F49BD9A9D1D1E9A6B7AEEFB8B06F9531CCE6BA2F9FD9669FD"
+    },
+    {
+      "path": "Assets/Scripts/FishObservation.cs",
+      "sha256": "D1E61300D061385545ED4BAF41579AC8BC419DF2E69D974DFEB6B6EA715E31AA"
+    },
+    {
+      "path": "Assets/Scripts/FishObservationData.cs",
+      "sha256": "AC539BC856557C4D2F4F0948F0359BCCD839BCB4D75F140EDEE7BD1B769F990E"
+    },
+    {
+      "path": "Assets/Scripts/FishWorldPerception.cs",
+      "sha256": "2649101FD5121789B429FF6C5DD6B9C00CBF392C14EA91029AF9F978AE7ABB7B"
+    },
+    {
+      "path": "Assets/Scripts/FishBrainAgent.cs",
+      "sha256": "FEB7AADB35D2FCACA18A736EB43E3D487C449A6897FE725F68EFF6B1677033A4"
+    },
+    {
+      "path": "Assets/Scripts/FishMemory.cs",
+      "sha256": "5CAD87D468BCCA6FC9A1C349A8E09F9D391A844703B24A7BC61083DE3AAEB573"
+    },
+    {
+      "path": "Assets/Scripts/FishMemoryStore.cs",
+      "sha256": "5ED7817CD78E36008175E63386D4ACA75833385086E07969114D06DC1FD55E3D"
+    },
+    {
+      "path": "Assets/Scripts/FishRelationships.cs",
+      "sha256": "A263173850C393FDB890A40EEB4DDAF076E8A0E4F125C151B902F50F30BE9E7B"
+    },
+    {
+      "path": "Assets/Scripts/FishMemoryComponent.cs",
+      "sha256": "54F2FBCE66DE5BB6BB33C7093F0D00C99BA781DAB753BC1F9A2F8748CBC09CF3"
+    },
+    {
+      "path": "Assets/Scripts/FishMemoryRecorder.cs",
+      "sha256": "6FB9CA8DBE71C633BA678408205A63D236E298E668F8368FE949E0CF2C0862F0"
+    },
+    {
+      "path": "Assets/Scripts/FishGameplayEvents.cs",
+      "sha256": "5698B4E9EEEC9A342694A7ACE0B046067596DD7868FF8D5037CF40D59284124B"
+    },
+    {
+      "path": "Assets/Scripts/FishIdentity.cs",
+      "sha256": "3567A5C931DEE36B71F5B725FEA6D3C382E79F353F4DD2F6AB0165C5352E530D"
+    },
+    {
+      "path": "Assets/Scripts/TankSave.cs",
+      "sha256": "DCB1534C8F42F998D66C1D18FDAD92090045B26012DA4938F98FA27434FB0A5D"
+    }
+  ]
+}

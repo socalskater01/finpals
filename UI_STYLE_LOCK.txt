@@ -1,0 +1,34 @@
+FINPALS UI STYLE LOCK — 2026-10-08
+
+The current FINPALS visual baseline is locked at the user's request.
+Do not automatically perform further global theme changes or menu redesigns.
+Future UI work should reuse these existing components and tokens unless the user
+explicitly requests a different direction.
+
+Palette: Assets/Resources/DeepAquariumTheme.asset through FinpalsUITheme.Current.
+Deep navy foundation, cream text, aqua normal accents, gold primary actions,
+pink/coral bond information, lavender memories and rare content.
+Fonts: FinpalsTypography and Resources/Fonts/Presets. Bungee display; Nunito body
+and bold individual names. Preserve the illustrated FINPALS logo.
+Buttons: PixelUI/TankMenuStyle/GoldPrimaryButton; existing context-specific sizes.
+BACK contains no arrows. Retain current restrained 2-3% feedback where used.
+Cards: SeaGlassPanel/SeaGlassGraphic and approved page geometry.
+Currency headers: CurrencyCounterUI, 78x24 logical capsules, 6-unit gap; bold
+right-aligned grouped totals. Shell icon 14 units wide, Pearl 14.5, aspect retained.
+Pearl halo is static, icon-local and uses standard shared UI rendering.
+Inline prices: retain PixelUI.Icon/CurrencyIconSize at their existing compact size.
+Descriptions: support font; preserve original sentence casing, rather than forcing
+long descriptions uppercase and causing overflow.
+Main Menu: current logo, subtitle underline, small gold primary action, compact
+secondary row/fallback, text-only Tips:; no Residents counter.
+Fish Details: current compact layout, animated transparent fish preview, readable
+name, aligned Needs/Personality/Bond cards, Memories and subtle helper text.
+Settings intentionally stays simpler.
+
+Verification references: Captures/final-ui-*.png and Captures/final-ui-report.txt.
+Authorized mobile border pass: shared reference-canvas weights are window/dialog 4,
+card/button/tab 3, inner panel/stat bar 2. Keep procedural rounded geometry and
+existing colors, sizes and layouts. No decorative top stripes or header rules.
+Mobile review: Captures/mobile-ui-report.txt and mobile-ui-*.png.
+Test at 1920x1080, 2340x1080, 2400x1080 and 2048x1536. Preserve wallet/save data
+while inspecting menus. Reuse current typography, spacing and interaction rules.

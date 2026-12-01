@@ -1,0 +1,8 @@
+FINPALS logo provenance
+Generated with the built-in image_gen tool using the user's 67.png style board as reference, transparent output.
+Original generated file: C:/Users/User/.codex/generated_images/01a0f046-9d9a-7371-98c5-4d1d49d12bd2/exec-16ad27cc-ac19-49b3-841c-d1cdbd9226ee.png
+Selected asset: Assets/Resources/UI/Brand/FinpalsLogo.png
+Unity imports a single named sprite using the alpha bounds (77,169,1835,417); source pixels remain unchanged. Point filtering, no mipmaps, uncompressed.
+Subtitle is separately styled live text, not part of the raster.
+Prompt:
+Create a finished reusable FINPALS game logo sprite, matching ONLY the wordmark at the bottom left of the reference style board. Transparent background. Exact text FINPALS in one horizontal line, chunky rounded polished pixel-art letters, bright joyful premium game branding, stepped pixel silhouettes and soft glossy pixel highlights, small dark blue extruded lower edges. Letter colors F cyan, I yellow gold, N coral orange, P periwinkle lavender, A cyan, L lime yellow green, S azure blue. Two tiny cute pixel fish finishing accents on the right, one orange fish above and one turquoise blue fish below, as on board. Tight horizontal composition approx 4.4:1, minimal transparent padding. NO subtitle, NO other text, NO panels, NO background scenery, NO interface, NO coral letter shapes. It should look like the board's logo, charming pixel art, not smooth vector. Deliver just the complete seven-letter wordmark and the two tiny fish on transparency, ready as a Unity sprite.

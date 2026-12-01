@@ -1,0 +1,93 @@
+{
+ "Skyscraper_A": {
+  "floors": 22,
+  "tris": [
+   1522,
+   398,
+   156
+  ],
+  "dims_blender": [
+   24.4,
+   22.4,
+   81.1
+  ]
+ },
+ "Skyscraper_B": {
+  "floors": 26,
+  "tris": [
+   1598,
+   378,
+   160
+  ],
+  "dims_blender": [
+   30.4,
+   20.4,
+   97.1
+  ]
+ },
+ "Skyscraper_C": {
+  "floors": 32,
+  "tris": [
+   2012,
+   454,
+   180
+  ],
+  "dims_blender": [
+   23.4,
+   25.4,
+   115.7
+  ]
+ },
+ "Skyscraper_D": {
+  "floors": 19,
+  "tris": [
+   1518,
+   366,
+   156
+  ],
+  "dims_blender": [
+   33.4,
+   24.4,
+   71.7
+  ]
+ },
+ "Skyscraper_E": {
+  "floors": 14,
+  "tris": [
+   1232,
+   354,
+   144
+  ],
+  "dims_blender": [
+   24.4,
+   24.4,
+   55.0
+  ]
+ },
+ "LandmarkTower_A": {
+  "floors": 40,
+  "tris": [
+   2346,
+   466,
+   192
+  ],
+  "dims_blender": [
+   28.4,
+   28.4,
+   144.4
+  ]
+ },
+ "ParkingTower_A": {
+  "floors": 10,
+  "tris": [
+   1050,
+   318,
+   136
+  ],
+  "dims_blender": [
+   34.4,
+   25.4,
+   39.8
+  ]
+ }
+}

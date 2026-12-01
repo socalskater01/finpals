@@ -1,0 +1,173 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// The decoration shop's back end. Add decoration PREFABS (with a Decoration component) to the
+// catalog in the Inspector and they appear in the Upgrades menu, in this order. Ownership,
+// position and depth are saved (PlayerPrefs) and restored when the tank loads.
+// A decoration already sitting in the scene (e.g. a prefab dropped in to test) is adopted as
+// that item's instance rather than duplicated.
+// Moving: hold a placed item for 3 s in the tank (TankManager) or drag it in placement mode
+// (PlacementUI) — it follows your finger anywhere and floats down to the bottom when let go.
+public class DecorationManager : MonoBehaviour
+{
+    public static DecorationManager Instance { get; private set; }
+
+    public List<Decoration> catalog = new List<Decoration>();
+
+    public bool Placing => placing != null;
+    public Decoration PlacingItem => placing;
+    public System.Action<Decoration> OnPlacementStarted;
+    public System.Action OnPlacementEnded;
+
+    readonly Dictionary<string, Decoration> live = new Dictionary<string, Decoration>();
+    Decoration placing;
+
+    void Awake() { Instance = this; }
+
+    void Start()
+    {
+        foreach (var d in FindObjectsByType<Decoration>(FindObjectsSortMode.None))
+            if (!live.ContainsKey(d.id)) live[d.id] = d;          // adopt test instances in the scene
+
+        foreach (var item in catalog)
+        {
+            if (item == null || !Owned(item) || !Placed(item)) continue;
+            var d = Instance_(item);
+            d.SetRow(SavedRow(item));
+            d.SetX(PlayerPrefs.GetFloat(Key(item, "x"), 0f));
+            d.SetRotation(PlayerPrefs.GetInt(Key(item, "rot"), item.startStep));
+        }
+    }
+
+    static string Key(Decoration item, string what) => "pf_deco_" + item.id + "_" + what;
+    public bool Owned(Decoration item) => item != null && PlayerPrefs.GetInt(Key(item, "owned"), 0) == 1;
+    public bool Placed(Decoration item) => item != null && PlayerPrefs.GetInt(Key(item, "placed"), 0) == 1;
+
+    // Pay for it (both currencies at once) and go straight to placing it.
+    public bool Buy(Decoration item) => item != null && Buy(item, item.shellCost, item.pearlCost);
+
+    // ...at a given price (Sheldon the merchant's deals).
+    public bool Buy(Decoration item, int shells, int pearls)
+    {
+        if (item == null || Owned(item)) return false;
+        if (!Wallet.TrySpend(shells, pearls)) return false;
+        PlayerPrefs.SetInt(Key(item, "owned"), 1);
+        PlayerPrefs.Save();
+        AudioManager.Instance?.PlayFryBorn();          // a happy chime
+        BeginPlacement(item);
+        return true;
+    }
+
+    // Start dragging an owned item around (a catalog prefab or an instance in the tank).
+    public void BeginPlacement(Decoration itemOrInstance)
+    {
+        var item = CatalogEntry(itemOrInstance);
+        if (item == null || !Owned(item)) return;
+        var d = Instance_(item);
+        if (!Placed(item))
+        {
+            d.SetRow(item.startRow);
+            d.SetRotation(item.startStep);
+            d.SetX(0f);                                 // drops in at the middle of the tank
+        }
+        placing = d;
+        OnPlacementStarted?.Invoke(d);
+    }
+
+    public void SetPlacingRow(Decoration.Row row) { if (placing != null) placing.SetRow(row); }
+
+    // the saved row (older saves only knew in front of / behind the seagrass)
+    Decoration.Row SavedRow(Decoration item)
+    {
+        if (PlayerPrefs.HasKey(Key(item, "row"))) return (Decoration.Row)Mathf.Clamp(PlayerPrefs.GetInt(Key(item, "row")), 0, 2);
+        if (PlayerPrefs.HasKey(Key(item, "front"))) return PlayerPrefs.GetInt(Key(item, "front")) == 1 ? Decoration.Row.Front : Decoration.Row.Middle;
+        return item.startRow;
+    }
+    public void RotatePlacing(int dir) { if (placing != null) placing.Rotate(dir); }
+
+    // ---- pick it up and carry it anywhere; let go and it floats down to the bottom ----
+    Decoration carrying;
+    Vector2 carryPos;
+    public bool Carrying => carrying != null;
+
+    public void PickUp(Decoration d)
+    {
+        if (d == null) return;
+        carrying = d;
+        carryPos = d.transform.position;
+        d.Carry(carryPos);
+    }
+
+    public void CarryBy(Vector2 worldDelta)
+    {
+        if (carrying != null) carryPos = carrying.Carry(carryPos + worldDelta);
+    }
+
+    public void Drop()
+    {
+        if (carrying == null) return;
+        var d = carrying;
+        carrying = null;
+        d.Drop();
+        var item = CatalogEntry(d);
+        if (item != null && Placed(item) && d != placing)          // moved in the tank: remember the spot
+        {
+            PlayerPrefs.SetFloat(Key(item, "x"), d.HomeX);
+            PlayerPrefs.Save();
+            DailyTasks.Report("prop");
+        }
+    }
+
+    public void FinishPlacement()
+    {
+        if (placing == null) return;
+        if (carrying == placing) Drop();
+        var item = CatalogEntry(placing);
+        PlayerPrefs.SetInt(Key(item, "placed"), 1);
+        PlayerPrefs.SetFloat(Key(item, "x"), placing.HomeX);
+        PlayerPrefs.SetInt(Key(item, "row"), (int)placing.CurrentRow);
+        PlayerPrefs.SetInt(Key(item, "rot"), placing.RotationStep);
+        PlayerPrefs.Save();
+        placing = null;
+        DailyTasks.Report("prop");
+        OnPlacementEnded?.Invoke();
+    }
+
+    // A placed, owned decoration under this world point (tap it to move it again).
+    public Decoration PlacedAt(Vector2 world)
+    {
+        foreach (var kv in live)
+        {
+            var item = CatalogEntry(kv.Value);
+            if (kv.Value != null && item != null && Owned(item) && kv.Value.Contains(world)) return kv.Value;
+        }
+        return null;
+    }
+
+    Decoration CatalogEntry(Decoration d)
+    {
+        if (d == null) return null;
+        foreach (var c in catalog) if (c != null && c.id == d.id) return c;
+        return null;
+    }
+
+    Decoration Instance_(Decoration item)
+    {
+        if (live.TryGetValue(item.id, out var d) && d != null) return d;
+        d = Instantiate(item);
+        d.name = item.name;
+        live[item.id] = d;
+        return d;
+    }
+
+    [ContextMenu("Test: reset all decorations (unowned)")]
+    public void ResetAll()
+    {
+        foreach (var item in catalog)
+        {
+            if (item == null) continue;
+            foreach (var w in new[] { "owned", "placed", "x", "front", "row", "rot" }) PlayerPrefs.DeleteKey(Key(item, w));
+        }
+        PlayerPrefs.Save();
+    }
+}

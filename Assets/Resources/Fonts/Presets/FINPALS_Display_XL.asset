@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f07128eda4692a4dbc695b575372610, type: 3}
+  m_Name: FINPALS_Display_XL
+  m_EditorClassIdentifier: Assembly-CSharp::FinpalsTextPreset
+  legacyFont: {fileID: 12800000, guid: 0762b6b0b7be08446b10a0d14bf67623, type: 3}
+  tmpFont: {fileID: 11400000, guid: 26707c5566321c347a0d7c34e064d72d, type: 2}
+  size: 30
+  bold: 0

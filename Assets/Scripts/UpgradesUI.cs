@@ -1,0 +1,423 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+// Shop presentation. Tank combines the former Upgrades decor/aura catalogs.
+// Existing ownership, purchase, placement and aura handlers remain authoritative.
+public class UpgradesUI : MonoBehaviour
+{
+    public enum Category { Decor, Fish, Tank, Auras, Fry, Supplies, Seahorses }
+    public Category CurrentCategory { get; private set; } = Category.Fish;
+    public int ColumnCount { get; private set; }
+    public int CardCount => cards.Count;
+    public bool IsOpen { get; private set; }
+    public bool HasModalOpen => (confirm != null && confirm.activeSelf) || (earn != null && earn.activeSelf);
+    public System.Action OnClosed;
+    public System.Action OnReturnToTank;
+    public System.Action<Decoration> OnPlace;
+    GameObject root, confirm, earn;
+    Transform modalHost;
+    TankMenuScroll listView;
+    RectTransform content;
+    Button help, buy, filter;
+    int fishRarity = -1, fryRarity = -1, suppliesType;
+    public int RarityFilter => CurrentCategory == Category.Fry ? fryRarity : fishRarity;
+    Text scrollHint;
+    Vector2 layoutSize;
+    int shownWeek;
+    readonly List<ShopItemCard> cards = new List<ShopItemCard>();
+    readonly Button[] tabButtons = new Button[5];
+    readonly float[] scrollOffsets = new float[7];
+    static readonly string[] TAB_NAMES = { "FISH", "FRY", "SEAHORSES", "DECORATIONS", "SUPPLIES" };
+
+    static readonly Category[] TabCategories={Category.Fish,Category.Fry,Category.Seahorses,Category.Decor,Category.Supplies};
+
+    public void Configure(Transform modals) { modalHost = modals; }
+
+    RectTransform confirmPreview;
+    Image cIcon; Text cName, cDesc, cShell, cPearl, cBtnLabel; Image cPearlIcon; Button cBtn; ShopItem cItem;
+    readonly List<Text> earnLines = new List<Text>();
+
+    public void Open()
+    {
+        gameObject.SetActive(true);
+        if (root == null) Build();
+        root.SetActive(true); IsOpen = true;
+        HideModals(); Layout(); Rebuild(); RefreshRows();
+    }
+    public void SelectCategory(Category category)
+    {
+        RememberScroll();
+        // Retain old entry points without retaining duplicate navigation tabs.
+        if (category == Category.Tank) category = Category.Decor;
+        if (category == Category.Auras) { category = Category.Supplies; suppliesType = 2; }
+        CurrentCategory = category;
+        Rebuild(); RefreshRows();
+    }
+    public void CycleFilter()
+    {
+        if (CurrentCategory == Category.Fish || CurrentCategory == Category.Seahorses) fishRarity = fishRarity >= 2 ? -1 : fishRarity + 1;
+        else if (CurrentCategory == Category.Fry) fryRarity = fryRarity >= 4 ? -1 : fryRarity + 1;
+        else if (CurrentCategory == Category.Supplies) suppliesType = (suppliesType + 1) % 3;
+        scrollOffsets[(int)CurrentCategory] = 0;
+        Rebuild(); RefreshRows();
+    }
+    void RememberScroll()
+    {
+        if (content != null) scrollOffsets[(int)CurrentCategory] = content.anchoredPosition.y;
+    }
+    public void HideModals()
+    {
+        if (confirm != null) confirm.SetActive(false);
+        if (earn != null) earn.SetActive(false);
+    }
+    public void HidePage() { RememberScroll(); IsOpen = false; HideModals(); gameObject.SetActive(false); }
+    public void Close(bool backToRoster = true)
+    {
+        HidePage();
+        if (backToRoster) OnClosed?.Invoke(); else OnReturnToTank?.Invoke();
+    }
+    void OnDestroy()
+    {
+        if (confirm != null) { if (Application.isPlaying) Destroy(confirm); else DestroyImmediate(confirm); }
+        if (earn != null) { if (Application.isPlaying) Destroy(earn); else DestroyImmediate(earn); }
+    }
+    void Update()
+    {
+        if (!IsOpen) return;
+        if(shownWeek!=FishShopCatalog.CurrentWeek){HideModals();Rebuild();}
+        RefreshRows();
+        if (confirm.activeSelf) RefreshConfirm();
+    }
+    void LateUpdate()
+    {
+        if (!IsOpen || root == null) return;
+        if (((RectTransform)transform).rect.size != layoutSize)
+        {
+            RememberScroll(); Layout(); Rebuild(); RefreshRows();
+        }
+    }
+    void RefreshRows()
+    {
+        var dm = DecorationManager.Instance;
+        var wm = WaterEffectManager.Instance;
+        foreach (var card in cards)
+        {
+            var item = card.Item;
+            bool owned = Owned(item), current = false, usable = true;
+            bool affordable = Wallet.CanAfford(item.shellCost, item.pearlCost);
+            bool purchase = !owned || item is FishSpecies || item is FishShopOffer || item is Critter;
+            string action = "BUY", state = "AVAILABLE";
+            if (item is FishShopOffer offer)
+            {
+                usable=FishShopCatalog.Available(offer);action=usable?"BUY":"SOLD OUT";
+                state=offer.Limited?(usable?"1 THIS WEEK":"SOLD OUT"):"IN TANK "+offer.CountInTank();
+            }
+            else if (item is FishSpecies fs)
+                state = "IN TANK " + (FishShop.Instance != null ? FishShop.Instance.CountInTank(fs) : 0);
+            else if (item is Critter cr)
+            {
+                var cm = CritterManager.Instance;
+                int n = cm != null ? cm.Count(cr) : 0;
+                usable = cm == null || !cm.Full(cr);
+                action = usable ? "BUY" : "FULL";
+                state = "IN TANK " + n + "/" + cr.maxCount;
+            }
+            else
+            {
+                if (item is Decoration d)
+                {
+                    current = owned && dm.Placed(d);
+                    action = !owned ? "BUY" : current ? "EDIT" : "PLACE";
+                    state = current ? "PLACED" : owned ? "OWNED" : affordable ? "AVAILABLE" : "LOCKED";
+                }
+                else if (item is WaterEffect w)
+                {
+                    current = owned && wm.IsOn(w);
+                    action = !owned ? "BUY" : current ? "UNEQUIP" : "EQUIP";
+                    state = current ? "EQUIPPED" : owned ? "OWNED" : affordable ? "AVAILABLE" : "LOCKED";
+                }
+            }
+            if (purchase && !affordable && usable) action = Wallet.Shells < item.shellCost ? "NEED SHELLS" : "NEED PEARLS";
+            card.Present(state, action, purchase, affordable, usable, current, false);
+        }
+    }
+    void Build()
+    {
+        root = TankMenuStyle.Stretch("Catalog", transform).gameObject;
+        var p = root.transform;
+        for (int i = 0; i < tabButtons.Length; i++)
+        {
+            int index = i;
+            tabButtons[i] = TankMenuStyle.Button("Tab" + TAB_NAMES[i], p, 0, 0, 100, 24,
+                TAB_NAMES[i], () => SelectCategory(TabCategories[index]));
+            var colors = tabButtons[i].colors; colors.fadeDuration = .1f; tabButtons[i].colors = colors;
+        }
+        listView = TankMenuScroll.Create(p, 0, 32, TankMenuStyle.PageWidth, 146);
+        content = listView.Content;
+        help = TankMenuStyle.Button("HowToEarn", p, 0, 184, 90, 15, "HOW TO EARN", () => { earn.SetActive(true); RefreshEarn(); });
+        buy = TankMenuStyle.Button("BuyPearls", p, 100, 184, 84, 15, "BUY PEARLS", () => CurrencyManager.Instance?.BuyPearls());
+        filter = TankMenuStyle.Button("CatalogFilter", p, 0, 0, 148, 24, "RARITY: ALL", CycleFilter);
+        foreach (var utility in new[] { help, buy })
+        {
+            PixelUI.SetBoxColors(utility.GetComponent<Image>(), TankMenuStyle.Navy, Color.clear);
+            utility.transform.Find("label").GetComponent<Text>().color = TankMenuStyle.Muted;
+        }
+        scrollHint = PixelUI.Label("ScrollHint", p, 242, 188, 196, 9, "SCROLL FOR MORE", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperRight);
+        BuildConfirm(); BuildEarn(); HideModals();
+    }
+    // Width comes from the shell's safe-area fit, not a particular device resolution.
+    void Layout()
+    {
+        layoutSize = ((RectTransform)transform).rect.size;
+        float width = layoutSize.x, height = layoutSize.y;
+        float tabWidth = (width - 4 * TankMenuStyle.NavigationGap) / 5;
+        for (int i = 0; i < tabButtons.Length; i++)
+        {
+            TankMenuStyle.PlaceNavigation(tabButtons[i], i * (tabWidth + 6), 0, tabWidth);
+        }
+        float listHeight = Mathf.Max(106, height - 64);
+        PixelUI.Place((RectTransform)listView.transform, 0, 32, width, listHeight);
+        PixelUI.Place(listView.Scroll.viewport, 0, 0, width - 6, listHeight);
+        content.sizeDelta = new Vector2(width - 6, content.sizeDelta.y);
+        PixelUI.Place((RectTransform)listView.transform.Find("Track"), width - 3, 0, 2, listHeight);
+        PlaceButton(help, 0, height - 24, 90, 24); PlaceButton(buy, 100, height - 24, 84, 24);
+        TankMenuStyle.PlaceNavigation(filter, width - 148, height - 24, 148);
+        PixelUI.Place(scrollHint.rectTransform, 190, height - 18, width - 194, 9);
+    }
+    static void PlaceButton(Button button, float x, float y, float w, float h)
+    {
+        var rt = (RectTransform)button.transform;
+        PixelUI.Place(rt, x, y, w, h); rt.pivot = new Vector2(.5f,.5f); rt.anchoredPosition += new Vector2(w / 2, -h / 2);
+        PixelUI.Place(button.transform.Find("label").GetComponent<RectTransform>(), 0, (h - 9) / 2, w, 9);
+    }
+    void Rebuild()
+    {
+        shownWeek=FishShopCatalog.CurrentWeek;
+        TankMenuStyle.ClearChildren(content); cards.Clear();
+        for (int i = 0; i < tabButtons.Length; i++)
+        {
+            bool selected = TabCategories[i] == CurrentCategory;
+            TankMenuStyle.Tab(tabButtons[i], selected);
+        }
+        var list = new List<ShopItem>();
+        if (CurrentCategory == Category.Decor)
+        {
+            var dm = DecorationManager.Instance;
+            if (dm != null) foreach (var item in dm.catalog) if (item != null) list.Add(item);
+        }
+        if (CurrentCategory == Category.Supplies && suppliesType != 1)
+        {
+            var wm = WaterEffectManager.Instance;
+            if (wm != null) foreach (var item in wm.catalog) if (item != null) list.Add(item);
+        }
+        if (CurrentCategory == Category.Fish || CurrentCategory == Category.Fry || CurrentCategory == Category.Seahorses)
+        {
+            var fs = FishShop.Instance;
+            if (fs != null) foreach (var item in fs.Offers) if (item != null && (CurrentCategory == Category.Seahorses ? IsSeahorse(item) : !IsSeahorse(item) && (item.Stage==0)==(CurrentCategory==Category.Fry))) list.Add(item);
+
+        }
+        if (CurrentCategory == Category.Supplies && suppliesType != 2)
+        {
+            var cm = CritterManager.Instance;
+            if (cm != null) foreach (var item in cm.catalog) if (item != null) list.Add(item);
+        }
+        bool fishCategory = CurrentCategory == Category.Fish || CurrentCategory == Category.Fry || CurrentCategory == Category.Seahorses;
+        if (fishCategory && RarityFilter >= 0) list.RemoveAll(item => !(item is FishShopOffer offer) || (int)offer.Rarity != RarityFilter);
+        filter.gameObject.SetActive(fishCategory || CurrentCategory == Category.Supplies);
+        buy.gameObject.SetActive(CurrentCategory == Category.Supplies);
+        string[] rarityNames = { "COMMON", "UNCOMMON", "RARE", "ULTRA-RARE", "SPECIAL" };
+        filter.transform.Find("label").GetComponent<Text>().text = fishCategory ? "RARITY: " + (RarityFilter < 0 ? "ALL" : rarityNames[RarityFilter]) :
+            "TYPE: " + new[] { "ALL", "HELPERS", "AURAS" }[suppliesType];
+        TankMenuStyle.Tab(filter, fishCategory ? RarityFilter >= 0 : suppliesType != 0);
+        if(CurrentCategory==Category.Fry)list.Sort((a,b)=>((FishShopOffer)b).Rarity.CompareTo(((FishShopOffer)a).Rarity));
+        bool tank = false;
+        ColumnCount = tank ? 1 : ShopItemCard.ColumnsFor(listView.Width);
+        float width = Mathf.Floor((listView.Width - (ColumnCount - 1) * ShopItemCard.Gap) / ColumnCount);
+        float bottom = 0;
+        int regularIndex=0;
+        foreach(var item in list)
+        {
+            if(item is FishShopOffer special && special.Limited)
+            {
+                var featured=ShopItemCard.Create(content,item,cards.Count,listView.Width,false,()=>OnRowAction(item));
+                featured.Place(0,bottom); bottom+=featured.CardHeight+ShopItemCard.Gap; cards.Add(featured);
+                continue;
+            }
+            var card=ShopItemCard.Create(content,item,cards.Count,width,false,()=>OnRowAction(item));
+            card.Place(regularIndex%ColumnCount*(width+ShopItemCard.Gap),bottom+regularIndex/ColumnCount*(ShopItemCard.Height+ShopItemCard.Gap));
+            cards.Add(card); regularIndex++;
+        }
+        bottom+=Mathf.CeilToInt((float)regularIndex/ColumnCount)*(ShopItemCard.Height+ShopItemCard.Gap);
+        content.anchoredPosition = new Vector2(0, scrollOffsets[(int)CurrentCategory]);
+        listView.SetHeight(Mathf.Max(0, bottom - ShopItemCard.Gap));
+        scrollHint.gameObject.SetActive(!filter.gameObject.activeSelf && content.sizeDelta.y > listView.ViewHeight);
+        if (list.Count == 0) PixelUI.Label("Empty", content, 0, 12, listView.Width, 9, "NO OFFERS IN THIS FILTER", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperCenter);
+    }
+    public static bool IsSeahorse(FishShopOffer offer) => offer.Species.id == "seahorse" || offer.Species.id == "pygmy" || offer.Species.id == "seadragon";
+
+    bool Owned(ShopItem item)
+    {
+        if (item is Decoration d) return DecorationManager.Instance != null && DecorationManager.Instance.Owned(d);
+        if (item is WaterEffect w) return WaterEffectManager.Instance != null && WaterEffectManager.Instance.Owned(w);
+        return item is FishSpecies || item is FishShopOffer || item is Critter; // fish & helpers can always be bought (up to a limit)
+    }
+
+    void OnRowAction(ShopItem item)
+    {
+        if (!Owned(item) || item is FishSpecies || item is FishShopOffer || item is Critter) { ShowConfirm(item); return; }
+        if (item is WaterEffect w) { WaterEffectManager.Instance?.Toggle(w); return; }   // TURN ON / OFF
+        Close(false);
+        OnPlace?.Invoke((Decoration)item);         // PLACE / EDIT
+    }
+
+    // ---------------- confirm ----------------
+    void BuildConfirm()
+    {
+        confirm = Fullscreen("Confirm", modalHost != null ? modalHost : transform, FinpalsUITheme.Current.Scrim, () => confirm.SetActive(false));
+        var p = CenteredBox(confirm.transform, 230, 176);
+        cIcon = PixelUI.Icon("art", p, 0, 6, null, Color.white);
+        cName = PixelUI.Label("name", p, 0, 56, 230, 14, "", PixelUI.TEXT, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
+        cDesc = PixelUI.Label("desc", p, 10, 74, 210, 40, "", PixelUI.LINE, PixelUI.FONT, TextAnchor.UpperCenter);
+        cDesc.horizontalOverflow = HorizontalWrapMode.Wrap;
+        PixelUI.Icon("shell", p, 0, 120, PixelUI.UISprite("shell"), Color.white).name = "cShellIcon";
+        cShell = PixelUI.Label("shellAmt", p, 0, 122, 40, 9, "", PixelUI.TEXT);
+        cPearlIcon = PixelUI.Icon("pearl", p, 0, 121, PixelUI.UISprite("pearl"), Color.white);
+        cPearl = PixelUI.Label("pearlAmt", p, 0, 122, 40, 9, "", PixelUI.TEXT);
+        cBtn = TankMenuStyle.Button("Unlock", p, (230 - 80) / 2, 148, 80, 19, "UNLOCK", DoUnlock);
+        cBtnLabel = cBtn.transform.Find("label").GetComponent<Text>();
+        TankMenuStyle.Button("X", p, 230 - 23, 4, 19, 19, "X", () => confirm.SetActive(false));
+    }
+
+    void ShowConfirm(ShopItem item)
+    {
+        cItem = item;
+        var art = item.shopArt != null ? item.shopArt : item.ShopIcon;
+        if(confirmPreview!=null){Destroy(confirmPreview.gameObject);confirmPreview=null;}
+        cIcon.enabled=!(item is FishShopOffer);
+        if(item is FishShopOffer offer)
+        {
+            confirmPreview=PixelUI.Rect("Saved appearance",cIcon.transform.parent,35,6,160,46);
+            FishCollectionUI.Preview(confirmPreview,offer.Genes,offer.Stage,0,0,160,46);
+        }
+        cIcon.sprite = art;
+        var size = art != null ? art.rect.size : new Vector2(24, 16);
+        if (size.y > 46) size *= 46f / size.y;
+        cIcon.rectTransform.sizeDelta = new Vector2(Mathf.Round(size.x), Mathf.Round(size.y));
+        cIcon.rectTransform.anchoredPosition = new Vector2(Mathf.Round((230 - size.x) * 0.5f), -(6 + Mathf.Round((46 - size.y) * 0.5f)));
+        cName.text = item.displayName.ToUpperInvariant();
+        cDesc.text = item.description;
+
+        // cost line, centred
+        string s = item.shellCost.ToString(), pe = item.pearlCost.ToString();
+        float w = (item.shellCost > 0 ? 13 + s.Length * 6 : 0) + (item.shellCost > 0 && item.pearlCost > 0 ? 8 : 0) + (item.pearlCost > 0 ? 11 + pe.Length * 6 : 0);
+        float x = Mathf.Round((230 - w) * 0.5f);
+        var sIcon = cShell.transform.parent.Find("cShellIcon");
+        sIcon.gameObject.SetActive(item.shellCost > 0); cShell.gameObject.SetActive(item.shellCost > 0);
+        cPearlIcon.gameObject.SetActive(item.pearlCost > 0); cPearl.gameObject.SetActive(item.pearlCost > 0);
+        if (item.shellCost > 0)
+        {
+            ((RectTransform)sIcon).anchoredPosition = new Vector2(x, -120);
+            cShell.text = s; cShell.rectTransform.anchoredPosition = new Vector2(x + 13, -122);
+            x += 13 + s.Length * 6 + 8;
+        }
+        if (item.pearlCost > 0)
+        {
+            cPearlIcon.rectTransform.anchoredPosition = new Vector2(x, -121);
+            cPearl.text = pe; cPearl.rectTransform.anchoredPosition = new Vector2(x + 11, -122);
+        }
+        confirm.SetActive(true);
+        RefreshConfirm();
+    }
+
+    void RefreshConfirm()
+    {
+        if (cItem == null) return;
+        bool shortShells = Wallet.Shells < cItem.shellCost, shortPearls = Wallet.Pearls < cItem.pearlCost;
+        bool available=!(cItem is FishShopOffer offer)||FishShopCatalog.Available(offer);
+        bool ok = !shortShells && !shortPearls && available;
+        cBtn.interactable = ok;
+        cBtnLabel.text = !available?"SOLD OUT":ok ? (cItem is FishSpecies || cItem is FishShopOffer || cItem is Critter ? "BUY" : "UNLOCK") : shortShells ? "NEED SHELLS" : "NEED PEARLS";
+        GoldPrimaryButton.Apply(cBtn, ok, FinpalsUITheme.Current.ButtonDisabled, PixelUI.LINE_DIM, PixelUI.MUTED);
+        var sc = FinpalsUITheme.Current.Negative;
+        cShell.color = shortShells ? (Color)sc : PixelUI.TEXT;
+        cPearl.color = shortPearls ? (Color)sc : PixelUI.TEXT;
+    }
+
+    void DoUnlock()
+    {
+        if (cItem == null || !Wallet.CanAfford(cItem.shellCost, cItem.pearlCost)) return;
+        var item = cItem;
+        if(item is FishShopOffer offer)
+        {
+            if(FishShop.Instance?.BuyOffer(offer)==null){RefreshConfirm();return;}
+            confirm.SetActive(false);Close(false);return;
+        }
+        confirm.SetActive(false);
+        Close(false);                                  // back to the tank to see it
+        if (item is Decoration d) DecorationManager.Instance?.Buy(d);         // pays, then goes straight to placing it
+        else if (item is WaterEffect w) WaterEffectManager.Instance?.Buy(w);  // pays, then fades it on
+        else if (item is FishSpecies f) FishShop.Instance?.Buy(f);            // pays, then it swims in
+        else if (item is Critter c) CritterManager.Instance?.Buy(c);           // pays, then it's dropped in
+    }
+
+    // ---------------- how to earn ----------------
+    void BuildEarn()
+    {
+        earn = Fullscreen("HowToEarn", modalHost != null ? modalHost : transform, FinpalsUITheme.Current.Scrim, () => earn.SetActive(false));
+        var p = CenteredBox(earn.transform, 270, 196);
+        PixelUI.Label("title", p, 0, 6, 270, 14, "HOW TO EARN", PixelUI.LINE, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
+        float y = 30;
+        PixelUI.Icon("sh", p, 10, y - 1, PixelUI.UISprite("shell"), Color.white);
+        PixelUI.Label("shHead", p, 24, y + 1, 200, 9, "SHELLS - FOR GOOD CARE", PixelUI.TEXT);
+        y += 14;
+        for (int i = 0; i < 5; i++) { earnLines.Add(PixelUI.Label("s" + i, p, 16, y, 250, 9, "", PixelUI.MUTED)); y += 11; }
+        y += 4;
+        PixelUI.Icon("pe", p, 11, y, PixelUI.UISprite("pearl"), Color.white);
+        PixelUI.Label("peHead", p, 24, y + 1, 220, 9, "PEARLS - RARE REWARDS", PixelUI.TEXT);
+        y += 14;
+        for (int i = 0; i < 3; i++) { earnLines.Add(PixelUI.Label("p" + i, p, 16, y, 250, 9, "", PixelUI.MUTED)); y += 11; }
+        TankMenuStyle.Button("Back", p, (270 - 56) / 2, 196 - 22, 56, 15, "BACK", () => earn.SetActive(false));
+    }
+
+    void RefreshEarn()
+    {
+        var cm = CurrencyManager.Instance;
+        if (cm == null) return;
+        string[] lines =                                   // live amounts from the Inspector
+        {
+            "+" + cm.shellsHungryFishEats + "  FEED A HUNGRY FISH",
+            "+" + cm.shellsWipeDirtyGlass + "  WIPE ALGAE OFF A DIRTY GLASS",
+            "+" + cm.shellsTrimGrass + "  TRIM THE SEAGRASS",
+            "+" + cm.shellsNewLifeStage + " A FISH GROWS UP A STAGE",
+            "+" + cm.shellsFirstBreeding + " A PAIR'S FIRST FRY",
+            "+" + cm.pearlsFirstElder + "  RAISE A FISH TO ELDER (ONCE)",
+            "+" + cm.pearlsFiveFish + "  HAVE 5 FISH IN THE TANK (ONCE)",
+            "+" + cm.pearlsPerGrassMilestone + "  EVERY BIG PILE OF TRIMMED GRASS",
+        };
+        for (int i = 0; i < earnLines.Count && i < lines.Length; i++) earnLines[i].text = lines[i];
+    }
+
+    // ---------------- helpers ----------------
+    static GameObject Fullscreen(string name, Transform parent, Color dim, System.Action onTap)
+    {
+        var go = new GameObject(name, typeof(RectTransform));
+        go.transform.SetParent(parent, false);
+        var rt = (RectTransform)go.transform;
+        rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.offsetMin = rt.offsetMax = Vector2.zero;
+        go.AddComponent<Image>().color = dim;
+        var b = go.AddComponent<Button>(); b.transition = Selectable.Transition.None;
+        b.onClick.AddListener(() => onTap());
+        return go;
+    }
+
+    static Transform CenteredBox(Transform parent, float w, float h)
+    {
+        var box = PixelUI.Box("Panel", parent, 0, 0, w, h, PixelUI.BG, PixelUI.LINE);
+        var rt = box.rectTransform;
+        rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition = Vector2.zero;
+        return rt;
+    }
+}
+

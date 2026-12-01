@@ -1,0 +1,299 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcea9135ca616b54793bf0cd45fa592a, type: 3}
+  m_Name: Content
+  m_EditorClassIdentifier: Assembly-CSharp::OffspringVisualContent
+  palettes:
+  - name: Amber
+    color: {r: 0.95686275, g: 0.6431373, b: 0.28627452, a: 1}
+    compatibleAccents: 0c0000000d000000010000000e000000
+  - name: Coral
+    color: {r: 0.94509804, g: 0.49803922, b: 0.4392157, a: 1}
+    compatibleAccents: 0d00000000000000020000000e000000
+  - name: Rose
+    color: {r: 0.9137255, g: 0.5372549, b: 0.72156864, a: 1}
+    compatibleAccents: 0d00000004000000030000000f000000
+  - name: Orchid
+    color: {r: 0.7254902, g: 0.40392157, b: 0.6784314, a: 1}
+    compatibleAccents: 0d00000002000000040000000f000000
+  - name: Violet
+    color: {r: 0.6117647, g: 0.5411765, b: 0.8666667, a: 1}
+    compatibleAccents: 0d000000080000000f00000005000000
+  - name: Indigo
+    color: {r: 0.40392157, g: 0.4745098, b: 0.72156864, a: 1}
+    compatibleAccents: 0d000000080000000e00000004000000
+  - name: Ocean
+    color: {r: 0.3764706, g: 0.6039216, b: 0.8156863, a: 1}
+    compatibleAccents: 0d00000008000000090000000f000000
+  - name: Azure
+    color: {r: 0.4745098, g: 0.7411765, b: 0.8784314, a: 1}
+    compatibleAccents: 0d00000006000000080000000f000000
+  - name: Ice
+    color: {r: 0.63529414, g: 0.85490197, b: 0.85490197, a: 1}
+    compatibleAccents: 0e00000005000000060000000d000000
+  - name: Teal
+    color: {r: 0.38039216, g: 0.7137255, b: 0.6666667, a: 1}
+    compatibleAccents: 0d00000008000000060000000a000000
+  - name: Jade
+    color: {r: 0.52156866, g: 0.7254902, b: 0.5019608, a: 1}
+    compatibleAccents: 0d0000000c000000090000000e000000
+  - name: Lime
+    color: {r: 0.74509805, g: 0.7882353, b: 0.4745098, a: 1}
+    compatibleAccents: 0d0000000a000000090000000e000000
+  - name: Gold
+    color: {r: 0.9529412, g: 0.8117647, b: 0.4745098, a: 1}
+    compatibleAccents: 0e000000000000000d00000001000000
+  - name: Pearl
+    color: {r: 0.95686275, g: 0.92156863, b: 0.85490197, a: 1}
+    compatibleAccents: 0400000006000000090000000c000000
+  - name: Midnight
+    color: {r: 0.26666668, g: 0.30588236, b: 0.44705883, a: 1}
+    compatibleAccents: 0d0000000f0000000500000008000000
+  - name: Opal
+    color: {r: 0.79607844, g: 0.85490197, b: 0.8509804, a: 1}
+    compatibleAccents: 04000000080000000d0000000e000000
+  rarityWeights:
+  - name: Common
+    weight: 7000
+  - name: Uncommon
+    weight: 2200
+  - name: Rare
+    weight: 650
+  - name: Ultra-Rare
+    weight: 140
+  - name: Special
+    weight: 10
+  recipes:
+  - name: Amber Cream
+    tier: Common
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 0
+    secondary: 13
+    fin: 1
+    pattern: 0
+    eye: 0
+    effect: 0
+  - name: Coral Bloom
+    tier: Uncommon
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 1
+    secondary: 13
+    fin: 2
+    pattern: 1
+    eye: 0
+    effect: 0
+  - name: Lagoon Stripe
+    tier: Uncommon
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 9
+    secondary: 8
+    fin: 6
+    pattern: 3
+    eye: 0
+    effect: 0
+  - name: Midnight Lace
+    tier: Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 14
+    secondary: 15
+    fin: 5
+    pattern: 4
+    eye: 1
+    effect: 0
+  - name: Rose Quartz
+    tier: Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 2
+    secondary: 13
+    fin: 4
+    pattern: 5
+    eye: 2
+    effect: 1
+  - name: Jade Mosaic
+    tier: Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 10
+    secondary: 12
+    fin: 9
+    pattern: 6
+    eye: 0
+    effect: 0
+  - name: Astral Opal
+    tier: Ultra-Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 15
+    secondary: 4
+    fin: 8
+    pattern: 7
+    eye: 3
+    effect: 3
+  - name: Ember Prism
+    tier: Ultra-Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 0
+    secondary: 12
+    fin: 1
+    pattern: 4
+    eye: 2
+    effect: 2
+  - name: Moonveil
+    tier: Special
+    specialSpecies: goldfish_moonveil
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 5
+    secondary: 13
+    fin: 8
+    pattern: 3
+    eye: 2
+    effect: 1
+  - name: Sunflare
+    tier: Special
+    specialSpecies: goldfish_sunflare
+    hiddenDiscovery: 0
+    parentHint: 
+    body: 0
+    secondary: 12
+    fin: 1
+    pattern: 4
+    eye: 2
+    effect: 1
+  - name: Pearl Filigree
+    tier: Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: Inherit the displayed body, pattern, eye and effect alleles.
+    body: 13
+    secondary: 6
+    fin: 9
+    pattern: 6
+    eye: 1
+    effect: 1
+  - name: Coral Rosette
+    tier: Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: Inherit the displayed body, pattern, eye and effect alleles.
+    body: 1
+    secondary: 13
+    fin: 2
+    pattern: 4
+    eye: 2
+    effect: 1
+  - name: Violet Chevron
+    tier: Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: Inherit the displayed body, pattern, eye and effect alleles.
+    body: 4
+    secondary: 8
+    fin: 5
+    pattern: 5
+    eye: 3
+    effect: 1
+  - name: Aurora Ribbon
+    tier: Ultra-Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: Inherit the displayed body, pattern, eye and effect alleles.
+    body: 9
+    secondary: 8
+    fin: 6
+    pattern: 6
+    eye: 2
+    effect: 2
+  - name: Midnight Comet
+    tier: Ultra-Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: Inherit the displayed body, pattern, eye and effect alleles.
+    body: 14
+    secondary: 15
+    fin: 8
+    pattern: 7
+    eye: 3
+    effect: 3
+  - name: Opal Mosaic
+    tier: Ultra-Rare
+    specialSpecies: 
+    hiddenDiscovery: 0
+    parentHint: Inherit the displayed body, pattern, eye and effect alleles.
+    body: 15
+    secondary: 4
+    fin: 13
+    pattern: 4
+    eye: 1
+    effect: 2
+  - name: Rosemoon
+    tier: Special
+    specialSpecies: goldfish_moonveil
+    hiddenDiscovery: 0
+    parentHint: 'Goldfish: Spots carrier + Bands carrier; SoftGlow carrier; inherit
+      this body/eye/effect. Existing Moonveil roll.'
+    body: 2
+    secondary: 13
+    fin: 4
+    pattern: 3
+    eye: 2
+    effect: 1
+  - name: Auroraveil
+    tier: Special
+    specialSpecies: goldfish_moonveil
+    hiddenDiscovery: 1
+    parentHint: 'Goldfish: Spots carrier + Bands carrier; SoftGlow carrier; inherit
+      this body/eye/effect. Existing Moonveil roll.'
+    body: 9
+    secondary: 8
+    fin: 6
+    pattern: 3
+    eye: 3
+    effect: 2
+  - name: Crownflare
+    tier: Special
+    specialSpecies: goldfish_sunflare
+    hiddenDiscovery: 0
+    parentHint: 'Goldfish: Amber carrier + Gold carrier; Marble carrier; inherit
+      this body/eye/effect. Existing Sunflare roll.'
+    body: 12
+    secondary: 13
+    fin: 0
+    pattern: 4
+    eye: 2
+    effect: 1
+  - name: Eclipseflare
+    tier: Special
+    specialSpecies: goldfish_sunflare
+    hiddenDiscovery: 1
+    parentHint: 'Goldfish: Amber carrier + Gold carrier; Marble carrier; inherit
+      this body/eye/effect. Existing Sunflare roll.'
+    body: 14
+    secondary: 15
+    fin: 5
+    pattern: 4
+    eye: 3
+    effect: 3

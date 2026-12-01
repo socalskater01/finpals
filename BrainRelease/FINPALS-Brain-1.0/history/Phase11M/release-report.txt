@@ -1,0 +1,22 @@
+FINPALS-Brain-1.0 — Phase 11M PASS
+Baseline: Phase 10A action model + Phase 10B target heads retained. Phase 11L candidate rejected.
+Frozen: 88 files; 398 features; Teacher 1.0; unchanged weights, resolvers and runtime gates.
+Defaults: Flee, Rest, Explore and SeekFood continuations; InspectLocation. Opt-in only: InspectObject, ApproachPlayer, Socialize. FishController retains authority.
+11-fish save/load and fresh isolated scene startup: PASS. 20-minute regression: PASS. 378,779 checks; 1,436 takeovers; 5594.1 combined fish-seconds; 326 completions; 1110 fallbacks.
+Invalid actions / priority violations / stuck states / runtime or Console errors: 0. Admission teacher disagreements: 50 (unchanged baseline; not a zero-disagreement claim).
+Disagreement quality: 48 Ambiguous, 2 Competitive. Existing material-batching warnings: CrystalShimmer, LavaFlow, GlowSprite; no new Console errors.
+Preservation: 19,045 existing files unchanged; save, RNG and original scene restored.
+Runtime and SHA-256 hashes: manifest.json. Build preprocessor rejects frozen-file drift or unvalidated release. No retraining or new behaviors.
+Final Unity and Python hash verification passed; build-preprocessor callback passed. No actual player build performed.
+Unity Editor CPU isolated 11-fish regression; actual TankSave/FishSpawner paths. No new native iOS/device certification.
+
+Per-action telemetry:
+Explore: 914 takeovers, 2996.3 fish-seconds, 914 fallbacks, 49 admission disagreements.
+Rest: 148 takeovers, 2223.0 fish-seconds, 148 fallbacks, 1 admission disagreements.
+SeekFood: 5 takeovers, 18.8 fish-seconds, 4 fallbacks, 0 admission disagreements.
+Flee: 55 takeovers, 11.4 fish-seconds, 0 fallbacks, 0 admission disagreements.
+InspectLocation: 314 takeovers, 344.7 fish-seconds, 44 fallbacks, 0 admission disagreements.
+
+Model SHA-256:
+Assets/Resources/FinpalsNeural/finpals-student-fp32.onnx 56f6283ad9f427950a250e77da2dde4b944735380fd621c1a9432677bbdb0487
+Assets/Resources/FinpalsNeural/canonical-weights.bytes 6d65d598de49e32a0344d9bf94c26d1e83a1e8c4c958710aeacdb8feb1391f3d

@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9163663876376285926
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7333688645798706490}
+  - component: {fileID: 7156884939777988993}
+  - component: {fileID: 4839306955003204923}
+  - component: {fileID: 6723735094007416840}
+  m_Layer: 0
+  m_Name: Snail
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7333688645798706490
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9163663876376285926}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &7156884939777988993
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9163663876376285926}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 56
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: c45f7b3264e83724194a6f2abe8b1097, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1.0625, y: 1.0625}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!114 &4839306955003204923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9163663876376285926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e844f8a2075175469a43be22e0ad04d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Critter
+  id: snail
+  displayName: Algae Snail
+  description: Crawls all over the glass eating algae, leaving a clean trail behind
+    it. Tap it and it hides in its shell!
+  icon: {fileID: 21300000, guid: ffa69a6eea865264a862371e542bccf4, type: 3}
+  shopArt: {fileID: 21300000, guid: 2dcebbaf7acb9bc44adc74ef6c0e4f33, type: 3}
+  shellCost: 120
+  pearlCost: 0
+  maxCount: 3
+--- !u!114 &6723735094007416840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9163663876376285926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 393181c0327550245bf08b8233250243, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Snail
+  crawl:
+  - {fileID: 21300000, guid: c45f7b3264e83724194a6f2abe8b1097, type: 3}
+  - {fileID: 21300000, guid: d1b4139c55eb6ac468d4fa36e33e8cf2, type: 3}
+  - {fileID: 21300000, guid: e2af2cc2ac7f19d41a7f2e7635b7b12d, type: 3}
+  - {fileID: 21300000, guid: 5e8fd5fa327bba940a3050cbb87ecfe9, type: 3}
+  - {fileID: 21300000, guid: e3379aebe6a70a547a2629eef56d8f27, type: 3}
+  - {fileID: 21300000, guid: 6612cb0a4d6e35f4ea6c1dc21d2d3e9c, type: 3}
+  - {fileID: 21300000, guid: eea5e825f84d51848ac980d87e795b39, type: 3}
+  - {fileID: 21300000, guid: 118dd60096ca26447bd7f03eb5254fc3, type: 3}
+  - {fileID: 21300000, guid: 6f891c87b59538d4bb29154ad4cb59a3, type: 3}
+  - {fileID: 21300000, guid: 4349a943b570b924cbe93ffb71cb6d86, type: 3}
+  - {fileID: 21300000, guid: fe5ec42210743c3418f4284f8e22f6cf, type: 3}
+  - {fileID: 21300000, guid: 0520ba71e47731742a79c85e0d3ea3d3, type: 3}
+  - {fileID: 21300000, guid: 250fd4e9e598e6842b67f537be107366, type: 3}
+  - {fileID: 21300000, guid: 907533988aeaa0d44b3888a157df1ed7, type: 3}
+  - {fileID: 21300000, guid: 4cff99b7c515b46498fe796764f003d9, type: 3}
+  - {fileID: 21300000, guid: dc575ed5ff29cf2429c24e4522bb01ac, type: 3}
+  - {fileID: 21300000, guid: 17598886250dda74991efd67d306f050, type: 3}
+  - {fileID: 21300000, guid: 6ec0eb50582380e40b5e2975c6387a1e, type: 3}
+  - {fileID: 21300000, guid: 51d391289d3675848ac38e30b6429812, type: 3}
+  - {fileID: 21300000, guid: 7642241987946f34c8e27b4c2eddca85, type: 3}
+  - {fileID: 21300000, guid: bbd64b34d079c6949b3e114444d60439, type: 3}
+  - {fileID: 21300000, guid: c9ebd1720dfd402479ced7763303260c, type: 3}
+  - {fileID: 21300000, guid: e92d367cbaab4844d85d05d55b63a473, type: 3}
+  - {fileID: 21300000, guid: 1a0a7e6a34779b143ad06ec12c28ccdf, type: 3}
+  - {fileID: 21300000, guid: 45a2743297f3df8419fbc43fca5c3a37, type: 3}
+  - {fileID: 21300000, guid: da2eaf1f684d5aa43996238f0512a07e, type: 3}
+  - {fileID: 21300000, guid: 11c1ff9ba9a048a4a8247b58d1476e9e, type: 3}
+  - {fileID: 21300000, guid: 47aa9295b5941b441b988a4b7320f9e1, type: 3}
+  - {fileID: 21300000, guid: 8f7bfeae73871034c81173a99ec80e72, type: 3}
+  - {fileID: 21300000, guid: e5bc3424e74b0e54da59b704fbad2634, type: 3}
+  - {fileID: 21300000, guid: 076b6b9ace307354c8646a55b1eeb3bb, type: 3}
+  - {fileID: 21300000, guid: e66c7e5ae5dfd7f4992950f710a5c645, type: 3}
+  hide:
+  - {fileID: 21300000, guid: ffc548fbb1042ab41b4c1a180f1675f1, type: 3}
+  - {fileID: 21300000, guid: 0680efc6d4f5cc446a8fa1c917f0f6d4, type: 3}
+  - {fileID: 21300000, guid: 1655d4dc485697b458391514bf9737ef, type: 3}
+  - {fileID: 21300000, guid: e61c1bf89f3426042a0f963ea91b7c5c, type: 3}
+  - {fileID: 21300000, guid: 838c4f78178b6b342a0008a3dfaaa676, type: 3}
+  - {fileID: 21300000, guid: 2adc58170ec098d4fb0dc26c882178c5, type: 3}
+  - {fileID: 21300000, guid: d1b50860c4a4ed8439f1dca0f395fecc, type: 3}
+  - {fileID: 21300000, guid: ce7705e2318b6ca4cb717cbbe1faff66, type: 3}
+  slime: {fileID: 21300000, guid: bb902c5cef757c347a6502fb05ebfae4, type: 3}
+  speed: 0.22
+  turnSpeed: 70
+  eatRadius: 0.24
+  eatStrength: 0.09

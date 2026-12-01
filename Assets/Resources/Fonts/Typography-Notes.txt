@@ -1,0 +1,19 @@
+FINPALS typography - focused readability pass
+Display: Bungee Regular, chunky rounded square forms, from Google Fonts.
+https://github.com/google/fonts/tree/main/ofl/bungee
+License: Bungee-OFL.txt. Original imported font is unmodified.
+Support: Nunito SemiBold; bold styling for individual fish names.
+Logo: existing illustrated FinpalsLogo sprite, unchanged; it is not typeset.
+
+Resources/Fonts/Presets contains editable FinpalsTextPreset assets:
+FINPALS_Display_XL 30; FINPALS_Display_Large 20; FINPALS_Display_Medium 10;
+FINPALS_Button 10; FINPALS_Button_Primary 13; FINPALS_Button_Compact 8;
+FINPALS_FishName 22 bold; FINPALS_Body 10; FINPALS_Muted 10.
+Main-menu Start Aquarium uses compact display at 9 to fit the longer label.
+Roster names retain the existing 20-unit size and use the FishName font/style.
+
+Each preset shares a legacy Font and TMP SDF FontAsset. FinpalsTypography is the
+single role-to-preset mapping. Existing Text/InputField callbacks remain intact.
+FinpalsChunky SDF uses a dynamic atlas and Nunito SDF fallback. Old Pixelify assets
+are retained for compatibility but are no longer selected by shared roles.
+Caches clear at SubsystemRegistration (domain reload is disabled).

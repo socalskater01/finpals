@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ff3425d1eb15544aaa8d421799370f, type: 3}
+  m_Name: DeepAquariumTheme
+  m_EditorClassIdentifier: Assembly-CSharp::FinpalsUITheme
+  BackgroundDeep: {r: 0.03137255, g: 0.05882353, b: 0.19607843, a: 1}
+  BackgroundPanel: {r: 0.0627451, g: 0.09411765, b: 0.26666668, a: 1}
+  BackgroundCard: {r: 0.09411765, g: 0.14509805, b: 0.34117648, a: 1}
+  BackgroundRaised: {r: 0.13333333, g: 0.2, b: 0.4117647, a: 1}
+  BackgroundSelected: {r: 0.18823528, g: 0.28235295, b: 0.5098039, a: 1}
+  BorderMuted: {r: 0.40784314, g: 0.40784314, b: 0.7372549, a: 1}
+  BorderBright: {r: 0.59607846, g: 0.59607846, b: 0.9607843, a: 1}
+  Seafoam: {r: 0.76862746, g: 0.72156864, b: 0.972549, a: 1}
+  Mint: {r: 0.5254902, g: 0.9254902, b: 0.7607843, a: 1}
+  Turquoise: {r: 0.22352941, g: 0.8509804, b: 0.94509804, a: 1}
+  Aqua: {r: 0.3372549, g: 0.7372549, b: 1, a: 1}
+  TextPrimary: {r: 0.9607843, g: 0.9411765, b: 0.9019608, a: 1}
+  TextSecondary: {r: 0.8039216, g: 0.84313726, b: 1, a: 1}
+  TextMuted: {r: 0.7254902, g: 0.7490196, b: 0.9019608, a: 1}
+  WarmAccent: {r: 1, g: 0.5686275, b: 0.30980393, a: 1}
+  Gold: {r: 1, g: 0.8235294, b: 0.40784314, a: 1}
+  Lilac: {r: 0.7764706, g: 0.7058824, b: 0.9882353, a: 1}
+  Warning: {r: 0.96862745, g: 0.7019608, b: 0.41568628, a: 1}
+  Positive: {r: 0.4117647, g: 0.9019608, b: 0.6, a: 1}
+  Negative: {r: 1, g: 0.4509804, b: 0.6039216, a: 1}
+  ButtonPrimary: {r: 1, g: 0.8156863, b: 0.37254903, a: 1}
+  ButtonSecondary: {r: 0.09411765, g: 0.14901961, b: 0.3137255, a: 1}
+  ButtonDisabled: {r: 0.20784314, g: 0.25882354, b: 0.42352942, a: 1}
+  NeedBarBackground: {r: 0.15294118, g: 0.20784314, b: 0.39607844, a: 1}
+  PersonalityBarBackground: {r: 0.18823528, g: 0.19215687, b: 0.40392157, a: 1}
+  BondAccent: {r: 1, g: 0.52941173, b: 0.75686276, a: 1}
+  BackgroundPanelLight: {r: 0.10196078, g: 0.15686275, b: 0.37254903, a: 1}
+  BackgroundInset: {r: 0.04705882, g: 0.08627451, b: 0.23529412, a: 1}
+  GoldHighlight: {r: 1, g: 0.9411765, b: 0.6784314, a: 1}
+  GoldLower: {r: 0.9254902, g: 0.6745098, b: 0.24705882, a: 1}
+  GoldShadow: {r: 0.54509807, g: 0.34901962, b: 0.17254902, a: 1}
+  GoldPressed: {r: 0.8980392, g: 0.67058825, b: 0.25490195, a: 1}
+  GoldText: {r: 0.09019608, g: 0.1254902, b: 0.24313726, a: 1}
+  Scrim: {r: 0.02352941, g: 0.05490196, b: 0.17254902, a: 0.28}
+  Shadow: {r: 0.01176471, g: 0.02745098, b: 0.10588235, a: 0.55}
+  PressTint: {r: 0.82, g: 0.93, b: 0.9, a: 1}
+  HoverTint: {r: 1.08, g: 1.08, b: 1.04, a: 1}
+  DisabledTint: {r: 0.58, g: 0.7, b: 0.66, a: 0.85}
+  WindowRadius: 6
+  CardRadius: 4
+  ButtonRadius: 4
+  TooltipRadius: 3
+  BorderThickness: 0.65
+  StandardPadding: 10
+  MainWindowBorderThickness: 4
+  DialogBorderThickness: 4
+  CardBorderThickness: 3
+  ButtonBorderThickness: 3
+  TabBorderThickness: 3
+  InnerPanelBorderThickness: 2
+  StatBarBorderThickness: 2
+  SpaceSmall: 4
+  SpaceMedium: 8
+  SpaceLarge: 12
+  CardSpacing: 8
+  ButtonHeight: 24
+  ButtonHeightLarge: 28
+  MinimumTouchHeight: 16
+  FishNameAccent: {r: 1, g: 0.6156863, b: 0.8784314, a: 1}
+  CuriosityAccent: {r: 0.7098039, g: 0.4392157, b: 0.9803922, a: 1}
