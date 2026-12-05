@@ -154,7 +154,7 @@ public static class HermitShopVerification
             }
             if(samples==53){Check(crab.StayLeft==visitLeft&&!crab.IsLeaving,"browse protects expiring visit");MerchantUI.Instance.Close();}
             if(samples==55){Check(crab.IsLeaving,"closed shop permits departure");MerchantUI.Show(crab);Check(!MerchantUI.Instance.IsOpen,"departing merchant rejects browsing");Set(crab,"x",Field<float>(crab,"exitX"));}
-            if(samples==57){Check(HermitMerchant.Active==null,"merchant leaves tank");Set(MerchantVisits.Instance,"left",.01f);}
+            if(samples==57){Check(HermitMerchant.Active==null,"merchant leaves tank");Set(MerchantVisits.Instance,"nextUtc",DateTime.UtcNow);}
             if(samples==59){Check(HermitMerchant.Active!=null,"next visit returns via existing scheduler");crab=HermitMerchant.Active;Set(crab,"x",Field<float>(crab,"targetX"));}
             if(samples==61){MerchantUI.Show(crab);Check(MerchantUI.Instance.IsOpen,"next visit catalog opens");MerchantUI.Instance.Close();}
             if(samples==65) extras=DecorationManager.Instance.catalog.Cast<ShopItem>().Concat(WaterEffectManager.Instance.catalog).Concat(CritterManager.Instance.catalog).Where(x=>x!=null).ToArray();

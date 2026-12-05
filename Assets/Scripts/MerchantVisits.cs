@@ -2,8 +2,8 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // When SHELDON the hermit crab merchant visits, and what he brings. Lives on the TankManager.
-// He comes every `everyMinutes` of time spent in the tank (saved, so it carries over between
-// sessions; a brand-new player meets him sooner), crawls in along the sand, stays open for
+// He comes every `everyMinutes` of real time, counting while the app is closed or in the background
+// (a brand-new player meets him sooner), crawls in along the sand, stays open for
 // `stayMinutes`, then crawls off. Each visit he brings fresh stock (MerchantStock):
 //   3 treasures  — decor / auras / fish from the normal shop, 20-40% off (things you don't own yet)
 //   pearl swap   — a few pearls for shells
@@ -37,31 +37,70 @@ public class MerchantVisits : MonoBehaviour
     public int mysteryPearlsMin = 3, mysteryPearlsMax = 5;
     [Range(0f, 1f)] public float mysteryRareFishChance = 0.06f;
 
-    const string K_NEXT = "pf_merchant_next";       // seconds of tank time until he comes
-    float left, saveT;
+    // Real-world clock: the visit time is saved as a UTC timestamp, so time keeps passing while the
+    // app is in the background or closed. If he came due while you were away, he arrives just after
+    // you open the tank (one visit, missed visits don't stack up).
+    const string K_NEXT_UTC = "pf_merchant_next_utc";  // UTC ticks of his next visit
+    const string K_NEXT_OLD = "pf_merchant_next";      // old saves: seconds of tank time left
+    const float ARRIVE_ON_OPEN = 4f;                   // seconds after opening when he's overdue
+    System.DateTime nextUtc;
+    float checkT;
 
     void Awake() { Instance = this; }
     void OnDestroy() { if (Instance == this) Instance = null; }
 
-    void Start() { left = PlayerPrefs.HasKey(K_NEXT) ? PlayerPrefs.GetFloat(K_NEXT) : firstVisitMinutes * 60f; }
+    void Start()
+    {
+        var now = System.DateTime.UtcNow;
+        long ticks;
+        if (PlayerPrefs.HasKey(K_NEXT_UTC) && long.TryParse(PlayerPrefs.GetString(K_NEXT_UTC), out ticks))
+            nextUtc = new System.DateTime(ticks, System.DateTimeKind.Utc);
+        else if (PlayerPrefs.HasKey(K_NEXT_OLD))               // carry an old save's countdown over
+            nextUtc = now.AddSeconds(Mathf.Max(0f, PlayerPrefs.GetFloat(K_NEXT_OLD)));
+        else
+            nextUtc = now.AddMinutes(firstVisitMinutes);
+        Settle(now);
+        Save();
+        loaded = true;
+    }
+    bool loaded;   // Unity sends OnApplicationPause(false) before Start; ignore it until the save is read
+
+    // Overdue -> come shortly after opening; clock set backwards -> never wait longer than a full cycle.
+    void Settle(System.DateTime now)
+    {
+        if (nextUtc <= now) nextUtc = now.AddSeconds(ARRIVE_ON_OPEN);
+        var longest = now.AddMinutes(everyMinutes + stayMinutes);
+        if (nextUtc > longest) nextUtc = longest;
+    }
 
     void Update()
     {
-        if (HermitMerchant.Active != null) return;     // the clock waits while he's here
-        left -= Time.deltaTime;
-        saveT -= Time.deltaTime;
-        if (saveT <= 0f) { saveT = 10f; Save(); }
-        if (left <= 0f)
-        {
-            left = everyMinutes * 60f;
-            Save();
-            Send();
-        }
+        if (HermitMerchant.Active != null) return;     // he's here: nothing to count down to
+        checkT -= Time.unscaledDeltaTime;
+        if (checkT > 0f) return;
+        checkT = 0.5f;
+        var now = System.DateTime.UtcNow;
+        if (now < nextUtc) return;
+        nextUtc = now.AddMinutes(stayMinutes + everyMinutes);   // next one is `everyMinutes` after he leaves
+        Save();
+        Send();
     }
 
-    void Save() { PlayerPrefs.SetFloat(K_NEXT, Mathf.Max(0f, left)); PlayerPrefs.Save(); }
-    void OnApplicationPause(bool paused) { if (paused) Save(); }
-    void OnApplicationQuit() { Save(); }
+    void Save() { PlayerPrefs.SetString(K_NEXT_UTC, nextUtc.Ticks.ToString()); PlayerPrefs.Save(); }
+
+    void OnApplicationPause(bool paused)
+    {
+        if (!loaded) return;
+        if (paused) { Save(); return; }
+        if (HermitMerchant.Active == null) { Settle(System.DateTime.UtcNow); Save(); }   // back from the background
+    }
+    void OnApplicationQuit() { if (loaded) Save(); }
+
+    /// <summary>How long until Sheldon's next visit (zero if he's due or here).</summary>
+    public System.TimeSpan TimeUntilNext
+    {
+        get { var d = nextUtc - System.DateTime.UtcNow; return d < System.TimeSpan.Zero ? System.TimeSpan.Zero : d; }
+    }
 
     void Send() => HermitMerchant.Arrive(stayMinutes * 60f, MerchantStock.Roll(this), crabMaterial, sortingLayer, sortingOrder);
 
