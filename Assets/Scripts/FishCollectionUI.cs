@@ -36,7 +36,12 @@ public sealed class FishCollectionUI : MonoBehaviour
         var entries=service.Entries.Where(e=>e.kind==category).ToArray();
         int discovered=entries.Count(e=>service.Data.discoveries.Any(d=>d.key==e.key));
         progress.text=service.ReadOnly?"SAVE UNAVAILABLE":discovered+" / "+entries.Length;
-        for(int i=0;i<3;i++)TankMenuStyle.Tab(filters[i],i==(int)category);
+        for(int i=0;i<3;i++)
+        {
+            TankMenuStyle.Tab(filters[i],i==(int)category);int k=i;
+            bool claim=service.Entries.Any(e=>(int)e.kind==k&&(CollectionRewards.EntryClaimable(service,e)||(e.kind==FishCollectionKind.Species&&CollectionRewards.SetClaimable(service,e.species))));
+            filters[i].transform.Find("label").GetComponent<UnityEngine.UI.Text>().text=new[]{"SPECIES","VARIANTS","SPECIALS"}[i]+(claim?" •":"");
+        }
         if(!entries.Any(e=>e.key==selected))selected=entries.FirstOrDefault()?.key;
         TankMenuStyle.ClearChildren(list.Content);
         foreach(var e in entries.Select((value,index)=>new{value,index}))
@@ -47,6 +52,8 @@ public sealed class FishCollectionUI : MonoBehaviour
             Label("EntryName",button.transform,known?5:33,3,known?140:112,14,known?entry.name:"Undiscovered",12);
             Label("EntryCount",button.transform,known?5:33,17,known?140:112,12,known?(entry.kind==FishCollectionKind.Variant?(SpeciesRegistry.Get()?.Find(entry.species)?.displayName??entry.species)+" · ":"")+"Owned "+owned.Count(entry.Matches):"",10);
             if(entry.key==selected)PixelUI.SetBoxColors(button.GetComponent<Image>(),TankMenuStyle.Selected,TankMenuStyle.Aqua);
+            if(CollectionRewards.EntryClaimable(service,entry)||(entry.kind==FishCollectionKind.Species&&CollectionRewards.SetClaimable(service,entry.species)))
+                SeaGlassUI.Fill("RewardDot",button.transform,139,5,6,6,TankMenuStyle.Gold,3);
         }
         list.SetHeight(entries.Length*38);
         if(!entries.Any(e=>e.key==selected))selected=entries.FirstOrDefault()?.key;
@@ -66,8 +73,31 @@ public sealed class FishCollectionUI : MonoBehaviour
         }
         if(!unlocked){Label("DiscoveryHint",detail,0,112,276,25,"Discover this fish to learn more.",11);return;}
         string date=discovery.firstRecordedUnixMs>0?DateTimeOffset.FromUnixTimeMilliseconds(discovery.firstRecordedUnixMs).ToLocalTime().ToString("yyyy-MM-dd"):"Unknown";
-        Label("FirstDiscovery",detail,0,94,276,12,(discovery.migrated?"First recorded ":"Discovered ")+date,11);
-        Label("DiscoveryOrigin",detail,0,108,276,12,"First found: "+(discovery.origin==FishDiscoveryOrigin.Unknown?"Unknown":discovery.origin.ToString()),11);
+        bool claimEntry=CollectionRewards.EntryClaimable(service,chosen);
+        bool isSpecies=chosen.kind==FishCollectionKind.Species;
+        bool claimSet=isSpecies&&CollectionRewards.SetClaimable(service,chosen.species);
+        float infoW=claimEntry||claimSet?170:276;
+        Label("FirstDiscovery",detail,0,94,infoW,12,(discovery.migrated?"First recorded ":"Discovered ")+date,11);
+        Label("DiscoveryOrigin",detail,0,108,infoW,12,"First found: "+(discovery.origin==FishDiscoveryOrigin.Unknown?"Unknown":discovery.origin.ToString()),11);
+        if(claimEntry)
+        {
+            var r=CollectionRewards.RewardFor(chosen);var key=chosen;
+            TankMenuStyle.Button("ClaimEntry",detail,176,92,100,20,r.pearls>0?"CLAIM "+r.pearls+" PEARLS":"CLAIM "+r.shells+" SHELLS",()=>{CollectionRewards.ClaimEntry(service,key);Refresh();},positive:true,hitPadding:0);
+        }
+        if(isSpecies)
+        {
+            var (found,total)=CollectionRewards.SetProgress(service,chosen.species);
+            if(total>0)
+            {
+                var setLabel=Label("SetProgress",detail,0,122,infoW,12,"Looks found: "+found+"/"+total+(found>=total?" · set complete":" · set +"+CollectionRewards.SetPearls+" pearls"),11);
+                setLabel.color=found>=total?TankMenuStyle.Gold:TankMenuStyle.Muted;
+            }
+            if(claimSet)
+            {
+                var sp=chosen.species;
+                TankMenuStyle.Button("ClaimSet",detail,176,116,100,20,"SET +"+CollectionRewards.SetPearls+" PEARLS",()=>{CollectionRewards.ClaimSet(service,sp);Refresh();},positive:true,hitPadding:0);
+            }
+        }
         if(!string.IsNullOrEmpty(chosen.hint))
         {
             var hint=Label("ParentHint",detail,0,122,276,18,chosen.hint,9);hint.textWrappingMode=TextWrappingModes.Normal;

@@ -14,29 +14,37 @@ public class CritterManager : MonoBehaviour
     public int Count(Critter c) => c != null ? PlayerPrefs.GetInt(Key(c), 0) : 0;
     public bool Full(Critter c) => c != null && Count(c) >= c.maxCount;
 
-    void Awake() { Instance = this; }
+    void Awake()
+    {
+        Instance = this;
+        foreach (var c in Resources.LoadAll<Critter>("CareItems"))    // OLIVE's cleaner shrimp
+            if (c != null && !catalog.Exists(x => x != null && x.id == c.id)) catalog.Add(c);
+    }
 
     void Start()
     {
         foreach (var c in catalog)
-            if (c != null) for (int i = 0; i < Count(c); i++) Spawn(c, false);
+            if (c != null) for (int i = 0; i < Count(c); i++) Spawn(c, false, i);
     }
 
-    public bool Buy(Critter c)
+    public bool Buy(Critter c) => c != null && Buy(c, c.shellCost, c.pearlCost);
+
+    // ...at a given price (OLIVE's special of the visit).
+    public bool Buy(Critter c, int shells, int pearls)
     {
-        if (c == null || Full(c) || !Wallet.TrySpend(c.shellCost, c.pearlCost)) return false;
+        if (c == null || Full(c) || !Wallet.TrySpend(shells, pearls)) return false;
         PlayerPrefs.SetInt(Key(c), Count(c) + 1); PlayerPrefs.Save();
-        Spawn(c, true);
+        Spawn(c, true, Count(c) - 1);
         AudioManager.Instance?.PlayFryBorn();
         return true;
     }
 
-    void Spawn(Critter c, bool dropIn)
+    void Spawn(Critter c, bool dropIn, int index)
     {
         var go = Instantiate(c.gameObject);
         go.name = c.name;
-        var snail = go.GetComponent<Snail>();
-        if (snail != null) snail.Place(dropIn);
+        var critter = go.GetComponent<ICritter>();
+        if (critter != null) critter.Place(dropIn, index);
     }
 
     [ContextMenu("Test: remove all critters")]

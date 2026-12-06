@@ -25,7 +25,8 @@ public class JellyBloom : MonoBehaviour
         var env = TankEnvironment.Instance;
         if (env != null && !env.LightOn) return;                   // a daytime event
         t -= Time.deltaTime;
-        if (t <= 0f) { t = Random.Range(minMinutes, maxMinutes) * 60f; Bloom(); }
+        if (t <= 0f && !TankEvents.CanStart) t = TankEvents.Retry;           // one special thing at a time
+        else if (t <= 0f) { t = Random.Range(minMinutes, maxMinutes) * 60f; TankEvents.Started(); Bloom(); }
     }
 
     [ContextMenu("Test: jellyfish bloom now")]

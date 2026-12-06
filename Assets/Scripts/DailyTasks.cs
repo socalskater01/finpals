@@ -39,6 +39,7 @@ public static class DailyTasks
     public static event Action Changed;
     public static event Action<string, int> TaskDone;            // (text, shells)
     public static event Action<int, int, int> AllDone;           // (streak, bonus shells, pearls)
+    public static event Action<string, int> Reported;            // every report (id, amount) — message-in-a-bottle notes listen
 
     public static string Day => DateTime.Now.ToString("yyyyMMdd", System.Globalization.CultureInfo.InvariantCulture);
     static string Today => Day;
@@ -135,7 +136,7 @@ public static class DailyTasks
     public static void RefreshDay() { string before = loadedDay; Ensure(); if (before != loadedDay) Changed?.Invoke(); }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    static void ResetStatics() { current = null; loadedDay = null; Changed = null; TaskDone = null; AllDone = null; }
+    static void ResetStatics() { current = null; loadedDay = null; Changed = null; TaskDone = null; AllDone = null; Reported = null; }
 
     // Something happened in the tank: move any matching task along.
     public static void Report(string id, int amount = 1)
@@ -158,6 +159,7 @@ public static class DailyTasks
     static void ReportCore(string id, int amount, string fishId)
     {
         if (amount <= 0) return;
+        Reported?.Invoke(id, amount);
         Ensure();
         bool wasAll = AllComplete;
         bool changed = false;
@@ -195,6 +197,7 @@ public static class DailyTasks
             Wallet.AddShells(bonus);
             Wallet.AddPearls(1);
             AudioManager.Instance?.PlayFryBorn();
+            CareRewards.RecordToday();
             AllDone?.Invoke(streak, bonus, 1);
         }
         PlayerPrefs.Save();

@@ -6,7 +6,7 @@ using UnityEngine.UI;
 // Existing ownership, purchase, placement and aura handlers remain authoritative.
 public class UpgradesUI : MonoBehaviour
 {
-    public enum Category { Decor, Fish, Tank, Auras, Fry, Supplies, Seahorses }
+    public enum Category { Decor, Fish, Tank, Auras, Fry, Effects, Critters }
     public Category CurrentCategory { get; private set; } = Category.Fish;
     public int ColumnCount { get; private set; }
     public int CardCount => cards.Count;
@@ -15,12 +15,12 @@ public class UpgradesUI : MonoBehaviour
     public System.Action OnClosed;
     public System.Action OnReturnToTank;
     public System.Action<Decoration> OnPlace;
-    GameObject root, confirm, earn;
+    GameObject root, confirm, earn, picker;
     Transform modalHost;
     TankMenuScroll listView;
     RectTransform content;
     Button help, buy, filter;
-    int fishRarity = -1, fryRarity = -1, suppliesType;
+    int fishRarity = -1, fryRarity = -1, critterType, effectType;
     public int RarityFilter => CurrentCategory == Category.Fry ? fryRarity : fishRarity;
     Text scrollHint;
     Vector2 layoutSize;
@@ -28,9 +28,15 @@ public class UpgradesUI : MonoBehaviour
     readonly List<ShopItemCard> cards = new List<ShopItemCard>();
     readonly Button[] tabButtons = new Button[5];
     readonly float[] scrollOffsets = new float[7];
-    static readonly string[] TAB_NAMES = { "FISH", "FRY", "SEAHORSES", "DECORATIONS", "SUPPLIES" };
+    static readonly string[] TAB_NAMES = { "FISH", "FRY", "CRITTERS", "DECORATIONS", "EFFECTS" };
+    static readonly string[] CRITTER_TYPES = { "ALL", "SEAHORSES", "HELPERS", "PETS" };
+    static readonly string[] EFFECT_TYPES = { "ALL", "AURAS", "LIGHTING", "BACKDROPS", "TRAILS", "GLOWS", "FISH EXTRAS" };
+    // FISH EXTRAS = sheens, buddies, toppers and mood bubbles
+    public static bool CosmeticInType(FishCosmetic c, int type) =>
+        type == 0 || (type == 4 && c.kind == FishCosmetic.Kind.Trail) || (type == 5 && c.kind == FishCosmetic.Kind.Glow)
+        || (type == 6 && c.kind != FishCosmetic.Kind.Trail && c.kind != FishCosmetic.Kind.Glow);
 
-    static readonly Category[] TabCategories={Category.Fish,Category.Fry,Category.Seahorses,Category.Decor,Category.Supplies};
+    static readonly Category[] TabCategories={Category.Fish,Category.Fry,Category.Critters,Category.Decor,Category.Effects};
 
     public void Configure(Transform modals) { modalHost = modals; }
 
@@ -50,15 +56,16 @@ public class UpgradesUI : MonoBehaviour
         RememberScroll();
         // Retain old entry points without retaining duplicate navigation tabs.
         if (category == Category.Tank) category = Category.Decor;
-        if (category == Category.Auras) { category = Category.Supplies; suppliesType = 2; }
+        if (category == Category.Auras) category = Category.Effects;
         CurrentCategory = category;
         Rebuild(); RefreshRows();
     }
     public void CycleFilter()
     {
-        if (CurrentCategory == Category.Fish || CurrentCategory == Category.Seahorses) fishRarity = fishRarity >= 2 ? -1 : fishRarity + 1;
+        if (CurrentCategory == Category.Fish) fishRarity = fishRarity >= 2 ? -1 : fishRarity + 1;
         else if (CurrentCategory == Category.Fry) fryRarity = fryRarity >= 4 ? -1 : fryRarity + 1;
-        else if (CurrentCategory == Category.Supplies) suppliesType = (suppliesType + 1) % 3;
+        else if (CurrentCategory == Category.Critters) critterType = (critterType + 1) % CRITTER_TYPES.Length;
+        else if (CurrentCategory == Category.Effects) effectType = (effectType + 1) % EFFECT_TYPES.Length;
         scrollOffsets[(int)CurrentCategory] = 0;
         Rebuild(); RefreshRows();
     }
@@ -70,6 +77,7 @@ public class UpgradesUI : MonoBehaviour
     {
         if (confirm != null) confirm.SetActive(false);
         if (earn != null) earn.SetActive(false);
+        if (picker != null) picker.SetActive(false);
     }
     public void HidePage() { RememberScroll(); IsOpen = false; HideModals(); gameObject.SetActive(false); }
     public void Close(bool backToRoster = true)
@@ -81,6 +89,7 @@ public class UpgradesUI : MonoBehaviour
     {
         if (confirm != null) { if (Application.isPlaying) Destroy(confirm); else DestroyImmediate(confirm); }
         if (earn != null) { if (Application.isPlaying) Destroy(earn); else DestroyImmediate(earn); }
+        if (picker != null) { if (Application.isPlaying) Destroy(picker); else DestroyImmediate(picker); }
     }
     void Update()
     {
@@ -131,6 +140,25 @@ public class UpgradesUI : MonoBehaviour
                     action = !owned ? "BUY" : current ? "EDIT" : "PLACE";
                     state = current ? "PLACED" : owned ? "OWNED" : affordable ? "AVAILABLE" : "LOCKED";
                 }
+                else if (item is FishCosmetic fcos)
+                {
+                    var wearer = owned ? FishCosmetics.Instance?.Wearer(fcos) : null;
+                    current = wearer != null;
+                    action = !owned ? "BUY" : current ? "MOVE" : "PUT ON";
+                    string who = current && wearer.State != null ? FishDetailsUI.DisplayName(wearer.State.fishName).ToUpperInvariant() : "";
+                    if (who.Length > 10) who = who.Substring(0, 10);
+                    state = current ? "ON " + who : owned ? "NOT WORN" : affordable ? "AVAILABLE" : "LOCKED";
+                    var fcm = FishCosmetics.Instance;
+                    if (!owned && fcos.source == FishCosmetic.Source.Earned && fcm != null)
+                    {
+                        bool earned = fcm.Earned(fcos);
+                        usable = earned; action = earned ? "CLAIM" : "LOCKED";
+                        state = earned ? "UNLOCKED!" : fcos.earn == FishCosmetic.Earn.Pets ? fcm.EarnProgress(fcos) + "/" + fcos.earnGoal + " PETS"
+                            : fcos.earn == FishCosmetic.Earn.Fry ? fcm.EarnProgress(fcos) + "/" + fcos.earnGoal + " HATCHED" : "LEVEL " + fcm.EarnProgress(fcos) + "/" + fcos.earnGoal;
+                    }
+                    else if (!owned && fcos.Mythic) state = "THIS VISIT ONLY";
+                    else if (!owned && fcos.source == FishCosmetic.Source.Seasonal) state = FishCosmetic.SeasonNames[fcos.season] + " ONLY";
+                }
                 else if (item is WaterEffect w)
                 {
                     current = owned && wm.IsOn(w);
@@ -164,7 +192,7 @@ public class UpgradesUI : MonoBehaviour
             utility.transform.Find("label").GetComponent<Text>().color = TankMenuStyle.Muted;
         }
         scrollHint = PixelUI.Label("ScrollHint", p, 242, 188, 196, 9, "SCROLL FOR MORE", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperRight);
-        BuildConfirm(); BuildEarn(); HideModals();
+        BuildConfirm(); BuildEarn(); BuildPicker(); HideModals();
     }
     // Width comes from the shell's safe-area fit, not a particular device resolution.
     void Layout()
@@ -204,32 +232,50 @@ public class UpgradesUI : MonoBehaviour
         if (CurrentCategory == Category.Decor)
         {
             var dm = DecorationManager.Instance;
-            if (dm != null) foreach (var item in dm.catalog) if (item != null) list.Add(item);
+            if (dm != null) foreach (var item in dm.catalog) if (item != null && !IsCreature(item) && ShopGate.Listed(item)) list.Add(item);
         }
-        if (CurrentCategory == Category.Supplies && suppliesType != 1)
+        if (CurrentCategory == Category.Effects)
         {
             var wm = WaterEffectManager.Instance;
-            if (wm != null) foreach (var item in wm.catalog) if (item != null) list.Add(item);
+            // auras, then lighting moods, then backdrops (TYPE filter: one kind)
+            if (wm != null)
+                for (int kind = 0; kind < 3; kind++)
+                    if (effectType == 0 || effectType == kind + 1)
+                        foreach (var item in wm.catalog) if (item != null && (int)item.kind == kind) list.Add(item);
+            var fc = FishCosmetics.Instance;                 // fish cosmetics, each worn by one fish
+            if (fc != null)
+            {
+                var mythic = FishCosmetics.VisitingMythic;   // Sheldon's mythic (only now and then) goes first
+                if (mythic != null && !fc.Owned(mythic) && CosmeticInType(mythic, effectType)) list.Add(mythic);
+                foreach (var item in fc.catalog)
+                    if (item != null && item != mythic && fc.InShop(item) && CosmeticInType(item, effectType)) list.Add(item);
+                    else if (item != null && item == mythic && fc.Owned(item) && CosmeticInType(item, effectType)) list.Add(item);
+            }
         }
-        if (CurrentCategory == Category.Fish || CurrentCategory == Category.Fry || CurrentCategory == Category.Seahorses)
+        if (CurrentCategory == Category.Fish || CurrentCategory == Category.Fry)
         {
             var fs = FishShop.Instance;
-            if (fs != null) foreach (var item in fs.Offers) if (item != null && (CurrentCategory == Category.Seahorses ? IsSeahorse(item) : !IsSeahorse(item) && (item.Stage==0)==(CurrentCategory==Category.Fry))) list.Add(item);
-
+            if (fs != null) foreach (var item in fs.Offers) if (item != null && !IsSeahorse(item) && (item.Stage==0)==(CurrentCategory==Category.Fry)) list.Add(item);
         }
-        if (CurrentCategory == Category.Supplies && suppliesType != 2)
+        if (CurrentCategory == Category.Critters)
         {
+            // seahorses, then helpers (snail, starfish), then pets (baby turtle, octopus den)
+            var fs = FishShop.Instance;
+            if (fs != null && (critterType == 0 || critterType == 1)) foreach (var item in fs.Offers) if (item != null && IsSeahorse(item)) list.Add(item);
             var cm = CritterManager.Instance;
-            if (cm != null) foreach (var item in cm.catalog) if (item != null) list.Add(item);
+            if (cm != null) foreach (var item in cm.catalog) if (item != null && ShopGate.Listed(item) && (critterType == 0 || critterType == (IsPet(item) ? 3 : 2))) list.Add(item);
+            var dm = DecorationManager.Instance;
+            if (dm != null && (critterType == 0 || critterType == 3)) foreach (var item in dm.catalog) if (item != null && IsCreature(item) && ShopGate.Listed(item)) list.Add(item);
         }
-        bool fishCategory = CurrentCategory == Category.Fish || CurrentCategory == Category.Fry || CurrentCategory == Category.Seahorses;
+        bool fishCategory = CurrentCategory == Category.Fish || CurrentCategory == Category.Fry;
         if (fishCategory && RarityFilter >= 0) list.RemoveAll(item => !(item is FishShopOffer offer) || (int)offer.Rarity != RarityFilter);
-        filter.gameObject.SetActive(fishCategory || CurrentCategory == Category.Supplies);
-        buy.gameObject.SetActive(CurrentCategory == Category.Supplies);
+        bool effects = CurrentCategory == Category.Effects;
+        filter.gameObject.SetActive(fishCategory || CurrentCategory == Category.Critters || effects);
+        buy.gameObject.SetActive(CurrentCategory == Category.Effects);
         string[] rarityNames = { "COMMON", "UNCOMMON", "RARE", "ULTRA-RARE", "SPECIAL" };
         filter.transform.Find("label").GetComponent<Text>().text = fishCategory ? "RARITY: " + (RarityFilter < 0 ? "ALL" : rarityNames[RarityFilter]) :
-            "TYPE: " + new[] { "ALL", "HELPERS", "AURAS" }[suppliesType];
-        TankMenuStyle.Tab(filter, fishCategory ? RarityFilter >= 0 : suppliesType != 0);
+            "TYPE: " + (effects ? EFFECT_TYPES[effectType] : CRITTER_TYPES[critterType]);
+        TankMenuStyle.Tab(filter, fishCategory ? RarityFilter >= 0 : effects ? effectType != 0 : critterType != 0);
         if(CurrentCategory==Category.Fry)list.Sort((a,b)=>((FishShopOffer)b).Rarity.CompareTo(((FishShopOffer)a).Rarity));
         bool tank = false;
         ColumnCount = tank ? 1 : ShopItemCard.ColumnsFor(listView.Width);
@@ -254,12 +300,26 @@ public class UpgradesUI : MonoBehaviour
         scrollHint.gameObject.SetActive(!filter.gameObject.activeSelf && content.sizeDelta.y > listView.ViewHeight);
         if (list.Count == 0) PixelUI.Label("Empty", content, 0, 12, listView.Width, 9, "NO OFFERS IN THIS FILTER", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperCenter);
     }
+    // Which tab sells this item.
+    public static Category CategoryFor(ShopItem item)
+    {
+        if (item is FishShopOffer o) return IsSeahorse(o) ? Category.Critters : o.Stage == 0 ? Category.Fry : Category.Fish;
+        if (item is Critter || IsCreature(item)) return Category.Critters;
+        if (item is Decoration) return Category.Decor;
+        return Category.Effects;
+    }
+
+    // Creatures sold under CRITTERS even though they're placed like a decoration (the octopus den).
+    public static bool IsCreature(ShopItem item) => item is Decoration && item.GetComponent<OctopusDenFx>() != null;
+    // Pets (vs helpers) among the critters: the baby turtle, the octopus.
+    public static bool IsPet(ShopItem item) => item.GetComponent<BabyTurtle>() != null || IsCreature(item);
     public static bool IsSeahorse(FishShopOffer offer) => offer.Species.id == "seahorse" || offer.Species.id == "pygmy" || offer.Species.id == "seadragon";
 
     bool Owned(ShopItem item)
     {
         if (item is Decoration d) return DecorationManager.Instance != null && DecorationManager.Instance.Owned(d);
         if (item is WaterEffect w) return WaterEffectManager.Instance != null && WaterEffectManager.Instance.Owned(w);
+        if (item is FishCosmetic fc) return FishCosmetics.Instance != null && FishCosmetics.Instance.Owned(fc);
         return item is FishSpecies || item is FishShopOffer || item is Critter; // fish & helpers can always be bought (up to a limit)
     }
 
@@ -267,6 +327,7 @@ public class UpgradesUI : MonoBehaviour
     {
         if (!Owned(item) || item is FishSpecies || item is FishShopOffer || item is Critter) { ShowConfirm(item); return; }
         if (item is WaterEffect w) { WaterEffectManager.Instance?.Toggle(w); return; }   // TURN ON / OFF
+        if (item is FishCosmetic fc) { ShowPicker(fc, false); return; }                // PUT ON / MOVE
         Close(false);
         OnPlace?.Invoke((Decoration)item);         // PLACE / EDIT
     }
@@ -307,6 +368,8 @@ public class UpgradesUI : MonoBehaviour
         cIcon.rectTransform.anchoredPosition = new Vector2(Mathf.Round((230 - size.x) * 0.5f), -(6 + Mathf.Round((46 - size.y) * 0.5f)));
         cName.text = item.displayName.ToUpperInvariant();
         cDesc.text = item.description;
+        if (item is FishCosmetic dc && dc.source == FishCosmetic.Source.Earned && FishCosmetics.Instance != null && !FishCosmetics.Instance.Owned(dc))
+            cDesc.text = item.description + " " + FishCosmetics.Instance.EarnText(dc);
 
         // cost line, centred
         string s = item.shellCost.ToString(), pe = item.pearlCost.ToString();
@@ -335,9 +398,10 @@ public class UpgradesUI : MonoBehaviour
         if (cItem == null) return;
         bool shortShells = Wallet.Shells < cItem.shellCost, shortPearls = Wallet.Pearls < cItem.pearlCost;
         bool available=!(cItem is FishShopOffer offer)||FishShopCatalog.Available(offer);
-        bool ok = !shortShells && !shortPearls && available;
+        bool earnedOk = !(cItem is FishCosmetic ec) || FishCosmetics.Instance == null || FishCosmetics.Instance.Earned(ec);
+        bool ok = !shortShells && !shortPearls && available && earnedOk;
         cBtn.interactable = ok;
-        cBtnLabel.text = !available?"SOLD OUT":ok ? (cItem is FishSpecies || cItem is FishShopOffer || cItem is Critter ? "BUY" : "UNLOCK") : shortShells ? "NEED SHELLS" : "NEED PEARLS";
+        cBtnLabel.text = !available?"SOLD OUT":!earnedOk?"NOT EARNED YET":ok ? (cItem is FishCosmetic ? "PICK A FISH" : cItem is FishSpecies || cItem is FishShopOffer || cItem is Critter ? "BUY" : "UNLOCK") : shortShells ? "NEED SHELLS" : "NEED PEARLS";
         GoldPrimaryButton.Apply(cBtn, ok, FinpalsUITheme.Current.ButtonDisabled, PixelUI.LINE_DIM, PixelUI.MUTED);
         var sc = FinpalsUITheme.Current.Negative;
         cShell.color = shortShells ? (Color)sc : PixelUI.TEXT;
@@ -354,6 +418,7 @@ public class UpgradesUI : MonoBehaviour
             confirm.SetActive(false);Close(false);return;
         }
         confirm.SetActive(false);
+        if (item is FishCosmetic cos) { ShowPicker(cos, true); return; }      // pick the fish first; it pays then
         Close(false);                                  // back to the tank to see it
         if (item is Decoration d) DecorationManager.Instance?.Buy(d);         // pays, then goes straight to placing it
         else if (item is WaterEffect w) WaterEffectManager.Instance?.Buy(w);  // pays, then fades it on
@@ -396,6 +461,67 @@ public class UpgradesUI : MonoBehaviour
             "+" + cm.pearlsPerGrassMilestone + "  EVERY BIG PILE OF TRIMMED GRASS",
         };
         for (int i = 0; i < earnLines.Count && i < lines.Length; i++) earnLines[i].text = lines[i];
+    }
+
+    // ---------------- fish picker (cosmetics) ----------------
+    // A cosmetic goes on ONE fish: pick who wears it. When buying, it only pays once a fish is picked.
+    TankMenuScroll pickList; Text pickTitle, pickSub; Button pickOff; FishCosmetic pickItem; bool pickPays;
+
+    void BuildPicker()
+    {
+        picker = Fullscreen("FishPicker", modalHost != null ? modalHost : transform, FinpalsUITheme.Current.Scrim, () => picker.SetActive(false));
+        var p = CenteredBox(picker.transform, 300, 214);
+        pickTitle = PixelUI.Label("title", p, 0, 7, 300, 14, "WHO GETS IT?", PixelUI.LINE, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
+        pickSub = PixelUI.Label("sub", p, 0, 24, 300, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
+        pickList = TankMenuScroll.Create(p, 8, 38, 284, 146);
+        pickOff = TankMenuStyle.Button("TakeOff", p, 8, 190, 90, 17, "TAKE IT OFF", () =>
+        { if (pickItem != null) FishCosmetics.Instance?.TakeOff(pickItem); picker.SetActive(false); RefreshRows(); });
+        TankMenuStyle.Button("X", p, 300 - 23, 4, 19, 19, "X", () => picker.SetActive(false));
+    }
+
+    void ShowPicker(FishCosmetic item, bool pays)
+    {
+        var fc = FishCosmetics.Instance;
+        if (fc == null) return;
+        pickItem = item; pickPays = pays;
+        pickTitle.text = pays ? "WHO GETS IT?" : "WHO WEARS IT?";
+        pickSub.text = item.displayName.ToUpperInvariant() + " GOES ON ONE FISH";
+        var wearer = fc.Wearer(item);
+        pickOff.gameObject.SetActive(!pays && wearer != null);
+        var content = pickList.Content;
+        TankMenuStyle.ClearChildren(content);
+        const float RowH = 40f;
+        int n = 0;
+        foreach (var fish in FishController.All)
+        {
+            if (fish == null || fish.State == null || FishCosmetics.IdOf(fish) == null) continue;
+            var f = fish; var state = fish.State;
+            var row = TankMenuStyle.Button("Fish" + n, content, 0, n * RowH, pickList.Width, RowH - 3, "", () => PickFish(f), hitPadding: 0);
+            var icon = PixelUI.Icon("Fish", row.transform, 0, 0, null, Color.white);
+            TankMenuStyle.FitIcon(icon, PixelUI.FishIcon(state), 4, 3, 46, 32);
+            var genes = state.GetComponent<FishGeneticsComponent>()?.Export();
+            if (genes != null && genes.IsValid && !FishVisualSelection.IsLegacyFounder(genes))
+            { icon.enabled = false; FishCollectionUI.Preview(row.transform, genes, state.stage, 4, 3, 46, 32); }
+            PixelUI.Label("Name", row.transform, 58, 6, 170, 12, FishDetailsUI.DisplayName(state.fishName).ToUpperInvariant(), PixelUI.TEXT, PixelUI.FONT_BIG);
+            var same = fc.On(fish, item.kind);
+            string wearing = fish == wearer ? "WEARING IT NOW" : same != null ? "SWAPS: " + same.displayName.ToUpperInvariant() : "";
+            PixelUI.Label("Wearing", row.transform, 58, 23, 220, 9, wearing, fish == wearer ? FinpalsUITheme.Current.Positive : TankMenuStyle.Muted);
+            if (fish == wearer) PixelUI.SetBoxColors(row.GetComponent<Image>(), TankMenuStyle.Selected, PixelUI.LINE);
+            n++;
+        }
+        pickList.SetHeight(n * RowH);
+        if (n == 0) PixelUI.Label("Empty", content, 0, 12, pickList.Width, 9, "NO FISH IN THE TANK YET", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperCenter);
+        picker.SetActive(true);
+    }
+
+    void PickFish(FishController fish)
+    {
+        var fc = FishCosmetics.Instance;
+        if (fc == null || pickItem == null) return;
+        bool ok = pickPays ? fc.Buy(pickItem, fish) : fc.PutOn(pickItem, fish);
+        if (!ok) return;
+        picker.SetActive(false);
+        Close(false);                                  // back to the tank to see it on the fish
     }
 
     // ---------------- helpers ----------------

@@ -32,12 +32,12 @@ public class DepthFX : MonoBehaviour
 
     [Header("1. Fish depth & water haze")]
     public bool fishDepth = true;
-    [Range(0f, 1f)] public float maxHaze = 0.55f;             // how hazy a fish at the back glass is
+    [Range(0f, 1f)] public float maxHaze = 0.68f;             // how hazy a fish at the back glass is
     [Range(0.3f, 1f)] public float farSpeed = 0.7f;           // swim speed at the back (x front speed)
     [Range(0.01f, 0.3f)] public float depthDriftSpeed = 0.06f; // how fast fish drift front <-> back
     public float wanderSecondsMin = 12f, wanderSecondsMax = 28f;
-    [Range(0f, 1f)] public float sizeStep1 = 0.35f;           // depth where fish switch to the 85% frames
-    [Range(0f, 1f)] public float sizeStep2 = 0.7f;            // ...and to the 70% frames
+    [Range(0f, 1f)] public float sizeStep1 = 0.3f;            // depth where fish switch to the 85% frames
+    [Range(0f, 1f)] public float sizeStep2 = 0.62f;           // ...and to the 70% frames
     public Color hazeTop = new Color32(40, 94, 88, 255);      // water colour at the top (matches the lagoon)
     public Color hazeBottom = new Color32(9, 33, 37, 255);    // ...and at the bottom
 
@@ -134,10 +134,12 @@ public class DepthFX : MonoBehaviour
         Instance = this;
         if (farSpecks != null) farBase = farSpecks.transform.localPosition;
         if (nearSpecks != null) nearBase = nearSpecks.transform.localPosition;
+        if (Application.isPlaying) GameSettings.EnsureLoaded();
+        GameSettings.OnChanged -= ApplySpecks; GameSettings.OnChanged += ApplySpecks;   // CALM TANK
         ApplySpecks();
     }
 
-    void OnDisable() { if (Instance == this) Instance = null; }
+    void OnDisable() { if (Instance == this) Instance = null; GameSettings.OnChanged -= ApplySpecks; }
     void OnValidate() { ApplySpecks(); }
 
     void LateUpdate()
@@ -301,12 +303,12 @@ public class DepthFX : MonoBehaviour
     {
         if (farSpecks != null)
         {
-            var em = farSpecks.emission; em.rateOverTime = farSpecksPerSecond;
+            var em = farSpecks.emission; em.rateOverTime = farSpecksPerSecond * GameSettings.ExtrasScale;
             var m = farSpecks.main; m.startColor = new Color(1f, 1f, 1f, farSpeckOpacity);
         }
         if (nearSpecks != null)
         {
-            var em = nearSpecks.emission; em.rateOverTime = nearSpecksPerSecond;
+            var em = nearSpecks.emission; em.rateOverTime = nearSpecksPerSecond * GameSettings.ExtrasScale;
             var m = nearSpecks.main; m.startColor = new Color(1f, 1f, 1f, nearSpeckOpacity);
             var v = nearSpecks.velocityOverLifetime; v.enabled = true;
             v.x = new ParticleSystem.MinMaxCurve(nearSpeckDrift * 0.4f, nearSpeckDrift);

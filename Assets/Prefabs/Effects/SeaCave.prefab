@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8290405058878417405
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8225698443303516928}
+  - component: {fileID: 1655129038837822324}
+  - component: {fileID: 4601630765651584205}
+  m_Layer: 0
+  m_Name: SeaCave
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8225698443303516928
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8290405058878417405}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1655129038837822324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8290405058878417405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327e71e07db103d469720a141165fd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterEffect
+  id: backdrop_cave
+  displayName: Sea Cave
+  description: 'Your tank sits inside a sea cave: rock arches overhead, with glow-worms
+    on the roof.'
+  icon: {fileID: 21300000, guid: 7af6fbd596a1f994eb0b7f4e11a4a935, type: 3}
+  shopArt: {fileID: 21300000, guid: 2458f0548889b0746a840606dcea4139, type: 3}
+  shellCost: 600
+  pearlCost: 3
+  kind: 2
+  fadeSeconds: 2
+  rarity: 2
+--- !u!114 &4601630765651584205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8290405058878417405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f018798b061aca243b924565ed3012c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Backdrop
+  scenery: {fileID: 2800000, guid: 9450c8c60773fd2479515a4f562819ba, type: 3}
+  opacity: 1

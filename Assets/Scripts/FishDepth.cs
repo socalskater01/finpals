@@ -52,7 +52,35 @@ public class FishDepth : MonoBehaviour
         wanderT = Random.Range(3f, 10f);
     }
 
-    void OnEnable() { appliedFog = -1f; appliedOrder = int.MinValue; }
+    void OnEnable() { appliedFog = -1f; appliedOrder = int.MinValue; if (!All.Contains(this)) All.Add(this); }
+    void OnDisable() { All.Remove(this); }
+
+    static readonly System.Collections.Generic.List<FishDepth> All = new System.Collections.Generic.List<FishDepth>();
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetStatics() { All.Clear(); }
+
+    // Three clear rows (front / middle / back), each well inside one size step so a fish reads
+    // plainly as near or far. Wandering fish pick the row that's emptiest compared with its share,
+    // so the school spreads out through the tank instead of stacking in one plane.
+    static readonly float[] BandLo = { 0f, 0.36f, 0.72f }, BandHi = { 0.22f, 0.54f, 1f }, BandShare = { 0.4f, 0.32f, 0.28f };
+    float PickTarget()
+    {
+        int others = 0; var count = new int[3];
+        foreach (var d in All)
+        {
+            if (d == null || d == this) continue;
+            others++;
+            count[d.target < 0.3f ? 0 : d.target < 0.63f ? 1 : 2]++;
+        }
+        int best = 0; float bestScore = float.MinValue;
+        for (int b = 0; b < 3; b++)
+        {
+            float share = others > 0 ? (float)count[b] / others : 0f;
+            float score = BandShare[b] - share + Random.Range(0f, 0.18f);
+            if (score > bestScore) { bestScore = score; best = b; }
+        }
+        return Random.Range(BandLo[best], BandHi[best]);
+    }
 
     // Swim at this depth while following a route (e.g. through a castle in the back row).
     public void HoldDepth(float d) { heldDepth = Mathf.Clamp01(d); }
@@ -81,8 +109,7 @@ public class FishDepth : MonoBehaviour
             {
                 float lo = c != null ? c.wanderSecondsMin : 12f, hi = c != null ? c.wanderSecondsMax : 28f;
                 wanderT = Random.Range(lo, hi);
-                float r = Random.value;
-                target = r < 0.45f ? Random.Range(0f, 0.3f) : r < 0.75f ? Random.Range(0.3f, 0.65f) : Random.Range(0.65f, 1f);
+                target = PickTarget();
             }
             want = target;
         }

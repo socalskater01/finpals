@@ -58,6 +58,8 @@ public class HermitMerchant : MonoBehaviour
         m.stayLeft = staySeconds;
         m.Stock = stock;
         m.nextWave = Random.Range(3f, 6f);
+        if (stock != null && stock.mythic != null)          // a mythic only turns up now and then: tell the player
+            TaskToast.Show(NAME + " BROUGHT SOMETHING MYTHIC! (EFFECTS)");
         return m;
     }
 

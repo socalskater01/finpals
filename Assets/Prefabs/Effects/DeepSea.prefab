@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8737617452915457126
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7546828438915966661}
+  - component: {fileID: 1281772407816072997}
+  - component: {fileID: 1084004595783874437}
+  - component: {fileID: 2101275108845654291}
+  m_Layer: 0
+  m_Name: DeepSea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7546828438915966661
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8737617452915457126}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1281772407816072997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8737617452915457126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327e71e07db103d469720a141165fd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterEffect
+  id: light_deepsea
+  displayName: Deep Sea
+  description: 'Far below the waves: dim, deep blue water with only a whisper of
+    light from above.'
+  icon: {fileID: 21300000, guid: cde8374a3baac6c4eb993851e0f5f3ef, type: 3}
+  shopArt: {fileID: 21300000, guid: 84bdee7fa11b1fa4ab511fa2b1474200, type: 3}
+  shellCost: 400
+  pearlCost: 2
+  kind: 1
+  fadeSeconds: 2.5
+  rarity: 1
+--- !u!114 &1084004595783874437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8737617452915457126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0de362bc12831b04b994f56ae15594b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AuraPost
+  bloomOn: 1
+  bloomThreshold: 0.7
+  bloomIntensity: 1.4
+  bloomScatter: 0.65
+  bloomTint: {r: 1, g: 1, b: 1, a: 1}
+  bloomPulse: 0.15
+  pulseSeconds: 6
+  colorOn: 1
+  exposure: 0
+  contrast: 10
+  saturation: 10
+  colorFilter: {r: 1, g: 1, b: 1, a: 1}
+  hueSwing: 0
+  hueSeconds: 20
+  whiteBalanceOn: 0
+  temperature: 0
+  tint: 0
+  splitOn: 0
+  shadows: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  highlights: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  balance: 0
+  fringe: 0
+  vignetteOn: 1
+  vignetteColor: {r: 0, g: 0, b: 0, a: 1}
+  vignetteIntensity: 0.35
+  vignetteSmooth: 0.5
+--- !u!114 &2101275108845654291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8737617452915457126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33084a2ad0c44e44cb11b0cc6332691f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightingMood
+  mood: 2

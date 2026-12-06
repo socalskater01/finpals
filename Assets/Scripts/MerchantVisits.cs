@@ -37,6 +37,10 @@ public class MerchantVisits : MonoBehaviour
     public int mysteryPearlsMin = 3, mysteryPearlsMax = 5;
     [Range(0f, 1f)] public float mysteryRareFishChance = 0.06f;
 
+    [Header("Mythic cosmetics")]
+    [Tooltip("Chance Sheldon brings one MYTHIC fish cosmetic (one you don't own) to the shop on a visit.")]
+    [Range(0f, 1f)] public float mythicChance = 0.25f;
+
     // Real-world clock: the visit time is saved as a UTC timestamp, so time keeps passing while the
     // app is in the background or closed. If he came due while you were away, he arrives just after
     // you open the tank (one visit, missed visits don't stack up).
@@ -81,6 +85,7 @@ public class MerchantVisits : MonoBehaviour
         checkT = 0.5f;
         var now = System.DateTime.UtcNow;
         if (now < nextUtc) return;
+        if (OliveMerchant.Active != null) { checkT = 5f; return; }   // Olive's here: he waits his turn
         nextUtc = now.AddMinutes(stayMinutes + everyMinutes);   // next one is `everyMinutes` after he leaves
         Save();
         Send();
@@ -95,6 +100,10 @@ public class MerchantVisits : MonoBehaviour
         if (HermitMerchant.Active == null) { Settle(System.DateTime.UtcNow); Save(); }   // back from the background
     }
     void OnApplicationQuit() { if (loaded) Save(); }
+
+    /// <summary>When Sheldon is next due (UTC). Olive plans her visits around it.</summary>
+    public System.DateTime NextUtc => nextUtc;
+    public bool Loaded => loaded;
 
     /// <summary>How long until Sheldon's next visit (zero if he's due or here).</summary>
     public System.TimeSpan TimeUntilNext
@@ -114,6 +123,7 @@ public class MerchantStock
     public class Deal { public ShopItem item; public int shells, pearls, percentOff; public bool sold; }
 
     public readonly List<Deal> deals = new List<Deal>();
+    public FishCosmetic mythic;                       // a MYTHIC fish cosmetic in the shop this visit (null most visits)
     public int swapShells, swapLeft;
     public int mysteryPearls, mysteryLeft;
 
@@ -128,7 +138,7 @@ public class MerchantStock
         // one of each kind first (decor, aura, fish), then fill up with whatever's left
         var decor = new List<ShopItem>(); var auras = new List<ShopItem>(); var fish = new List<ShopItem>();
         var dm = DecorationManager.Instance;
-        if (dm != null) foreach (var d in dm.catalog) if (d != null && !dm.Owned(d)) decor.Add(d);
+        if (dm != null) foreach (var d in dm.catalog) if (d != null && !dm.Owned(d) && ShopGate.Listed(d)) decor.Add(d);   // not Olive's plants/toys or out-of-season decor
         var wm = WaterEffectManager.Instance;
         if (wm != null) foreach (var w in wm.catalog) if (w != null && !wm.Owned(w)) auras.Add(w);
         var fs = FishShop.Instance;
@@ -139,6 +149,15 @@ public class MerchantStock
         var rest = new List<ShopItem>(); rest.AddRange(decor); rest.AddRange(auras); rest.AddRange(fish);
         while (picks.Count < cfg.dealCount && rest.Count > 0) TakeOne(rest, picks);
         while (picks.Count > cfg.dealCount) picks.RemoveAt(picks.Count - 1);
+
+        // now and then: a MYTHIC fish cosmetic, only in the shop while he's here
+        var fc = FishCosmetics.Instance;
+        if (fc != null && Random.value < cfg.mythicChance)
+        {
+            var mythics = new List<FishCosmetic>();
+            foreach (var c in fc.catalog) if (c != null && c.Mythic && !fc.Owned(c)) mythics.Add(c);
+            if (mythics.Count > 0) st.mythic = mythics[Random.Range(0, mythics.Count)];
+        }
 
         foreach (var it in picks)
         {

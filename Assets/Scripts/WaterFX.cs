@@ -28,7 +28,9 @@ public class WaterFX : MonoBehaviour
     float appliedRipples = -1f, appliedRippleAlpha = -1f;
     int appliedFishCount = -1;
 
-    void OnEnable() { Apply(); }
+    void OnEnable() { GameSettings.EnsureLoaded(); GameSettings.OnChanged -= Reapply; GameSettings.OnChanged += Reapply; Apply(); }
+    void OnDisable() { GameSettings.OnChanged -= Reapply; }
+    void Reapply() { Apply(); appliedRipples = -1f; }
     void OnValidate() { Apply(); appliedRipples = -1f; }
 
     void Update()
@@ -50,9 +52,10 @@ public class WaterFX : MonoBehaviour
         if (specks != null)
         {
             var main = specks.main;
-            main.maxParticles = maxSpecks;
-            main.startColor = new Color(1f, 1f, 1f, speckOpacity);
-            var em = specks.emission; em.rateOverTime = specksPerSecond;
+            float k = GameSettings.ExtrasScale;                              // calm pass / CALM TANK
+            main.maxParticles = Mathf.Max(10, Mathf.RoundToInt(maxSpecks * k));
+            main.startColor = new Color(1f, 1f, 1f, speckOpacity * Mathf.Lerp(0.7f, 1f, k));
+            var em = specks.emission; em.rateOverTime = specksPerSecond * k;
             var vel = specks.velocityOverLifetime; vel.enabled = true;
             vel.x = new ParticleSystem.MinMaxCurve(current * 0.3f, current * 0.8f);
             var noise = specks.noise; noise.enabled = true; noise.strength = 0.05f + current * 0.4f;
@@ -66,8 +69,9 @@ public class WaterFX : MonoBehaviour
         {
             var ps = f.GetComponentInChildren<ParticleSystem>();
             if (ps == null) continue;
-            var em = ps.emission; em.rateOverDistance = ripplesPerUnit;
-            var main = ps.main; main.startColor = new Color(1f, 1f, 1f, rippleOpacity);
+            float k = GameSettings.ExtrasScale;
+            var em = ps.emission; em.rateOverDistance = ripplesPerUnit * k;
+            var main = ps.main; main.startColor = new Color(1f, 1f, 1f, rippleOpacity * Mathf.Lerp(0.6f, 1f, k));
         }
     }
 }

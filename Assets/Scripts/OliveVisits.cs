@@ -1,0 +1,187 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// OLIVE, the travelling octopus GARDENER - the tank's second merchant. She comes every 30 minutes
+// of real time (counting while the app is closed), never at the same time as Sheldon or another
+// tank event: her visits keep SPACING minutes clear of his, so the two take turns (she turns up
+// roughly halfway between his visits). She crawls in along the sand and stays open a few minutes. She sells:
+//   FOOD  : packs of special fish food (bloodworms, brine shrimp, algae wafers, golden flakes)
+//   GARDEN: live plants that grow (Sea Fern, Coral Bloom, Glow Kelp) and PLANT FOOD
+//   FRIENDS: toys the fish play with (hoop, ball) and the CLEANER SHRIMP
+// Each visit one thing is on special (25% off). Her plants / toys / shrimp are only sold by her
+// (ShopItem.soldByOlive); once you own them they're in your DECOR / CRITTERS lists as usual.
+// Added by EconomyHub (tank only). Key: pf_olive_next_utc.
+public class OliveVisits : MonoBehaviour
+{
+    public static OliveVisits Instance { get; private set; }
+
+    public float everyMinutes = 30f;
+    public float firstVisitMinutes = 6f;
+    public float stayMinutes = 3f;
+
+    const string K_NEXT = "pf_olive_next_utc";
+    const float SPACING = 12f;          // minutes Olive keeps clear of Sheldon's visits, before and after
+    System.DateTime nextUtc;
+    float checkT;
+    bool loaded;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetStatics() { Instance = null; }
+
+    void Awake() { Instance = this; }
+    void OnDestroy() { if (Instance == this) Instance = null; }
+
+    void Start()
+    {
+        var now = System.DateTime.UtcNow;
+        long ticks;
+        if (PlayerPrefs.HasKey(K_NEXT) && long.TryParse(PlayerPrefs.GetString(K_NEXT), out ticks))
+            nextUtc = new System.DateTime(ticks, System.DateTimeKind.Utc);
+        else nextUtc = now.AddMinutes(firstVisitMinutes);
+        Settle(now);
+        Save();
+        loaded = true;
+    }
+
+    void Settle(System.DateTime now)
+    {
+        if (nextUtc <= now) nextUtc = now.AddSeconds(20);           // came due while you were away: soon after opening
+        var longest = now.AddMinutes(everyMinutes + stayMinutes);
+        if (nextUtc > longest) nextUtc = longest;
+    }
+
+    void Save() { PlayerPrefs.SetString(K_NEXT, nextUtc.Ticks.ToString()); PlayerPrefs.Save(); }
+
+    void OnApplicationPause(bool paused)
+    {
+        if (!loaded) return;
+        if (paused) { Save(); return; }
+        if (OliveMerchant.Active == null) { Settle(System.DateTime.UtcNow); Save(); }
+    }
+    void OnApplicationQuit() { if (loaded) Save(); }
+
+    void Update()
+    {
+        if (OliveMerchant.Active != null) return;
+        checkT -= Time.unscaledDeltaTime;
+        if (checkT > 0f) return;
+        checkT = 1f;
+        if (KeepClearOfSheldon(System.DateTime.UtcNow)) Save();
+        if (System.DateTime.UtcNow < nextUtc) return;
+        if (!TankEvents.CanStart || EconomyHub.TankBusy) { checkT = TankEvents.Retry; return; }   // one special thing at a time
+        nextUtc = System.DateTime.UtcNow.AddMinutes(stayMinutes + everyMinutes);
+        Save();
+        Send();
+    }
+
+    // Moves Olive's next visit later if it lands near Sheldon's: while he's in the tank, or within
+    // SPACING minutes of his next two visits. Only ever moves her later, so it settles quickly.
+    bool KeepClearOfSheldon(System.DateTime now)
+    {
+        var mv = MerchantVisits.Instance;
+        if (mv == null || !mv.Loaded) return false;
+        var gap = System.TimeSpan.FromMinutes(SPACING);
+        var cycle = System.TimeSpan.FromMinutes(mv.everyMinutes + mv.stayMinutes);
+        bool movedAny = false;
+        for (int pass = 0; pass < 4; pass++)
+        {
+            bool moved = false;
+            var h = HermitMerchant.Active;
+            if (h != null)
+            {
+                var leaves = now.AddSeconds(h.StayLeft + 20f);              // + crawling off
+                if (nextUtc < leaves + gap) { nextUtc = leaves + gap; moved = true; }
+            }
+            for (int k = 0; k < 2; k++)
+            {
+                var start = mv.NextUtc + System.TimeSpan.FromTicks(cycle.Ticks * k);
+                var end = start.AddMinutes(mv.stayMinutes);
+                if (nextUtc > start - gap && nextUtc < end + gap) { nextUtc = end + gap; moved = true; }
+            }
+            if (!moved) break;
+            movedAny = true;
+        }
+        return movedAny;
+    }
+
+    public System.TimeSpan TimeUntilNext
+    {
+        get { var d = nextUtc - System.DateTime.UtcNow; return d < System.TimeSpan.Zero ? System.TimeSpan.Zero : d; }
+    }
+
+    void Send()
+    {
+        TankEvents.Started();
+        var mv = MerchantVisits.Instance;
+        OliveMerchant.Arrive(stayMinutes * 60f, OliveStock.Roll(), mv != null ? mv.crabMaterial : null, "Plants", 31);
+    }
+
+    [ContextMenu("Test: send Olive now")]
+    public void SendNow() { if (OliveMerchant.Active == null) Send(); }
+}
+
+// Everything Olive sells, and this visit's special.
+public class OliveStock
+{
+    public enum Tab { Food, Garden, Friends }
+    public enum What { FoodPack, PlantFood, Decor, Critter }
+
+    public class Ware
+    {
+        public Tab tab; public What what; public string name, blurb, icon;
+        public FishFood.Kind food; public int amount;
+        public ShopItem item;                     // a plant / toy (Decoration) or the shrimp (Critter)
+        public int shells, pearls, percentOff;
+    }
+
+    public readonly List<Ware> wares = new List<Ware>();
+    public Ware special;
+
+    public const float PLANT_FOOD_HOURS = 24f;
+
+    public static OliveStock Roll()
+    {
+        var st = new OliveStock();
+        st.Food(FishFood.Kind.Bloodworm, 10, 40, 0);
+        st.Food(FishFood.Kind.Brine, 10, 35, 0);
+        st.Food(FishFood.Kind.Wafer, 10, 30, 0);
+        st.Food(FishFood.Kind.Golden, 5, 0, 2);
+        st.Item(Tab.Garden, "olive_fern");
+        st.Item(Tab.Garden, "olive_coral");
+        st.Item(Tab.Garden, "olive_kelp");
+        st.wares.Add(new Ware { tab = Tab.Garden, what = What.PlantFood, name = "PLANT FOOD", icon = "olive_plantfood", shells = 60,
+            blurb = "ALL YOUR PLANTS GROW 4X FASTER FOR A WHOLE DAY." });
+        st.Item(Tab.Friends, "toy_hoop");
+        st.Item(Tab.Friends, "toy_ball");
+        st.Item(Tab.Friends, "cleaner_shrimp");
+
+        // one thing a quarter off this visit (something you can actually buy)
+        var pool = st.wares.FindAll(w => w.what != What.Decor || !ShopGate.Owns(w.item));
+        if (pool.Count > 0)
+        {
+            st.special = pool[Random.Range(0, pool.Count)];
+            st.special.percentOff = 25;
+            if (st.special.shells > 0) st.special.shells = Mathf.Max(5, Mathf.RoundToInt(st.special.shells * 0.75f / 5f) * 5);
+            if (st.special.pearls > 1) st.special.pearls = Mathf.Max(1, Mathf.RoundToInt(st.special.pearls * 0.75f));
+        }
+        return st;
+    }
+
+    void Food(FishFood.Kind k, int n, int shells, int pearls)
+    {
+        wares.Add(new Ware { tab = Tab.Food, what = What.FoodPack, food = k, amount = n, name = FishFood.Names[(int)k],
+            icon = FishFood.Icons[(int)k], shells = shells, pearls = pearls, blurb = FishFood.Blurbs[(int)k] });
+    }
+
+    void Item(Tab tab, string id)
+    {
+        ShopItem it = null;
+        var dm = DecorationManager.Instance;
+        if (dm != null) it = dm.catalog.Find(d => d != null && d.id == id);
+        var cm = CritterManager.Instance;
+        if (it == null && cm != null) it = cm.catalog.Find(c => c != null && c.id == id);
+        if (it == null) return;
+        wares.Add(new Ware { tab = tab, what = it is Critter ? What.Critter : What.Decor, item = it, name = it.displayName.ToUpperInvariant(),
+            blurb = it.description.ToUpperInvariant(), shells = it.shellCost, pearls = it.pearlCost });
+    }
+}

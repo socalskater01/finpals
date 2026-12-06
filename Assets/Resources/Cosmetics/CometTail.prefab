@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4617507894895479481
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 720726050562986690}
+  - component: {fileID: 2678286245535871608}
+  m_Layer: 0
+  m_Name: CometTail
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &720726050562986690
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4617507894895479481}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2678286245535871608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4617507894895479481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67e3d7de527d4a24b8b8fb57f068b625, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishCosmetic
+  id: trail_comet
+  displayName: Comet Tail
+  description: 'ULTRA-RARE. Your fish streaks through the water like a comet: a glowing
+    gold-to-pink tail full of stars. For ONE fish.'
+  icon: {fileID: 21300000, guid: 25ea1cf1c45aebf45b2a59779b669c2d, type: 3}
+  shopArt: {fileID: 21300000, guid: 1c8bb58938355a84d85cc56c8a16ca6f, type: 3}
+  shellCost: 900
+  pearlCost: 6
+  kind: 0
+  rarity: 3
+  colorA: {r: 1, g: 0.9019608, b: 0.54901963, a: 1}
+  colorB: {r: 1, g: 0.47058824, b: 0.78431374, a: 1}
+  rainbow: 0
+  particles:
+  - spark_2
+  - spark_1
+  - spark_0
+  perUnit: 5
+  idleRate: 1
+  lifetime: 1
+  rise: 0
+  streak: 1
+  width: 1
+  pulse: 0.25
+  pulseSeconds: 2.4
+  flicker: 0

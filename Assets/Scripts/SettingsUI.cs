@@ -2,12 +2,13 @@ using UnityEngine;
 using UnityEngine.UI;
 
 // Settings panel (opened from the roster's SETTINGS button): master volume, mute,
-// lights Manual/Auto, the light itself ON/OFF (Manual) or the auto lights-out delay (Auto),
+// lights Manual/Auto/Clock (real time of day), the light itself ON/OFF (Manual) or the auto lights-out delay (Auto),
+// CALM TANK (quiet watching: no speech bubbles, fewer particles, long gaps between events)
 // and TITLE SCREEN (saves the tank and dives back out to the title).
 // Sea Glass presentation with the original setting callbacks.
 public class SettingsUI : MonoBehaviour
 {
-    const int PW = 300, PH = 226;
+    const int PW = 300, PH = 262;
 
     public bool IsOpen { get; private set; }
     public System.Action OnClosed;
@@ -15,10 +16,10 @@ public class SettingsUI : MonoBehaviour
     GameObject root;
     Slider volume, delay;
     Text volumeVal, delayVal;
-    Toggle mute;
-    Image manualBtn, autoBtn;
-    Text manualLbl, autoLbl;
-    GameObject delayRow, lightRow;
+    Toggle mute, calm;
+    Image manualBtn, autoBtn, clockBtn;
+    Text manualLbl, autoLbl, clockLbl;
+    GameObject delayRow, lightRow, clockRow;
     Image onBtn, offBtn;
     Text onLbl, offLbl;
 
@@ -61,10 +62,15 @@ public class SettingsUI : MonoBehaviour
         PixelUI.Label("ml", p, 22, 86, 78, 9, "MUTE", PixelUI.TEXT);
         mute = MakeToggle(p, 108, 79, on => { GameSettings.Muted = on; GameSettings.Changed(); });
         PixelUI.Label("ll", p, 22, 123, 78, 9, "LIGHTS", PixelUI.TEXT);
-        var mb = PixelUI.Button("Manual", p, 108, 115, 80, 24, "MANUAL", () => { GameSettings.LightsAuto = false; GameSettings.Changed(); Refresh(); });
-        var ab = PixelUI.Button("Auto", p, 196, 115, 76, 24, "AUTO", () => { GameSettings.LightsAuto = true; GameSettings.Changed(); Refresh(); });
-        manualBtn = mb.GetComponent<Image>(); autoBtn = ab.GetComponent<Image>();
-        manualLbl = mb.transform.Find("label").GetComponent<Text>(); autoLbl = ab.transform.Find("label").GetComponent<Text>();
+        var mb = PixelUI.Button("Manual", p, 100, 115, 62, 24, "MANUAL", () => { GameSettings.LightsAuto = false; GameSettings.LightsClock = false; GameSettings.Changed(); Refresh(); });
+        var ab = PixelUI.Button("Auto", p, 166, 115, 52, 24, "AUTO", () => { GameSettings.LightsAuto = true; GameSettings.LightsClock = false; GameSettings.Changed(); Refresh(); });
+        var cb = PixelUI.Button("Clock", p, 222, 115, 60, 24, "CLOCK", () => { GameSettings.LightsClock = true; GameSettings.LightsAuto = false; GameSettings.Changed(); Refresh(); });
+        manualBtn = mb.GetComponent<Image>(); autoBtn = ab.GetComponent<Image>(); clockBtn = cb.GetComponent<Image>();
+        manualLbl = mb.transform.Find("label").GetComponent<Text>(); autoLbl = ab.transform.Find("label").GetComponent<Text>(); clockLbl = cb.transform.Find("label").GetComponent<Text>();
+        clockRow = PixelUI.Rect("ClockRow", p, 0, 0, PW, PH).gameObject;
+        PixelUI.Box("Row", clockRow.transform, 10, 150, 280, 34, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
+        PixelUI.Label("ck", clockRow.transform, 22, 158, 260, 9, "FOLLOWS THE REAL TIME OF DAY:", PixelUI.TEXT);
+        PixelUI.Label("ck2", clockRow.transform, 22, 170, 260, 9, "DIMS IN THE EVENING, DARK AT NIGHT", PixelUI.MUTED);
         lightRow = PixelUI.Rect("LightRow", p, 0, 0, PW, PH).gameObject;
         PixelUI.Box("Row", lightRow.transform, 10, 150, 280, 34, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
         PixelUI.Label("lsw", lightRow.transform, 22, 164, 78, 9, "LIGHT", PixelUI.TEXT);
@@ -77,6 +83,10 @@ public class SettingsUI : MonoBehaviour
         PixelUI.Label("dl", delayRow.transform, 22, 164, 78, 9, "AUTO OFF", PixelUI.TEXT);
         delay = MakeSlider(delayRow.transform, 108, 155, 136, 5f, 120f, v => { GameSettings.AutoDelay = Mathf.Round(v); GameSettings.Changed(); delayVal.text = Mathf.RoundToInt(GameSettings.AutoDelay) + "S"; });
         delayVal = PixelUI.Label("dv", delayRow.transform, 250, 164, 32, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperRight);
+        PixelUI.Box("CalmRow", p, 10, 188, 280, 32, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
+        PixelUI.Label("cl", p, 22, 200, 84, 9, "CALM TANK", PixelUI.TEXT);
+        calm = MakeToggle(p, 108, 193, on => { GameSettings.CalmTank = on; GameSettings.Changed(); });
+        PixelUI.Label("ch", p, 138, 200, 146, 9, "QUIET, FOR WATCHING", PixelUI.MUTED);
         PixelUI.Button("Title", p, 18, PH - 34, 110, 26, "TITLE SCREEN", ToTitle);
         PixelUI.Button("Back", p, PW - 90, PH - 34, 72, 26, "BACK", Close);
     }
@@ -86,12 +96,16 @@ public class SettingsUI : MonoBehaviour
         volume.SetValueWithoutNotify(GameSettings.MasterVolume);
         volumeVal.text = Mathf.RoundToInt(GameSettings.MasterVolume * 100) + "%";
         mute.SetIsOnWithoutNotify(GameSettings.Muted);
+        calm.SetIsOnWithoutNotify(GameSettings.CalmTank);
         delay.SetValueWithoutNotify(GameSettings.AutoDelay);
         delayVal.text = Mathf.RoundToInt(GameSettings.AutoDelay) + "S";
-        delayRow.SetActive(GameSettings.LightsAuto);
-        lightRow.SetActive(!GameSettings.LightsAuto);
-        Select(manualBtn, manualLbl, !GameSettings.LightsAuto);
-        Select(autoBtn, autoLbl, GameSettings.LightsAuto);
+        bool clock = GameSettings.LightsClock;
+        delayRow.SetActive(GameSettings.LightsAuto && !clock);
+        lightRow.SetActive(!GameSettings.LightsAuto && !clock);
+        clockRow.SetActive(clock);
+        Select(manualBtn, manualLbl, !GameSettings.LightsAuto && !clock);
+        Select(autoBtn, autoLbl, GameSettings.LightsAuto && !clock);
+        Select(clockBtn, clockLbl, clock);
         var env = TankEnvironment.Instance;
         bool on = env == null || env.LightOn;
         Select(onBtn, onLbl, on);

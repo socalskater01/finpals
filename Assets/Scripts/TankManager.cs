@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 // Central input. A press is classified once into exactly one gesture so they never
 // collide:
-//   drag (moved past a threshold)  -> swipe: trim a bed it started on, else wipe algae
+//   drag (moved past a threshold)  -> swipe: started on a bed -> trim every bed it crosses, else wipe algae
 //   hold (still, past holdTime)    -> call fish over + soothe
 //   hold on a decoration (3 s)     -> pick it up: it follows the finger, floats down when let go
 //   tap  (released, never moved)   -> tap-a-fish (card) / feed (top) / move a decoration / scatter-tap
@@ -46,6 +46,23 @@ public class TankManager : MonoBehaviour
             active && g == G.Hold, Time.time - lastObservedStartle < 3f);
     }
     Seagrass dragBed;
+
+    // The press became a swipe. It starts from where the finger first touched (not where it was when the
+    // swipe was recognised), so the cut / wipe begins right under the finger. On a bed -> trim, else wipe.
+    void StartDrag(Camera cam)
+    {
+        g = G.Drag;
+        holdDeco = null; HoldMeter.Hide();
+        Vector2 startWorld = cam.ScreenToWorldPoint(downScreen);
+        dragBed = TankUpkeep.Instance != null ? TankUpkeep.Instance.BedAt(startWorld) : null;
+        lastDragWorld = startWorld;
+        if (dragBed == null)
+        {
+            AudioManager.Instance?.PlayAlgaeWipe();   // swipe-to-clean sound (once per swipe)
+            TankUpkeep.Instance?.BeginWipe();
+        }
+        else TankUpkeep.Instance?.BeginTrim();
+    }
     readonly List<float> recentTaps = new List<float>();
     float nextLogTime;
     readonly HashSet<FishState> soothedThisHold = new HashSet<FishState>();
@@ -75,6 +92,9 @@ public class TankManager : MonoBehaviour
             // A tap that lands on UI (settings/buttons) must NOT feed / scatter / drag.
             bool overUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
             if (overUI) { isDown = false; g = G.None; }
+            // The golden visitor darts fast: catch it the moment the finger touches it. Waiting for
+            // the release let it dash out from under the finger, so the tap missed (and startled it).
+            else if (GoldenVisitor.TryTap(mouseWorld, false) || GoldenBubbles.TryTap(mouseWorld)) { isDown = false; g = G.None; }
             else
             {
                 isDown = true;
@@ -95,20 +115,7 @@ public class TankManager : MonoBehaviour
 
             if (g == G.None)
             {
-                if (movedPixels >= dragThresholdPixels)
-                {
-                    g = G.Drag;
-                    holdDeco = null; HoldMeter.Hide();
-                    Vector2 startWorld = cam.ScreenToWorldPoint(downScreen);
-                    dragBed = TankUpkeep.Instance != null ? TankUpkeep.Instance.BedAt(startWorld) : null;
-                    lastDragWorld = mouseWorld;
-                    if (dragBed == null)
-                    {
-                        AudioManager.Instance?.PlayAlgaeWipe();   // swipe-to-clean sound (once per swipe)
-                        TankUpkeep.Instance?.BeginWipe();
-                    }
-                    else TankUpkeep.Instance?.BeginTrim();
-                }
+                if (movedPixels >= dragThresholdPixels) StartDrag(cam);
                 else if (holdDeco != null)
                 {
                     // holding a decoration: charge up, then pick it up
@@ -138,11 +145,26 @@ public class TankManager : MonoBehaviour
                 DecorationManager.Instance.CarryBy(mouseWorld - lastDragWorld);
                 lastDragWorld = mouseWorld;
             }
-            else if (g == G.Drag && TankUpkeep.Instance != null)
+            else if (g == G.Hold && dragBed == null && movedPixels >= dragThresholdPixels * 2f
+                     && TankUpkeep.Instance != null && TankUpkeep.Instance.BedAt(cam.ScreenToWorldPoint(downScreen)) != null)
             {
-                Vector2 d = mouseWorld - lastDragWorld;
-                if (dragBed != null) TankUpkeep.Instance.TrimBed(dragBed, lastDragWorld, mouseWorld);
-                else                 TankUpkeep.Instance.WipeAlgae(lastDragWorld, mouseWorld);
+                StartDrag(cam);                                  // rested on the grass a moment, then swiped: still a trim
+            }
+
+            if (g == G.Drag && TankUpkeep.Instance != null)
+            {
+                if (dragBed != null)
+                {
+                    // trim every bed the finger is passing through, not just the one it started on
+                    var beds = TankUpkeep.Instance.Beds;
+                    for (int i = beds.Count - 1; i >= 0; i--)
+                    {
+                        var bed = beds[i];
+                        if (bed != null && (bed.ContainsColumn(lastDragWorld) || bed.ContainsColumn(mouseWorld)))
+                            TankUpkeep.Instance.TrimBed(bed, lastDragWorld, mouseWorld);
+                    }
+                }
+                else TankUpkeep.Instance.WipeAlgae(lastDragWorld, mouseWorld);
                 lastDragWorld = mouseWorld;
             }
             else if (g == G.Hold)
@@ -161,8 +183,13 @@ public class TankManager : MonoBehaviour
             if (isDown && g == G.None && !cancelledHold)
             {
                 // gifts, the golden visitor and Sheldon the merchant come first: they're the rare, exciting things
-                bool consumed = GiftChest.TryTap(mouseWorld) || GoldenVisitor.TryTap(mouseWorld) || HermitMerchant.TryTap(mouseWorld)
-                                || Jellyfish.TryTap(mouseWorld) || Snail.TryTap(mouseWorld);
+                bool consumed = GiftChest.TryTap(mouseWorld) || GoldenVisitor.TryTap(mouseWorld) || SeaTurtleVisits.TryTap(mouseWorld)
+                                || HermitMerchant.TryTap(mouseWorld) || OliveMerchant.TryTap(mouseWorld)
+                                || BottleQuests.TryTap(mouseWorld) || TidePot.TryTap(mouseWorld) || SandTreasure.TryTap(mouseWorld)
+                                || Starfish.TryTap(mouseWorld) || OctopusDenFx.TryTap(mouseWorld)
+                                || OysterBedFx.TryTap(mouseWorld) || Jellyfish.TryTap(mouseWorld) || Snail.TryTap(mouseWorld)
+                                || CleanerShrimp.TryTap(mouseWorld) || GrowingPlant.TryTap(mouseWorld)
+                                || BabyTurtle.TryTap(mouseWorld);
                 if (!consumed)
                     consumed = FishCardController.Instance != null &&
                                FishCardController.Instance.HandleWorldClick(mouseWorld);
@@ -202,11 +229,22 @@ public class TankManager : MonoBehaviour
         }
     }
 
+    // Drops the food picked in the FOOD JAR (FishFood.Selected): flakes, or one from a special pack.
     void DropFood(Vector2 worldPos)
     {
-        Instantiate(foodPrefab, worldPos, Quaternion.identity);   // plops in right where you tapped
+        var kind = FishFood.Selected;
+        if (!FishFood.Use(kind)) kind = FishFood.Kind.Flakes;
+        int n = kind == FishFood.Kind.Brine ? 6 : 1;               // brine shrimp: a little cloud
+        for (int i = 0; i < n; i++)
+        {
+            Vector2 at = i == 0 ? worldPos : worldPos + new Vector2(Random.Range(-0.45f, 0.45f), Random.Range(-0.25f, 0.1f));
+            var go = Instantiate(foodPrefab, at, Quaternion.identity);   // plops in right where you tapped
+            var pellet = go.GetComponent<FoodPellet>();
+            if (pellet != null) { pellet.kind = kind; pellet.quiet = i > 0; }
+        }
         FishGameplayEvents.Publish(new FishGameplayEvent(FishGameplayEventType.PlayerDroppedFood));
         AudioManager.Instance?.PlayFeed();
+        FishFood.NotifyDropped(worldPos);
     }
 
     void RegisterTap(Vector2 worldPos)

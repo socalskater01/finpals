@@ -19,9 +19,19 @@ public class FoodPellet : MonoBehaviour
     public float lifeTime = 30f;           // hard cap on total life
     public float fadeTime = 1.5f;
 
+    // Which food this is (set right after it's spawned, before Start). Flakes = the everyday look.
+    [System.NonSerialized] public FishFood.Kind kind = FishFood.Kind.Flakes;
+    [System.NonSerialized] public bool quiet;      // one of a brine shrimp cloud: no plop of its own
+
+    // What the most recent piece eaten was (FishController eats, then the fish's FishFed event
+    // fires the same frame - FishCare reads this to know WHAT was eaten).
+    public static FishFood.Kind LastEatenKind { get; private set; }
+    public static int LastEatenFrame { get; private set; } = -1;
+
     static Sprite[][] looks;               // [kind][frames]
     static Sprite[] crumbs, plop;
     static Sprite bubble;
+    static Sprite[][] special;             // [FishFood.Kind] frames for the special foods
 
     SpriteRenderer sr;
     Sprite[] frames;
@@ -51,30 +61,57 @@ public class FoodPellet : MonoBehaviour
     {
         // (re)load if missing or if a previous Play session's sprites were unloaded — domain
         // reload is off, so these statics survive between sessions
-        if (looks != null && looks[0][0] != null && crumbs[0] != null && plop[0] != null) return;
+        if (looks != null && looks[0][0] != null && crumbs[0] != null && plop[0] != null && special != null && special[1][0] != null) return;
         looks = new[]
         {
             new[] { R("pellet_0") },
             new[] { R("pellet_1") },
-            new[] { R("flake_red_0"), R("flake_red_1") },
-            new[] { R("flake_yellow_0"), R("flake_yellow_1") },
-            new[] { R("flake_green_0"), R("flake_green_1") },
+            Tumble("flake_red"),
+            Tumble("flake_yellow"),
+            Tumble("flake_green"),
         };
         crumbs = new[] { R("crumb_0"), R("crumb_1"), R("crumb_2") };
         plop = new[] { R("plop_0"), R("plop_1"), R("plop_2"), R("plop_3") };
         bubble = Resources.Load<Sprite>("bubble");
+        special = new[]
+        {
+            null,
+            new[] { R("worm_0"), R("worm_1") },
+            new[] { R("brine_0"), R("brine_1") },
+            new[] { R("wafer_0") },
+            Tumble("gold"),
+        };
     }
     static Sprite R(string n) => Resources.Load<Sprite>("Food/" + n);
+
+    // a flake's 3D tumble: <name>_0 (lit face, also the resting look), _1 tilted, _2 edge-on, _3 turned over
+    static Sprite[] Tumble(string n)
+    {
+        var list = new System.Collections.Generic.List<Sprite>();
+        for (int i = 0; i < 8; i++) { var s = R(n + "_" + i); if (s == null) break; list.Add(s); }
+        return list.ToArray();
+    }
 
     void Start()
     {
         LoadArt();
         sr = GetComponent<SpriteRenderer>();
         frames = looks[Random.Range(0, looks.Length)];
-        isFlake = frames.Length > 1;
+        if (kind != FishFood.Kind.Flakes && special[(int)kind] != null && special[(int)kind][0] != null)
+        {
+            frames = special[(int)kind];
+            switch (kind)
+            {
+                case FishFood.Kind.Bloodworm: sinkSpeed = 0.5f; break;                         // wriggles straight down
+                case FishFood.Kind.Brine:     flakeSinkSpeed = 0.22f; flutter = 0.6f; tumbleFps = 6f; break;   // a drifting cloud
+                case FishFood.Kind.Wafer:     sinkSpeed = 1.1f; restTime = 30f; lifeTime = 60f; break;          // drops fast, lasts
+            }
+        }
+        isFlake = frames.Length > 1 && kind != FishFood.Kind.Bloodworm;
         sr.sprite = frames[0];
         sr.flipX = Random.value < 0.5f;
         phase = Random.Range(0f, 6.28f);
+        if (quiet) return;
         WaterLens.Ripple(transform.position, WaterLens.Small);   // a small ring where it lands
 
         if (plop[0] != null)                                    // little splash where it lands
@@ -111,11 +148,23 @@ public class FoodPellet : MonoBehaviour
             transform.position = p;
         }
         if (landed && isFlake) sr.sprite = frames[0];           // lies flat where it landed
+        if (kind == FishFood.Kind.Bloodworm) sr.sprite = frames[(int)(age * (landed ? 2f : 5f) + phase) % frames.Length];   // wriggles
         if (landed) landedAge += dt;
 
         float left = Mathf.Min(lifeTime - age, landed ? restTime - landedAge : float.MaxValue);
         if (left <= 0f) { Destroy(gameObject); return; }
         if (left < fadeTime) { var c = sr.color; c.a = left / fadeTime; sr.color = c; }
+    }
+
+    public bool Landed => landed;
+
+    // Tidied away by the cleaner shrimp (no crumbs, no reward): it just fades.
+    public void Tidy()
+    {
+        if (eaten) return;
+        eaten = true;
+        All.Remove(this);
+        Destroy(gameObject, 0.05f);
     }
 
     // A fish ate this piece: a few crumbs sink away and a bubble rises. Returns false if
@@ -127,6 +176,8 @@ public class FoodPellet : MonoBehaviour
         All.Remove(this);                                        // nobody else chases it now
         LoadArt();
         Vector2 pos = transform.position;
+        LastEatenKind = kind; LastEatenFrame = Time.frameCount;
+        if (kind == FishFood.Kind.Golden) { Rewards.Shells(2, pos + Vector2.up * 0.3f); AudioManager.Instance?.PlayCoins(); }
         int order = sr != null ? sr.sortingOrder : 5;
         int n = Random.Range(2, 4);
         for (int i = 0; i < n; i++)

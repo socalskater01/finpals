@@ -108,11 +108,11 @@ public static class HermitShopVerification
             if(samples==5){Check(crab.StayLeft==visitLeft,"visit timer pauses while browsing");Capture("fish");}
             if(samples==7)MerchantUI.Instance.Catalog.SelectCategory(UpgradesUI.Category.Fry);
             if(samples==9)Capture("fry");
-            if(samples==11)MerchantUI.Instance.Catalog.SelectCategory(UpgradesUI.Category.Seahorses);
+            if(samples==11)MerchantUI.Instance.Catalog.SelectCategory(UpgradesUI.Category.Critters);
             if(samples==13)Capture("seahorses");
             if(samples==15)MerchantUI.Instance.Catalog.SelectCategory(UpgradesUI.Category.Decor);
             if(samples==17)Capture("decorations");
-            if(samples==19)MerchantUI.Instance.Catalog.SelectCategory(UpgradesUI.Category.Supplies);
+            if(samples==19)MerchantUI.Instance.Catalog.SelectCategory(UpgradesUI.Category.Effects);
             if(samples==21)Capture("supplies");
             if(samples==23)
             {
@@ -184,7 +184,7 @@ public static class HermitShopVerification
         // Isolated fixture preferences only; the complete original preference set is restored on exit.
         string key=item is Decoration?"pf_deco_"+item.id+"_owned":item is WaterEffect?"pf_aura_"+item.id+"_owned":"pf_critter_"+item.id+"_count";
         PlayerPrefs.DeleteKey(key);MerchantUI.Show(crab);var shop=MerchantUI.Instance.Catalog;
-        shop.SelectCategory(item is Decoration?UpgradesUI.Category.Decor:UpgradesUI.Category.Supplies);
+        shop.SelectCategory(UpgradesUI.CategoryFor(item));
         int sh=Wallet.Shells,pe=Wallet.Pearls;
         Cards(shop).Single(c=>c.Item==item).Action.onClick.Invoke();Check(shop.HasModalOpen,"extra confirmation: "+item.id);
         Field<UnityEngine.UI.Button>(shop,"cBtn").onClick.Invoke();
@@ -210,17 +210,17 @@ public static class HermitShopVerification
     static void CatalogChecks(UpgradesUI shop,FishController[] fish)
     {
         var tabs=Field<UnityEngine.UI.Button[]>(shop,"tabButtons");
-        Check(tabs.Select(b=>b.transform.Find("label").GetComponent<UnityEngine.UI.Text>().text).SequenceEqual(new[]{"FISH","FRY","SEAHORSES","DECORATIONS","SUPPLIES"}),"five merchant categories");
+        Check(tabs.Select(b=>b.transform.Find("label").GetComponent<UnityEngine.UI.Text>().text).SequenceEqual(new[]{"FISH","FRY","CRITTERS","DECORATIONS","EFFECTS"}),"five merchant categories");
         var reached=new HashSet<ShopItem>();
-        foreach(var category in new[]{UpgradesUI.Category.Fish,UpgradesUI.Category.Fry,UpgradesUI.Category.Seahorses,UpgradesUI.Category.Decor,UpgradesUI.Category.Supplies})
+        foreach(var category in new[]{UpgradesUI.Category.Fish,UpgradesUI.Category.Fry,UpgradesUI.Category.Critters,UpgradesUI.Category.Decor,UpgradesUI.Category.Effects})
         {
             shop.SelectCategory(category);foreach(var card in Cards(shop))
             {
                 Check(reached.Add(card.Item),"each offer in exactly one category");Check(card.CardHeight<=112,"compact cards");
-                if(card.Item is FishShopOffer o)Check(UpgradesUI.IsSeahorse(o)==(category==UpgradesUI.Category.Seahorses),"seahorses separated");
+                if(card.Item is FishShopOffer o)Check(UpgradesUI.IsSeahorse(o)==(category==UpgradesUI.Category.Critters),"seahorses separated");
                 Check(card.Action!=null,"purchase handler reachable");
             }
-            if(category==UpgradesUI.Category.Fish||category==UpgradesUI.Category.Fry||category==UpgradesUI.Category.Seahorses)
+            if(category==UpgradesUI.Category.Fish||category==UpgradesUI.Category.Fry)
             {
                 int tiers=category==UpgradesUI.Category.Fry?5:3;var all=Cards(shop).Select(c=>c.Item).ToArray();var filtered=new HashSet<ShopItem>();
                 for(int i=0;i<tiers;i++){shop.CycleFilter();foreach(var c in Cards(shop)){Check((int)((FishShopOffer)c.Item).Rarity==i,"rarity filter exact");filtered.Add(c.Item);}}

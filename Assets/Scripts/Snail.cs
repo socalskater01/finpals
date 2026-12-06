@@ -6,7 +6,7 @@ using UnityEngine;
 // algae it can find and eating a clean path through it, leaving a faint glistening slime trail.
 // With no algae about it just wanders. Tap it and it pulls into its shell for a moment.
 // Art: 8 headings x 4 crawl frames (+ a "hidden in shell" frame per heading) from snail_art.py.
-public class Snail : MonoBehaviour
+public class Snail : MonoBehaviour, ICritter
 {
     public static readonly List<Snail> Active = new List<Snail>();
 
@@ -32,6 +32,8 @@ public class Snail : MonoBehaviour
 
     void OnEnable() { Active.Add(this); }
     void OnDisable() { Active.Remove(this); }
+
+    public void Place(bool dropIn, int index) => Place(dropIn);
 
     // dropIn: it slides down the glass from the top (just bought); otherwise it's already there
     public void Place(bool dropIn)

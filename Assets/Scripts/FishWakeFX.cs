@@ -100,9 +100,9 @@ public class FishWakeFX : MonoBehaviour
                     f.puffT -= dt;
                     if (f.puffT <= 0f)
                     {
-                        f.puffT = Random.Range(puffEvery.x, puffEvery.y);
+                        f.puffT = Random.Range(puffEvery.x, puffEvery.y) / GameSettings.ExtrasScale;   // calm pass: fewer puffs
                         float hw = body.bounds.extents.x;
-                        int n = Random.Range(2, 5);
+                        int n = Random.Range(2, GameSettings.CalmTank ? 3 : 4);
                         for (int i = 0; i < n; i++)
                         {
                             var c = sandColors[Random.Range(0, sandColors.Length)];
@@ -125,6 +125,7 @@ public class FishWakeFX : MonoBehaviour
                 bool flip = body.flipX;
                 if (flip != f.flip && f.turnCD <= 0f && f.speed > 0.4f) { burst = Mathf.Max(burst, turnBubbles); f.turnCD = 0.8f; }
                 f.scattering = scat; f.flip = flip;
+                if (burst > 0) burst = Mathf.Max(1, Mathf.RoundToInt(burst * GameSettings.ExtrasScale));   // calm pass: smaller trails
                 if (burst > 0)
                 {
                     float sx = Mathf.Abs(fc.transform.localScale.y);

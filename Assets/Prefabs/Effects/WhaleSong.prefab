@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6310812922408477114
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1082206884674527296}
+  - component: {fileID: 8498751715028453725}
+  - component: {fileID: 4144940642454187293}
+  m_Layer: 0
+  m_Name: WhaleSong
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1082206884674527296
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6310812922408477114}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8498751715028453725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6310812922408477114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327e71e07db103d469720a141165fd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterEffect
+  id: backdrop_whale
+  displayName: Whale Song
+  description: Quiet far-off seamounts... and now and then a great humpback whale
+    glides slowly past, far behind the glass. ANIMATED.
+  icon: {fileID: 21300000, guid: 2805e48b8e5fea94dae956dc5b1c844f, type: 3}
+  shopArt: {fileID: 21300000, guid: afae8abd42c3c0a4e92e2da6fff02060, type: 3}
+  shellCost: 1000
+  pearlCost: 7
+  kind: 2
+  fadeSeconds: 2
+  rarity: 3
+--- !u!114 &4144940642454187293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6310812922408477114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f018798b061aca243b924565ed3012c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Backdrop
+  scenery: {fileID: 2800000, guid: 42932ff658034644cb7da4d386bd727a, type: 3}
+  opacity: 1
+  frames: []
+  fps: 6
+  drifter:
+  - {fileID: 21300000, guid: f200d16c04612484fb297e0402355485, type: 3}
+  - {fileID: 21300000, guid: ffafce9b547d9d5408da6e19e38434fc, type: 3}
+  - {fileID: 21300000, guid: 5c7018b1f62eac943bf4ccac4a037a86, type: 3}
+  - {fileID: 21300000, guid: 6b8a80dc62d0fe445a29cd043d4fd2ce, type: 3}
+  - {fileID: 21300000, guid: 8246bf1fb4555ac4fb58d7b57b7c4e31, type: 3}
+  - {fileID: 21300000, guid: 4068139d9323a6b4f96ed64ac7f4b47a, type: 3}
+  drifterFps: 4
+  drifterEvery: {x: 30, y: 70}
+  drifterFirst: {x: 4, y: 10}
+  drifterSpeed: 0.35
+  drifterHeight: {x: 0.45, y: 0.75}
+  drifterAlpha: 0.75

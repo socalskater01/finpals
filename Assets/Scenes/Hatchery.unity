@@ -696,13 +696,13 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 37b3f0c9ad401534e9f154dce2e98f91, type: 3}
   - {fileID: 21300000, guid: d9de02770224db14898396be49e89288, type: 3}
   fishDepth: 1
-  maxHaze: 0.55
+  maxHaze: 0.68
   farSpeed: 0.7
   depthDriftSpeed: 0.06
   wanderSecondsMin: 12
   wanderSecondsMax: 28
-  sizeStep1: 0.35
-  sizeStep2: 0.7
+  sizeStep1: 0.3
+  sizeStep2: 0.62
   hazeTop: {r: 0.15686275, g: 0.36862746, b: 0.34509805, a: 1}
   hazeBottom: {r: 0.03529412, g: 0.12941177, b: 0.14509805, a: 1}
   showBox: 1
@@ -5816,6 +5816,21 @@ MonoBehaviour:
   - {fileID: 1972821533570191441, guid: 12620b7e2ce0b3346b4c10c35ff5c4e3, type: 3}
   - {fileID: 51754723251744846, guid: b5ed1b118b233904797578e5769804e8, type: 3}
   - {fileID: 9050819037192220912, guid: 83e2f3e61bdc46c429116e5f764a8f81, type: 3}
+  - {fileID: 2085828220874670204, guid: 7abaf276413a44e4480c8f1c40209278, type: 3}
+  - {fileID: 697253042581697409, guid: b063d7f8e743b154893354126edc4de3, type: 3}
+  - {fileID: 1157240006129958891, guid: d8e077a2c3d768340849d9b76305be4d, type: 3}
+  - {fileID: 7376425179506253179, guid: f169b9b114e12924a92f8c919f0b6aca, type: 3}
+  - {fileID: 7068941409212285564, guid: 65f6c794e70540448bad2624cacbaf2d, type: 3}
+  - {fileID: 5254504246825376723, guid: 6588cc45f38761c4c9dffa9eadd5cdfe, type: 3}
+  - {fileID: 1281772407816072997, guid: e2e746a79fabd554eb9926455d68932f, type: 3}
+  - {fileID: 4978865021031744659, guid: 6576557f9a762c2459b81a7838a191b5, type: 3}
+  - {fileID: 1100881840399123185, guid: f900a4a02724d8c48b6c66270e7e870e, type: 3}
+  - {fileID: 4387010390846357595, guid: b2f1de126823fe84e91dfe76a56b35ba, type: 3}
+  - {fileID: 4134805421967198430, guid: ad6837fc4b7ba5a44ae7af18deffdf35, type: 3}
+  - {fileID: 1655129038837822324, guid: 70207a69d797b4f43b51eb6ad2c9d3b7, type: 3}
+  - {fileID: 8141884472523474644, guid: 0eba67ed14803434d9a49676fbf31543, type: 3}
+  - {fileID: 2437847830825464934, guid: 93502a05db792fd4b85df25c49ffdcbb, type: 3}
+  - {fileID: 8498751715028453725, guid: 59d0d5ca3ecc25c4f8cd115c63395197, type: 3}
 --- !u!114 &1202293740
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5833,6 +5848,8 @@ MonoBehaviour:
   - {fileID: 4210945904597247928, guid: 20455f74faba5c34b9b7830b413169f8, type: 3}
   - {fileID: 809314797637108089, guid: 9540fa1e48eb7174688147ac1b6bf10e, type: 3}
   - {fileID: 8124112312787167818, guid: f0099c76b37a6b041876eb8d2449bb34, type: 3}
+  - {fileID: 8124112312787167818, guid: 81b539a4f2483ed4faeeacefa5431826, type: 3}
+  - {fileID: 8124112312787167818, guid: d96f3356bf9c0374bbec22ccca991b27, type: 3}
   - {fileID: 2006479602322766862, guid: 884fc747f2cf5ee499fea9b892810c4a, type: 3}
   - {fileID: 6089449254768026913, guid: 7fe9341ae60188446a4d41f70c951b24, type: 3}
   - {fileID: 3346356156759011136, guid: 3457266e27ed95840bcc45462c903709, type: 3}
@@ -5865,6 +5882,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CritterManager
   catalog:
   - {fileID: 4839306955003204923, guid: db61aab30c6513641b804122640eddc9, type: 3}
+  - {fileID: 4839306955003204923, guid: dc769f7685a7d8845bdfc0289cd21f08, type: 3}
+  - {fileID: 4839306955003204923, guid: 1c162ce46b009b84c913c89f9ce66558, type: 3}
 --- !u!1 &1340495631
 GameObject:
   m_ObjectHideFlags: 0
@@ -6074,15 +6093,15 @@ MonoBehaviour:
   sprouting: 0
   saving: 0
   sproutEvery: {x: 60, y: 180}
-  maxBeds: 9
-  minBeds: 3
+  maxBeds: 5
+  minBeds: 2
   refillEvery: {x: 8, y: 15}
   rowWeights:
-  - 0.4
-  - 0.35
-  - 0.25
+  - 0.2
+  - 0.3
+  - 0.5
   widthRange: {x: 0.8, y: 1.8}
-  tallRange: {x: 3.6, y: 6.8}
+  tallRange: {x: 2.8, y: 5}
   bladesPerUnit: 10
   sproutHeight: 0.12
   gap: 0.5

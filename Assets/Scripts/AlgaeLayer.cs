@@ -16,7 +16,7 @@ public class AlgaeLayer : MonoBehaviour
     public float thickenRate = 0.12f;                   // how fast a patch gets denser
     public float spreadRate = 1.1f;                     // how readily a dense edge creeps outward
     public float spreadFrom = 0.25f;                    // neighbour density needed to creep
-    public Vector2 sporeEvery = new Vector2(5f, 10f);   // seconds between new random patches
+    public Vector2 sporeEvery = new Vector2(7f, 13f);    // seconds between new random patches
     public float firstSporeDelay = 4f;
 
     [Header("Wiping")]
@@ -35,12 +35,13 @@ public class AlgaeLayer : MonoBehaviour
 
     // olive greens — opaque enough to read as algae over the blue water, not teal
     static readonly Color32 CLEAR = new Color32(0, 0, 0, 0);
-    static readonly Color32 SPECK = new Color32(156, 194, 84, 120);
-    static readonly Color32 RIM   = new Color32(170, 204, 92, 165);
-    static readonly Color32 LIGHT = new Color32(138, 176, 66, 150);
-    static readonly Color32 MID   = new Color32(112, 150, 50, 178);
-    static readonly Color32 DENSE = new Color32(88, 126, 40, 200);
-    static readonly Color32 DARK  = new Color32(64, 100, 32, 215);
+    // calm pass: softer, more see-through than before (was 120/165/150/178/200/215)
+    static readonly Color32 SPECK = new Color32(156, 194, 84, 88);
+    static readonly Color32 RIM   = new Color32(170, 204, 92, 122);
+    static readonly Color32 LIGHT = new Color32(138, 176, 66, 108);
+    static readonly Color32 MID   = new Color32(112, 150, 50, 130);
+    static readonly Color32 DENSE = new Color32(88, 126, 40, 148);
+    static readonly Color32 DARK  = new Color32(64, 100, 32, 162);
 
     int pw, ph, cw, ch;
     float[] d, tmp;
@@ -74,8 +75,9 @@ public class AlgaeLayer : MonoBehaviour
         cellBias = new float[cw * ch]; cellMax = new float[cw * ch];
         for (int i = 0; i < cellBias.Length; i++)
         {
-            cellBias[i] = 0.06f + 0.94f * Mathf.Pow(creep[i], 1.6f) * Random.Range(0.6f, 1f);
-            cellMax[i] = 0.6f + 0.4f * thick[i];
+            float edge = EdgeFactor(i % cw, i / cw);
+            cellBias[i] = (0.06f + 0.94f * Mathf.Pow(creep[i], 1.6f) * Random.Range(0.6f, 1f)) * Mathf.Lerp(0.35f, 1f, edge);
+            cellMax[i] = (0.5f + 0.4f * thick[i]) * Mathf.Lerp(0.75f, 1f, edge);
         }
         noise = new float[pw * ph];
         for (int i = 0; i < noise.Length; i++) noise[i] = Random.value;
@@ -183,7 +185,9 @@ public class AlgaeLayer : MonoBehaviour
     void Spore()
     {
         int cx = Random.Range(2, cw - 2), cy = Random.Range(2, ch - 2);
-        int r = Random.Range(1, 4);
+        for (int tries = 0; tries < 6 && Random.value > EdgeFactor(cx, cy); tries++)   // edges of the glass first
+        { cx = Random.Range(2, cw - 2); cy = Random.Range(2, ch - 2); }
+        int r = Random.Range(1, 3);
         for (int dy = -r; dy <= r; dy++)
             for (int dx = -r; dx <= r; dx++)
             {
@@ -194,6 +198,13 @@ public class AlgaeLayer : MonoBehaviour
                 d[i] = Mathf.Max(d[i], Random.Range(0.1f, 0.25f));
             }
         dirtyAll = true;
+    }
+
+    // 1 near the sides / top / bottom of the glass, falling to 0 across the middle of the view.
+    float EdgeFactor(int x, int y)
+    {
+        float ex = Mathf.Min(x, cw - 1 - x) / (cw * 0.22f), ey = Mathf.Min(y, ch - 1 - y) / (ch * 0.2f);
+        return 1f - Mathf.Clamp01(Mathf.Min(ex, ey));
     }
 
     // Fast-forward growth (testing / previews).

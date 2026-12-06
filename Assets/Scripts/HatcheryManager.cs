@@ -387,7 +387,7 @@ public class HatcheryManager : MonoBehaviour
         // your aura glows at night (the first one you own, if none is switched on)
         var wm = WaterEffectManager.Instance;
         if (wm != null && WaterLook.Active == null)
-            foreach (var a in wm.catalog) if (a != null && wm.Owned(a)) { Instantiate(a); break; }
+            foreach (var a in wm.catalog) if (a != null && a.kind == WaterEffect.Kind.Aura && wm.Owned(a)) { Instantiate(a); break; }
         // glowing plankton drifting in the dark
         if (plankton != null)
             for (int i = 0; i < 28; i++)

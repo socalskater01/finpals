@@ -104,7 +104,7 @@ public sealed class FishDialogueDirector : MonoBehaviour
     void ClearBubbles() { foreach (var b in bubbles) if (b != null) Destroy(b.gameObject); bubbles.Clear(); }
     void Update()
     {
-        if (MenusBlockSpeech || !PlayerPresent) { ClearBubbles(); return; }
+        if (MenusBlockSpeech || !PlayerPresent || GameSettings.CalmTank) { ClearBubbles(); return; }   // Calm tank: no speech
         double now = Time.realtimeSinceStartupAsDouble;
         if (now < nextPoll) return; nextPoll = now + Mathf.Max(1, settings.evaluationInterval);
         Evaluate(now);

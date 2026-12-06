@@ -21,25 +21,92 @@ public class TasksPanel : MonoBehaviour
         var panel = root.gameObject.AddComponent<TasksPanel>();
         panel.embedded = true;
         panel.progressWidth = 296;
-        PixelUI.Label("Intro", root, 2, 2, 440, 9, "A LITTLE CARE, AT YOUR PACE", TankMenuStyle.Muted);
+        panel.streakText = PixelUI.Label("Care", root, 2, 2, 300, 9, "", TankMenuStyle.Muted);
+        panel.timerText = PixelUI.Label("Timer", root, 240, 2, 202, 9, "", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperRight);
         for (int i = 0; i < DailyTasks.Count; i++)
         {
-            var row = PixelUI.Box("Task" + i, root, 0, 18 + i * 43, 444, 39, TankMenuStyle.Row, PixelUI.LINE_DIM);
-            var check = PixelUI.Box("Check", row.transform, 8, 9, 11, 11, TankMenuStyle.Navy, TankMenuStyle.Aqua);
+            var row = PixelUI.Box("Task" + i, root, 0, 16 + i * 38, 444, 35, TankMenuStyle.Row, PixelUI.LINE_DIM);
+            var check = PixelUI.Box("Check", row.transform, 8, 8, 11, 11, TankMenuStyle.Navy, TankMenuStyle.Aqua);
             var tick = PixelUI.Fill("Done", check.transform, 3, 3, 5, 5, TankMenuStyle.Aqua);
-            var title = PixelUI.Label("Title", row.transform, 28, 6, 310, 9, "", TankMenuStyle.Text);
-            var progress = PixelUI.Label("Progress", row.transform, 28, 18, 296, 9, "", TankMenuStyle.Muted);
+            var title = PixelUI.Label("Title", row.transform, 28, 5, 310, 9, "", TankMenuStyle.Text);
+            var progress = PixelUI.Label("Progress", row.transform, 28, 16, 296, 9, "", TankMenuStyle.Muted);
             panel.rows.Add((check, tick, title, progress));
-            SeaGlassUI.Fill("Track", row.transform, 28, 30, panel.progressWidth, 4, PixelUI.SEG_OFF, 2);
-            panel.progressBars.Add(SeaGlassUI.Fill("ProgressBar", row.transform, 28, 30, 0, 4, TankMenuStyle.Aqua, 2));
-            PixelUI.Icon("Shell", row.transform, 350, 12, PixelUI.UISprite("shell"), Color.white);
-            panel.rewards.Add(PixelUI.Label("Reward", row.transform, 365, 14, 72, 9, "", TankMenuStyle.Gold));
+            SeaGlassUI.Fill("Track", row.transform, 28, 27, panel.progressWidth, 4, PixelUI.SEG_OFF, 2);
+            panel.progressBars.Add(SeaGlassUI.Fill("ProgressBar", row.transform, 28, 27, 0, 4, TankMenuStyle.Aqua, 2));
+            PixelUI.Icon("Shell", row.transform, 350, 11, PixelUI.UISprite("shell"), Color.white);
+            panel.rewards.Add(PixelUI.Label("Reward", row.transform, 365, 13, 72, 9, "", TankMenuStyle.Gold));
         }
-        panel.streakText = PixelUI.Label("Care", root, 2, 151, 440, 9, "", TankMenuStyle.Text);
-        panel.timerText = PixelUI.Label("Timer", root, 2, 165, 440, 9, "", TankMenuStyle.Muted);
+        panel.BuildGoals(root);
         DailyTasks.Changed -= panel.Refresh; DailyTasks.Changed += panel.Refresh;
+        CareRewards.Changed -= panel.Refresh; CareRewards.Changed += panel.Refresh;
         panel.Refresh();
         return panel;
+    }
+
+    // ---- weekly chest + care-day milestones (tank menu only) --------------------------------
+    Image weekBox, careBox;
+    readonly List<Image> pips = new List<Image>();
+    Text weekTitle, weekLine, careTitle, careLine;
+    Button weekClaim, careClaim;
+    Image careIcon2; Text careReward2; Image careIcon1; Text careReward1;
+
+    void BuildGoals(RectTransform root)
+    {
+        weekBox = PixelUI.Box("WeeklyChest", root, 0, 132, 218, 46, TankMenuStyle.Row, PixelUI.LINE_DIM);
+        PixelUI.Icon("Chest", weekBox.transform, 8, 8, PixelUI.UISprite("gift_icon"), Color.white);
+        weekTitle = PixelUI.Label("Title", weekBox.transform, 28, 6, 120, 9, "WEEKLY CHEST", TankMenuStyle.Text);
+        for (int d = 0; d < 7; d++)
+            pips.Add(SeaGlassUI.Fill("Day" + d, weekBox.transform, 28 + d * 13, 20, 10, 6, PixelUI.SEG_OFF, 2));
+        weekLine = PixelUI.Label("Line", weekBox.transform, 28, 31, 186, 9, "", TankMenuStyle.Muted);
+        weekClaim = TankMenuStyle.Button("ClaimWeek", weekBox.transform, 142, 10, 68, 20, "OPEN", () => { CareRewards.ClaimWeek(); TaskToast.Show("WEEKLY CHEST OPENED!", "pearl", CareRewards.WeekPearls); }, positive: true, hitPadding: 0);
+
+        careBox = PixelUI.Box("CareDays", root, 226, 132, 218, 46, TankMenuStyle.Row, PixelUI.LINE_DIM);
+        PixelUI.Icon("Star", careBox.transform, 9, 9, PixelUI.UISprite("star_on"), Color.white);
+        careTitle = PixelUI.Label("Title", careBox.transform, 28, 6, 120, 9, "", TankMenuStyle.Text);
+        careLine = PixelUI.Label("Line", careBox.transform, 28, 18, 186, 9, "", TankMenuStyle.Muted);
+        careIcon1 = PixelUI.Icon("Shell", careBox.transform, 28, 29, PixelUI.UISprite("shell"), Color.white);
+        careReward1 = PixelUI.Label("Shells", careBox.transform, 41, 31, 40, 9, "", TankMenuStyle.Gold);
+        careIcon2 = PixelUI.Icon("Pearl", careBox.transform, 80, 30, PixelUI.UISprite("pearl"), Color.white);
+        careReward2 = PixelUI.Label("Pearls", careBox.transform, 91, 31, 40, 9, "", TankMenuStyle.Gold);
+        careClaim = TankMenuStyle.Button("ClaimCare", careBox.transform, 142, 10, 68, 20, "CLAIM", () => { int i = CareRewards.NextMilestone; if (CareRewards.ClaimMilestone()) TaskToast.Show(CareRewards.Milestones[i] + " CARE DAYS! THANK YOU!", "pearl", CareRewards.MilestoneReward(i).pearls); }, positive: true, hitPadding: 0);
+    }
+
+    void RefreshGoals()
+    {
+        if (weekBox == null) return;
+        int days = CareRewards.WeekDays;
+        for (int d = 0; d < pips.Count; d++)
+            pips[d].color = d < days ? (d < CareRewards.WeekGoal ? FinpalsUITheme.Current.Positive : TankMenuStyle.Gold)
+                          : d == CareRewards.WeekGoal - 1 ? Color.Lerp(PixelUI.SEG_OFF, TankMenuStyle.Gold, .35f) : PixelUI.SEG_OFF;
+        bool ready = CareRewards.WeekReady, claimed = CareRewards.WeekClaimed;
+        weekClaim.gameObject.SetActive(ready);
+        var u = CareRewards.UntilNewWeek;
+        weekLine.text = claimed ? "OPENED! NEW CHEST IN " + Mathf.Max(0, (int)u.TotalDays) + "D " + u.Hours + "H"
+                      : ready ? "+" + CareRewards.WeekShells + " SHELLS +" + CareRewards.WeekPearls + " PEARLS"
+                      : days + "/" + CareRewards.WeekGoal + " DAYS ALL DONE: +" + CareRewards.WeekPearls + " PEARLS";
+        weekLine.color = ready ? TankMenuStyle.Gold : TankMenuStyle.Muted;
+        PixelUI.SetBoxColors(weekBox, TankMenuStyle.Row, ready ? TankMenuStyle.Gold : PixelUI.LINE_DIM);
+
+        int i = CareRewards.NextMilestone, streak = DailyTasks.Streak;
+        careTitle.text = "CARE DAYS " + streak;
+        bool msReady = CareRewards.MilestoneReady;
+        careClaim.gameObject.SetActive(msReady);
+        PixelUI.SetBoxColors(careBox, TankMenuStyle.Row, msReady ? TankMenuStyle.Gold : PixelUI.LINE_DIM);
+        if (i < 0)
+        {
+            careLine.text = "EVERY MILESTONE REACHED!";
+            careIcon1.gameObject.SetActive(false); careReward1.gameObject.SetActive(false);
+            careIcon2.gameObject.SetActive(false); careReward2.gameObject.SetActive(false);
+            return;
+        }
+        careLine.text = msReady ? CareRewards.Milestones[i] + " DAYS REACHED!" : "GIFT AT " + CareRewards.Milestones[i] + " CARE DAYS";
+        var r = CareRewards.MilestoneReward(i);
+        careIcon1.gameObject.SetActive(r.shells > 0); careReward1.gameObject.SetActive(r.shells > 0);
+        careIcon2.gameObject.SetActive(r.pearls > 0); careReward2.gameObject.SetActive(r.pearls > 0);
+        careReward1.text = "+" + r.shells; careReward2.text = "+" + r.pearls;
+        float x = 28;
+        if (r.shells > 0) { PixelUI.Place(careIcon1.rectTransform, x, 29, 11, 10); PixelUI.Place(careReward1.rectTransform, x + 13, 31, 40, 9); x += 13 + careReward1.text.Length * 6 + 8; }
+        if (r.pearls > 0) { PixelUI.Place(careIcon2.rectTransform, x, 30, 9, 8); PixelUI.Place(careReward2.rectTransform, x + 11, 31, 40, 9); }
     }
 
     public static TasksPanel Create(Transform parent, bool compact)
@@ -94,15 +161,15 @@ public class TasksPanel : MonoBehaviour
         Refresh();
     }
 
-    void OnDestroy() { DailyTasks.Changed -= Refresh; }
-    void OnEnable() { if (rows.Count > 0) { DailyTasks.Changed -= Refresh; DailyTasks.Changed += Refresh; Refresh(); } }
-    void OnDisable() { DailyTasks.Changed -= Refresh; }
+    void OnDestroy() { DailyTasks.Changed -= Refresh; CareRewards.Changed -= Refresh; }
+    void OnEnable() { if (rows.Count > 0) { DailyTasks.Changed -= Refresh; DailyTasks.Changed += Refresh; if (embedded) { CareRewards.Changed -= Refresh; CareRewards.Changed += Refresh; } Refresh(); } }
+    void OnDisable() { DailyTasks.Changed -= Refresh; CareRewards.Changed -= Refresh; }
 
     float tick;
     void Update()
     {
         tick -= Time.unscaledDeltaTime;
-        if (tick <= 0f) { tick = 1f; DailyTasks.RefreshDay(); RefreshTimer(); }
+        if (tick <= 0f) { tick = 1f; DailyTasks.RefreshDay(); RefreshTimer(); if (embedded && weekBox != null && pipsDirty()) RefreshGoals(); }
     }
 
     void Refresh()
@@ -127,15 +194,19 @@ public class TasksPanel : MonoBehaviour
             if (i < progressBars.Count) progressBars[i].rectTransform.sizeDelta = new Vector2(progressWidth * Mathf.Clamp01((float)DailyTasks.Progress(i) / tasks[i].target), 4);
         }
         int s = DailyTasks.Streak;
-        streakText.text = DailyTasks.AllComplete ? "ALL DONE! CARE DAYS: " + s
-                        : (compact ? "ALL 3: +20 SHELLS +1 PEARL" : "ALL 3: +20 SHELLS +1 PEARL");
+        streakText.text = DailyTasks.AllComplete ? (embedded ? "ALL DONE TODAY! SEE YOU TOMORROW" : "ALL DONE! CARE DAYS: " + s)
+                        : "ALL 3: +20 SHELLS +1 PEARL";
         RefreshTimer();
+        RefreshGoals();
     }
+
+    string lastWeek;
+    bool pipsDirty() { string w = CareRewards.WeekId + CareRewards.WeekDays + CareRewards.WeekClaimed; if (w == lastWeek) return false; lastWeek = w; return true; }
 
     void RefreshTimer()
     {
         if (timerText == null) return;
         var u = DailyTasks.UntilNewTasks;
-        timerText.text = "NEW IN " + (int)u.TotalHours + "H " + u.Minutes + "M";
+        timerText.text = (embedded ? "NEW TASKS IN " : "NEW IN ") + (int)u.TotalHours + "H " + u.Minutes + "M";
     }
 }

@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3987723433865338265
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3855624792687234171}
+  - component: {fileID: 2737310968505931617}
+  m_Layer: 0
+  m_Name: AuroraFins
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3855624792687234171
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3987723433865338265}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2737310968505931617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3987723433865338265}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67e3d7de527d4a24b8b8fb57f068b625, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishCosmetic
+  id: glow_aurora
+  displayName: Aurora Fins
+  description: Northern-lights colours flow around your fish from nose to tail.
+  icon: {fileID: 21300000, guid: 3ca4b55a3c89dfb419034896ded56c34, type: 3}
+  shopArt: {fileID: 21300000, guid: 2b910d66d41497a4d9dcf9732f3f467e, type: 3}
+  shellCost: 900
+  pearlCost: 6
+  kind: 1
+  rarity: 3
+  source: 0
+  season: 0
+  earn: 0
+  earnGoal: 10
+  set: 
+  colorA: {r: 0.3529412, g: 1, b: 0.7058824, a: 1}
+  colorB: {r: 0.5882353, g: 0.43137255, b: 1, a: 1}
+  rainbow: 0
+  particles:
+  - spark_2
+  - spark_1
+  - spark_0
+  randomFrame: 0
+  cycles: 1
+  perUnit: 7
+  idleRate: 1.5
+  lifetime: 0.9
+  rise: 0.05
+  blink: 0
+  streak: 0
+  ghost: 0
+  constellation: 0
+  extra: []
+  extraPerUnit: 3
+  extraLife: 0.8
+  extraRise: 0
+  width: 2
+  pulse: 0.1
+  pulseSeconds: 2.4
+  flicker: 0
+  heartbeat: 0
+  twinkle: 0
+  flow: 1
+  alphaA: 1
+  alphaB: 0.75
+  sheenSeconds: 3
+  frames: []
+  fps: 3
+  glint: 0

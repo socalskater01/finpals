@@ -241,8 +241,25 @@ public sealed class TankMenuShell : MonoBehaviour
     }
     void HidePages() { Roster.Close(); Shop.HidePage(); tasks.HidePage(); Details.Close(); Collection.Close(); breedingPage.Close(); }
     void CloseModals() { if (Settings.IsOpen) Settings.Close(); Shop.HideModals(); }
+    float badgeT;
+    // A gold dot on a tab when it has a reward waiting (collection book claims, weekly chest, care days).
+    void RefreshBadges()
+    {
+        badgeT -= Time.unscaledDeltaTime;
+        if (badgeT > 0f) return;
+        badgeT = 1f;
+        for (int i = 0; i < tabs.Length; i++)
+        {
+            var page = TabPages[i];
+            bool dot = page == Page.Collection ? CollectionRewards.AnyClaimable(FishCollectionService.Instance)
+                     : page == Page.Tasks && CareRewards.AnyReady;
+            tabs[i].transform.Find("label").GetComponent<Text>().text =
+                (page == Page.Fish ? "TANK" : page.ToString().ToUpperInvariant()) + (dot ? " •" : "");
+        }
+    }
     void RefreshHeader()
     {
+        RefreshBadges();
         shellCounter.SetAmount(Wallet.Shells); pearlCounter.SetAmount(Wallet.Pearls);
         count.text = TankMenuStyle.PopulationLabel(FishController.All.Count, breeding != null ? breeding.populationCap : 0);
     }

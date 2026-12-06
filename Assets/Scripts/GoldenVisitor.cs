@@ -164,13 +164,16 @@ public class GoldenVisitor : MonoBehaviour
 
     // Tapped? Gives its pearl (once) and zips away. A near miss startles it instead (the tap
     // still counts as a normal tap for everything else).
-    public static bool TryTap(Vector2 world)
+    // startle: a near miss makes it bolt (off for the finger-down check, so only a real tap can startle it)
+    public static bool TryTap(Vector2 world) => TryTap(world, true);
+    public static bool TryTap(Vector2 world, bool startle)
     {
+        const float GRACE = 0.25f;                                  // a little forgiving: it's small and fast
         foreach (var v in Active)
         {
             if (v == null || v.claimed) continue;
             var b = v.sr != null ? v.sr.bounds : new Bounds(v.transform.position, Vector3.one);
-            if (Mathf.Abs(world.x - b.center.x) <= b.extents.x && Mathf.Abs(world.y - b.center.y) <= b.extents.y)
+            if (Mathf.Abs(world.x - b.center.x) <= b.extents.x + GRACE && Mathf.Abs(world.y - b.center.y) <= b.extents.y + GRACE)
             {
                 v.claimed = true;
                 Rewards.Pearls(v.pearls, (Vector2)v.transform.position + Vector2.up * 0.4f);
@@ -182,7 +185,7 @@ public class GoldenVisitor : MonoBehaviour
                 v.Leave();
                 return true;
             }
-            if (Vector2.Distance(world, b.center) < v.startleRadius) v.Startle(world);
+            if (startle && Vector2.Distance(world, b.center) < v.startleRadius) v.Startle(world);
         }
         return false;
     }

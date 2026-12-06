@@ -13,16 +13,18 @@ public class SeagrassGarden : MonoBehaviour
     public bool saving = true;
     [Tooltip("Random wait between new beds (seconds).")]
     public Vector2 sproutEvery = new Vector2(60f, 180f);
-    public int maxBeds = 9;
-    public int minBeds = 3;                          // fewer than this alive: sprout again quickly
+    public int maxBeds = 5;                          // calm pass: a few beds, open water in the middle
+    public int minBeds = 2;                          // fewer than this alive: sprout again quickly
     public Vector2 refillEvery = new Vector2(8f, 15f);
     [Tooltip("Chance of a new bed growing in the front / middle / back row.")]
-    public float[] rowWeights = { 0.4f, 0.35f, 0.25f };
+    public float[] rowWeights = { 0.2f, 0.3f, 0.5f };
     public Vector2 widthRange = new Vector2(0.8f, 1.8f);
-    public Vector2 tallRange = new Vector2(3.6f, 6.8f);   // how tall its blades can grow (world units, front-row size)
+    public Vector2 tallRange = new Vector2(2.8f, 5f);     // how tall its blades can grow (world units, front-row size)
     public float bladesPerUnit = 10f;
     [Range(0f, 0.3f)] public float sproutHeight = 0.12f;
     public float gap = 0.5f;                         // free sand kept between beds in the same row
+    [Tooltip("Middle of the view (fraction of its width) kept as open water: front and middle-row beds grow at the sides.")]
+    [Range(0f, 0.7f)] public float openMiddle = 0.42f;
 
     const string K = "pf_grass_v1";
 
@@ -39,11 +41,48 @@ public class SeagrassGarden : MonoBehaviour
             var data = JsonUtility.FromJson<Save>(json);
             if (data != null && data.beds != null && data.beds.Count > 0)   // the saved garden replaces the scene's starter beds
             {
-                foreach (var old in FindObjectsByType<Seagrass>(FindObjectsSortMode.None)) Destroy(old.gameObject);
-                foreach (var b in data.beds) Spawn(b);
+                foreach (var old in FindObjectsByType<Seagrass>(FindObjectsSortMode.None)) { old.gameObject.SetActive(false); Destroy(old.gameObject); }
+                foreach (var b in data.beds) { b.tall = Mathf.Min(b.tall, tallRange.y); Spawn(b); }
             }
         }
+        Thin();
         sproutT = Random.Range(sproutEvery.x, sproutEvery.y);
+    }
+
+    // Calm pass: at most `maxBeds`, back-row and side beds first, nothing in the front or middle
+    // rows across the open water in the middle. Runs once as the tank opens (before anything draws).
+    void Thin()
+    {
+        var cam = Camera.main;
+        if (cam == null) return;
+        var beds = new List<Seagrass>();
+        foreach (var b in FindObjectsByType<Seagrass>(FindObjectsSortMode.None)) if (b != null && b.gameObject.activeInHierarchy) beds.Add(b);
+        float mid = cam.transform.position.x;
+        beds.Sort((a, b) => Rank(a, mid).CompareTo(Rank(b, mid)));
+        int kept = 0;
+        foreach (var b in beds)
+        {
+            if (kept < maxBeds && !InOpenWater(b.HomeX, b.Width, (int)b.row)) { kept++; continue; }
+            b.gameObject.SetActive(false);                // leaves Seagrass.All now, before the next save
+            Destroy(b.gameObject);
+        }
+    }
+
+    float Rank(Seagrass b, float mid) => (b.row == Decoration.Row.Back ? 0f : 10f) - Mathf.Abs(b.HomeX - mid) * 0.1f;
+
+    float HalfOpen
+    {
+        get
+        {
+            var cam = Camera.main;
+            return cam == null ? 0f : cam.orthographicSize * cam.aspect * openMiddle;
+        }
+    }
+
+    bool InOpenWater(float x, float worldWidth, int row)
+    {
+        if (row == 2 || Camera.main == null) return false;
+        return Mathf.Abs(x - Camera.main.transform.position.x) < HalfOpen + worldWidth * 0.5f;
     }
 
     void Update()
@@ -81,7 +120,15 @@ public class SeagrassGarden : MonoBehaviour
         for (int tries = 0; tries < 24; tries++)
         {
             float x = Random.Range(lo.x + 1f + w * scale * 0.5f, hi.x - 1f - w * scale * 0.5f);
-            if (!Free(x, w * scale, row)) continue;
+            if (row < 2)                                      // front / middle rows: one side or the other
+            {
+                float mid = cam.transform.position.x, inner = HalfOpen + w * scale * 0.5f;
+                float a = lo.x + 1f + w * scale * 0.5f, z = mid - inner;
+                if (z <= a) { row = 2; scale = 0.7f; continue; }   // no room at the sides: grow it at the back
+                x = Random.Range(a, z);
+                if (Random.value < 0.5f) x = 2f * mid - x;
+            }
+            if (!Free(x, w * scale, row) || InOpenWater(x, w * scale, row)) continue;
             Spawn(new Bed
             {
                 x = x, row = row, width = w, tall = Random.Range(tallRange.x, tallRange.y),

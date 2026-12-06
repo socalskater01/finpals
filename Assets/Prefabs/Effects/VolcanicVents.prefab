@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5880592342939845056
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1763174210285113300}
+  - component: {fileID: 8141884472523474644}
+  - component: {fileID: 1426241350805514609}
+  m_Layer: 0
+  m_Name: VolcanicVents
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1763174210285113300
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5880592342939845056}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8141884472523474644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5880592342939845056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327e71e07db103d469720a141165fd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterEffect
+  id: backdrop_vents
+  displayName: Volcanic Vents
+  description: Deep-sea chimneys puff slow plumes of smoke while their cracks glow
+    and pulse with heat. ANIMATED.
+  icon: {fileID: 21300000, guid: ac14d44521043e84d9fdaff6a99762c2, type: 3}
+  shopArt: {fileID: 21300000, guid: b4a049eb4e0f465499cac5c02b078b3a, type: 3}
+  shellCost: 700
+  pearlCost: 4
+  kind: 2
+  fadeSeconds: 2
+  rarity: 2
+--- !u!114 &1426241350805514609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5880592342939845056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f018798b061aca243b924565ed3012c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Backdrop
+  scenery: {fileID: 2800000, guid: 54311feeb51d7c7428ce82d141f2423e, type: 3}
+  opacity: 1
+  frames:
+  - {fileID: 2800000, guid: 54311feeb51d7c7428ce82d141f2423e, type: 3}
+  - {fileID: 2800000, guid: d9c72832e56d03845beb3b028d320a0c, type: 3}
+  - {fileID: 2800000, guid: e9baffa5d68004244abb51305338da7d, type: 3}
+  - {fileID: 2800000, guid: b5dd0c72a750a2e41ae7973087fc2f67, type: 3}
+  - {fileID: 2800000, guid: a57f3b7f656552a44935562b0e540a66, type: 3}
+  - {fileID: 2800000, guid: 8d53b207e76b1b948a5ba6aa94312611, type: 3}
+  - {fileID: 2800000, guid: dc893f59be514a04e8b2008fd46b119e, type: 3}
+  - {fileID: 2800000, guid: 364090ba189f8cf4b87936f7d9e5364b, type: 3}
+  fps: 8
+  drifter: []
+  drifterFps: 4
+  drifterEvery: {x: 30, y: 70}
+  drifterFirst: {x: 4, y: 10}
+  drifterSpeed: 0.35
+  drifterHeight: {x: 0.45, y: 0.75}
+  drifterAlpha: 0.9

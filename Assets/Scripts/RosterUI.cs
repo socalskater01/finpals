@@ -18,8 +18,8 @@ public class RosterUI : MonoBehaviour
     {
         if (list == null)
         {
-            list = TankMenuScroll.Create(transform, 0, 0, TankMenuStyle.PageWidth, 148);
-            PixelUI.Label("Hint", transform, 2, 154, 440, 9, "TAP A FISH TO INSPECT  /  SCROLL FOR MORE", TankMenuStyle.Muted);
+            list = TankMenuScroll.Create(transform, 0, 0, TankMenuStyle.PageWidth, 146);
+            BuildRating();
         }
         if (focus != null) SelectedFish = focus;
         gameObject.SetActive(true); IsOpen = true;
@@ -57,9 +57,39 @@ public class RosterUI : MonoBehaviour
         if (rows.FindIndex(r => r.fish == SelectedFish) < 0) SelectedFish = null;
         RefreshRows();
     }
+    // ---- tank rating strip -------------------------------------------------------------------
+    readonly List<Image> stars = new List<Image>();
+    Text ratingText, potText;
+    float ratingT;
+
+    void BuildRating()
+    {
+        var strip = PixelUI.Box("Rating", transform, 0, 151, TankMenuStyle.PageWidth, 26, TankMenuStyle.Row, PixelUI.LINE_DIM);
+        PixelUI.Label("Label", strip.transform, 8, 9, 80, 9, "TANK RATING", TankMenuStyle.Muted);
+        for (int i = 0; i < 5; i++) stars.Add(PixelUI.Icon("Star" + i, strip.transform, 84 + i * 11, 8, PixelUI.UISprite("star_off"), Color.white));
+        ratingText = PixelUI.Label("Score", strip.transform, 142, 9, 40, 9, "", TankMenuStyle.Text);
+        PixelUI.Icon("Shell", strip.transform, 190, 8, PixelUI.UISprite("shell"), Color.white);
+        potText = PixelUI.Label("Pot", strip.transform, 204, 9, 150, 9, "", TankMenuStyle.Muted);
+        TankMenuStyle.Button("RatingDetails", strip.transform, 370, 3, 68, 20, "DETAILS", TankRating.ShowDetails, hitPadding: 0);
+    }
+
+    void RefreshRating()
+    {
+        if (ratingText == null) return;
+
+        int score = TankRating.Measure().Total;
+        int n = TankRating.StarsFor(score);
+        for (int i = 0; i < stars.Count; i++) stars[i].sprite = PixelUI.UISprite(i < n ? "star_on" : "star_off");
+        ratingText.text = score.ToString();
+        var pot = TidePot.Instance;
+        potText.text = pot != null ? "TIDE POT +" + Mathf.RoundToInt(pot.RatePerHour) + " AN HOUR" : "";
+    }
+
     void Update()
     {
         if (!IsOpen) return;
+        ratingT -= Time.unscaledDeltaTime;
+        if (ratingT <= 0f) { ratingT = 1f; RefreshRating(); }
         int count = 0;
         foreach (var fish in FishController.All)
         {
@@ -76,7 +106,8 @@ public class RosterUI : MonoBehaviour
             var fish = row.fish;
             if (fish == null) continue;
             row.name.text = FishDetailsUI.DisplayName(fish.fishName);
-            row.identity.text = FishSpecies.DisplayName(fish).ToUpperInvariant() + " • " + fish.StageName.ToUpperInvariant();
+            row.identity.text = FishSpecies.DisplayName(fish).ToUpperInvariant() + " • " + fish.StageName.ToUpperInvariant()
+                + " • LV " + FishLevels.Level(fish);
             row.status.text = "FULLNESS " + (fish.sawEat ? Mathf.RoundToInt(10 - fish.hunger) + "/10" : "?")
                 + "\nENERGY " + (fish.sawRest ? Mathf.RoundToInt(fish.energy) + "/10" : "?");
             row.parent.text = fish.isParent ? "PARENT" : "";

@@ -91,7 +91,7 @@ public static class UIConsistencyVerification
             if(samples==12)Capture("fish-shop");
             if(samples==14)menu.Shop.SelectCategory(UpgradesUI.Category.Fry);
             if(samples==16){Capture("fry-shop");var list=Field<TankMenuScroll>(menu.Shop,"listView");Check(list.ViewHeight>=188,"premium showcase still fits");}
-            if(samples==18){menu.Shop.SelectCategory(UpgradesUI.Category.Supplies);}
+            if(samples==18){menu.Shop.SelectCategory(UpgradesUI.Category.Effects);}
             if(samples==20)Capture("supplies");
             if(samples==22)menu.Shop.SelectCategory(UpgradesUI.Category.Decor);
             if(samples==24)Capture("decorations");
@@ -167,9 +167,9 @@ public static class UIConsistencyVerification
         }
         menu.SelectPage(TankMenuShell.Page.Shop);var shop=menu.Shop;
         var sub=Field<UnityEngine.UI.Button[]>(shop,"tabButtons");
-        Check(sub.Length==4&&sub.Select(b=>b.transform.Find("label").GetComponent<UnityEngine.UI.Text>().text).SequenceEqual(new[]{"FISH","FRY","DECORATIONS","SUPPLIES"}),"four shop child categories");
+        Check(sub.Length==5&&sub.Select(b=>b.transform.Find("label").GetComponent<UnityEngine.UI.Text>().text).SequenceEqual(new[]{"FISH","FRY","CRITTERS","DECORATIONS","EFFECTS"}),"five shop child categories");
         var reached=new HashSet<ShopItem>();
-        foreach(var category in new[]{UpgradesUI.Category.Fish,UpgradesUI.Category.Fry,UpgradesUI.Category.Decor,UpgradesUI.Category.Supplies})
+        foreach(var category in new[]{UpgradesUI.Category.Fish,UpgradesUI.Category.Fry,UpgradesUI.Category.Critters,UpgradesUI.Category.Decor,UpgradesUI.Category.Effects})
         {
             shop.SelectCategory(category);foreach(var card in Cards(shop))reached.Add(card.Item);
             Check(Cards(shop).Length==shop.CardCount,"all cards active in parent category");
@@ -183,24 +183,34 @@ public static class UIConsistencyVerification
                 }
                 Check(filtered.SetEquals(originals),"all offers reachable across rarity filters");shop.CycleFilter();Check(shop.RarityFilter==-1&&Cards(shop).Length==originals.Length,"filter returns ALL");
             }
-            if(category==UpgradesUI.Category.Supplies)
+            if(category==UpgradesUI.Category.Critters)
             {
                 var all=Cards(shop).Select(c=>c.Item).ToArray();var filtered=new HashSet<ShopItem>();
-                shop.CycleFilter();foreach(var c in Cards(shop)){Check(c.Item is Critter,"Helpers filter");filtered.Add(c.Item);}
-                shop.CycleFilter();foreach(var c in Cards(shop)){Check(c.Item is WaterEffect,"Auras filter");filtered.Add(c.Item);}
-                Check(filtered.SetEquals(all),"all supplies reachable through type filters");shop.CycleFilter();
-                Check(Button(shop,"BuyPearls").gameObject.activeInHierarchy,"existing pearl acquisition reachable in Supplies");
+                shop.CycleFilter();foreach(var c in Cards(shop)){Check(c.Item is FishShopOffer so&&UpgradesUI.IsSeahorse(so),"Seahorses filter");filtered.Add(c.Item);}
+                shop.CycleFilter();foreach(var c in Cards(shop)){Check(c.Item is Critter&&!UpgradesUI.IsPet(c.Item),"Helpers filter");filtered.Add(c.Item);}
+                shop.CycleFilter();foreach(var c in Cards(shop)){Check(UpgradesUI.IsPet(c.Item),"Pets filter");filtered.Add(c.Item);}
+                Check(filtered.SetEquals(all),"all critters reachable through type filters");shop.CycleFilter();
+            }
+            if(category==UpgradesUI.Category.Effects)
+            {
+                Check(Cards(shop).All(c=>c.Item is WaterEffect||c.Item is FishCosmetic),"Effects lists the auras, lighting, backdrops and fish cosmetics");
+                Check(Button(shop,"BuyPearls").gameObject.activeInHierarchy,"existing pearl acquisition reachable in Effects");
+                var all=Cards(shop).Select(c=>c.Item).ToArray();var filtered=new HashSet<ShopItem>();
+                foreach(var kind in new[]{WaterEffect.Kind.Aura,WaterEffect.Kind.Lighting,WaterEffect.Kind.Backdrop})
+                {shop.CycleFilter();foreach(var c in Cards(shop)){Check(c.Item is WaterEffect we&&we.kind==kind,"Effects "+kind+" filter");filtered.Add(c.Item);}}
+                for(int type=4;type<=6;type++){shop.CycleFilter();foreach(var c in Cards(shop)){Check(c.Item is FishCosmetic fc&&UpgradesUI.CosmeticInType(fc,type),"Effects fish cosmetic filter "+type);filtered.Add(c.Item);}}
+                Check(filtered.SetEquals(all),"all effects reachable through type filters");shop.CycleFilter();
             }
         }
         var expected=new HashSet<ShopItem>(FishShop.Instance.Offers.Cast<ShopItem>());
-        foreach(var item in DecorationManager.Instance.catalog)if(item!=null)expected.Add(item);
+        foreach(var item in DecorationManager.Instance.catalog)if(item!=null&&ShopGate.Listed(item))expected.Add(item);   // Olive-only / out-of-season decor isn't in the shop
         foreach(var item in WaterEffectManager.Instance.catalog)if(item!=null)expected.Add(item);
-        foreach(var item in CritterManager.Instance.catalog)if(item!=null)expected.Add(item);
+        foreach(var item in CritterManager.Instance.catalog)if(item!=null&&ShopGate.Listed(item))expected.Add(item);
+        if(FishCosmetics.Instance!=null)foreach(var item in FishCosmetics.Instance.catalog)if(item!=null&&FishCosmetics.Instance.InShop(item))expected.Add(item);   // seasonal/mythic only when in the shop
         Check(expected.SetEquals(reached),"every existing catalog item reachable exactly through new hierarchy");
         foreach(var item in expected)
         {
-            if(item is FishShopOffer o)shop.SelectCategory(o.Stage==0?UpgradesUI.Category.Fry:UpgradesUI.Category.Fish);
-            else shop.SelectCategory(item is Decoration?UpgradesUI.Category.Decor:UpgradesUI.Category.Supplies);
+            shop.SelectCategory(UpgradesUI.CategoryFor(item));
             var card=Cards(shop).Single(c=>c.Item==item);Check(card.Action!=null,"purchase/placement handler retained: "+item.id);
         }
         shop.SelectCategory(UpgradesUI.Category.Fry);
@@ -208,7 +218,7 @@ public static class UIConsistencyVerification
         Check(shop.HasModalOpen,"purchase confirmation accessible");menu.Back();Check(!shop.HasModalOpen&&menu.CurrentPage==TankMenuShell.Page.Shop,"Back closes shop modal before leaving parent");
         Button(shop,"HowToEarn").onClick.Invoke();Check(shop.HasModalOpen,"How to Earn reachable");menu.Back();
         shop.SelectCategory(UpgradesUI.Category.Tank);Check(shop.CurrentCategory==UpgradesUI.Category.Decor,"old decor/tank route maps safely");
-        shop.SelectCategory(UpgradesUI.Category.Auras);Check(shop.CurrentCategory==UpgradesUI.Category.Supplies&&Cards(shop).All(c=>c.Item is WaterEffect),"old Aura route maps safely");
+        shop.SelectCategory(UpgradesUI.Category.Auras);Check(shop.CurrentCategory==UpgradesUI.Category.Effects&&Cards(shop).All(c=>c.Item is WaterEffect),"old Aura route maps safely");
         shop.CycleFilter();
         foreach(var origin in new[]{TankMenuShell.Page.Fish,TankMenuShell.Page.Shop,TankMenuShell.Page.Breeding,TankMenuShell.Page.Collection,TankMenuShell.Page.Tasks})
         {

@@ -18,9 +18,11 @@ public class GoldenVisitorSpawner : MonoBehaviour
     {
         if (GoldenVisitor.Active.Count > 0) return;
         t -= Time.deltaTime;
-        if (t <= 0f)
+        if (t <= 0f && !TankEvents.CanStart) t = TankEvents.Retry;           // one special thing at a time
+        else if (t <= 0f)
         {
             t = Random.Range(minMinutes, maxMinutes) * 60f;
+            TankEvents.Started();
             SendNow();
         }
     }

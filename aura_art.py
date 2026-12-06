@@ -244,7 +244,7 @@ def aurora(w, h, path):
             if k < 0.18 or BAYER[y % 4][x % 4] / 16.0 > k * 1.6:
                 continue
             base = lerp((90, 255, 150), (170, 90, 255), f)
-            im[y, x] = lerp(im[y, x][:3], base[:3], min(1, k * 1.4))
+            im[y, x] = lerp(tuple(map(int, im[y, x][:3])), base[:3], min(1, k * 1.4))
     out = _frame(im, (140, 255, 190, 255), (120, 200, 255, 130))
     Image.fromarray(out).save(path)
 
@@ -257,3 +257,105 @@ if __name__ == "__main__":
     aurora(24, 16, os.path.join(UI, "aura_aurora.png"))
     aurora(62, 38, os.path.join(AUR, "Aurora", "aurora_art.png"))
     print("glowtide + aurora art written")
+
+
+# ================================================== ULTRA-RARE auras (added 2026-12-05)
+# Abyss Lantern, Prism Tide, Sunken Sunset, Starfall: shop icons (24x16 -> 26x18 with the glow
+# frame) and unlock-window pictures (62x38 -> 64x40).  python aura_art.py
+def _disc(im, cx, cy, r, col, halo=None):
+    h, w = im.shape[:2]
+    for y in range(max(0, cy - r - 2), min(h, cy + r + 3)):
+        for x in range(max(0, cx - r - 2), min(w, cx + r + 3)):
+            d = math.hypot(x - cx, y - cy)
+            if d <= r:
+                im[y, x] = col
+            elif halo is not None and d <= r + 1.6 and BAYER[y % 4][x % 4] < 9:
+                im[y, x] = lerp(tuple(map(int, im[y, x][:3])), halo[:3], 0.6)
+
+
+def abyss_lantern(w, h, path):
+    im = _tank(w, h, (8, 22, 42), (2, 4, 14))
+    rng = np.random.RandomState(7)
+    for i in range(max(3, w // 12)):                            # glowing lantern orbs, rising
+        x, y = rng.randint(3, w - 3), rng.randint(3, h - 3)
+        col = (130, 255, 240, 255) if i % 3 else (200, 150, 255, 255)
+        _disc(im, x, y, 1 if w < 40 else 2, col, halo=(40, 140, 170))
+        im[y, x] = (255, 255, 255, 255)
+    yb = int(h * 0.72)                                          # a bioluminescent wave rolling up
+    for x in range(1, w - 1):
+        y = int(round(yb + 1.2 * math.sin(x * 0.35)))
+        if 0 < y < h - 1:
+            im[y, x] = (90, 200, 255, 255) if x % 3 else (210, 160, 255, 255)
+    Image.fromarray(_frame(im, (110, 240, 255, 255), (90, 120, 255, 140))).save(path)
+
+
+def _hue(t):
+    r, g, b = [int(255 * (0.5 + 0.5 * math.cos(6.2832 * (t + o)))) for o in (0.0, 0.33, 0.67)]
+    return (r, g, b, 255)
+
+
+def prism_tide(w, h, path):
+    im = _tank(w, h, (30, 90, 110), (10, 40, 70))
+    for x in range(1, w - 1):                                   # rainbow beams slanting down
+        for y in range(1, h - 1):
+            s = x + y * 0.6
+            band = s % 11
+            if band < 2.2 and BAYER[y % 4][x % 4] / 16.0 < 1.0 - y / h:
+                im[y, x] = lerp(tuple(map(int, im[y, x][:3])), _hue(s / 40.0)[:3], 0.7)
+    for (cx, cy) in ((w // 3, h // 2), (int(w * 0.75), h // 3)):   # prism glints
+        for (dx, dy) in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)):
+            if 0 < cx + dx < w - 1 and 0 < cy + dy < h - 1:
+                im[cy + dy, cx + dx] = (255, 255, 255, 255)
+    Image.fromarray(_frame(im, (255, 255, 255, 255), (255, 150, 220, 130))).save(path)
+
+
+def sunken_sunset(w, h, path):
+    im = np.zeros((h, w, 4), np.uint8)
+    for y in range(h):
+        for x in range(w):
+            v = y / (h - 1)
+            q = min(4, int(v * 5 + (BAYER[y % 4][x % 4] / 16.0 - 0.5) * 0.9))
+            stops = [(255, 170, 90), (240, 110, 90), (170, 70, 110), (90, 40, 100), (40, 20, 60)]
+            im[y, x] = stops[max(0, q)] + (255,)
+    sx, sy = int(w * 0.68), 1
+    for x in range(1, w - 1):                                   # god rays fanning from the sun
+        for y in range(1, h - 1):
+            a = math.atan2(y - sy, x - sx)
+            if math.sin(a * 14) > 0.55 and BAYER[y % 4][x % 4] / 16.0 < 0.8 - y / h:
+                im[y, x] = lerp(tuple(map(int, im[y, x][:3])), (255, 220, 140), 0.45)
+    _disc(im, sx, sy + 1, 2 if w < 40 else 4, (255, 240, 180, 255), halo=(255, 200, 110))
+    rng = np.random.RandomState(5)
+    for _ in range(max(4, w * h // 90)):                        # golden dust
+        x, y = rng.randint(1, w - 1), rng.randint(h // 3, h - 1)
+        im[y, x] = (255, 214, 120, 255)
+    Image.fromarray(_frame(im, (255, 214, 140, 255), (255, 140, 90, 140))).save(path)
+
+
+def starfall(w, h, path):
+    im = _tank(w, h, (30, 16, 60), (6, 4, 22))
+    for y in range(1, h - 1):                                   # nebula clouds
+        for x in range(1, w - 1):
+            n = math.sin(x * 0.21 + math.sin(y * 0.3) * 1.5) + math.sin(y * 0.27 - x * 0.08)
+            if n > 0.9 and BAYER[y % 4][x % 4] / 16.0 < (n - 0.9):
+                im[y, x] = lerp(tuple(map(int, im[y, x][:3])), (190, 80, 200) if x < w / 2 else (70, 140, 230), 0.55)
+    rng = np.random.RandomState(11)
+    for _ in range(max(6, w * h // 50)):                        # stars
+        x, y = rng.randint(1, w - 1), rng.randint(1, h - 1)
+        im[y, x] = (255, 255, 255, 255) if rng.rand() < 0.4 else (190, 200, 255, 255)
+    x0, y0, n = int(w * 0.78), 2, max(5, w // 6)                # a shooting star
+    for i in range(n):
+        x, y = x0 - i, y0 + i // 2
+        if 0 < x < w - 1 and 0 < y < h - 1:
+            im[y, x] = lerp((255, 255, 255), (120, 110, 220), i / n)
+    Image.fromarray(_frame(im, (220, 200, 255, 255), (170, 110, 255, 140))).save(path)
+
+
+ULTRA = [("AbyssLantern", "abysslantern", abyss_lantern), ("PrismTide", "prismtide", prism_tide),
+         ("SunkenSunset", "sunkensunset", sunken_sunset), ("Starfall", "starfall", starfall)]
+
+if __name__ == "__main__":
+    for folder, key, fn in ULTRA:
+        os.makedirs(os.path.join(AUR, folder), exist_ok=True)
+        fn(24, 16, os.path.join(UI, "aura_" + key + ".png"))
+        fn(62, 38, os.path.join(AUR, folder, key + "_art.png"))
+    print("ultra-rare aura art written")

@@ -61,29 +61,16 @@ public static class OffspringContentBuilder
                 }
                 // Source-neutral layers retain original silhouette, shading, native dark outline and eye readability.
                 var p=new Pending{frame=new FishVisualCatalog.Frame{baseSpecies=species,source=sprite},basic=new string[7],patterns=new string[8],eyes=new string[4],effects=new string[4]};
+                // Tone map (ModularFish gradient-maps it through the gene colours): crisp dark outline,
+                // the source's own markings, rounded 2.5D body volume, rim light and glints.
+                var tone=Tones(pixels,w,h,bounds,body,eye,species);
                 for(int layer=0;layer<4;layer++)p.basic[layer]=Add(tiles,key+"_l"+layer,sprite,Paint(pixels,w,h,(x,y,j)=>
                 {
-                    // Six discrete tones retain source fin rays and internal species markings.
-                    Color c=pixels[j];float luminance=c.r*.30f+c.g*.52f+c.b*.18f;
-                    float shade=luminance<.12f?.18f:luminance<.27f?.40f:luminance<.43f?.58f:luminance<.60f?.74f:luminance<.78f?.88f:1f;
                     bool outline=Edge(pixels,w,h,x,y);bool core=body[j]&&!outline&&!eye[j];float v=(y-bounds.yMin)/Mathf.Max(1f,bounds.height-1);
                     bool take=layer==0?outline||eye[j]:layer==1?core:layer==2?core&&v<.43f:!body[j]&&!outline&&!eye[j];
                     if(!take)return Color.clear;
-                    if(core)
-                    {
-                        // Quiet volume even on unmarked/common fish: stepped belly shadow and dorsal light.
-                        shade*=v<.36f?.94f:v<.51f?.97f:1f;
-                        if(layer==2&&luminance>.27f)shade=Mathf.Max(.78f,shade);
-                        if(v>.60f&&v<.72f&&luminance>.43f)shade=Mathf.Min(1,shade+.10f);
-                    }
-                    else if(layer==3)
-                    {
-                        // Respect existing ray detail; sparse radial accents on otherwise flat fins.
-                        float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1);
-                        int ray=Mathf.RoundToInt(Mathf.Atan2(v-.5f,u-.60f)*12);
-                        if(luminance>.43f&&Math.Abs(ray)%4==0)shade*=.90f;
-                    }
-                    return new Color(shade,shade,shade,pixels[j].a/255f);
+                    float t=tone[j];
+                    return new Color(t,t,t,pixels[j].a/255f);
                 }));
                 for(int variant=1;variant<8;variant++)
                 {
@@ -94,10 +81,21 @@ public static class OffspringContentBuilder
                         float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1),v=(y-bounds.yMin)/Mathf.Max(1f,bounds.height-1);
                         if(u>.77f||v<.30f||v>.73f)return Color.clear;
                         int a=x-bounds.xMin,b=y-bounds.yMin;bool hit=false;
-                        switch(k){case 1:hit=(a+b/4)%7==0;break;case 2:hit=a%7==2&&b%5>=2&&b%5<=3;break;case 3:hit=a%10<2;break;case 4:hit=(a+b/3+(b*b/13))%11<2;break;case 5:hit=(a*7+b*13)%29==0;break;case 6:hit=(a/4+b/3)%4==0&&a%4!=0&&b%3!=0;break;case 7:hit=(a*11+b*7)%37==0;break;}
-                        // Modulate accents with the body light so marks sit on the fish, not over it.
-                        float tone=v<.43f?.72f:v<.60f?.88f:1f;
-                        return hit?new Color(tone,tone,tone,k==5?.65f:.86f):Color.clear;
+                        // Bold, clean pixel shapes (no thin hatching); each mark takes the body's own
+                        // light so it wraps around the fish instead of sitting flat on top.
+                        switch(k)
+                        {
+                            case 1:hit=(a+b/3)%6<2;break;                                                         // stripes: slanted 2px
+                            case 2:{int cx=(a+((b/5)%2)*3)%6,cy=b%5;hit=cx>=1&&cx<=2&&cy>=1&&cy<=2;break;}       // spots: staggered 2x2
+                            case 3:hit=a%10<3;break;                                                              // bands: bold 3px
+                            case 4:hit=Mathf.Sin(a*.55f+Mathf.Sin(b*.8f)*1.6f)+Mathf.Sin(b*.45f-a*.2f)>1.05f;break; // marble: flowing blobs
+                            case 5:hit=(a*7+b*13)%19==0||(a*5+b*11)%23==0;break;                                  // speckle
+                            case 6:hit=((a/4+b/3)%2==0)&&a%4!=0&&b%3!=0;break;                                    // mosaic tiles
+                            case 7:hit=(a*11+b*7)%31==0;break;                                                    // constellation
+                        }
+                        if(!hit)return Color.clear;
+                        float t=k==7?1f:Mathf.Max(.45f,tone[j]);
+                        return new Color(t,t,t,1f);
                     }));
                 }
                 for(int k=0;k<4;k++)
@@ -123,7 +121,9 @@ public static class OffspringContentBuilder
                     {
                         if(pixels[j].a==0||eye[j])return Color.clear;
                         bool edge=Edge(pixels,w,h,x,y);float v=(y-bounds.yMin)/Mathf.Max(1f,bounds.height-1);
-                        bool hit=variant==1?edge&&v>.66f:variant==2?edge&&(x+y)%3!=0:body[j]&&(x*13+y*19)%53==0;
+                        // glow sits just inside the outline so the outline itself stays crisp and dark
+                        bool inner=!edge&&(x>0&&Edge(pixels,w,h,x-1,y)||x<w-1&&Edge(pixels,w,h,x+1,y)||y>0&&Edge(pixels,w,h,x,y-1)||y<h-1&&Edge(pixels,w,h,x,y+1));
+                        bool hit=variant==1?inner&&v>.66f:variant==2?inner&&(x+y)%3!=0:body[j]&&(x*13+y*19)%53==0;
                         return hit?new Color(1,1,1,variant==1?.32f:variant==2?.55f:.95f):Color.clear;
                     }));
                 }
@@ -206,6 +206,69 @@ public static class OffspringContentBuilder
     static Texture2D Read(Sprite sprite){var t=new Texture2D(2,2,TextureFormat.RGBA32,false);t.LoadImage(File.ReadAllBytes(AssetDatabase.GetAssetPath(sprite)));return t;}
     static RectInt Bounds(Color32[] p,int w,int h){int x0=w,y0=h,x1=0,y1=0;for(int y=0;y<h;y++)for(int x=0;x<w;x++)if(p[y*w+x].a>0){x0=Math.Min(x0,x);y0=Math.Min(y0,y);x1=Math.Max(x1,x);y1=Math.Max(y1,y);}return new RectInt(x0,y0,x1-x0+1,y1-y0+1);}
     static bool Edge(Color32[] p,int w,int h,int x,int y)=>p[y*w+x].a>0&&(x==0||y==0||x==w-1||y==h-1||p[y*w+x-1].a==0||p[y*w+x+1].a==0||p[(y-1)*w+x].a==0||p[(y+1)*w+x].a==0);
+    // Tone levels read by ModularFish.Ramp: outline .06 (.14 on the lit top edge), then
+    // deep .30, shadow .45, base .60, light .75, highlight .88, glint 1.
+    static readonly float[] Levels={.30f,.45f,.60f,.75f,.88f};
+    static float Level(float t){float best=Levels[0];foreach(var l in Levels)if(Mathf.Abs(l-t)<Mathf.Abs(best-t))best=l;return best;}
+    static float Step(float t,int by){int i=Array.IndexOf(Levels,t);return i<0?t:Levels[Mathf.Clamp(i+by,0,Levels.Length-1)];}
+    static float[] Tones(Color32[] p,int w,int h,RectInt bounds,bool[] body,bool[] eye,string species)
+    {
+        var tone=new float[p.Length];var outline=new bool[p.Length];var fill=new bool[p.Length];var lum=new float[p.Length];
+        var values=new List<float>();
+        for(int y=0;y<h;y++)for(int x=0;x<w;x++)
+        {
+            int j=y*w+x;if(p[j].a==0)continue;
+            outline[j]=Edge(p,w,h,x,y);fill[j]=!outline[j]&&!eye[j];
+            lum[j]=(p[j].r*.30f+p[j].g*.52f+p[j].b*.18f)/255f;if(fill[j])values.Add(lum[j]);
+        }
+        values.Sort();float lo=values.Count>0?values[(int)(values.Count*.04f)]:0,hi=values.Count>0?values[Mathf.Min(values.Count-1,(int)(values.Count*.97f))]:1;
+        // the goldfish source is already painted in 2.5D (goldfish_25d_art.py): add only a little volume
+        float volume=species=="goldfish"||species=="gildfin"?.35f:1f;
+        for(int x=0;x<w;x++)
+        {
+            int top=-1,bot=-1;
+            for(int y=0;y<h;y++){int j=y*w+x;if(fill[j]&&body[j]){if(bot<0)bot=y;top=y;}}
+            for(int y=0;y<h;y++)
+            {
+                int j=y*w+x;if(!fill[j])continue;
+                float n=Mathf.Clamp01((lum[j]-lo)/Mathf.Max(.05f,hi-lo));
+                float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1);
+                float t;
+                if(body[j]&&top>bot)
+                {
+                    // rounded body lit from above-front: lit back, bright shine band, side rolling into shadow, darker belly
+                    float d=(top-y)/(float)(top-bot);
+                    float vol=d<.10f?-.04f:d<.34f?.20f-Mathf.Abs(d-.22f)*.9f:d<.62f?.05f-(d-.34f)*.45f:-.08f-(d-.62f)*.40f;
+                    vol-=Mathf.Max(0,.22f-u)*.35f;                       // tail end turns away from the light
+                    t=.34f+n*.44f+vol*volume;
+                }
+                else t=.40f+n*.42f;                                      // fins: thin, light passes through
+                tone[j]=Level(t);
+            }
+        }
+        for(int y=0;y<h;y++)for(int x=0;x<w;x++)
+        {
+            int j=y*w+x;if(p[j].a==0)continue;
+            bool up=y+1<h&&outline[j+w],down=y>0&&outline[j-w];
+            if(fill[j])
+            {
+                if(up)tone[j]=Step(tone[j],1);                                       // rim light under the top outline
+                else if(down&&body[j]&&tone[j]<.60f)tone[j]=.60f;                   // reflected light on the belly edge
+                if(!body[j]&&(x>0&&p[j-1].a==0||x<w-1&&p[j+1].a==0||up||down))tone[j]=Step(tone[j],1); // fin edges glow
+                // glints: a few sparkles where the shine band catches the light
+                float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1);
+                if(body[j]&&tone[j]>=.88f&&u>.30f&&u<.85f&&(x*3+y*5)%7==0)tone[j]=1f;
+            }
+            else if(outline[j])
+            {
+                // the top edge of the outline is lit (selective outlining), the rest is near-black
+                bool skyAbove=y+1>=h||p[j+w].a==0;bool fillBelow=y>0&&fill[j-w];
+                tone[j]=skyAbove&&fillBelow?.14f:.06f;
+            }
+            else tone[j]=.06f;                                                       // pupil
+        }
+        return tone;
+    }
     static Texture2D Paint(Color32[] p,int w,int h,Func<int,int,int,Color> pixel)
     {
         var values=new Color32[p.Length];for(int y=0;y<h;y++)for(int x=0;x<w;x++)if(p[y*w+x].a>0)values[y*w+x]=pixel(x,y,y*w+x);

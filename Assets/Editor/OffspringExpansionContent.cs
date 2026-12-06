@@ -40,25 +40,57 @@ public static class OffspringExpansionContent
             bool cut=!body[j]&&u<.16f&&(r.body%2==0?Mathf.Abs(v-.5f)<(.16f-u)*.65f:(x+y)%7<2&&edge);
             float l=source[j].r*.30f/255+source[j].g*.52f/255+source[j].b*.18f/255;
             float shade=l<.18f?.25f:l<.40f?.55f:l<.65f?.78f:1;
-            bool mark=body[j]&&!near&&u<.77f&&v>.30f&&v<.74f&&
-                (r.body%3==0?(x+y/2)%9<2:r.body%3==1?((x%9-4)*(x%9-4)+(y%7-3)*(y%7-3)>=7&&(x%9-4)*(x%9-4)+(y%7-3)*(y%7-3)<=12):(x+y/3)%8==0||(x-y/3+100)%13==0);
+            // bold marks: diagonal bands, rings, or staggered 2x2 spots (no thin hatching)
+            bool mark=body[j]&&!near&&!edge&&u<.77f&&v>.30f&&v<.74f&&
+                (r.body%3==0?(x+y/2)%9<2:r.body%3==1?((x%9-4)*(x%9-4)+(y%7-3)*(y%7-3)>=7&&(x%9-4)*(x%9-4)+(y%7-3)*(y%7-3)<=12):(x+((y/4)%2)*3)%6<2&&y%4<2);
+            // tone (see ModularFish.Ramp / OffspringContentBuilder.Tones): the source's own light, in 6 steps
+            float tn=l<.22f?.30f:l<.34f?.45f:l<.46f?.60f:l<.60f?.75f:l<.80f?.88f:1f;
+            bool litTop=edge&&y+1<h&&source[j+w].a==0&&y>0&&source[j-w].a>0;
+            // the fill pixel just inside the outline: glow / iridescence go here so the outline stays crisp
+            bool inner=!edge&&(IsEdge(source,w,h,x-1,y)||IsEdge(source,w,h,x+1,y)||IsEdge(source,w,h,x,y-1)||IsEdge(source,w,h,x,y+1));
             Color c=Color.clear;
-            if(layer==0){if((edge||eyes[j])&&!cut)c=new Color(shade,shade,shade);}
-            if(layer==3&&!body[j]&&!edge&&!near&&!cut)c=new Color(shade,shade,shade)*(((x+2*y)%7==0)?.72f:1);
-            if(layer==4&&mark)c=new Color(1,1,1,.8f);
+            // tones for ModularFish's gradient map: near-black outline (lit along the top), fins and marks shaded
+            if(layer==0){if((edge||eyes[j])&&!cut)c=litTop&&!eyes[j]?new Color(.14f,.14f,.14f):new Color(.06f,.06f,.06f);}
+            if(layer==3&&!body[j]&&!edge&&!near&&!cut){float f=Mathf.Clamp(tn,.45f,.88f);if((x+2*y)%7==0)f=Mathf.Max(.30f,f-.15f);c=new Color(f,f,f);}
+            if(layer==4&&mark){float f=Mathf.Clamp(tn,.45f,.88f);c=new Color(f,f,f,1);}
             if(layer==5&&near)c=eyes[j]?new Color(.065f,.055f,.085f):r.eye==1?new Color(1,.78f,.57f):r.eye==2?new Color(.75f,1,.86f):new Color(.90f,.78f,1);
-            if(layer==6&&!near&&(r.effect==3?body[j]&&(x*7+y*11)%47==0:edge&&v>.55f))
+            if(layer==6&&!near&&(r.effect==3?body[j]&&(x*7+y*11)%47==0:inner&&v>.55f))
                 c=r.effect==2?Color.Lerp(new Color(.65f,.85f,1,.48f),new Color(1,.68f,.88f,.48f),(x%9)/8f):new Color(1,1,1,r.effect==1?.3f:.9f);
             if(layer<0&&!cut)
             {
-                c=near?(eyes[j]?new Color(.065f,.055f,.085f):Color.white):edge?baseColor*.3f:(body[j]?baseColor:fin)*shade;
-                if(mark)c=accent;
-                if(!near&&body[j]&&v>.63f)c=Color.Lerp(c,Color.white,.16f);
-                if(!near&&r.effect>=2&&(edge||(body[j]&&(x*7+y*11)%47==0)))c=Color.Lerp(c,new Color(.8f,.95f,1),.65f);
+                // Special morphs keep the source's 2.5D volume: six light steps instead of four, and the
+                // source's shine / glint pixels stay as bright highlights (goldfish_25d_art.py).
+                // gradient-mapped like the gene layers: hue-shifted shadows, warm highlights, glints, crisp outline
+                c=near?(eyes[j]?new Color(.065f,.055f,.085f):Color.white):edge?Ramp(litTop?.14f:.06f,baseColor):Ramp(tn,body[j]?baseColor:fin);
+                if(mark)c=Ramp(Mathf.Clamp(tn,.60f,.88f),accent);
+                if(!near&&r.effect>=2&&(inner||(body[j]&&(x*7+y*11)%47==0)))c=Color.Lerp(c,new Color(.8f,.95f,1),.65f);
                 c.a=1;
             }
             output[j]=c;
         }
         var t=new Texture2D(w,h,TextureFormat.RGBA32,false);t.SetPixels32(output);t.Apply();return t;
+    }
+
+    // C# twin of ModularFish.shader's Ramp (keep them in step): tone -> colour through a gene colour.
+    public static Color Ramp(float g,Color tint)
+    {
+        Vector3 T=V(tint.linear),warm=new Vector3(1f,.88f,.70f),cool=new Vector3(.05f,.07f,.20f),one=Vector3.one;
+        float lt=Vector3.Dot(T,new Vector3(.3f,.55f,.15f));
+        Vector3 rich=Vector3.Scale(T,T)/Mathf.Max(lt,.02f)*.5f+T*.5f;
+        Vector3 c;
+        if(g<.20f){Vector3 c0=cool*.18f+Vector3.Scale(T,T)*.05f;c=Vector3.Lerp(c0*.6f,c0,Mathf.Clamp01((g-.04f)/.12f));}
+        else if(g<.375f)c=Vector3.Lerp(rich*.22f,cool*1.2f,.30f);
+        else if(g<.525f)c=Vector3.Lerp(rich*.50f,cool*2f,.12f);
+        else if(g<.675f)c=Vector3.Lerp(rich,T,.5f)*.80f;
+        else if(g<.815f)c=T;
+        else if(g<.94f)c=Vector3.Lerp(T,warm,.38f);
+        else c=Vector3.Lerp(warm,one,.55f);
+        return new Color(c.x,c.y,c.z,1).gamma;
+    }
+    static Vector3 V(Color c)=>new Vector3(c.r,c.g,c.b);
+    static bool IsEdge(Color32[] p,int w,int h,int x,int y)
+    {
+        if(x<0||y<0||x>=w||y>=h||p[y*w+x].a==0)return false;
+        return x==0||y==0||x==w-1||y==h-1||p[y*w+x-1].a==0||p[y*w+x+1].a==0||p[(y-1)*w+x].a==0||p[(y+1)*w+x].a==0;
     }
 }

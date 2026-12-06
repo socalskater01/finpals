@@ -35,7 +35,8 @@ public sealed class ShopItemCard : MonoBehaviour, IPointerEnterHandler, IPointer
         rt.anchoredPosition = new Vector2(width / 2, -Height / 2);
         string category = Category(item, out bool rare);
         card.IsRare = rare;
-        card.rim = item is FishShopOffer tier ? FishRarityStyle.Accent(tier.Rarity) : PixelUI.LINE_DIM;
+        card.rim = item is FishShopOffer tier ? FishRarityStyle.Accent(tier.Rarity)
+            : item.ShopRarity >= FishRarity.Rare ? Accent(item) : PixelUI.LINE_DIM;
         card.portrait = SeaGlassUI.Fill("Portrait", rt, 6, 6, tank ? 78 : width - 12, tank ? 68 : 28,
             rare ? FinpalsUITheme.Current.BackgroundRaised : Portrait);
         var art = item.shopArt != null ? item.shopArt : item.ShopIcon;
@@ -118,7 +119,8 @@ public sealed class ShopItemCard : MonoBehaviour, IPointerEnterHandler, IPointer
                 rotation.text = "LIMIT 1 / WEEK  ·  ROTATES " + left.Days + "d " + left.Hours + "h " + left.Minutes + "m";
             }
         }
-        state.color = active ? TankMenuStyle.Aqua : Item is FishShopOffer offer ? FishRarityStyle.Accent(offer.Rarity) : TankMenuStyle.Muted;
+        state.color = active ? TankMenuStyle.Aqua : Item is FishShopOffer offer ? FishRarityStyle.Accent(offer.Rarity)
+            : Item.ShopRarity >= FishRarity.Rare ? Accent(Item) : TankMenuStyle.Muted;
         actionLabel.text = label;
         Action.interactable = usable && (!purchase || affordable);
         icon.color = purchase && !affordable ? FinpalsUITheme.Current.DisabledTint : Color.white;
@@ -161,8 +163,22 @@ public sealed class ShopItemCard : MonoBehaviour, IPointerEnterHandler, IPointer
             }
             return "FISH";
         }
-        return item is WaterEffect ? "COSMETIC" : item is Critter ? "HELPER" : "DECOR";
+        if (item is FishCosmetic cos)
+        {
+            rare = cos.ShopRarity >= FishRarity.Rare;
+            if (cos.Mythic) return "MYTHIC";
+            if (cos.source == FishCosmetic.Source.Seasonal) return FishCosmetic.SeasonNames[cos.season] + " " + FishCosmetic.KindName(cos.kind);
+            if (cos.source == FishCosmetic.Source.Earned) return "EARNED " + FishCosmetic.KindName(cos.kind);
+            return rare ? FishRarityStyle.Label(cos.ShopRarity).ToUpperInvariant() + " " + FishCosmetic.KindName(cos.kind) : FishCosmetic.KindName(cos.kind);
+        }
+        if (item is WaterEffect && item.ShopRarity >= FishRarity.Rare) { rare = true; return FishRarityStyle.Label(item.ShopRarity).ToUpperInvariant(); }
+        if (item is WaterEffect fx) return fx.kind == WaterEffect.Kind.Lighting ? "LIGHTING" : fx.kind == WaterEffect.Kind.Backdrop ? "BACKDROP" : "AURA";
+        return UpgradesUI.IsPet(item) ? "PET" : item is Critter ? "HELPER" : "DECOR";
     }
+
+    // MYTHIC fish cosmetics get their own hot-pink accent; everything else uses the rarity colours
+    public static readonly Color Mythic = new Color(1f, 0.45f, 0.85f, 1f);
+    public static Color Accent(ShopItem item) => item is FishCosmetic c && c.Mythic ? Mythic : FishRarityStyle.Accent(item.ShopRarity);
 
     static void FitArt(Image image, Sprite sprite, float x, float y, float width, float height)
     {

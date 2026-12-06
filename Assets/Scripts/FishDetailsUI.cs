@@ -21,7 +21,14 @@ public sealed class FishDetailsUI : MonoBehaviour
     readonly TMP_Text[] traitLabels = new TMP_Text[3];
     string[] traits = new string[0];
     TMP_InputField nameInput;
-    Button renameButton, memoriesButton;
+    Button renameButton, memoriesButton, releaseButton, wardrobeButton;
+    Image careCard;
+    TMP_Text careText;
+    string lastCare;
+    Image levelCard;
+    SeaGlassStatBar xpBar;
+    TMP_Text levelNext, levelHeading;
+    int lastLevelKey = -1;
     SeaGlassTooltip tooltip;
     SeaGlassDialog memoriesDialog;
     FishController controller;
@@ -57,7 +64,7 @@ public sealed class FishDetailsUI : MonoBehaviour
         var genes = fish.GetComponent<FishGeneticsComponent>()?.Export();
         rarityText.text = genes != null && genes.IsValid ? FishRarityStyle.Label(genes.rarity).ToUpperInvariant() : "";
         rarityText.color = genes != null && genes.IsValid ? FishRarityStyle.Accent(genes.rarity) : FinpalsUITheme.Current.TextSecondary;
-        lastName = lastSpecies = null; lastStage = lastPersonality = lastBond = lastCount = -1; lastMood = (FishCurrentState)(-1);
+        lastName = lastSpecies = null; lastStage = lastPersonality = lastBond = lastCount = lastLevelKey = -1; lastMood = (FishCurrentState)(-1);
         preview.Bind(fish);
         list.Content.anchoredPosition = Vector2.zero;
         Layout(); RefreshNow(true);
@@ -105,6 +112,12 @@ public sealed class FishDetailsUI : MonoBehaviour
         bondText = FishDetailsTypography.Label("BondDescription", bondCard.transform, 12, 91, 130, 30, "", theme.TextPrimary);
         bondText.textWrappingMode = TextWrappingModes.Normal; bondText.lineSpacing = 1f;
         FishDetailsTypography.SupportBold(bondText, 20);
+        levelCard = Section(p, "Level", "CARE LEVEL", theme.Gold, false);
+        levelHeading = levelCard.transform.Find("Heading").GetComponent<TMP_Text>();
+        SeaGlassCharacter.Sparkle(levelCard.transform, 12, 12, theme.Gold);
+        xpBar = SeaGlassStatBar.Create(levelCard.transform, "StatCareXP", "CARE XP", theme.Gold, theme.NeedBarBackground, null, 0, theme);
+        levelNext = FishDetailsTypography.Label("NextLevel", levelCard.transform, 150, 9, 200, 9, "", theme.TextSecondary, PixelUI.FONT, TextAnchor.UpperRight);
+        levelNext.fontSize = 18;
         needsCard = Section(p, "Needs", "NEEDS", theme.Aqua);
         personalityCard = Section(p, "Personality", "PERSONALITY", theme.Lilac);
         foreach (var chip in traitChips) chip.transform.SetParent(personalityCard.transform, false);
@@ -121,6 +134,22 @@ public sealed class FishDetailsUI : MonoBehaviour
         SeaGlassUI.Fill("PearlGlow", memoriesButton.transform, 8, 8, 15, 15, FinpalsUITheme.Alpha(theme.Lilac, .035f), 7.5f);
         PixelUI.Icon("MemoryPearl", memoriesButton.transform, 11, 11, PixelUI.UISprite("pearl"), Color.white);
 
+        // CARE: favourite food (once found), monthly fin-versary, what it's asking for right now
+        careCard = Section(p, "Care", "CARE", theme.Seafoam, false);
+        SeaGlassCharacter.Sparkle(careCard.transform, 12, 12, theme.Seafoam);
+        careText = FishDetailsTypography.Label("CareInfo", careCard.transform, 12, 30, 300, 40, "", theme.TextPrimary);
+        careText.textWrappingMode = TextWrappingModes.Normal; careText.lineSpacing = 1f; careText.fontSize = 17;
+        careText.alignment = TextAlignmentOptions.TopLeft; careText.overflowMode = TextOverflowModes.Overflow;
+        // WARDROBE: change what this fish wears (fish cosmetics)
+        wardrobeButton = FishDetailsTypography.Button("Wardrobe", p, 0, 0, 174, 32, "WARDROBE", () => { if (controller != null) FishWardrobeUI.Open(controller); });
+        PixelUI.SetBoxColors(wardrobeButton.GetComponent<Image>(), Color.Lerp(theme.BackgroundDeep, theme.Gold, .10f), theme.Gold);
+        var wardrobeLabel = wardrobeButton.transform.Find("label").GetComponent<TMP_Text>();
+        wardrobeLabel.color = theme.TextPrimary; wardrobeLabel.fontSize = 20;
+
+        releaseButton = FishDetailsTypography.Button("Release", p, 0, 0, 174, 28, "RELEASE TO THE SEA", AskRelease);
+        PixelUI.SetBoxColors(releaseButton.GetComponent<Image>(), theme.BackgroundDeep, theme.BorderMuted);
+        var releaseLabel = releaseButton.transform.Find("label").GetComponent<TMP_Text>();
+        releaseLabel.color = theme.TextSecondary; releaseLabel.fontSize = 18;
         memoryLabel = memoriesButton.transform.Find("label").GetComponent<TMP_Text>();
         memoryLabel.color = theme.TextPrimary;
         memoryLabel.fontSize = 20;
@@ -170,8 +199,14 @@ public sealed class FishDetailsUI : MonoBehaviour
         Place(bondCard.transform.Find("Heading").GetComponent<RectTransform>(), 25, 6, w - 34, 21);
         rows[6].PlaceReadable(8, 28, w - 16, LayoutUnit);
         Place(bondText.rectTransform, 10, 55, w - 20, 20);
-        Place(needsCard.rectTransform, 0, 192, w, 130);
-        Place(personalityCard.rectTransform, 0, 332, w, 160);
+        Place(levelCard.rectTransform, 0, 192, w, 62);
+        Place(levelHeading.rectTransform, 25, 6, w - 34, 21);
+        Place(levelNext.rectTransform, w * 0.45f, 8, w * 0.55f - 12, 18);
+        levelNext.alignment = TextAlignmentOptions.TopRight;
+        xpBar.PlaceReadable(8, 28, w - 16, LayoutUnit);
+        const float shift = 72;
+        Place(needsCard.rectTransform, 0, 192 + shift, w, 130);
+        Place(personalityCard.rectTransform, 0, 332 + shift, w, 160);
         foreach (var card in new[] { needsCard, personalityCard })
         {
             Place(card.transform.Find("Heading").GetComponent<RectTransform>(), 24, 6, w - 34, 21);
@@ -180,13 +215,41 @@ public sealed class FishDetailsUI : MonoBehaviour
         LayoutTraits();
         float personalityRows = traitBottom + 8;
         float personalityHeight = personalityRows + 96;
-        Place(personalityCard.rectTransform, 0, 332, w, personalityHeight);
+        Place(personalityCard.rectTransform, 0, 332 + shift, w, personalityHeight);
         for (int i = 0; i < 6; i++) rows[i].PlaceReadable(8, (i < 3 ? 30 : personalityRows) + (i % 3) * 32, w - 16, LayoutUnit);
-        float memoriesY = 332 + personalityHeight + 10;
+        float careY = 332 + shift + personalityHeight + 10;
+        Place(careCard.rectTransform, 0, careY, w, 108);
+        Place((RectTransform)careCard.transform.Find("Heading"), 25, 6, w - 34, 21);   // lines up with CARE LEVEL / NEEDS
+        Place(careCard.transform.Find("Heading").GetComponent<RectTransform>(), 31, 11, w - 40, 9);
+        Place(careText.rectTransform, 12, 32, w - 24, 70);
+        careText.alignment = TextAlignmentOptions.TopLeft;
+        PlaceButton(wardrobeButton, 0, careY + 118, w, 32);
+        var wardrobeText = wardrobeButton.transform.Find("label").GetComponent<TMP_Text>();
+        Place(wardrobeText.rectTransform, 8, 6, w - 16, 20);
+        wardrobeText.alignment = TextAlignmentOptions.Midline;
+        float memoriesY = careY + 160;
         PlaceButton(memoriesButton, 0, memoriesY, w, 32);
         Place(memoryLabel.rectTransform, 8, 6, w - 16, 20);
         memoryLabel.alignment = TextAlignmentOptions.Midline;
-        list.SetHeight((memoriesY + 40) * LayoutUnit); CloseInfo();
+        PlaceButton(releaseButton, 0, memoriesY + 42, w, 28);
+        var releaseText = releaseButton.transform.Find("label").GetComponent<TMP_Text>();
+        Place(releaseText.rectTransform, 8, 4, w - 16, 20);
+        releaseText.alignment = TextAlignmentOptions.Midline;
+        list.Content.sizeDelta = new Vector2(w, memoriesY + 80) * LayoutUnit;
+        list.SetHeight((memoriesY + 80) * LayoutUnit); CloseInfo();
+    }
+    void RefreshCare()
+    {
+        if (careText == null || controller == null) return;
+        var fav = FishCare.Favourite(controller);
+        string s = "FAVOURITE FOOD: " + (FishCare.FavouriteKnown(controller) ? FishFood.Names[(int)fav] : "??? (TRY OLIVE'S TREATS)");
+        string fv = FishCare.FinversaryText(controller);
+        int months;
+        if (FishCare.IsFinversary(controller, out months)) s += "\nTODAY IS ITS " + months + "-MONTH FIN-VERSARY!";
+        else if (fv.Length > 0) s += "\nFIN-VERSARY: " + fv;
+        string want = FishCare.Instance != null ? FishCare.Instance.RequestText(controller) : null;
+        if (want != null) s += "\n" + want;
+        if (s != lastCare) { lastCare = s; careText.text = s; }
     }
     public static string DisplayName(string value) => string.IsNullOrEmpty(value) ? "" : char.ToUpperInvariant(value[0]) + value.Substring(1);
 
@@ -255,6 +318,28 @@ public sealed class FishDetailsUI : MonoBehaviour
             FishDetailsPresentation.PersonalDescription(Target, SelectedStat));
     }
     public void CloseInfo() { if (tooltip != null) tooltip.Close(); }
+
+    void RefreshLevel()
+    {
+        int level = FishLevels.Level(Target), xp = FishLevels.Xp(Target);
+        int key = level * 100000 + xp;
+        if (key == lastLevelKey) return;
+        lastLevelKey = key;
+        levelHeading.text = "CARE LEVEL " + level;
+        bool max = level >= FishLevels.MaxLevel;
+        int need = FishLevels.XpForNext(level);
+        xpBar.Present(max ? 10f : 10f * xp / need, false);
+        xpBar.ValueLabel.text = max ? "MAX" : xp + "/" + need;
+        int shells = FishLevels.ShellsFor(level + 1), pearls = FishLevels.PearlsFor(level + 1);
+        levelNext.text = max ? "TOP CARE!" : "NEXT: +" + shells + " SHELLS" + (pearls > 0 ? " +" + pearls + " PEARL" + (pearls > 1 ? "S" : "") : "");
+    }
+
+    void AskRelease()
+    {
+        if (Target == null) return;
+        CancelRename(); CloseInfo(); CloseMemories();
+        FishRelease.Ask(Target, () => FishCardController.Instance?.Menu?.CloseImmediately());
+    }
     public string DisplayedValue(FishDetailStat stat) => rows[(int)stat].ValueLabel.text;
     public void OpenMemories()
     {
@@ -348,6 +433,8 @@ public sealed class FishDetailsUI : MonoBehaviour
         }
         for (int i = 0; i < rows.Length; i++) rows[i].Present(FishDetailsPresentation.Value(Target, (FishDetailStat)i), snap);
         if (HasInfoOpen) RefreshInfo();
+        RefreshLevel();
+        RefreshCare();
         int count = MemoryCount;
         if (count != lastCount || identityChanged)
         {

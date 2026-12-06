@@ -34,20 +34,40 @@ public class TankUI : MonoBehaviour
 
         // Auto lights-out: light follows activity — on while input is recent, off after
         // the delay. A tap (MarkPlayerActive) resets the timer and wakes it immediately.
-        if (GameSettings.LightsAuto)
+        float clockDark = -1f;
+        if (GameSettings.LightsClock)
+        {
+            // CLOCK: follows the real time of day - bright from 8 to 6, dimming through the evening,
+            // dark at night (lights off: the fish sleep), brightening again from 6 in the morning
+            clockDark = ClockDarkness(LightingMood.testHour >= 0f ? LightingMood.testHour : (float)System.DateTime.Now.TimeOfDay.TotalHours);
+            bool shouldBeOn = clockDark < NIGHT_ALPHA * 0.6f;
+            if (env.LightOn != shouldBeOn) env.SetLight(shouldBeOn);
+        }
+        else if (GameSettings.LightsAuto)
         {
             bool shouldBeOn = env.TimeSinceInput < GameSettings.AutoDelay;
             if (env.LightOn != shouldBeOn) env.SetLight(shouldBeOn);
         }
 
         // Smoothly fade the tint between day (0) and night (NIGHT_ALPHA).
-        float target = env.LightOn ? 0f : NIGHT_ALPHA;
+        float target = clockDark >= 0f ? clockDark : env.LightOn ? 0f : NIGHT_ALPHA;
         darkness = Mathf.MoveTowards(darkness, target, (NIGHT_ALPHA / FADE_SECONDS) * Time.deltaTime);
         var c = tint.color; c.a = darkness; tint.color = c;
 
         // Sleepier fish at night (subtle).
         float dayFactor = 1f - darkness / NIGHT_ALPHA;
         env.SwimSpeedMultiplier = Mathf.Lerp(NIGHT_SPEED, 1f, dayFactor);
+    }
+
+    // how dark the tank is at this hour with CLOCK lights (0 day .. NIGHT_ALPHA night)
+    public static float ClockDarkness(float hour)
+    {
+        float k;
+        if (hour < 6f || hour >= 22f) k = 1f;
+        else if (hour < 8f) k = 1f - (hour - 6f) / 2f;         // sunrise
+        else if (hour < 18f) k = 0f;
+        else k = (hour - 18f) / 4f;                             // evening: dims slowly until 10 pm
+        return Mathf.SmoothStep(0f, 1f, k) * NIGHT_ALPHA;
     }
 
     void BuildTint()

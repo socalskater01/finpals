@@ -22,7 +22,13 @@ public class DecorationManager : MonoBehaviour
     readonly Dictionary<string, Decoration> live = new Dictionary<string, Decoration>();
     Decoration placing;
 
-    void Awake() { Instance = this; }
+    void Awake()
+    {
+        Instance = this;
+        // OLIVE's plants & toys and the seasonal decor live in Resources/CareItems (no scene setup needed)
+        foreach (var d in Resources.LoadAll<Decoration>("CareItems"))
+            if (d != null && !catalog.Exists(c => c != null && c.id == d.id)) catalog.Add(d);
+    }
 
     void Start()
     {

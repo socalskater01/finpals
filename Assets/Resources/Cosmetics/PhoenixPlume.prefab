@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4707920128664621783
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2223449256123617155}
+  - component: {fileID: 90662075558958008}
+  m_Layer: 0
+  m_Name: PhoenixPlume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2223449256123617155
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4707920128664621783}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &90662075558958008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4707920128664621783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67e3d7de527d4a24b8b8fb57f068b625, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishCosmetic
+  id: trail_phoenix
+  displayName: Phoenix Plume
+  description: MYTHIC. Blazing feathers and embers rise behind your fish.
+  icon: {fileID: 21300000, guid: 97726dda19e6fb94ab4cbfcf95ac2386, type: 3}
+  shopArt: {fileID: 21300000, guid: 5eb77f684b849a64da55293bcf917983, type: 3}
+  shellCost: 1500
+  pearlCost: 12
+  kind: 0
+  rarity: 3
+  source: 3
+  season: 0
+  earn: 0
+  earnGoal: 10
+  set: 
+  colorA: {r: 1, g: 0.8235294, b: 0.3529412, a: 1}
+  colorB: {r: 1, g: 0.3529412, b: 0.19607843, a: 1}
+  rainbow: 0
+  particles:
+  - feather
+  randomFrame: 0
+  cycles: 1
+  perUnit: 3
+  idleRate: 1
+  lifetime: 1.6
+  rise: 0.3
+  blink: 0
+  streak: 0
+  ghost: 0
+  constellation: 0
+  extra:
+  - dot
+  - spark_0
+  extraPerUnit: 10
+  extraLife: 0.9
+  extraRise: 0.5
+  width: 1
+  pulse: 0.25
+  pulseSeconds: 2.4
+  flicker: 0
+  heartbeat: 0
+  twinkle: 0
+  flow: 0
+  alphaA: 1
+  alphaB: 0.75
+  sheenSeconds: 3
+  frames: []
+  fps: 3
+  glint: 0

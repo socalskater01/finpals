@@ -18,9 +18,9 @@ public enum FishDialogueReason { NoContext, ConfirmedEvent, SurvivalNeed, Player
 [Serializable]
 public sealed class FishDialogueSettings
 {
-    public float normalCooldown = 90, importantCooldown = 20, repeatIntentCooldown = 240;
-    public float initialStagger = 12, fadeSeconds = .2f, globalGap = 8;
-    public float highTierGap = 45, mediumTierGap = 75, lowTierGap = 180;
+    public float normalCooldown = 120, importantCooldown = 20, repeatIntentCooldown = 300;
+    public float initialStagger = 12, fadeSeconds = .2f, globalGap = 20;          // calm pass: bubbles come less often
+    public float highTierGap = 60, mediumTierGap = 120, lowTierGap = 300;
     public float memoryTankGap = 180;
     public float idleInitialDelay = 180, idleCooldown = 360, objectRepeatCooldown = 600, memoryRepeatCooldown = 600;
     public float evaluationInterval = 2, shortDuration = 2.6f, normalDuration = 3.5f, longDuration = 4.5f;

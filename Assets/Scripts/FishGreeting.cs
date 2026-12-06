@@ -23,7 +23,7 @@ public class FishGreeting : MonoBehaviour
     [Header("Who")]
     public float fullTrust = 5f;             // swims right up to the glass
     public float someTrust = 3.5f;           // comes part of the way
-    public int maxFish = 6;
+    public int maxFish = 4;                  // calm pass: a few at the glass, not the whole school
 
     [Header("How")]
     public Vector2 hoverTime = new Vector2(3.5f, 6f);
@@ -31,14 +31,15 @@ public class FishGreeting : MonoBehaviour
     public float glassHeight = 0.45f;        // 0 = bottom of the swim area, 1 = top
 
     public static FishGreeting Instance { get; private set; }
+    public static event System.Action<FishController> Arrived;   // a fish has reached the glass (mood bubbles listen)
     public bool Active => greeters.Count > 0;
 
-    class Greeter { public FishController fish; public Vector2 spot; public float until, refresh; }
+    class Greeter { public FishController fish; public Vector2 spot; public float until, refresh; public bool said; }
     readonly List<Greeter> greeters = new List<Greeter>();
     float nextIdle, lastTouch, pausedAt = -1f, pendingAt = -1f;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    static void ResetStatics() { Instance = null; SceneManager.sceneLoaded -= OnSceneLoaded; }
+    static void ResetStatics() { Instance = null; Arrived = null; SceneManager.sceneLoaded -= OnSceneLoaded; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Hook() { SceneManager.sceneLoaded -= OnSceneLoaded; SceneManager.sceneLoaded += OnSceneLoaded; TryInstall(SceneManager.GetActiveScene()); }
@@ -86,11 +87,13 @@ public class FishGreeting : MonoBehaviour
             if (g.fish == null || now >= g.until || !Free(g.fish)) { greeters.RemoveAt(i); continue; }
             g.refresh -= Time.unscaledDeltaTime;
             if (g.refresh <= 0f) { g.refresh = refreshEvery; g.fish.ApproachPoint(g.spot); }
+            if (!g.said && ((Vector2)g.fish.transform.position - g.spot).sqrMagnitude < 0.6f * 0.6f) { g.said = true; Arrived?.Invoke(g.fish); }
         }
     }
 
     static bool Touching()
     {
+        if (PhotoMode.IsActive) return false;      // photo mode: taps are on its buttons, let them keep posing
         if (Input.touchCount > 0) return true;
         return Input.GetMouseButton(0);
     }

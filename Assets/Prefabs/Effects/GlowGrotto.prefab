@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2925471637570391637
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1651246028999386062}
+  - component: {fileID: 2437847830825464934}
+  - component: {fileID: 5898957964735873253}
+  m_Layer: 0
+  m_Name: GlowGrotto
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1651246028999386062
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2925471637570391637}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2437847830825464934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2925471637570391637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327e71e07db103d469720a141165fd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterEffect
+  id: backdrop_grotto
+  displayName: Glow Grotto
+  description: A dark reef covered in living lights; waves of cyan and violet glow
+    roll across it. ANIMATED.
+  icon: {fileID: 21300000, guid: 348ecc393e11b294e8b15ab8e10dcd3c, type: 3}
+  shopArt: {fileID: 21300000, guid: 21b88e205147d084a9a80c6d7b4e1a8a, type: 3}
+  shellCost: 700
+  pearlCost: 4
+  kind: 2
+  fadeSeconds: 2
+  rarity: 2
+--- !u!114 &5898957964735873253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2925471637570391637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f018798b061aca243b924565ed3012c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Backdrop
+  scenery: {fileID: 2800000, guid: 59a374aafd5913947abe58590dd5697e, type: 3}
+  opacity: 1
+  frames:
+  - {fileID: 2800000, guid: 59a374aafd5913947abe58590dd5697e, type: 3}
+  - {fileID: 2800000, guid: 0548c29a8633c924aba9170e23a12dba, type: 3}
+  - {fileID: 2800000, guid: 8b28a9260f28cfa4cb946f34bd585bb5, type: 3}
+  - {fileID: 2800000, guid: 5b168e0f7e034914c94d83a3f45bcc6d, type: 3}
+  - {fileID: 2800000, guid: afa3a59a97646d84b88979be335e7024, type: 3}
+  - {fileID: 2800000, guid: e866c29a43ad6d742bedd797dcdb8df2, type: 3}
+  - {fileID: 2800000, guid: fd1af036e01379c4cbdbefbe810b1f95, type: 3}
+  - {fileID: 2800000, guid: 165734252f2bfdf41bebc9d6246441c5, type: 3}
+  - {fileID: 2800000, guid: cfbb00bf8c515b7438f38f5c90f86770, type: 3}
+  - {fileID: 2800000, guid: 40ab1c4c3ae7ae44b9552eee69cc26a2, type: 3}
+  - {fileID: 2800000, guid: 1b8bd05d0f4245d448ba3ed333783947, type: 3}
+  - {fileID: 2800000, guid: 032bb06055f2d5f4dacbb54f8e1b131b, type: 3}
+  fps: 5
+  drifter: []
+  drifterFps: 4
+  drifterEvery: {x: 30, y: 70}
+  drifterFirst: {x: 4, y: 10}
+  drifterSpeed: 0.35
+  drifterHeight: {x: 0.45, y: 0.75}
+  drifterAlpha: 0.9

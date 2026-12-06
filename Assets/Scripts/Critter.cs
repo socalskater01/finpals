@@ -8,3 +8,10 @@ public class Critter : ShopItem
     [Header("Critter")]
     [Min(1)] public int maxCount = 3;
 }
+
+// A critter's own behaviour script: CritterManager calls Place when it puts one in the tank.
+// index = which one of its kind this is (0, 1, 2...), e.g. to give each starfish its own colour.
+public interface ICritter
+{
+    void Place(bool dropIn, int index);
+}

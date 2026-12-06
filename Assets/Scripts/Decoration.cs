@@ -19,6 +19,8 @@ public class Decoration : ShopItem
     public Row startRow = Row.Middle;            // row when first placed
     public float halfWidth = 1.0f;               // for keeping it on screen and tapping it
     public float halfHeight = 0.6f;              // for tapping / holding it
+    [Tooltip("Seasonal decor: only in the shop during this season (0 winter, 1 spring, 2 summer, 3 autumn); -1 = always.")]
+    public int seasonOnly = -1;
 
     [System.Serializable]
     public class RotatableLayer
