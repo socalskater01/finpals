@@ -41,6 +41,10 @@ public class MerchantVisits : MonoBehaviour
     [Tooltip("Chance Sheldon brings one MYTHIC fish cosmetic (one you don't own) to the shop on a visit.")]
     [Range(0f, 1f)] public float mythicChance = 0.25f;
 
+    [Header("Tidal pets")]
+    [Tooltip("Chance Sheldon brings a TIDAL pet (the orca...) you don't own yet. Very rare on purpose.")]
+    [Range(0f, 1f)] public float tidalChance = 0.1f;
+
     // Real-world clock: the visit time is saved as a UTC timestamp, so time keeps passing while the
     // app is in the background or closed. If he came due while you were away, he arrives just after
     // you open the tank (one visit, missed visits don't stack up).
@@ -124,6 +128,8 @@ public class MerchantStock
 
     public readonly List<Deal> deals = new List<Deal>();
     public FishCosmetic mythic;                       // a MYTHIC fish cosmetic in the shop this visit (null most visits)
+    public ShopItem tidal;                            // a TIDAL pet (the orca) - only on a rare visit
+    public static ShopItem VisitingTidal { get { var m = HermitMerchant.Active; return m != null && m.Stock != null ? m.Stock.tidal : null; } }
     public int swapShells, swapLeft;
     public int mysteryPearls, mysteryLeft;
 
@@ -157,6 +163,15 @@ public class MerchantStock
             var mythics = new List<FishCosmetic>();
             foreach (var c in fc.catalog) if (c != null && c.Mythic && !fc.Owned(c)) mythics.Add(c);
             if (mythics.Count > 0) st.mythic = mythics[Random.Range(0, mythics.Count)];
+        }
+
+        // rarer still: a TIDAL pet, only in the shop while he's here
+        var cm = CritterManager.Instance;
+        if (cm != null && Random.value < cfg.tidalChance)
+        {
+            var tidals = new List<ShopItem>();
+            foreach (var c in cm.catalog) if (c != null && c.ShopRarity == FishRarity.Tidal && !cm.Full(c)) tidals.Add(c);
+            if (tidals.Count > 0) st.tidal = tidals[Random.Range(0, tidals.Count)];
         }
 
         foreach (var it in picks)

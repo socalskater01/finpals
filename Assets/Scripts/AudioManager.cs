@@ -60,6 +60,38 @@ public class AudioManager : MonoBehaviour
         sfx.PlayOneShot(clip);   // sfx.volume already reflects settings
     }
 
+    // A soft plucked note (the toys: clam drums, tide harp), `semitones` above middle-ish C.
+    // Synthesised once; a few voices so notes can ring together (a chord).
+    static AudioClip pluck;
+    AudioSource[] notes;
+    int nextNote;
+    public void PlayNote(int semitones)
+    {
+        if (sfx == null) return;
+        if (pluck == null)
+        {
+            int rate = 44100, n = rate * 7 / 10;
+            var d = new float[n];
+            for (int i = 0; i < n; i++)
+            {
+                float t = i / (float)rate, f = 261.63f;
+                float env = Mathf.Exp(-t * 5.5f) * Mathf.Min(1f, t * 400f);
+                d[i] = env * 0.32f * (Mathf.Sin(2f * Mathf.PI * f * t) + 0.35f * Mathf.Sin(4f * Mathf.PI * f * t) + 0.12f * Mathf.Sin(6f * Mathf.PI * f * t));
+            }
+            pluck = AudioClip.Create("pluck", n, 1, rate, false);
+            pluck.SetData(d, 0);
+        }
+        if (notes == null)
+        {
+            notes = new AudioSource[4];
+            for (int i = 0; i < notes.Length; i++) { notes[i] = gameObject.AddComponent<AudioSource>(); notes[i].playOnAwake = false; }
+        }
+        var src = notes[nextNote]; nextNote = (nextNote + 1) % notes.Length;
+        src.volume = sfx.volume * 0.8f;
+        src.pitch = Mathf.Pow(2f, semitones / 12f);
+        src.PlayOneShot(pluck);
+    }
+
     // Named helpers used by the game events.
     public void PlayFeed()      => PlaySfx(feedClip);
     public void PlayEat()       => PlaySfx(eatClip);

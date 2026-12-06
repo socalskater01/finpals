@@ -151,6 +151,9 @@ MonoBehaviour:
   halfWidth: 0.42
   halfHeight: 0.47
   seasonOnly: -1
+  floats: 1
+  rarity: 0
+  mythic: 0
   rotatable: []
   rotationStepDeg: 10
   minStep: 0
@@ -178,3 +181,10 @@ MonoBehaviour:
   kind: 0
   body: {fileID: 1038911980317901510}
   aim: {x: 0, y: 0.14}
+  points: []
+  frames: []
+  parts: []
+  partFrames: []
+  shells: 3
+  xp: 2
+  players: 1

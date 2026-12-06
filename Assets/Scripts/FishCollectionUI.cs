@@ -19,7 +19,7 @@ public sealed class FishCollectionUI : MonoBehaviour
     {
         for(int i=0;i<3;i++)
         {
-            int k=i;filters[i]=TankMenuStyle.Button("BookFilter"+i,transform,i*108,0,102,24,new[]{"SPECIES","VARIANTS","SPECIALS"}[i],()=>{category=(FishCollectionKind)k;selected=null;Refresh();},hitPadding:0);
+            int k=i;filters[i]=TankMenuStyle.Button("BookFilter"+i,transform,i*108,0,102,24,new[]{"SPECIES","VARIANTS","MYTHICS"}[i],()=>{category=(FishCollectionKind)k;selected=null;Refresh();},hitPadding:0);
         }
         progress=Label("BookProgress",transform,328,2,116,22,"",10);
         list=TankMenuScroll.Create(transform,0,32,158,140);
@@ -40,7 +40,7 @@ public sealed class FishCollectionUI : MonoBehaviour
         {
             TankMenuStyle.Tab(filters[i],i==(int)category);int k=i;
             bool claim=service.Entries.Any(e=>(int)e.kind==k&&(CollectionRewards.EntryClaimable(service,e)||(e.kind==FishCollectionKind.Species&&CollectionRewards.SetClaimable(service,e.species))));
-            filters[i].transform.Find("label").GetComponent<UnityEngine.UI.Text>().text=new[]{"SPECIES","VARIANTS","SPECIALS"}[i]+(claim?" •":"");
+            filters[i].transform.Find("label").GetComponent<UnityEngine.UI.Text>().text=new[]{"SPECIES","VARIANTS","MYTHICS"}[i]+(claim?" •":"");
         }
         if(!entries.Any(e=>e.key==selected))selected=entries.FirstOrDefault()?.key;
         TankMenuStyle.ClearChildren(list.Content);

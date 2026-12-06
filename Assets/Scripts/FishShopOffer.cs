@@ -23,7 +23,7 @@ public sealed class FishShopOffer : ShopItem
         }
         return count;
     }
-    public string RarityLabel=>Rarity==FishRarity.Normal?"Common":Rarity==FishRarity.UltraRare?"Ultra-Rare":Rarity.ToString();
+    public string RarityLabel=>FishRarityStyle.Label(Rarity);
     public override Sprite ShopIcon=>Species!=null?Species.ShopIcon:null;
     public void Configure(FishSpecies species,FishGenome genome,int stage,string label,int rotation)
     {

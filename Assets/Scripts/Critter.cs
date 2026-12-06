@@ -7,6 +7,8 @@ public class Critter : ShopItem
 {
     [Header("Critter")]
     [Min(1)] public int maxCount = 3;
+    public FishRarity rarity = FishRarity.Normal;     // TIDAL pets (the orca) only come with Sheldon, now and then
+    public override FishRarity ShopRarity => rarity;
 }
 
 // A critter's own behaviour script: CritterManager calls Place when it puts one in the tank.

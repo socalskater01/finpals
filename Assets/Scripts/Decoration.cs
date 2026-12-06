@@ -9,7 +9,8 @@ using UnityEngine;
 //   BACK   : by the back glass, smaller still (70%), hazed into the water, behind every fish;
 //            shifts with the phone tilt like the back of the tank
 // Hold it for 3 seconds (or open placement mode) to pick it up and move it anywhere; let go and
-// it floats back down to its row.
+// it floats back down to its row - unless it FLOATS (Olive's toys): then it stays right where you let
+// go, anywhere in the water, bobbing gently (its height above the sand is saved as its "lift").
 public class Decoration : ShopItem
 {
     public enum Row { Front = 0, Middle = 1, Back = 2 }
@@ -21,6 +22,14 @@ public class Decoration : ShopItem
     public float halfHeight = 0.6f;              // for tapping / holding it
     [Tooltip("Seasonal decor: only in the shop during this season (0 winter, 1 spring, 2 summer, 3 autumn); -1 = always.")]
     public int seasonOnly = -1;
+    [Tooltip("Stays wherever you let go of it (anywhere in the water) instead of floating down to the sand.")]
+    public bool floats;
+
+    [Header("Rarity (toys)")]
+    public FishRarity rarity = FishRarity.Normal;
+    [Tooltip("MYTHIC: hot-pink badge, rarest of all.")]
+    public bool mythic;
+    public override FishRarity ShopRarity => mythic ? FishRarity.Special : rarity;
 
     [System.Serializable]
     public class RotatableLayer
@@ -59,6 +68,7 @@ public class Decoration : ShopItem
     public bool Carried { get; private set; }
     public bool Sinking { get; private set; }
     public float HomeX { get; private set; }     // where it will come to rest (saved)
+    public float Lift { get; private set; }      // floating props: how far above the sand it stays (saved)
 
     // front row after the grass; middle row behind the grass (in front of far fish); back row behind everything
     static readonly int[] ROW_ORDER = { 20, -20, -60 };
@@ -126,7 +136,7 @@ public class Decoration : ShopItem
             for (int l = 0; l < rotatable.Length; l++) framed |= ApplyLayer(l);
         transform.localRotation = framed ? Quaternion.identity : Quaternion.Euler(0f, 0f, RotationDeg);
         PlaceAnchors(framed);
-        if (!Carried && !Sinking) { pos.y = RestY(); Draw(); }                   // keep it on the bottom
+        if (!Carried && !Sinking) { pos.y = HomeY(); Draw(); }                   // keep it on the bottom (or at its lift)
         else if (pos.y < RestY()) { pos.y = RestY(); Draw(); }
     }
 
@@ -199,7 +209,7 @@ public class Decoration : ShopItem
         bool framed = false;
         if (rotatable != null) for (int l = 0; l < rotatable.Length; l++) framed |= ApplyLayer(l);
         PlaceAnchors(framed);
-        if (!Carried && !Sinking) { pos.y = RestY(); Draw(); }
+        if (!Carried && !Sinking) { pos.y = HomeY(); Draw(); }
         else if (pos.y < RestY()) { pos.y = RestY(); Draw(); }
     }
 
@@ -212,7 +222,7 @@ public class Decoration : ShopItem
     {
         Capture();
         Carried = Sinking = false;
-        pos = new Vector2(ClampX(x), RestY());
+        pos = new Vector2(ClampX(x), HomeY());
         HomeX = pos.x;
         Draw();
         return pos.x;
@@ -233,11 +243,18 @@ public class Decoration : ShopItem
         return pos;
     }
 
-    // Let go: it floats down to the bottom from wherever it is.
+    // Let go: it floats down to the bottom from wherever it is (a floating prop just stays there).
     public void Drop()
     {
         Carried = false;
         HomeX = pos.x;
+        if (floats)
+        {
+            Lift = Mathf.Clamp(pos.y - RestY(), 0f, MaxLift());
+            pos.y = HomeY(); landT = 0f; Bubbles(2, 0.6f);
+            Draw();
+            return;
+        }
         if (pos.y <= RestY() + 0.01f) { pos.y = RestY(); Draw(); return; }
         Sinking = true; sinkSpeed = 0f; sinkT = 0f; bubbleT = 0.15f;
     }
@@ -282,7 +299,8 @@ public class Decoration : ShopItem
             var t = d.TiltOffsetPixels * ROW_TILT[(int)CurrentRow];
             off = new Vector2(Mathf.Round(t.x), Mathf.Round(t.y)) / 32f;
         }
-        transform.position = new Vector3(Snap(pos.x) + off.x, Snap(pos.y - dip) + off.y, 0f);
+        float bob = floats && !Carried && Lift > 0.05f ? Mathf.Round(Mathf.Sin(Time.time * 1.3f + HomeX) * 1.2f) / 32f : 0f;   // drifts a pixel up and down
+        transform.position = new Vector3(Snap(pos.x) + off.x, Snap(pos.y - dip) + off.y + bob, 0f);
     }
 
     void Bubbles(int n, float spread)
@@ -327,6 +345,24 @@ public class Decoration : ShopItem
         float bottom = cam != null ? cam.transform.position.y - cam.orthographicSize : -4.22f;
         float band = DepthFX.Instance != null ? DepthFX.Instance.floorDepth : 22f;
         return CurrentRow == Row.Middle ? bottom + (band * 0.5f + 1f) / 32f : bottom + (band - 3f) / 32f;
+    }
+
+    // where it stays: on the sand, or (floating props) its lift above the sand
+    float HomeY() => RestY() + (floats ? Lift : 0f);
+
+    // floating props: put it this far above its patch of sand (kept inside the water)
+    public void SetLift(float lift)
+    {
+        Capture();
+        Lift = floats ? Mathf.Clamp(lift, 0f, MaxLift()) : 0f;
+        if (!Carried && !Sinking) { pos.y = HomeY(); Draw(); }
+    }
+
+    float MaxLift()
+    {
+        var cam = Camera.main;
+        float top = cam != null ? cam.ViewportToWorldPoint(Vector3.one).y - halfHeight * RowScale - 0.25f : 3f;
+        return Mathf.Max(0f, top - RestY());
     }
 
     float RestY()

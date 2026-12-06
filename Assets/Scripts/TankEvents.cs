@@ -16,7 +16,7 @@ public static class TankEvents
 
     public static bool AnyActive =>
         GoldenVisitor.Active.Count > 0 || Jellyfish.Active.Count > 0 || HermitMerchant.Active != null || OliveMerchant.Active != null ||
-        GoldenBubbles.Busy || SandTreasure.Busy || BottleQuests.OnSand || SeaTurtleVisits.Busy;
+        GoldenBubbles.Busy || SandTreasure.Busy || BottleQuests.OnSand || SeaTurtleVisits.Busy || OrcaVisitor.Passing;
 
     // Called every frame (EconomyHub) so the quiet gap counts from when the last event ENDED.
     public static void Tick() { if (AnyActive) lastBusy = Time.time; }

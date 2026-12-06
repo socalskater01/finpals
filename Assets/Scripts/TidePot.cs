@@ -31,9 +31,13 @@ public class TidePot : MonoBehaviour
     static void ResetStatics() { Instance = null; }
 
     void Awake() { Instance = this; }
-    void OnDestroy() { Persist(); if (Instance == this) Instance = null; }
-    void OnApplicationPause(bool paused) { if (paused) Persist(); else CatchUp(); }
-    void OnApplicationQuit() { Persist(); }
+    // `loaded` guards the save: on iOS Unity sends OnApplicationPause(false) BEFORE Start. Catching up
+    // then (pot not read yet) used the time away on an empty pot and reset the clock, so the real save
+    // lost all the hours the app was closed - the pot only filled while the game was open.
+    bool loaded;
+    void OnDestroy() { if (loaded) Persist(); if (Instance == this) Instance = null; }
+    void OnApplicationPause(bool paused) { if (!loaded) return; if (paused) Persist(); else CatchUp(); }
+    void OnApplicationQuit() { if (loaded) Persist(); }
 
     void Start()
     {
@@ -49,6 +53,7 @@ public class TidePot : MonoBehaviour
         if (!PlayerPrefs.HasKey(K_UTC)) EconomyHub.SetLong(K_UTC, EconomyHub.NowUtc);
         CatchUp();
         RatePerHour = CurrentRate();
+        loaded = true;
         Refresh();
     }
 
@@ -114,6 +119,7 @@ public class TidePot : MonoBehaviour
     void Update()
     {
         float dt = Time.unscaledDeltaTime;
+        if (!loaded) return;
         if (!Placed && potRoot != null && Time.timeSinceLevelLoad > 0.4f) Place();
         rateT -= dt;
         if (rateT <= 0f) { rateT = 2f; RatePerHour = CurrentRate(); }

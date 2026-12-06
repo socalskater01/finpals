@@ -7,7 +7,8 @@ using UnityEngine;
 // A decoration already sitting in the scene (e.g. a prefab dropped in to test) is adopted as
 // that item's instance rather than duplicated.
 // Moving: hold a placed item for 3 s in the tank (TankManager) or drag it in placement mode
-// (PlacementUI) — it follows your finger anywhere and floats down to the bottom when let go.
+// (PlacementUI) — it follows your finger anywhere and floats down to the bottom when let go
+// (floating toys stay where you let go; their height is saved as "lift").
 public class DecorationManager : MonoBehaviour
 {
     public static DecorationManager Instance { get; private set; }
@@ -40,6 +41,7 @@ public class DecorationManager : MonoBehaviour
             if (item == null || !Owned(item) || !Placed(item)) continue;
             var d = Instance_(item);
             d.SetRow(SavedRow(item));
+            d.SetLift(PlayerPrefs.GetFloat(Key(item, "lift"), 0f));   // floating toys: their height in the water
             d.SetX(PlayerPrefs.GetFloat(Key(item, "x"), 0f));
             d.SetRotation(PlayerPrefs.GetInt(Key(item, "rot"), item.startStep));
         }
@@ -119,6 +121,7 @@ public class DecorationManager : MonoBehaviour
         if (item != null && Placed(item) && d != placing)          // moved in the tank: remember the spot
         {
             PlayerPrefs.SetFloat(Key(item, "x"), d.HomeX);
+            if (d.floats) PlayerPrefs.SetFloat(Key(item, "lift"), d.Lift);
             PlayerPrefs.Save();
             DailyTasks.Report("prop");
         }
@@ -133,6 +136,7 @@ public class DecorationManager : MonoBehaviour
         PlayerPrefs.SetFloat(Key(item, "x"), placing.HomeX);
         PlayerPrefs.SetInt(Key(item, "row"), (int)placing.CurrentRow);
         PlayerPrefs.SetInt(Key(item, "rot"), placing.RotationStep);
+        if (placing.floats) PlayerPrefs.SetFloat(Key(item, "lift"), placing.Lift);
         PlayerPrefs.Save();
         placing = null;
         DailyTasks.Report("prop");
@@ -172,7 +176,7 @@ public class DecorationManager : MonoBehaviour
         foreach (var item in catalog)
         {
             if (item == null) continue;
-            foreach (var w in new[] { "owned", "placed", "x", "front", "row", "rot" }) PlayerPrefs.DeleteKey(Key(item, w));
+            foreach (var w in new[] { "owned", "placed", "x", "front", "row", "rot", "lift" }) PlayerPrefs.DeleteKey(Key(item, w));
         }
         PlayerPrefs.Save();
     }

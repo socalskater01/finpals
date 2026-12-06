@@ -8,6 +8,8 @@ using UnityEngine;
 //   FOOD  : packs of special fish food (bloodworms, brine shrimp, algae wafers, golden flakes)
 //   GARDEN: live plants that grow (Sea Fern, Coral Bloom, Glow Kelp) and PLANT FOOD
 //   FRIENDS: toys the fish play with (hoop, ball) and the CLEANER SHRIMP
+//   TOYS  : this visit's pick of RARE / ULTRA RARE / MYTHIC toys (a few each visit, only ones you
+//           don't own yet; mythic ones turn up on about a third of her visits)
 // Each visit one thing is on special (25% off). Her plants / toys / shrimp are only sold by her
 // (ShopItem.soldByOlive); once you own them they're in your DECOR / CRITTERS lists as usual.
 // Added by EconomyHub (tank only). Key: pf_olive_next_utc.
@@ -123,7 +125,12 @@ public class OliveVisits : MonoBehaviour
 // Everything Olive sells, and this visit's special.
 public class OliveStock
 {
-    public enum Tab { Food, Garden, Friends }
+    public enum Tab { Food, Garden, Friends, Toys }
+
+    // Olive's special toys by rarity (Resources/CareItems/Toy_*.prefab)
+    public static readonly string[] RARE_TOYS = { "toy_rings", "toy_slide", "toy_pinwheel" };
+    public static readonly string[] ULTRA_TOYS = { "toy_drums", "toy_disco", "toy_race" };
+    public static readonly string[] MYTHIC_TOYS = { "toy_moonhoop", "toy_comet", "toy_harp", "toy_geyser" };
     public enum What { FoodPack, PlantFood, Decor, Critter }
 
     public class Ware
@@ -154,6 +161,7 @@ public class OliveStock
         st.Item(Tab.Friends, "toy_hoop");
         st.Item(Tab.Friends, "toy_ball");
         st.Item(Tab.Friends, "cleaner_shrimp");
+        st.ToyPicks();
 
         // one thing a quarter off this visit (something you can actually buy)
         var pool = st.wares.FindAll(w => w.what != What.Decor || !ShopGate.Owns(w.item));
@@ -165,6 +173,36 @@ public class OliveStock
             if (st.special.pearls > 1) st.special.pearls = Mathf.Max(1, Mathf.RoundToInt(st.special.pearls * 0.75f));
         }
         return st;
+    }
+
+    // this visit's toys: 2 rare, usually an ultra rare, sometimes a mythic; topped up to 4 (never mythic)
+    void ToyPicks()
+    {
+        var rare = Unowned(RARE_TOYS); var ultra = Unowned(ULTRA_TOYS); var mythic = Unowned(MYTHIC_TOYS);
+        var picks = new List<string>();
+        for (int i = 0; i < 2 && rare.Count > 0; i++) { picks.Add(rare[0]); rare.RemoveAt(0); }
+        if (ultra.Count > 0 && Random.value < 0.75f) { picks.Add(ultra[0]); ultra.RemoveAt(0); }
+        if (mythic.Count > 0 && Random.value < 0.35f) { picks.Add(mythic[0]); mythic.RemoveAt(0); }
+        var rest = new List<string>(rare); rest.AddRange(ultra);
+        while (picks.Count < 4 && rest.Count > 0) { picks.Add(rest[0]); rest.RemoveAt(0); }
+        // rarer last, like a little treasure at the end of the row
+        picks.Sort((a, b) => Tier(a).CompareTo(Tier(b)));
+        foreach (var id in picks) Item(Tab.Toys, id);
+    }
+
+    static int Tier(string id) => System.Array.IndexOf(MYTHIC_TOYS, id) >= 0 ? 2 : System.Array.IndexOf(ULTRA_TOYS, id) >= 0 ? 1 : 0;
+
+    static List<string> Unowned(string[] ids)
+    {
+        var dm = DecorationManager.Instance;
+        var list = new List<string>();
+        foreach (var id in ids)
+        {
+            var it = dm != null ? dm.catalog.Find(d => d != null && d.id == id) : null;
+            if (it != null && !dm.Owned(it)) list.Add(id);
+        }
+        for (int i = list.Count - 1; i > 0; i--) { int j = Random.Range(0, i + 1); var t = list[i]; list[i] = list[j]; list[j] = t; }
+        return list;
     }
 
     void Food(FishFood.Kind k, int n, int shells, int pearls)

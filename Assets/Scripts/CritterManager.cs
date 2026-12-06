@@ -17,7 +17,7 @@ public class CritterManager : MonoBehaviour
     void Awake()
     {
         Instance = this;
-        foreach (var c in Resources.LoadAll<Critter>("CareItems"))    // OLIVE's cleaner shrimp
+        foreach (var folder in new[] { "CareItems", "Tidal" }) foreach (var c in Resources.LoadAll<Critter>(folder))   // OLIVE's shrimp + the TIDAL pets (orca)
             if (c != null && !catalog.Exists(x => x != null && x.id == c.id)) catalog.Add(c);
     }
 

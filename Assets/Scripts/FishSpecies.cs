@@ -16,6 +16,9 @@ public class FishSpecies : ShopItem
     [Tooltip("Each new one comes in a random vivid colour (e.g. the Rainbow Seahorse).")]
     public bool randomColour;
 
+    // the species' tier in the shop (display only: Common / Uncommon / Rare)
+    public override FishRarity ShopRarity => FishShopCatalog.AdultTier(id);
+
     // give a brand new fish of this species its look (random colour species get theirs here)
     public static void NewLook(GameObject fish, float naturalVariation = 0.025f)
     {

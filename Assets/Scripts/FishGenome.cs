@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 
 // Append-only allele IDs are sprite-layer keys, not neural inputs or gameplay stats.
-public enum FishRarity { Normal, Uncommon, Rare, UltraRare, Special }
+public enum FishRarity { Normal, Uncommon, Rare, UltraRare, Special, Tidal }   // Special = MYTHIC; Tidal = above mythic (items only, never genes)
 public enum FishPattern { Plain, Stripes, Spots, Bands, Marble, Speckle, Mosaic, Constellation }
 public enum FishEye { Standard, Round, Bright, Star }
 public enum FishEffect { None, SoftGlow, Iridescent, Starlight }

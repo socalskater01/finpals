@@ -10,6 +10,7 @@ public static class ShopGate
         if (item == null) return false;
         if (Owns(item)) return true;
         if (item.soldByOlive) return false;
+        if (item.ShopRarity == FishRarity.Tidal) return MerchantStock.VisitingTidal == item;   // only while Sheldon has it
         var d = item as Decoration;
         if (d != null && d.seasonOnly >= 0 && d.seasonOnly != FishCosmetic.CurrentSeason) return false;
         return true;

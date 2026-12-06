@@ -44,7 +44,7 @@ public class OliveShopUI : MonoBehaviour
         "ONE MORE FOR THE GARDEN!",
     };
     static readonly string[] SHORT = { "OH DEAR, NOT QUITE ENOUGH SHELLS.", "A PEARL SHORT, I'M AFRAID. NEXT TIME!" };
-    static readonly string[] TABS = { "FOOD", "GARDEN", "FRIENDS" };
+    static readonly string[] TABS = { "FOOD", "GARDEN", "FRIENDS", "TOYS" };
 
     class Card { public OliveStock.Ware ware; public Image box, icon; public Text name, sub, btnLabel; public Button btn; public Transform t; }
 
@@ -52,7 +52,7 @@ public class OliveShopUI : MonoBehaviour
     RectTransform panel;
     Image portrait;
     Text speech, shellText, pearlText, timerText;
-    readonly Button[] tabs = new Button[3];
+    readonly Button[] tabs = new Button[4];
     readonly Card[] cards = new Card[4];
     Sprite[] pIdle, pWave;
     string said = "";
@@ -137,9 +137,14 @@ public class OliveShopUI : MonoBehaviour
             case OliveStock.What.Critter:
                 var cm = CritterManager.Instance; var cr = (Critter)w.item;
                 return cm == null ? "" : "HAVE " + cm.Count(cr) + "/" + cr.maxCount;
-            default: return ShopGate.Owns(w.item) ? "IN YOUR TANK" : w.tab == OliveStock.Tab.Garden ? "GROWS SLOWLY" : "A FISH TOY";
+            default:
+                if (ShopGate.Owns(w.item)) return "IN YOUR TANK";
+                if (w.tab == OliveStock.Tab.Garden) return "GROWS SLOWLY";
+                return FishRarityStyle.Coloured(w.item.ShopRarity) ? RarityWord(w.item) : "A FISH TOY";
         }
     }
+
+    static string RarityWord(ShopItem it) => FishRarityStyle.Label(it.ShopRarity).ToUpperInvariant();
 
     static bool SoldOut(OliveStock.Ware w)
     {
@@ -154,6 +159,7 @@ public class OliveShopUI : MonoBehaviour
         bool gone = SoldOut(w);
         bool can = !gone && Wallet.CanAfford(w.shells, w.pearls);
         c.sub.text = Have(w);
+        c.sub.color = w.item != null && FishRarityStyle.Coloured(w.item.ShopRarity) && !gone ? ShopItemCard.Accent(w.item) : MUTED;   // rarity line in its colour
         c.btnLabel.text = gone ? (w.what == OliveStock.What.Critter ? "FULL" : "OWNED") : "BUY";
         GoldPrimaryButton.Apply(c.btn, can, FinpalsUITheme.Current.ButtonDisabled, DIM, MUTED);
         c.icon.color = gone ? new Color(1, 1, 1, 0.4f) : Color.white;
@@ -240,10 +246,10 @@ public class OliveShopUI : MonoBehaviour
         speech = PixelUI.Label("Line", p, 114, 44, PW - 128, 52, "", TEXT);
         speech.horizontalOverflow = HorizontalWrapMode.Wrap;
 
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < TABS.Length; i++)
         {
             int k = i;
-            tabs[i] = PixelUI.Button("Tab" + i, p, 8 + i * 72, 106, 68, 16, TABS[i], () => { AudioManager.Instance?.PlayButton(); SelectTab(k); });
+            tabs[i] = PixelUI.Button("Tab" + i, p, 8 + i * 66, 106, 62, 16, TABS[i], () => { AudioManager.Instance?.PlayButton(); SelectTab(k); });
         }
         timerText = PixelUI.Label("Timer", p, PW - 122, 110, 114, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperRight);
         for (int i = 0; i < 4; i++) cards[i] = BuildCard(p, 8 + i * (CW + 4), 128);
@@ -302,6 +308,9 @@ public class OliveShopUI : MonoBehaviour
         PixelUI.Place(c.name.rectTransform, 2, 41, CW - 4, lines == 1 ? 9 : 22);
         PixelUI.Place(c.sub.rectTransform, 2, lines == 1 ? 55 : 67, CW - 4, 9);
         c.name.color = w == stock.special ? SALE : TEXT;
+        // rare and up: the card rim and the rarity line in the rarity colour
+        bool rare = w.item != null && FishRarityStyle.Coloured(w.item.ShopRarity);
+        PixelUI.SetBoxColors(c.box.GetComponent<Image>(), CARD, rare ? ShopItemCard.Accent(w.item) : DIM);
         if (w == stock.special)
         {
             var tag = PixelUI.Box("$Tag", c.t, CW - 30, 3, 27, 11, SALE, SALE);

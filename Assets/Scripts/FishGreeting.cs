@@ -79,7 +79,7 @@ public class FishGreeting : MonoBehaviour
         if (Touching()) { lastTouch = now; if (Active) Stop(); ScheduleIdle(); return; }
 
         if (pendingAt >= 0f && now >= pendingAt) { pendingAt = -1f; Greet(); }
-        else if (!Active && now >= nextIdle && now - lastTouch >= idleGreetEvery.x * 0.5f) { Greet(); ScheduleIdle(); }
+        else if (!Active && !OrcaVisitor.Passing && now >= nextIdle && now - lastTouch >= idleGreetEvery.x * 0.5f) { Greet(); ScheduleIdle(); }
 
         for (int i = greeters.Count - 1; i >= 0; i--)
         {

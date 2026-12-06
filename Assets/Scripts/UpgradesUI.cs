@@ -131,6 +131,7 @@ public class UpgradesUI : MonoBehaviour
                 usable = cm == null || !cm.Full(cr);
                 action = usable ? "BUY" : "FULL";
                 state = "IN TANK " + n + "/" + cr.maxCount;
+                if (cr.ShopRarity == FishRarity.Tidal) { action = usable ? "BUY" : "OWNED"; state = n > 0 ? "VISITS EVERY 3 MIN" : "THIS VISIT ONLY"; }
             }
             else
             {
@@ -261,9 +262,11 @@ public class UpgradesUI : MonoBehaviour
         {
             // seahorses, then helpers (snail, starfish), then pets (baby turtle, octopus den)
             var fs = FishShop.Instance;
-            if (fs != null && (critterType == 0 || critterType == 1)) foreach (var item in fs.Offers) if (item != null && IsSeahorse(item)) list.Add(item);
             var cm = CritterManager.Instance;
-            if (cm != null) foreach (var item in cm.catalog) if (item != null && ShopGate.Listed(item) && (critterType == 0 || critterType == (IsPet(item) ? 3 : 2))) list.Add(item);
+            // Sheldon's TIDAL pet (only now and then) goes right at the top
+            if (cm != null) foreach (var item in cm.catalog) if (item != null && item.ShopRarity == FishRarity.Tidal && ShopGate.Listed(item) && (critterType == 0 || critterType == (IsPet(item) ? 3 : 2))) list.Add(item);
+            if (fs != null && (critterType == 0 || critterType == 1)) foreach (var item in fs.Offers) if (item != null && IsSeahorse(item)) list.Add(item);
+            if (cm != null) foreach (var item in cm.catalog) if (item != null && item.ShopRarity != FishRarity.Tidal && ShopGate.Listed(item) && (critterType == 0 || critterType == (IsPet(item) ? 3 : 2))) list.Add(item);
             var dm = DecorationManager.Instance;
             if (dm != null && (critterType == 0 || critterType == 3)) foreach (var item in dm.catalog) if (item != null && IsCreature(item) && ShopGate.Listed(item)) list.Add(item);
         }
@@ -272,7 +275,7 @@ public class UpgradesUI : MonoBehaviour
         bool effects = CurrentCategory == Category.Effects;
         filter.gameObject.SetActive(fishCategory || CurrentCategory == Category.Critters || effects);
         buy.gameObject.SetActive(CurrentCategory == Category.Effects);
-        string[] rarityNames = { "COMMON", "UNCOMMON", "RARE", "ULTRA-RARE", "SPECIAL" };
+        string[] rarityNames = { "COMMON", "UNCOMMON", "RARE", "ULTRA RARE", "MYTHIC" };
         filter.transform.Find("label").GetComponent<Text>().text = fishCategory ? "RARITY: " + (RarityFilter < 0 ? "ALL" : rarityNames[RarityFilter]) :
             "TYPE: " + (effects ? EFFECT_TYPES[effectType] : CRITTER_TYPES[critterType]);
         TankMenuStyle.Tab(filter, fishCategory ? RarityFilter >= 0 : effects ? effectType != 0 : critterType != 0);
@@ -312,7 +315,7 @@ public class UpgradesUI : MonoBehaviour
     // Creatures sold under CRITTERS even though they're placed like a decoration (the octopus den).
     public static bool IsCreature(ShopItem item) => item is Decoration && item.GetComponent<OctopusDenFx>() != null;
     // Pets (vs helpers) among the critters: the baby turtle, the octopus.
-    public static bool IsPet(ShopItem item) => item.GetComponent<BabyTurtle>() != null || IsCreature(item);
+    public static bool IsPet(ShopItem item) => item.GetComponent<BabyTurtle>() != null || item.GetComponent<OrcaVisitor>() != null || IsCreature(item);
     public static bool IsSeahorse(FishShopOffer offer) => offer.Species.id == "seahorse" || offer.Species.id == "pygmy" || offer.Species.id == "seadragon";
 
     bool Owned(ShopItem item)
