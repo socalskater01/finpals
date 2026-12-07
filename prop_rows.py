@@ -1,4 +1,7 @@
-"""Smaller copies of every prop frame, for props placed in the MIDDLE (85%) and BACK (70%) rows.
+"""OBSOLETE since the HD pass: Decoration no longer uses the Row85/Row70 copies (depth is a runtime
+scale now) and those folders were deleted. Kept only for reference.
+
+Smaller copies of every prop frame, for props placed in the MIDDLE (85%) and BACK (70%) rows.
 
     python prop_rows.py        (reads props_row_list.txt — written by the Unity setup step)
 

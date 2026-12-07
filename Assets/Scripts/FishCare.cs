@@ -237,7 +237,7 @@ public class FishCare : MonoBehaviour
         if (r.want == Want.Play && !toys) r.want = Want.Pet;
         string art = r.want == Want.Food ? "req_food" : r.want == Want.Pet ? "req_pet" : r.want == Want.Play ? "req_play"
                    : r.food == FishFood.Kind.Bloodworm ? "req_worm" : r.food == FishFood.Kind.Brine ? "req_brine"
-                   : r.food == FishFood.Kind.Wafer ? "req_wafer" : "req_flakes";
+                   : r.food == FishFood.Kind.Wafer ? "req_wafer" : r.food == FishFood.Kind.Golden ? "req_golden" : "req_flakes";
         var go = new GameObject("Request bubble");
         r.bubble = go.AddComponent<SpriteRenderer>();
         r.bubble.sprite = Resources.Load<Sprite>("Care/" + art);

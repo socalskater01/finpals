@@ -448,6 +448,9 @@ def seasonal():
 
 
 if __name__ == "__main__":
+    import sys
+    if "--1x" not in sys.argv:
+        raise SystemExit("care art is HD now: run olive_hd_art.py, care_hd_art.py, request_bubbles_art.py, toys_hd_art.py (and hd_pipeline.py for the food icons). Use --1x to redraw the old 32-PPU originals.")
     olive_all()
     foods()
     plants()

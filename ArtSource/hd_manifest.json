@@ -60,161 +60,141 @@
    "path": "Assets/Art/Care/plant_coral_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d0937f0560749dd8b345c6c3d670e8772a095bd9",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "ce9ad69e29312bec0b42cd18a50bad1138eb27a3"
   },
   {
    "path": "Assets/Art/Care/plant_fern_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fede808fc61260bfd65638b5560a46db5f4aa566",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "0969daa99a4e162f0c8f12a33bd4a8bffa84c274"
   },
   {
    "path": "Assets/Art/Care/plant_kelp_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "445c7d90648ecd3d457982af60a79cadce294572",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "f24ad0a1b538a144241486662affbf60d928c204"
   },
   {
    "path": "Assets/Art/Care/season_blossom_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "91e15720a1b936f1a23c8639217a9fb13d17ed0b",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "16a48cb9f61c1f969919ed72a47aee455735db73"
   },
   {
    "path": "Assets/Art/Care/season_pail_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ae96751c222c0ed401ff801146d0d17e808f5994",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "abf64361661186b2964b8c8d1b48f8b38a978f19"
   },
   {
    "path": "Assets/Art/Care/season_pumpkin_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "180e286d954050915a2d7feb799dc3e2dc5cfc9f",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "65b17bb549cd1f9390ac4ae649c58a30052b888c"
   },
   {
    "path": "Assets/Art/Care/season_snowman_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "67f274952e01cf9edeb82efa4dafea1522703841",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "48b2f03868d148a3b169af798d38cf807c826f0b"
   },
   {
    "path": "Assets/Art/Care/shrimp_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f5fb337f9915876c8d7a35a4e99d4f173b9c1b53",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "92def47e05296681e7317c82bae861db469b9ed3"
   },
   {
    "path": "Assets/Art/Care/toy_ball_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "82d59a838369fe317fdd5bff49d281e48bb0c21a",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "f1753bcc4d0b44936e81de8a6b0a862d7496e325"
   },
   {
    "path": "Assets/Art/Care/toy_comet_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7755fd3fb3be86e102d6e0c44a271df4db422e91",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "3d8d6799eca7440e74231eae90e2b51339d6d6a0"
   },
   {
    "path": "Assets/Art/Care/toy_disco_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "39af4e31b96637608b53a1b04e9acdf83ab5b814",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "15bc79574c27e5f53fbdffb2d6c41dfe27136d57"
   },
   {
    "path": "Assets/Art/Care/toy_drums_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8b4f604885a5ec8f29a3b7b9d764e16165324287",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "ba13476b1dedfa54afd5170f8a9becb9ee3ece54"
   },
   {
    "path": "Assets/Art/Care/toy_geyser_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "35f37f43a12f741d1b4bede63b47925b68b108a9",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "af010909ca648505ee0f8d737cde4cc8e458a69b"
   },
   {
    "path": "Assets/Art/Care/toy_harp_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "33cb888c2dbaa18264ba4c5d267ff5bf60745511",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "afa076540c8b23d7b1523aff4119db1bf1862061"
   },
   {
    "path": "Assets/Art/Care/toy_hoop_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "58a115759437fad9b533127c7d893263c1adb99e",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "96e91a58f3b2e36820fce433c50d5f0ab9b2e3bf"
   },
   {
    "path": "Assets/Art/Care/toy_moonhoop_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "00b935570cf40f96c3eb5a7a2f66c57f07b04db9",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "5be1014c952852358588c6bad9f9f75bca42e19a"
   },
   {
    "path": "Assets/Art/Care/toy_pinwheel_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cc5303100f598a7be2d0f09949cf5091d6055878",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "2f8317d4ff6e96f9988008bfa850aa7de6bb9b0b"
   },
   {
    "path": "Assets/Art/Care/toy_race_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9865d6c6aba4e54eec4cea3f32f19f0dda8e1e8b",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "94f9d3e1f44b050556ea6ddd6232fa8e80111dcc"
   },
   {
    "path": "Assets/Art/Care/toy_rings_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8b23734524a98c8931431afcb786f0bf12b79b98",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "f4f0ab81d6dfe7166aebb9162eed69f3163062ee"
   },
   {
    "path": "Assets/Art/Care/toy_slide_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f1f3e846fba6b88e3c0950f593d32c788f5a9a78",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "809425bc6eb6d548be303fc879523f31270d56bb"
   },
   {
    "path": "Assets/Art/Cosmetics/buddy_bubble_art.png",
@@ -847,9 +827,8 @@
    "path": "Assets/Art/Decor/Castle/castle_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "efb4b2acbfe67fb9694179188146343c3595e046",
-   "w1x": 150,
-   "h1x": 110
+   "mode": "native",
+   "out_hash": "61bf2aa5010aacee52b9cd59948fdd1207a0b3a2"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest.png",
@@ -1157,9 +1136,8 @@
    "path": "Assets/Art/Decor/Chest/chest_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "959362e5d8a84c2b6cc235e8a91bc6a1e8df9b6c",
-   "w1x": 64,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "94ea07d9038ff3eff6a4296dc21d6e25c00437e4"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam.png",
@@ -1320,9 +1298,8 @@
    "path": "Assets/Art/Decor/Clam/clam_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f2e692eff05c05ca1d99ae15b95347bfccb1df74",
-   "w1x": 34,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "461a35189804d667d513f7dd8b20dce747def52a"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal.png",
@@ -1434,9 +1411,8 @@
    "path": "Assets/Art/Decor/Crystal/crystal_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fb617d7ab2d7de6c7583911dc2266372a31e28ad",
-   "w1x": 76,
-   "h1x": 76
+   "mode": "native",
+   "out_hash": "ea40306ca2f97c6ee12a150ec14c05eea9140e7a"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet.png",
@@ -1548,9 +1524,8 @@
    "path": "Assets/Art/Decor/Helmet/helmet_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fc27f41f99fdd96f8f81811d4fae6435429b344b",
-   "w1x": 34,
-   "h1x": 22
+   "mode": "native",
+   "out_hash": "2b6eafde7ec4e59121f0c82cb42fbbd342d85718"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden.png",
@@ -1768,41 +1743,36 @@
    "path": "Assets/Art/Decor/OysterBed/oysters_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d16c92b050c9739811e901990ec21ef4669ef656",
-   "w1x": 30,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "d4678aae7b12fddfc1ada2f48467a981281a0ef2"
   },
   {
    "path": "Assets/Art/Decor/Seasonal/blossom.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f6b6b4b4c92094cf7ea11593759e2e867b4aba3f",
-   "w1x": 30,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "0abc9023b1b5287d71dc01097eec40cc6bd0c07e"
   },
   {
    "path": "Assets/Art/Decor/Seasonal/pail.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "28b3386ad9f20cff21259933da809a081782726d",
-   "w1x": 24,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "64544fa838d781042a0c065f25cedaedc356c1ac"
   },
   {
    "path": "Assets/Art/Decor/Seasonal/pumpkin.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cc7f17a6d59121ebe5f8c903454eef81b54afa55",
-   "w1x": 24,
-   "h1x": 20
+   "mode": "native",
+   "out_hash": "8cd79afbcfa35f05e39718be1c865ac6beebf918"
   },
   {
    "path": "Assets/Art/Decor/Seasonal/snowman.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6a0530088d2b0d068f3397fa9d827f4ce17c129a",
-   "w1x": 26,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "dcf2f57ba5259e6d63502bc0d9853a6220d80d8f"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo.png",
@@ -1816,9 +1786,8 @@
    "path": "Assets/Art/Decor/UFO/ufo_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "55f69356c9580b567fcaf916c87771e7f5dfb75a",
-   "w1x": 110,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "f75ba595ea4112f9a6fbc715a153ea621858f59c"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights.png",
@@ -2120,9 +2089,8 @@
    "path": "Assets/Art/Decor/Volcano/volcano_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0a040170e7d2cd919b4d3dd14dd7ada5e3daf978",
-   "w1x": 96,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "471ba72ad9c1634271d4255929b5028fda700d67"
   },
   {
    "path": "Assets/Art/Depth/shadow_0.png",
@@ -3886,9 +3854,8 @@
    "path": "Assets/Art/Gift/chest_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "23281e3e9b5d7c52523883255755caef28b32a70",
-   "w1x": 56,
-   "h1x": 30
+   "mode": "native",
+   "out_hash": "ccf19cb9ed952ac6a5283ddfb8dfc2b09e7d8c11"
   },
   {
    "path": "Assets/Art/Gift/coin_0.png",
@@ -4002,9 +3969,8 @@
    "path": "Assets/Art/Jelly/jelly_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d99d8c8a3b9813e017b38e9f8883d37b5ee87a42",
-   "w1x": 40,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "560618165d01b67a4b3ba4d26531bf769011105b"
   },
   {
    "path": "Assets/Art/Snail/slime.png",
@@ -4615,49 +4581,43 @@
    "path": "Assets/Resources/Care/fx_crown.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "af20761beb4104de4dceefebfa837c36a56cab6c",
-   "w1x": 7,
-   "h1x": 4
+   "mode": "native",
+   "out_hash": "9dbd3197493ed7a28c61c6f53bd57889ea21ade9"
   },
   {
    "path": "Assets/Resources/Care/fx_fleck.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c0ebe579c44628a5fd46b375fde66645713c8643",
-   "w1x": 3,
-   "h1x": 3
+   "mode": "native",
+   "out_hash": "5df4936c41ba2ac1b9ff6d7845ad836f3c9588b2"
   },
   {
    "path": "Assets/Resources/Care/fx_note.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e2dbc6875c543d498fd6751a785dc81d467d60a2",
-   "w1x": 4,
-   "h1x": 5
+   "mode": "native",
+   "out_hash": "017e8b53005b9c0f2e7cf6ddd741486b1d1a8ceb"
   },
   {
    "path": "Assets/Resources/Care/fx_ring.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a8cb74e2a5611af827f0481c1040b0e3c67b0a08",
-   "w1x": 18,
-   "h1x": 9
+   "mode": "native",
+   "out_hash": "b70b5e14a40eda1249f106cb3c8bd01c45edf5ac"
   },
   {
    "path": "Assets/Resources/Care/fx_star_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d752c94f3df8766829892fb0fe655746d7a02ada",
-   "w1x": 3,
-   "h1x": 3
+   "mode": "native",
+   "out_hash": "ce9a46266ee70ae67c9873c2e24f65180bdeb4bc"
   },
   {
    "path": "Assets/Resources/Care/fx_star_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7903bbb9fa85e7334c0724519c3159afa6af092b",
-   "w1x": 3,
-   "h1x": 3
+   "mode": "native",
+   "out_hash": "7903bbb9fa85e7334c0724519c3159afa6af092b"
   },
   {
    "path": "Assets/Resources/Care/olive_bubble.png",
@@ -4671,505 +4631,449 @@
    "path": "Assets/Resources/Care/party_hat.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "290e998d7f34e6b1b4dc4aae92585299f57a8e97",
-   "w1x": 7,
-   "h1x": 8
+   "mode": "native",
+   "out_hash": "bff3356e68d234ad909c768152c7940dbc16d7b4"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_0_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8c38b8f7b56a318f8670ca0040bf4938e85a7018",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "b86bd426260c94df32632d48abc3070b035e73b4"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_0_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8c38b8f7b56a318f8670ca0040bf4938e85a7018",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "f793044c44d387152444dff5c532b715544eac4d"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_1_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9ce0256da165bfe600d343047a0ae7ae48aee9cc",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "632ac55edfe713bbecfd38ef5a96e05dbc2a0171"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_1_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "533a32c4c1686ae5143e38964714b8426091d14d",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "73b29fe784a6050f95835a967ef8a1b637d6a57c"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_2_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6f7032ac43ebbc64106bbbe924481cb5462251c3",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "ef50c24c28b600cdd6969b50adfc8665f881f132"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_2_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c932db276ce03584ae30f89ee6955f8e47d35684",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "f09dcbfe7e0aadd0e33f00127455605fbb62b2a7"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_3_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "43d31e5eec915362b914e24362ce2d7273e95a48",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "572fb26f0b9f6921853f754b87dbd51e93e6a10c"
   },
   {
    "path": "Assets/Resources/Care/plant_coral_3_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d87376d0ce82b974b6b37030a4879707aef997c9",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "e39129a28e834d6b827d16f7bab2b79dd7e4b7a9"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_0_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "07b81127d036f3e1a0c2c7df0c90d470749e78dd",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "dc17c860b8df198f352b4acce4210d0a28abe85d"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_0_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "07b81127d036f3e1a0c2c7df0c90d470749e78dd",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "87d7d369ca96f7c341dbc442692a52c4f213267f"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_1_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d3119e9372b6fe22c1fee84d41d9636eb5764689",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "05a2f3edab92371801e9086e72e613ca482c923f"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_1_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "62f2bb36ffbfdc70937cb991edc13381da2490a0",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "eb0b2442848d1ed0be5d0cb25a5bba3e03ec57fb"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_2_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bf7ec79fa7297fd3efe84522631573e91970d0e5",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "cdba1707a69aca6b643fe703eaa0c60da95fcf19"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_2_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4a827133b6d16095e616d4935c5562b514929fb8",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "3e9a6edaa86d8d7b7ecfc8b818947d7c8e1518a5"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_3_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f14efc0e36d9f728962c13358764c5ab85ecfc87",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "0e9a15276ccebe18dfe13cf9e06519d39f334a6b"
   },
   {
    "path": "Assets/Resources/Care/plant_fern_3_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "59c952cd58c5f6bf01f5564ee574710e40ead7ce",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "acf0a9f2ef739f5bc17e7ca979f26541027b9d1e"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_0_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e59077fc1bebfa2f54f0c46087b3d8b0cf3be310",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "4d8f2a4aec2d3162738ca6285cd53046eb4f0d9f"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_0_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ec46c193ecd3c1696c2b80bee42b22bb26f7d1bf",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "e62f33906c1abded5031feb6ab53373f66ea902e"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_1_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f5e8062cf1b7d8198c5339cc22a1ae4b7fd755e4",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "b8683c862a633dfb138a9741fb36e9590d838b3a"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_1_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6d7b95fabd4cff5b4d4abc52975f01bf48d92af7",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "edb3a43524c200038d8173c4cd03247f6a522d2f"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_2_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1d3ed2ad9c010b147a8671dd9a07f5a19fe106cd",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "4ab77415d38b9f9b0801fb74511284b40d8c5a7b"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_2_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fa474263228a1563da8261519a0aa5bf15bd10b5",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "a65d5e6b2b24187d4a4dad9772bc427820bcf669"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_3_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d493a6bc9235ba03258594c1f7fa92bd1f4aa6af",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "ff10cc685d9ab6012b7c1d61ed3b00281526af4c"
   },
   {
    "path": "Assets/Resources/Care/plant_kelp_3_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a51f66d4ca27caafdceffa8541e56be84bfaf1df",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "251d4fb05fc45e7d037f28775eaccb41af436e21"
   },
   {
    "path": "Assets/Resources/Care/req_brine.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6814a1ab138d3d84b30226ccdb17a343fa8a67b0",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "2382d000ab1c59d85756bf35db4abaa111c8f6b1"
   },
   {
    "path": "Assets/Resources/Care/req_flakes.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "21bbadcdcde6252c98896ea6754f73a88f342169",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "128d74483972aa481c0a1707c08930e95dd2ef3e"
   },
   {
    "path": "Assets/Resources/Care/req_food.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7ded437f9960c1c40b362f603b38f88dcf10b19d",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "b45aed07e0d92e6a82596f094e7559649c29983e"
+  },
+  {
+   "path": "Assets/Resources/Care/req_golden.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1a20ca3ef5e2486fbe0a70befdbd17774469c8e4"
   },
   {
    "path": "Assets/Resources/Care/req_pet.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f1fb17b58448757136c5dec1779723140c213015",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "1bed64299461fe601de1bc60ae62fbf77a30d69b"
   },
   {
    "path": "Assets/Resources/Care/req_play.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "50f9e397b33bed0c2058f48e08173f78fee91d29",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "1a0eebebdaa3ed526001b00c976e5411f5294a99"
   },
   {
    "path": "Assets/Resources/Care/req_wafer.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2cc16a7ac399218874a20f3f51daf21c7c4f80c0",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "d5ea138ee176c73591d2a1ace00342379210e287"
   },
   {
    "path": "Assets/Resources/Care/req_worm.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b1ec279cb1497efc3fa074ec6d6b328c121e9df8",
-   "w1x": 14,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "418300ba0e5aa516677b1fa5958585050a9e165f"
   },
   {
    "path": "Assets/Resources/Care/shrimp_pick_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b1d321351d61a08ccd1dd02d91952fb3e1194d2c",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "f61258d030eafea7334069b36a843fef60af76bd"
   },
   {
    "path": "Assets/Resources/Care/shrimp_pick_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e819225798004fa709189eeae1064b308cf2a96c",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "dd1315e7506c3a0c6face3a6e3a1a276dd5bea6e"
   },
   {
    "path": "Assets/Resources/Care/shrimp_walk_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c5af842c90adba7bbecfb25cb8679b3f71b2696f",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "781ad1889d753c1d0e1cc7db14b1771e07a2be99"
   },
   {
    "path": "Assets/Resources/Care/shrimp_walk_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f6382642bb3e9c33ad1043e54a8e660bb9095d12",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "28dd3d11a891486d0e95d55cb8f458eda8cd302d"
   },
   {
    "path": "Assets/Resources/Care/shrimp_walk_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c5af842c90adba7bbecfb25cb8679b3f71b2696f",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "781ad1889d753c1d0e1cc7db14b1771e07a2be99"
   },
   {
    "path": "Assets/Resources/Care/shrimp_walk_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f6382642bb3e9c33ad1043e54a8e660bb9095d12",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "28dd3d11a891486d0e95d55cb8f458eda8cd302d"
   },
   {
    "path": "Assets/Resources/Care/toy_ball.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d007a6e0c0cd23fdb4899279ad8f5a15de48a020",
-   "w1x": 9,
-   "h1x": 9
+   "mode": "native",
+   "out_hash": "648fe4964ca9acf0cb980756cd4e5ab81cc10604"
   },
   {
    "path": "Assets/Resources/Care/toy_comet.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "832fbf4b2c0e99a7f4f93e08bfbdaa19d1b6a3be",
-   "w1x": 12,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "6d2a5771584c0787031b13cb137c3226bb3a4bdd"
   },
   {
    "path": "Assets/Resources/Care/toy_comet_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5d39aa7be52fcdee2fdc3e4a7c0fcf08886c56a0",
-   "w1x": 12,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "4bba85b88f1a7c934316301105b81be2b6a267c2"
   },
   {
    "path": "Assets/Resources/Care/toy_disco.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9f8e12d2b1e998edb6343b5b9f4b834078f23c1c",
-   "w1x": 18,
-   "h1x": 22
+   "mode": "native",
+   "out_hash": "477ccbbeaa8fb5152c85eb8d8035b81fc4595efa"
   },
   {
    "path": "Assets/Resources/Care/toy_disco_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6e3b59ac4708985c148773ee1d73eae7c7b11dc4",
-   "w1x": 18,
-   "h1x": 22
+   "mode": "native",
+   "out_hash": "248dfe92f6ff012a5dff7007749cb7279bf02c92"
   },
   {
    "path": "Assets/Resources/Care/toy_drums.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "66811a5d5ec831df55f1a68b3a3bc796373793e1",
-   "w1x": 40,
-   "h1x": 6
+   "mode": "native",
+   "out_hash": "ac4c5d642f06acce24a24dfe91b0687f48d003db"
   },
   {
    "path": "Assets/Resources/Care/toy_drums_clam_a0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "dd2b6d526fd146ff8e830b98e265cc3d5c04a1fc",
-   "w1x": 12,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "01998e25b4ca5a1c8d9e51402c870d0c441f3d22"
   },
   {
    "path": "Assets/Resources/Care/toy_drums_clam_a1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "84b45e6a9ad8a1c9b99f28ea2c4b136999ea9159",
-   "w1x": 12,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "b5b42c090df5e76ed03caa27b50dba693d1a2433"
   },
   {
    "path": "Assets/Resources/Care/toy_drums_clam_b0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e7374a5c336cc8ec5b31024ffb71cf13ab7e5caf",
-   "w1x": 12,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "256c2d79a40f67da63dae96a806ecab5dd9696bd"
   },
   {
    "path": "Assets/Resources/Care/toy_drums_clam_b1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5e040e087d8d3401c0c859c033a3d7a1e761bc2f",
-   "w1x": 12,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "b3d8aeff63efd671152a3a6ceb6aab46fc0d874a"
   },
   {
    "path": "Assets/Resources/Care/toy_drums_clam_c0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a604593cee3183a355a7878a6f32a7031d6ff956",
-   "w1x": 12,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "a2c7c1a81f4b0a88837570fd021016201f1c162b"
   },
   {
    "path": "Assets/Resources/Care/toy_drums_clam_c1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b53753fdc03c86dfb643b06b85a9b65bdc16e2fc",
-   "w1x": 12,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "a1bb98e7f50a636276c85eed8aa284b27b18f55f"
   },
   {
    "path": "Assets/Resources/Care/toy_geyser.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8e8f444363f69b85da94413187cb3e27f24be31f",
-   "w1x": 26,
-   "h1x": 16
+   "mode": "native",
+   "out_hash": "c52e6dccd06cf750808cf764aa26417d519b371b"
   },
   {
    "path": "Assets/Resources/Care/toy_geyser_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "730c02bb1da851e96db1d00aace78517f6f9a0bc",
-   "w1x": 26,
-   "h1x": 16
+   "mode": "native",
+   "out_hash": "5f1496bf310bcf3e9fd478f2188df2c9e5f786d4"
   },
   {
    "path": "Assets/Resources/Care/toy_harp.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b1cf65710a09d2e8dbc9b36cc04ea25c7886c426",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "13646ce3073664d2ac8444a5f71bf0b2a8cb72c8"
   },
   {
    "path": "Assets/Resources/Care/toy_harp_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bfd61fd8a2fbf2416699fde20d6bc2ba25c7f3c7",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "30f4a4879a96e2950ff9a56a70b6913e487d205b"
   },
   {
    "path": "Assets/Resources/Care/toy_hoop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "942a77818bfd491c43e73d829414af5c8e757a09",
-   "w1x": 24,
-   "h1x": 30
+   "mode": "native",
+   "out_hash": "e107d7750d7b386581f834e525151bea085a6e23"
   },
   {
    "path": "Assets/Resources/Care/toy_moonhoop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b6313e013071581e4c0164a903ac4d0919c27bef",
-   "w1x": 26,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "54beb19fb105a31c63482a7754264ca288e1d40b"
   },
   {
    "path": "Assets/Resources/Care/toy_moonhoop_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9bed17df4bef36ae461150c128d227e9c73452d4",
-   "w1x": 26,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "f4d1195fe924e064bae2c836acb9a76ad9dc4685"
   },
   {
    "path": "Assets/Resources/Care/toy_pinwheel.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c33d018f750ab76f979296d9fea519ed9143cc4d",
-   "w1x": 20,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "c4c67e7be560e724dedbc45c5161719383c1d29c"
   },
   {
    "path": "Assets/Resources/Care/toy_pinwheel_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8d20aa0e40b2e93750665a5f03bccc6a8cb48865",
-   "w1x": 20,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "a66b27fa69c50dd16a152547ffe69c3ba6a069f2"
   },
   {
    "path": "Assets/Resources/Care/toy_race.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "778f3fe8187d57b8201db71f8884cbaf8614d4bd",
-   "w1x": 56,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "a79f457dd2795cb5b98e8e3045fa6f8a2406e0de"
   },
   {
    "path": "Assets/Resources/Care/toy_rings.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "26fabbf1342803f763ec4270611569245f352801",
-   "w1x": 24,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "7f525a0d9a78a961e92509808cffd314d684aedf"
   },
   {
    "path": "Assets/Resources/Care/toy_rings_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e03fa7d291ff598efa0bc6ab6090ff779058838d",
-   "w1x": 24,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "ebf5afe994fc519f7fdb0f89410e1d154aa34575"
   },
   {
    "path": "Assets/Resources/Care/toy_slide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2ea5e6f6b0b259ce7c3556b0047285b1bea91af1",
-   "w1x": 40,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "ac8caacff7443b38c786f7dcdfd746c963baa912"
   },
   {
    "path": "Assets/Resources/Cosmetics/c_blossom.png",
@@ -5519,33 +5423,29 @@
    "path": "Assets/Resources/Critters/ink_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8266434926103019823df7f3357775e69c753898",
-   "w1x": 24,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "3788b740351029fb39409640759385dfdc5ec145"
   },
   {
    "path": "Assets/Resources/Critters/ink_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2603970b60338f6506c96831e2a47e74ad845545",
-   "w1x": 24,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "e3ee9032bbbd4bbba94f91fee93c65ff322e31dd"
   },
   {
    "path": "Assets/Resources/Critters/ink_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c2e5180909bb485dd0562fcd376a8704625effc7",
-   "w1x": 24,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "9fb0ade8d2f0be6da79babb0b804303ee4bc98fb"
   },
   {
    "path": "Assets/Resources/Critters/ink_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0b2953a8351c0b259766481eba267ba98dce51d0",
-   "w1x": 24,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "208d19a8c97090ebfb6df47bd7b75eaacf24501d"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_eyes0.png",
@@ -7276,9 +7176,8 @@
    "path": "Assets/Resources/Economy/pot_glow.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "301d454c94789535363ce6e9b8072dd787bc1dd0",
-   "w1x": 40,
-   "h1x": 30
+   "mode": "native",
+   "out_hash": "7f4430e22050e905e50dbc5a1e157e9a07f7f945"
   },
   {
    "path": "Assets/Resources/Economy/puff_0.png",
@@ -9261,25 +9160,22 @@
    "path": "Assets/Resources/UI/olive_plant_coral.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "43d31e5eec915362b914e24362ce2d7273e95a48",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "572fb26f0b9f6921853f754b87dbd51e93e6a10c"
   },
   {
    "path": "Assets/Resources/UI/olive_plant_fern.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f14efc0e36d9f728962c13358764c5ab85ecfc87",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "0e9a15276ccebe18dfe13cf9e06519d39f334a6b"
   },
   {
    "path": "Assets/Resources/UI/olive_plant_kelp.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d493a6bc9235ba03258594c1f7fa92bd1f4aa6af",
-   "w1x": 26,
-   "h1x": 40
+   "mode": "native",
+   "out_hash": "ff10cc685d9ab6012b7c1d61ed3b00281526af4c"
   },
   {
    "path": "Assets/Resources/UI/olive_plantfood.png",
@@ -9293,105 +9189,92 @@
    "path": "Assets/Resources/UI/olive_shrimp.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c5af842c90adba7bbecfb25cb8679b3f71b2696f",
-   "w1x": 11,
-   "h1x": 7
+   "mode": "native",
+   "out_hash": "781ad1889d753c1d0e1cc7db14b1771e07a2be99"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_ball.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d007a6e0c0cd23fdb4899279ad8f5a15de48a020",
-   "w1x": 9,
-   "h1x": 9
+   "mode": "native",
+   "out_hash": "648fe4964ca9acf0cb980756cd4e5ab81cc10604"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_comet.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "832fbf4b2c0e99a7f4f93e08bfbdaa19d1b6a3be",
-   "w1x": 12,
-   "h1x": 12
+   "mode": "native",
+   "out_hash": "6d2a5771584c0787031b13cb137c3226bb3a4bdd"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_disco.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9f8e12d2b1e998edb6343b5b9f4b834078f23c1c",
-   "w1x": 18,
-   "h1x": 22
+   "mode": "native",
+   "out_hash": "477ccbbeaa8fb5152c85eb8d8035b81fc4595efa"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_drums.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a3f8b57586286b260e72f327e3aab96d59252761",
-   "w1x": 40,
-   "h1x": 15
+   "mode": "native",
+   "out_hash": "ab43348ca8174f06b8b7cbb1cbb582689fcdacd9"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_geyser.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8e8f444363f69b85da94413187cb3e27f24be31f",
-   "w1x": 26,
-   "h1x": 16
+   "mode": "native",
+   "out_hash": "c52e6dccd06cf750808cf764aa26417d519b371b"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_harp.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b1cf65710a09d2e8dbc9b36cc04ea25c7886c426",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "13646ce3073664d2ac8444a5f71bf0b2a8cb72c8"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_hoop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "942a77818bfd491c43e73d829414af5c8e757a09",
-   "w1x": 24,
-   "h1x": 30
+   "mode": "native",
+   "out_hash": "e107d7750d7b386581f834e525151bea085a6e23"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_moonhoop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b6313e013071581e4c0164a903ac4d0919c27bef",
-   "w1x": 26,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "54beb19fb105a31c63482a7754264ca288e1d40b"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_pinwheel.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c33d018f750ab76f979296d9fea519ed9143cc4d",
-   "w1x": 20,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "c4c67e7be560e724dedbc45c5161719383c1d29c"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_race.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "778f3fe8187d57b8201db71f8884cbaf8614d4bd",
-   "w1x": 56,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "a79f457dd2795cb5b98e8e3045fa6f8a2406e0de"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_rings.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "26fabbf1342803f763ec4270611569245f352801",
-   "w1x": 24,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "7f525a0d9a78a961e92509808cffd314d684aedf"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_slide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2ea5e6f6b0b259ce7c3556b0047285b1bea91af1",
-   "w1x": 40,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "ac8caacff7443b38c786f7dcdfd746c963baa912"
   },
   {
    "path": "Assets/Resources/UI/pearl.png",
@@ -9421,33 +9304,29 @@
    "path": "Assets/Resources/UI/season_blossom.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f6b6b4b4c92094cf7ea11593759e2e867b4aba3f",
-   "w1x": 30,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "0abc9023b1b5287d71dc01097eec40cc6bd0c07e"
   },
   {
    "path": "Assets/Resources/UI/season_pail.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "28b3386ad9f20cff21259933da809a081782726d",
-   "w1x": 24,
-   "h1x": 24
+   "mode": "native",
+   "out_hash": "64544fa838d781042a0c065f25cedaedc356c1ac"
   },
   {
    "path": "Assets/Resources/UI/season_pumpkin.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cc7f17a6d59121ebe5f8c903454eef81b54afa55",
-   "w1x": 24,
-   "h1x": 20
+   "mode": "native",
+   "out_hash": "8cd79afbcfa35f05e39718be1c865ac6beebf918"
   },
   {
    "path": "Assets/Resources/UI/season_snowman.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6a0530088d2b0d068f3397fa9d827f4ce17c129a",
-   "w1x": 26,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "dcf2f57ba5259e6d63502bc0d9853a6220d80d8f"
   },
   {
    "path": "Assets/Resources/UI/select_1.png",

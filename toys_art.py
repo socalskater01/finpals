@@ -352,4 +352,7 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys
+    if "--1x" not in sys.argv:
+        raise SystemExit("toys are HD now: run toys_hd_art.py (it reuses this file's designs). Use --1x for the 32-PPU originals.")
     main()

@@ -56,8 +56,14 @@ Started 2026-12-06. Checkpoint before the upgrade: commit e86b47d.
 - [x] turtles: turtle3d_art.py - an analytic ellipsoid model ray-cast at 4x: stroke, 16-step
       barrel roll (top shell -> belly), 7-step yaw turn; BabyTurtle.cs real turns, rolls, bubble wake
 - [x] AlgaeLayer renders at K=2 (64 PPU)
-- [ ] prop glows; non-rotated care items (plants, toys, seasonal); ink cloud; delete unused decor
-      Row85/Row70 files
+- [x] soft art (hd_soft.py): prop / gift / pot / jelly glows + ink cloud re-sampled as smooth fields
+      with a fine ordered dither
+- [x] care items native: care_hd_art.py (plants x3 kinds x4 stages x2 frames, hoop, ball, cleaner
+      shrimp, party hat, seasonal snowman / blossom / pail / pumpkin + shop pictures);
+      toys_hd_art.py runs toys_art.py's designs on a fine canvas (smooth strokes, 2px outlines);
+      request_bubbles_art.py: a unique emblem per fish request (incl. new req_golden).
+      care_art.py / toys_art.py now refuse to run without --1x so they can't overwrite HD art.
+- [x] unused decor Row85/Row70 copies deleted (388 files; prop_rows.py marked obsolete)
 - [x] UI consistency: buttons are either the gold primary (GoldPrimaryButton) or the standard
       secondary (dark fill, seafoam rim) - no more dark-with-gold/lilac rims
 - [ ] review pass (screens: tank, shop, Sheldon, Olive, title, hatchery, photo)
