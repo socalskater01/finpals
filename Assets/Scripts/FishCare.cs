@@ -379,8 +379,9 @@ public class FishCare : MonoBehaviour
         if (sr == null || f == null) return;
         var h = Head(f);
         float bob = hat ? 0f : Mathf.Round(Mathf.Sin(Time.time * 2.2f + seed) * 1.5f) / 32f;
-        float lift = hat ? (sr.sprite != null ? sr.sprite.rect.height * 0.5f / 32f - 2f / 32f : 0.1f)
-                         : (sr.sprite != null ? sr.sprite.rect.height * 0.5f / 32f + 2f / 32f : 0.3f);
+        float halfH = sr.sprite != null ? sr.sprite.rect.height * 0.5f / sr.sprite.pixelsPerUnit : 0f;   // (the Sunveil is 64 PPU)
+        float lift = hat ? (sr.sprite != null ? halfH - 2f / 32f : 0.1f)
+                         : (sr.sprite != null ? halfH + 2f / 32f : 0.3f);
         sr.transform.position = new Vector3(EconomyHub.Snap(h.x + (hat ? 0f : 0.15f)), EconomyHub.Snap(h.y + lift + bob), 0f);
         Bounds bb; int lay, ord;
         if (Bounds(f, out bb, out lay, out ord)) { sr.sortingLayerID = lay; sr.sortingOrder = ord + (hat ? 24 : 26); }

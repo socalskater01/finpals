@@ -22,7 +22,7 @@ Shader "FINPALS/Debug/ModularFish"
    struct V {float4 positionCS:SV_POSITION;float4 color:COLOR;float2 uv:TEXCOORD0;float3 world:TEXCOORD1;};
    TEXTURE2D(_MainTex);SAMPLER(sampler_MainTex);float4 _MainTex_TexelSize;
    float4 _GeneTint,_GeneRect,_FogTop,_FogBottom,_FogRange;
-   float _GeneLayer,_GeneVariant,_GeneAuthored,_Fog;
+   float _GeneLayer,_GeneVariant,_GeneAuthored,_GeneShimmer,_Fog;
    V vert(A a){V o;o.positionCS=TransformObjectToHClip(a.positionOS);o.world=TransformObjectToWorld(a.positionOS);o.color=a.color;o.uv=a.uv;return o;}
 
    // tone (authored 0..1, gamma) -> colour, through the gene colour T (linear)
@@ -88,6 +88,36 @@ Shader "FINPALS/Debug/ModularFish"
       mask=step(length(d),radius);rgb=lerp(float3(1,1,1),float3(.04,.05,.09),step(length(d),radius*.5));
      }
      else {mask=(.09+.06*_GeneVariant)*(step(.72,p.y)+step(p.y,.20));rgb=lerp(_GeneTint.rgb,float3(1,1,1),.5);}
+    }
+    // HD SHIMMER (the Sunveil look), only for high-detail art: ModularFishVisual sets _GeneShimmer
+    // when the source sprite is 64+ PPU. Worked out in the tile's own pixels, measured from its
+    // centre, so it stays put on the fish while the frames swap.
+    if(_GeneShimmer>.5&&_GeneAuthored>.5&&_GeneAuthored<1.5&&_GeneLayer<3.5)
+    {
+     float2 tile=(_GeneRect.zw-_GeneRect.xy)*_MainTex_TexelSize.zw;
+     float2 px=floor((p-.5)*tile);
+     #ifdef UNITY_COLORSPACE_GAMMA
+     float g=s.r;
+     #else
+     float g=pow(saturate(s.r),1.0/2.2);
+     #endif
+     float t=_Time.y;
+     // glint scales flicker on their own beat, flaring white-gold with a faint rainbow as they fade
+     if(_GeneLayer>.5&&_GeneLayer<2.5&&g>=.94)
+     {
+      float h=frac(sin(dot(px,float2(127.1,311.7)))*43758.5453);
+      float flash=pow(saturate(sin(t*1.6*(.7+h*.6)+h*6.2832)),6.0);
+      float3 rainbow=lerp(float3(1,.85,.6),float3(.75,.95,1),frac(h+t*.15));
+      rgb=lerp(rgb*.82,lerp(rainbow,float3(1,.98,.9),flash)*1.15,saturate(.25+flash));
+     }
+     // veil light: a ripple of sunlight running out through the see-through fins (alpha < 1)
+     if(_GeneLayer>2.5&&s.a<.97&&s.a>.05)
+     {
+      float r=fmod(-px.x*.9+abs(px.y)*.45+t*26.0,34.0);r=r<0?r+34.0:r;
+      float ripple=r<3.0?1.0:(r<6.0?.45:0.0);
+      rgb=lerp(rgb,saturate(rgb*1.25+float3(.22,.17,.08)),ripple*.55);
+      s.a=lerp(s.a,saturate(s.a+.15),ripple);
+     }
     }
     if(lit)
     {

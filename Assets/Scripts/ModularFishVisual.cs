@@ -32,7 +32,7 @@ public sealed class ModularFishVisual : MonoBehaviour
         new Color32(148,107,237,255),new Color32(87,95,212,255),new Color32(63,133,237,255),new Color32(56,179,242,255),
         new Color32(74,228,232,255),new Color32(45,180,164,255),new Color32(80,192,100,255),new Color32(180,222,63,255),
         new Color32(255,213,83,255),new Color32(245,237,230,255),new Color32(49,52,91,255),new Color32(184,224,242,255)};
-    static readonly int Tint=Shader.PropertyToID("_GeneTint"),Kind=Shader.PropertyToID("_GeneLayer"),Variant=Shader.PropertyToID("_GeneVariant"),Rect=Shader.PropertyToID("_GeneRect"),Authored=Shader.PropertyToID("_GeneAuthored");
+    static readonly int Tint=Shader.PropertyToID("_GeneTint"),Kind=Shader.PropertyToID("_GeneLayer"),Variant=Shader.PropertyToID("_GeneVariant"),Rect=Shader.PropertyToID("_GeneRect"),Authored=Shader.PropertyToID("_GeneAuthored"),Shimmer=Shader.PropertyToID("_GeneShimmer");
     public int RendererCount=>initialized?7:0;
     public SpriteRenderer Layer(int i)=>layers[i];
     public SortingGroup Group=>group;
@@ -111,6 +111,7 @@ public sealed class ModularFishVisual : MonoBehaviour
             block.SetColor(Tint,stageCatalog!=null&&stageCatalog.content!=null?stageCatalog.content.ColorFor(genes,i):ColorFor(genes,i));block.SetFloat(Kind,i);block.SetFloat(Authored,mode);
             block.SetFloat(Variant,i==4?(int)genes.pattern:i==5?(int)genes.eye:(int)genes.effect);
             if(sprite!=null)block.SetVector(Rect,DataUtility.GetOuterUV(sprite));
+            block.SetFloat(Shimmer,sprite!=null&&sprite.pixelsPerUnit>=63f?1f:0f); // HD (64 PPU) art gets the Sunveil glint + veil light
             r.SetPropertyBlock(block);
         }
     }

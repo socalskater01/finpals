@@ -372,9 +372,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 32
-  m_RefResolutionX: 480
-  m_RefResolutionY: 270
+  m_AssetsPPU: 64
+  m_RefResolutionX: 960
+  m_RefResolutionY: 540
   m_CropFrame: 0
   m_GridSnapping: 2
   m_FilterMode: 1
@@ -5786,6 +5786,8 @@ MonoBehaviour:
   mysteryPearlsMin: 3
   mysteryPearlsMax: 5
   mysteryRareFishChance: 0.06
+  mythicChance: 0.25
+  tidalChance: 0.1
 --- !u!114 &1128934547
 MonoBehaviour:
   m_ObjectHideFlags: 0

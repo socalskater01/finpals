@@ -16,7 +16,9 @@ public class PixelCanvasScaler : MonoBehaviour
     void Apply()
     {
         if (ppc == null && Camera.main != null) ppc = Camera.main.GetComponent<PixelPerfectCamera>();
-        int r = ppc != null ? ppc.pixelRatio : 0;
+        // the UI is laid out in 480x270 units; the camera's grid may be finer (960x540 since the
+        // Sunveil goldfish), so scale its ratio back to UI units
+        int r = ppc != null ? ppc.pixelRatio * Mathf.Max(1, ppc.refResolutionX / 480) : 0;
         if (r <= 0) r = Mathf.Max(1, Mathf.Min(Screen.width / 480, Screen.height / 270));
         if (!Mathf.Approximately(canvas.scaleFactor, r)) canvas.scaleFactor = r;
     }

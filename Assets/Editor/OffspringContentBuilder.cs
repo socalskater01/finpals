@@ -59,6 +59,24 @@ public static class OffspringContentBuilder
                     bool pupil=Math.Abs(c.r-22)+Math.Abs(c.g-12)+Math.Abs(c.b-10)<32;
                     eye[j]=c.a>0&&pupil&&(upright?u>.38f&&v>.66f:u>.69f&&v>.48f);
                 }
+                if(sprite.pixelsPerUnit>=63f)
+                {
+                    // HD (64 PPU) art: its pupils are bigger, so the whole pupil is grown from the part found
+                    // above (rows below the 48% line were being dropped), and the painted catch-light pixel
+                    // inside the pupil counts as eye too, so the eye layer can draw its own glint there.
+                    bool grew=true;
+                    while(grew)
+                    {
+                        grew=false;
+                        for(int y=1;y<h-1;y++)for(int x=1;x<w-1;x++)
+                        {
+                            int j=y*w+x;if(eye[j]||pixels[j].a==0)continue;var c=pixels[j];
+                            bool pupil=Math.Abs(c.r-22)+Math.Abs(c.g-12)+Math.Abs(c.b-10)<32;
+                            int n=(eye[j-1]?1:0)+(eye[j+1]?1:0)+(eye[j-w]?1:0)+(eye[j+w]?1:0);
+                            if(pupil&&n>0||c.r>235&&c.g>235&&c.b>220&&n>=3){eye[j]=true;grew=true;}
+                        }
+                    }
+                }
                 // Source-neutral layers retain original silhouette, shading, native dark outline and eye readability.
                 var p=new Pending{frame=new FishVisualCatalog.Frame{baseSpecies=species,source=sprite},basic=new string[7],patterns=new string[8],eyes=new string[4],effects=new string[4]};
                 // Tone map (ModularFish gradient-maps it through the gene colours): crisp dark outline,
@@ -258,6 +276,8 @@ public static class OffspringContentBuilder
                 // glints: a few sparkles where the shine band catches the light
                 float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1);
                 if(body[j]&&tone[j]>=.88f&&u>.30f&&u<.85f&&(x*3+y*5)%7==0)tone[j]=1f;
+                // ...and every scale the artist painted in the GLINT key colour (255,216,160)
+                if(body[j]&&p[j].r==255&&p[j].g==216&&p[j].b==160)tone[j]=1f;
             }
             else if(outline[j])
             {

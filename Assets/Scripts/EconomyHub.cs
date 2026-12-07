@@ -39,6 +39,7 @@ public class EconomyHub : MonoBehaviour
         gameObject.AddComponent<FishCosmetics>();
         gameObject.AddComponent<FoodJarUI>();          // pick which food a feeding tap drops
         gameObject.AddComponent<OliveVisits>();        // OLIVE the octopus gardener, the second merchant
+        gameObject.AddComponent<MerchantNotifications>();   // phone notifications when a merchant turns up while you are away
         gameObject.AddComponent<FishTricks>();         // fish play with Olive's toys
         gameObject.AddComponent<FishCare>();           // requests, favourite foods, fin-versaries
         gameObject.AddComponent<TankAlive>();          // rain, full-moon jellies, seasonal drift

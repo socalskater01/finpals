@@ -90,6 +90,9 @@ public class MerchantVisits : MonoBehaviour
         var now = System.DateTime.UtcNow;
         if (now < nextUtc) return;
         if (OliveMerchant.Active != null) { checkT = 5f; return; }   // Olive's here: he waits his turn
+        var ov = OliveVisits.Instance;                                // her turn and she's due: she goes first
+        if (ov != null && ov.WantsTurn) { checkT = 2f; return; }
+        if (Time.realtimeSinceStartup - OliveVisits.LeftAt < 45f) { checkT = 2f; return; }   // a breather after she leaves
         nextUtc = now.AddMinutes(stayMinutes + everyMinutes);   // next one is `everyMinutes` after he leaves
         Save();
         Send();
@@ -115,7 +118,11 @@ public class MerchantVisits : MonoBehaviour
         get { var d = nextUtc - System.DateTime.UtcNow; return d < System.TimeSpan.Zero ? System.TimeSpan.Zero : d; }
     }
 
-    void Send() => HermitMerchant.Arrive(stayMinutes * 60f, MerchantStock.Roll(this), crabMaterial, sortingLayer, sortingOrder);
+    void Send()
+    {
+        OliveVisits.MarkVisit(false);
+        HermitMerchant.Arrive(stayMinutes * 60f, MerchantStock.Roll(this), crabMaterial, sortingLayer, sortingOrder);
+    }
 
     [ContextMenu("Test: send Sheldon now")]
     public void SendNow() { if (HermitMerchant.Active == null) Send(); }

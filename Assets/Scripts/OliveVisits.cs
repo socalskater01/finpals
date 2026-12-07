@@ -25,7 +25,19 @@ public class OliveVisits : MonoBehaviour
     const float SPACING = 12f;          // minutes Olive keeps clear of Sheldon's visits, before and after
     System.DateTime nextUtc;
     float checkT;
-    bool loaded;
+    bool loaded, wasHere;
+
+    // WHOSE TURN: the two merchants take turns. Whoever visited last waits for the other one, so
+    // opening the app after a while away doesn't always bring Sheldon (he's quicker off the mark).
+    const string K_LAST = "pf_merchant_last";      // "s" = Sheldon visited last, "o" = Olive
+    public static bool OlivesTurn => PlayerPrefs.GetString(K_LAST, "s") != "o";
+    public static void MarkVisit(bool olive) { PlayerPrefs.SetString(K_LAST, olive ? "o" : "s"); PlayerPrefs.Save(); }
+    /// <summary>Realtime when Olive last crawled off (Sheldon gives her a moment before he arrives).</summary>
+    public static float LeftAt = -999f;
+    /// <summary>True when Olive is due (or about to be) and it's her turn: Sheldon waits for her.</summary>
+    public bool WantsTurn => loaded && OlivesTurn && nextUtc <= System.DateTime.UtcNow.AddMinutes(2);
+    public System.DateTime NextUtc => nextUtc;
+    public bool Loaded => loaded;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void ResetStatics() { Instance = null; }
@@ -47,7 +59,7 @@ public class OliveVisits : MonoBehaviour
 
     void Settle(System.DateTime now)
     {
-        if (nextUtc <= now) nextUtc = now.AddSeconds(20);           // came due while you were away: soon after opening
+        if (nextUtc <= now) nextUtc = now.AddSeconds(OlivesTurn ? 6 : 20);   // came due while you were away: soon after opening
         var longest = now.AddMinutes(everyMinutes + stayMinutes);
         if (nextUtc > longest) nextUtc = longest;
     }
@@ -64,13 +76,17 @@ public class OliveVisits : MonoBehaviour
 
     void Update()
     {
-        if (OliveMerchant.Active != null) return;
+        if (OliveMerchant.Active != null) { wasHere = true; return; }
+        if (wasHere) { wasHere = false; LeftAt = Time.realtimeSinceStartup; }
         checkT -= Time.unscaledDeltaTime;
         if (checkT > 0f) return;
         checkT = 1f;
         if (KeepClearOfSheldon(System.DateTime.UtcNow)) Save();
         if (System.DateTime.UtcNow < nextUtc) return;
-        if (!TankEvents.CanStart || EconomyHub.TankBusy) { checkT = TankEvents.Retry; return; }   // one special thing at a time
+        // one special thing at a time - but on her turn she only waits for what's actually in the tank,
+        // not the full quiet gap (short phone sessions would otherwise never see her)
+        bool clear = OlivesTurn ? !TankEvents.AnyActive : TankEvents.CanStart;
+        if (!clear || EconomyHub.TankBusy) { checkT = OlivesTurn ? 2f : TankEvents.Retry; return; }
         nextUtc = System.DateTime.UtcNow.AddMinutes(stayMinutes + everyMinutes);
         Save();
         Send();
@@ -85,6 +101,7 @@ public class OliveVisits : MonoBehaviour
         var gap = System.TimeSpan.FromMinutes(SPACING);
         var cycle = System.TimeSpan.FromMinutes(mv.everyMinutes + mv.stayMinutes);
         bool movedAny = false;
+        bool myTurn = OlivesTurn;           // on her turn Sheldon waits for her instead
         for (int pass = 0; pass < 4; pass++)
         {
             bool moved = false;
@@ -92,9 +109,10 @@ public class OliveVisits : MonoBehaviour
             if (h != null)
             {
                 var leaves = now.AddSeconds(h.StayLeft + 20f);              // + crawling off
+                if (myTurn) leaves = leaves.AddMinutes(1f - SPACING);         // her turn: just after he's gone
                 if (nextUtc < leaves + gap) { nextUtc = leaves + gap; moved = true; }
             }
-            for (int k = 0; k < 2; k++)
+            for (int k = 0; k < 2 && !myTurn; k++)
             {
                 var start = mv.NextUtc + System.TimeSpan.FromTicks(cycle.Ticks * k);
                 var end = start.AddMinutes(mv.stayMinutes);
@@ -114,6 +132,7 @@ public class OliveVisits : MonoBehaviour
     void Send()
     {
         TankEvents.Started();
+        MarkVisit(true);
         var mv = MerchantVisits.Instance;
         OliveMerchant.Arrive(stayMinutes * 60f, OliveStock.Roll(), mv != null ? mv.crabMaterial : null, "Plants", 31);
     }
