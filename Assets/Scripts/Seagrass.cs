@@ -5,8 +5,10 @@ using UnityEngine;
 // they rise (each narrows to a 1px edge and flips between its light and dark face, so it reads
 // as a spiralling ribbon), sway, and always keep growing. A trim swipe that starts on the bed
 // cuts exactly the blades the finger crosses, at the finger's height; the clippings drift
-// down and CurrencyManager pays for real cuts. Drawn into its own texture at 1 texel = 1 game
-// pixel (32 PPU), rooted at this transform's position (bottom-centre of the bed).
+// down and CurrencyManager pays for real cuts. Blade maths runs in ART texels (32 per unit, the
+// old game pixel); it's painted into a K x finer texture (128 PPU, HD) so the sway, the taper and
+// the twist are smooth, with thin edge lines and a light midrib. Rooted at this transform's
+// position (bottom-centre of the bed).
 // Beds grow in the same three ROWS as the decor (SeagrassGarden sprouts new ones over time):
 //   Front  : full size, on the front sand, in front of fish swimming further back
 //   Middle : drawn 85% (natively, still crisp), on the middle sand, a little hazy
@@ -16,7 +18,8 @@ using UnityEngine;
 [RequireComponent(typeof(SpriteRenderer))]
 public class Seagrass : MonoBehaviour
 {
-    const float PPU = 32f;
+    const float PPU = 32f;      // art texels per world unit (all the blade maths)
+    const int K = 4;            // HD: fine pixels per art texel (the texture is 128 PPU)
     public static readonly List<Seagrass> All = new List<Seagrass>();
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void ResetStatics() { All.Clear(); }
@@ -84,9 +87,9 @@ public class Seagrass : MonoBehaviour
         homeX = transform.position.x; frontY = transform.position.y;
         tw = Mathf.CeilToInt(bedWidth * S * PPU + swayPixels * S * 2 + 8);
         th = Mathf.CeilToInt(maxWorldHeight * S * PPU + 2);
-        tex = new Texture2D(tw, th, TextureFormat.RGBA32, false) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
-        px = new Color32[tw * th];
-        sr.sprite = Sprite.Create(tex, new Rect(0, 0, tw, th), new Vector2(0.5f, 0f), PPU, 0, SpriteMeshType.FullRect);
+        tex = new Texture2D(tw * K, th * K, TextureFormat.RGBA32, false) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
+        px = new Color32[tw * K * th * K];
+        sr.sprite = Sprite.Create(tex, new Rect(0, 0, tw * K, th * K), new Vector2(0.5f, 0f), PPU * K, 0, SpriteMeshType.FullRect);
 
         var rng = new System.Random(seed);
         float R(float a, float c) => a + (float)rng.NextDouble() * (c - a);
@@ -145,7 +148,7 @@ public class Seagrass : MonoBehaviour
             var t = d.TiltOffsetPixels * ROW_TILT[(int)row];
             off = new Vector2(Mathf.Round(t.x), Mathf.Round(t.y)) / PPU;
         }
-        transform.position = new Vector3(Mathf.Round(homeX * PPU) / PPU + off.x, Mathf.Round(y * PPU) / PPU + off.y, 0f);
+        transform.position = new Vector3(Px.Snap(homeX) + off.x, Px.Snap(y) + off.y, 0f);
     }
 
     // Shrink away and disappear (trimmed to stubs).
@@ -197,33 +200,40 @@ public class Seagrass : MonoBehaviour
         for (int i = 0; i < px.Length; i++) px[i] = clear;
         float t = Time.time;
         Color32 L = lightFace, M = midFace, D = darkFace, E = edgeLine;
+        Color32 V = Color32.Lerp(lightFace, Color.white, 0.22f);                   // midrib on the light face
+        int W = tw * K, Hh = th * K;
+        float edge = K * 0.5f;                                                     // edge lines: half an art texel
 
         for (int i = 0; i < b.Length; i++)
         {
             var bl = b[i];
-            int len = Mathf.FloorToInt(bl.len);
-            for (int y = 0; y < len && y < th; y++)
+            float lenF = bl.len * K;
+            for (int yf = 0; yf < lenF && yf < Hh; yf++)
             {
-                float cx = BladeX(bl, y, t);
+                float y = (yf + 0.5f) / K;                                         // art texels
+                float cx = BladeX(bl, y, t) * K;
                 float tw01 = Mathf.Cos(y * bl.twistFreq + bl.twistPhase);           // twist: face turns as it rises
-                float half = Mathf.Max(0.5f, bl.width * 0.5f * Mathf.Abs(tw01));
+                float half = Mathf.Max(0.5f, bl.width * 0.5f * Mathf.Abs(tw01)) * K;
                 if (!bl.blunt)
                 {
-                    int fromTip = len - 1 - y;                                      // taper to a point
-                    if (fromTip < 3) half = Mathf.Min(half, 0.5f + fromTip * 0.35f);
+                    float fromTip = (lenF - 1 - yf) / K;                            // taper smoothly to a point
+                    if (fromTip < 3.5f) half = Mathf.Min(half, (0.25f + fromTip * 0.4f) * K);
                 }
+                else if (lenF - 1 - yf < K * 0.5f) half = Mathf.Min(half, half * 0.8f); // a cut end: squared off
+                half = Mathf.Max(half, 1f);
                 int x0 = Mathf.RoundToInt(cx - half), x1 = Mathf.RoundToInt(cx + half) - 1;
                 if (x1 < x0) x1 = x0;
                 bool front = tw01 > 0f;
                 bool edgeOn = Mathf.Abs(tw01) < 0.22f;                              // seen edge-on at the twist
+                float mid = (x0 + x1) * 0.5f;
                 for (int x = x0; x <= x1; x++)
                 {
-                    if (x < 0 || x >= tw) continue;
+                    if (x < 0 || x >= W) continue;
                     Color32 c;
                     if (edgeOn) c = E;
-                    else if (front) c = x == x1 && x1 > x0 ? M : L;                  // light face, shaded right edge
-                    else c = x == x0 && x1 > x0 ? E : D;                             // dark face, darker left edge
-                    px[y * tw + x] = c;
+                    else if (front) c = x > x1 - edge && x1 - x0 >= 3 ? M : (Mathf.Abs(x - mid) < 0.75f && x1 - x0 >= 6 ? V : L);
+                    else c = x < x0 + edge && x1 - x0 >= 3 ? E : D;
+                    px[yf * W + x] = c;
                 }
             }
         }

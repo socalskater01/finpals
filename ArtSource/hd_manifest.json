@@ -604,281 +604,246 @@
    "path": "Assets/Art/Decor/Castle/castle_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0d44363d250a3d28a2565006a6e98a0af86aed8f",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "ee0e90cf4a53a4a5b09e686c32325c5ee9bd2bea"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a0_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7e162565314376ea6ef8f4e8a405ccbd24f63e92",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "086cb0792f05791cf10f1566821e074a83025ed1"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a0_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2170cb84e2ac951cfd1ba4e4eaaef6f4cbc195ef",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "fdc21879b19d31a79ae6251e847245d51a012be0"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "81253b298191ac1d280b1e4d091a04aca21234cd",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "88bcf701d52995cb5a73f686b12203d4cc9d9621"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a1_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9122c6f1f844751a6976c7d119d7eae354d2f55e",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "bfaac82d0b2e84fe7d68e577ac652f4a47d97792"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a1_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a1c37bec3215ddb45a3e23a1b35881cac4b7c54e",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "2f4e56a918aad20b01ea67267998ebecf12a8836"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4187afc0aa6986864e3aef1014a6ca6d72a3fc07",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "f5d3b36e326f0b9452b69fc16770b1ddda08b5f7"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a2_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d74144bb83121b1974942b482b5ab90e36410e4f",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "6fea8ae0bcf8fcdabf0f8d0671486ab41ee560a6"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a2_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b451fb67db223298b8a9daed273c780a42dcccf4",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "e6cfbf8f9f37a6acd6c1dbd3e7566b3a249cbfaa"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "00ac082d2f536efb623e3301d49c58388c2a675f",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "00ac082d2f536efb623e3301d49c58388c2a675f"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a3_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "972c5323fff9eda00d038ad7fdba343589df0fd2",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "972c5323fff9eda00d038ad7fdba343589df0fd2"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a3_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c0643a1312bf1e7da527c47cc4775975fcae89ac",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "c0643a1312bf1e7da527c47cc4775975fcae89ac"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1e9a659d3b5f60e80968a0129d30b8f6088d1158",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "7e076c4aa1cc38c00c1879daaf14f9a72608d1c4"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a4_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1a2dc5b2048d666a2d8f31d552d86c83d874b31d",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "7fcec158038250736e6aaea1f6fbcbdde9bfa7c4"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a4_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d1b76723cbe1fac723c4822564eabe4a3c4ce94e",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "6de2267c52eb31b13292b216aec1fa4e8a649d36"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4c3ae8cf4f730117b083ea69dd3273ce4203a7e9",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "6a871e9d64e707bad433d2a7615f6d7b8e659b2a"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a5_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7480d7529d2a2230c6cdd8ca8fcf1c66ef1c5804",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "5ccc51340fd176ac8d6f6764d6ce02659bf362e2"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a5_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "06041341b98dfcc930436559675b761ecfd5134b",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "0795cd2103adee4a0b2a76939fd821fd2f587c99"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7a0f80c69fd6b1681a15eb7b1049d22ecd76e30e",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "ac0242baeddd6699b35b49b92b07d91fddc1345e"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a6_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d58569a5e68a880784bd01a49cff275afca82788",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "9e9655a3f9c7f04a00668525fad76aaff5a8a67a"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_a6_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7cd74fbb9eec6440bd9d3124e66ba70fa21e340c",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "b43e6e1c96841455d6b71fcabc1ca28c937afacf"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "35073f69825a3f43581ed7abf401857771fa17af",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "1c17900a1c20657da2287e5fe947fb409355cabf"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7e1c670c8be79722fc6229b6983e44bd424f86b1",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "a8855169c52e76c0bff62a1a49129e3f9e455f9b"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "258b354b1ce17bf00ff8f97de75b7fa13efd9cfa",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "05ccd80972a2564ec7716a62a509ae8b6d530697"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "897320fe7e930b5578bf64457806c0511a884040",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "897320fe7e930b5578bf64457806c0511a884040"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a4.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1a74ca2817d20e4a4780bd7abeceb72065ffa062",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "017af9477711c06f2355209c7062f3c23762ab30"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a5.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e4a11326c23cd81b1097df900c066c4df4325edf",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "eb0f31996159921221f42c77f31d5c5d4b4c2b3d"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_back_a6.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "326e9d92809bdc8dd3bff179213d9db1b6c52502",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "7206e25aa274123c13c4eda6a30012bab463e204"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "073d7e83b70b0a1cae64d176f36ac73c0550e6b4",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "650044977a58502d47bcc7056fdf08fcf80d8892"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "61a98a76e24be5af1eabd1cb96528c41cc8c4831",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "5e1c38342db79c815f335f99c2bdc9e7af7c0777"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f94d8fca0980600a6710b9819cc287c9848fba98",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "c6102f88286b820bf00db4026a18cf83e2851ec6"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d88a3a823b5a642605142bdecba085a11ba28e2a",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "d88a3a823b5a642605142bdecba085a11ba28e2a"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a4.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4d375e80f9abd07df92646505935e89a4b343a07",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "9e4597d95f2e7b86e00be4a854ceef17f194cc7a"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a5.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f1985382a71585ba7c4e000b63f0f03c2a45fd6f",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "a9b2a2438503dedb49e5be4ccb419a2d76f61c27"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_fx_a6.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7e6e8226ea48dfa065500d8dc9270654640520d2",
-   "w1x": 152,
-   "h1x": 158
+   "mode": "native",
+   "out_hash": "fbab1c92ebc9dd9b1c6d7abc9294029cc0b44465"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle_glow.png",
@@ -900,337 +865,295 @@
    "path": "Assets/Art/Decor/Chest/chest_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0f64a995add3cf17b823364c81eb37399e972e86",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "6c53bae7fa2e1edb4c7491f5d62e66e46e66badf"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a0_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e534bbfedd61985779c7b952feeb8f1730de4c05",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "08caae2e4e7bd5124689dbb2cc0b5c7fa2ddef8a"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a0_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d1c34fd7dd9e306486c12414f6bf4239a76a1cc1",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "7ce8a5584928c2908a477d4ccbfc88c3788b0b26"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "72931198d27e2db9cf10d95befb9bb8fb07bd582",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "8ba65940572dc46b1bf7ddf13c15f58ad77a1f42"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a1_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "df6dfd075cc56084319ad5acbd3bf56c7ef420b9",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "b7aec64c3049504024397b161ff7a525f820c827"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a1_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cd397c2c16b6500cf961d8a784da1d96ad435ad5",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "56cc8de116db9720cf42ee4dc9eb72edf9cd7771"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "989a1670cf6c05d2b72dcd35ad37dd5d9fe0a7b3",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "753fe5bfe7897760ec693d8a2750ec120208fbde"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a2_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8170bb07aca894aa9f704510bb66b9b99e40f180",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "895baaab8392268f9d5ee9e9e126fd23c5395276"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a2_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c2fcad3763d90e8d677f58459096108ed3f3cef7",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "ed5cb546dadaa9054800c33905029fe80a43a0d6"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c8e655a278545a06f66b7c14606eff3ce5e876d0",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "c8e655a278545a06f66b7c14606eff3ce5e876d0"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a3_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2b5558c3ebe7f2aa74aca1068c85b8018777626b",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "2b5558c3ebe7f2aa74aca1068c85b8018777626b"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a3_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "eda4e0635c8c0c42137c0da72650c966269ed033",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "eda4e0635c8c0c42137c0da72650c966269ed033"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e9bb2b6bcd8556a497287ec68bfb5013f90528f7",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "da226fc859e3a384d9d27a02841b3a3d56c68419"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a4_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "64723adbfff2fdaead35408b1b0962d2199c0e6c",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "6254edf130edaeec9458b20ae03dabd7cecc402e"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a4_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "10601e59864f157ba5c48e6d43a6ebb13eada338",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "be596136f8a25256940220685f696695d2fa1c7d"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a90759588b0a20bce272fa9a1dfbfdf0c0c9c842",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "f1f7b04758024478a78b26c85c6067048385fdab"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a5_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "afb51e62add2cafb2b348d06f64a708008dc32be",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "81170638839eed02b0adcd683ad5e84e85e95223"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a5_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7d47b36934f7a4395699c9e780ad39fa356745aa",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "a9b4def635526cd448f2d877becdd7b7ad645be8"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bf710f3b73dc18b6b02e7afa3d35557c544e0ca5",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "23200d96f2335227c8d735bd6bac1ba763745fb4"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a6_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "699054bc536e3e22f00aa3f6a2c5de2c4afe018a",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "cc45bcfd154ac1e3b1efb499be2c4ff01d769ce5"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_a6_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4c07aeac3c55c0e5d259da655cdaec7e81c7d657",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "b30b24617adb76bb3afee9ba88c6db9835ff6c36"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a0_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f87d5dd331123af5d45a981c95e04753507a31ad",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "16f19bfa6769fbf605e6d8be9d1a01b974f130a0"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a0_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "64bf44fbbd438ad611414e4e713dd913ccd4592d",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "628b18fe2fb356bfbb59bc42b6de351566fed573"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a1_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4dcd41f36b8d31c3b855ad282711e4eba27ce0fb",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "588864147f0b601af8db4c12a6278a7667c8c68b"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a1_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "270033bca8f493340c0e4f0fd07429a04daeb4cf",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "755e9ddd119c1cc9111ea01f979a5ed9d1a9be26"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a2_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "49526e3ff9cc656c431c83d3d55fca841e532e1a",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "473cc96d76e98889bb77aa49ef4a028d87762594"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a2_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "287c2144c66baf4ab5ec91f82d82272a70935bc0",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "3e78b15657056ac9e8e107d161496cce8509fdc2"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a3_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "af0d2946404ceb58e77cc7b203135469d536cd17",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "af0d2946404ceb58e77cc7b203135469d536cd17"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a3_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3385d84a3c9d0366e3bcfb0569236fb9af56a86c",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "3385d84a3c9d0366e3bcfb0569236fb9af56a86c"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a4_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "16a89b6ebd836bf3b4f702927ff5bbf6bede8162",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "7607c905dc3af604e681487d254dba9d4a90bfd6"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a4_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bbb5e1083616eab024bcfa02b426924385665090",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "205b8fc998ae6fbf73c9988393d2004e5998a6bb"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a5_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2f487ed505e59bca0d833a3e987e5bc500cd9592",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "dd72d072fb1da3fa0c3cc5b1e87c64f3ff1d86c3"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a5_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1821020954b7d3786e3510f0c3e5fec8ad285877",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "83114dee97731eacd78a0f633b59761cf472d40a"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "89ff017912274f57e95281095ea52a6d315e3b88"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a6_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d5be5ab423565258ad5562678fe82bcb52ca334c",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "8fc2f9f6cf5431dfd31c0aa23944c2def34927d8"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_fx_a6_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ebc2c08f1d3e2e5d9b73a6dea8a158a7d715de8a",
-   "w1x": 60,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "a5f55353e796bf941378093c232275d70371f6c5"
   },
   {
    "path": "Assets/Art/Decor/Chest/chest_glow.png",
@@ -1252,169 +1175,148 @@
    "path": "Assets/Art/Decor/Clam/clam_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2de112f7cbb2dbfb385e36c66c501d4d486af90c",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "a74a6a1c0b8dcde0af75fb3d29f6bde8406383d9"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a0_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3178e28d1b6c7705a027fa9f7dde02c869f25bbd",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "c97fb5883be936d583e3270889340411e52b4cd1"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a0_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2a39f467e146f83be2b3468d4110f690327140a1",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "d60eb3d07aeeeba171b3196d91bd2c4ec4de0cc2"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2d1150f26aa401c13c9eef7e197ec842b961ae63",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "eeda8794f416d12883fbf01ac3ca58c492e2c7aa"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a1_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "085ca0e7e49cb9439b8bef6f1eca51f21396b714",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "06818c2a59c1d056930124239bec2e3e610bfab1"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a1_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1fff19656a57cec7128f3e75b1b0d7cb8c8b1940",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "4b5592348e85f4a763ef44cd2fbe2f0b82f86043"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "95b583cb14511ab342e55fee43d81f5e5c9a9276",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "524590df6003e7eb5404daebfeed18f86b71320c"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a2_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e1a9c2b11a9491f46e1add77456b87cdd30283ee",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "c48cd40ce50b0e337000b42f7a2bc86839d10cfa"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a2_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9a6cd056e97f5ef1b671f6287b4886809715c789",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "075a9d2d63e7b66b69b13ba93db960a75dac9a1e"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8fb3fb6264f978b6a94a0b336c0acde3674fa019",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "8fb3fb6264f978b6a94a0b336c0acde3674fa019"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a3_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7f02cbcb3b37396320b5f2df77304e7548fe8bc4",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "7f02cbcb3b37396320b5f2df77304e7548fe8bc4"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a3_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6f7273678caa6d61850d377cadd68c71c60cddac",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "6f7273678caa6d61850d377cadd68c71c60cddac"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8f5c0d5569fe5b00861563970784873303973c4f",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "26924258b0b6b8ea2818e067a1070a5ef788e290"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a4_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "27ebea9234a61f645970a382b42f34817cb0f0c4",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "feb181767eb123af7f4cf1ac979c9744e0943317"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a4_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "98dc2e26592c9f26937877f540ba71c565b28506",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "ae540134165d1296d2ae6e317684807a1805e227"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "48e9b53fd834efc5fbc2c635c9a4b20b7d57cecb",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "6f1e579077996f1b836d38a4677f245c219ec00a"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a5_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "48395faa07dddcd418769305dc155c4f869b336a",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "520e143e6310e3740c39a8f9389c2486a3db6253"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a5_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e52fba3813effe1d424c90c9a939c7592ae29e9f",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "6dd0e8af96541b8baf2339bed46735463b9a89e6"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "df7fd67edac7a3daac5f25dc9a0f3821217a3d6e",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "b5035aa167e9a30f1ec21447006bd002248625bf"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a6_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bde252b828cc21a43717894c2c840c2e3a001e67",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "91e1fa14ef198e2178d937956ecb6f7e636390d2"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_a6_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9c25774bf04d56c239ce7e598dfb561463e0e0a0",
-   "w1x": 70,
-   "h1x": 70
+   "mode": "native",
+   "out_hash": "1fccbb99c96f753198642b7ec920a70568e645b7"
   },
   {
    "path": "Assets/Art/Decor/Clam/clam_glow.png",
@@ -1436,113 +1338,99 @@
    "path": "Assets/Art/Decor/Crystal/crystal_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "41c82f1de939d2664e0df34d0d0094a8d3ed75b4",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "5ccb393d55ad7018db610538bdf465b662e8aae4"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "04c7140a84a7ec82767797c25fddb72787219e1d",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "87647202cb498d0ab3bd5e44e3a2926a9d13d385"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2ea7961668685823c40c9fef6835a948d9863432",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "3c48075217440e3fed0f7aeca79f6dafc71f3b58"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5461ed52a2a4bf07fce24dc257006fad0174c403",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "5461ed52a2a4bf07fce24dc257006fad0174c403"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "13bc0ea126a7cf9a6c9806eedf02785fd4f21c1e",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "c69fcf131641d8267e687128153766f84d00198e"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b76df18700a017941da77459e2c6d4d4abec0dea",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "85cf21edce6c9fbfc21952a9f09ad9f591ad21a5"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "36e788a0d7db04376da2378122cb33b16d4d689a",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "2e1b94fc1f72e419241c1e5f61b7e3577a53c1ac"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3850a0c36171ef6766125bd474f877f162f05cf0",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "157c965b54d59c9a07b0b05390030023721acf97"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bbcb6e161915b64350b1e563fae75784e0cbb7ca",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "41c3ba2d2bdf4291da50ec8fbd85a211788a12a5"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "04eadd39f812ba614062dbb43db70d8402329877",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "538c1d770845b885a81b969a71dc56911e5a5fae"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "621114ffc2eb31895a3008166955303e3e07e649",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "621114ffc2eb31895a3008166955303e3e07e649"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bd3e05c16ead82a5b24b0ff4cb929223823f948e",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "528dc8186cb2ccb17fce8437806df60c260904bc"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e14bfb907e230f901074d3ba25bc9799f9a2143e",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "7d2add9ed4e99e7bca71a626f77d1bf344116790"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_fx_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0f18e24e2a26a437aec02db55256d03681773730",
-   "w1x": 62,
-   "h1x": 64
+   "mode": "native",
+   "out_hash": "feee5de7df379b7090e12e3eecab60683ecb1f42"
   },
   {
    "path": "Assets/Art/Decor/Crystal/crystal_glow.png",
@@ -1564,113 +1452,99 @@
    "path": "Assets/Art/Decor/Helmet/helmet_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4f32eb1920e0a1490792218d8f41d49ec003b288",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "69f13e206c7caf8c3fc494679af6b4cdfbeac547"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a622d52edc214c6e4a3fe8b8332952b980574ef3",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "a6fcee5b920f7952566afc70fc452dccccfd86ec"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f7d6a3d4be2b81383896c28c0f325bc8eab75d30",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "b81328b681585acd8af4626750143804577156fb"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ce96bfaf0efa16efe96e97be96ac951322598800",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "ce96bfaf0efa16efe96e97be96ac951322598800"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cd7504211bc50538dc0ec8fcdf764b801d002077",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "06f34f7ebed2e9ad5bc576d7634b79b2848b1c7e"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d6ec2ebc6a883f781b8dad22a2152cbb07f1aeab",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "07d085b03c77453177b2ae83c0171588c830e416"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4d88c9efac1e507854690d1ca01af9563ce6aaa7",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "9447207298b5a007ac8bd54538be4000f1956887"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fb9c007ab0e190a23aa700187ec971c2c05f9567",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "a9a88b5f82f75707729fc5270215dc24a2fee0f6"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c6b19688418004a6e6936c9d4b9d78620d92b68a",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "c73fbed0211c838e70ffbfd1dce365abb52ed63d"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6421aaccf222c2b22c3dcc02a3f6bbbda5ef83aa",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "ce16377f44bf3b8ca808e9e2d918830bad356e53"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bc5e5acd7c28e953766f8cf1df5b3ae41efdf3ff",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "bc5e5acd7c28e953766f8cf1df5b3ae41efdf3ff"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0f24b11d1690d8df80128f2483290b4610e0777a",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "f3ac7a55d04219ca27a460ce8a7749590acac977"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "48467b38f8e8405fda97a14ea5fe09a54626bee3",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "28bded1b44f262fa1ea99f89521959d7547d7f8d"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_fx_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7bb85ecce11887a72dd4aaa232bd2e97ae380061",
-   "w1x": 58,
-   "h1x": 60
+   "mode": "native",
+   "out_hash": "ab80fad219cba6746a20c3ac027905e5d7be7c74"
   },
   {
    "path": "Assets/Art/Decor/Helmet/helmet_glow.png",
@@ -1692,57 +1566,50 @@
    "path": "Assets/Art/Decor/OctopusDen/octoden_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "91a9d0c671090617839b3858887872215e04f15d",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "3cd27ed41d1b1ab86a3f91bf6bca3ba113f4eac9"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "520ccf98e075d865800a23165f0bfe7530430132",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "327c14b2c23a1a5e7481615331d7bb0fdd969873"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "50e66031a8e2e7f5a8c8a4c4b72262f3a169ca63",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "14607c1163607f5b5a532fe4d2ef8384897c20cf"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e7480dacb3d4d98c9dacfc1409cf4b6afea3c8d8",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "e7480dacb3d4d98c9dacfc1409cf4b6afea3c8d8"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c787229fb3cb845b6c0b79f2fd9bfa7322f6ac82",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "12ff3a68519e35082a821cda47f320a8a36300f4"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f30f0edde297c5403438030ac87a8a4acddaab60",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "9e11bb512745383a87654892c73d759a1790d266"
   },
   {
    "path": "Assets/Art/Decor/OctopusDen/octoden_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "91db0e1c99119b66d065ee34e7971e7f501fd592",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "df7b8695dc6f5b1515e434fca1cb057248524eb8"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters.png",
@@ -1756,169 +1623,148 @@
    "path": "Assets/Art/Decor/OysterBed/oysters_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b216506de2bacf81d5bd4decf875d62a1d78466d",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "365bbd46f5a49df545a6331877f585c703316903"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a0_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "94052eeebaa064a7abf26d5ac6b1320dfbc9ae42",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "c925081ca59cb96f198fa0fccb5f33474cffe251"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a0_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "44de268ed7f61e76928524b5b89a521aef991c6b",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "f78b699fd8f17a7a55a4d6e24925ac8b38077ff7"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "277698b18b8b4c98582246f8447cf2b1788c885b",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "249ed99fef8153c59550f87031907d8c6b79fbca"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a1_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "264d44f6a7f331a503f87498e948029d6fc6cba8",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "451b4697864bfd6cba35561e51a6154e28aeeb0d"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a1_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3ba781d0e7a7067eab4395bca49ac34e9a7823b6",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "a2cc73bd4314c1e5e470393c25008c37f8c13b86"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cae9f0bd38bef6ff402b44aa58f1fbd1f0a71bcc",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "2747e8ab7d5e039e3ff34025fc3ad00fb3343fc2"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a2_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3a5fb3b913d973088f0d8418d0a421b5b153d674",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "7ee9f813770d1db2e182ad7e4e9305f72bddb31d"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a2_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3efe4262b2c68c5d298ae08048711ede91eadd23",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "1c27317ef7366c37a82dcc34721099bad62a29c1"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5e0c42d6861f7ff32a3df9836bac87c7a1e45c0e",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "5e0c42d6861f7ff32a3df9836bac87c7a1e45c0e"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a3_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "20f12f166818f3bc7351f53d9ca7a4e1e24331f8",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "20f12f166818f3bc7351f53d9ca7a4e1e24331f8"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a3_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a3c66a2289057dee7c43f909e2850d2132e4a93c",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "a3c66a2289057dee7c43f909e2850d2132e4a93c"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "04b878cee20a7c3641daa20578a98e418f9bc90c",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "51e15922474583a52ae5c19ff5490416e79fb200"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a4_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "01a032c8b3797bccfca84a0f707f0b154b91a325",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "e305f764c0d52f5ea294035f4105e985b9a1ab56"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a4_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "72d4d4e5c42dd3b46a99dc8626c024bee9ef2dee",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "86be1ca6257276c4f487e0317b519b91e37428a9"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "99bb6282340c12f6aee93431837fda1059faa0ea",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "a28bbab66ceef9986c342a925822ec3d2522f33f"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a5_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6a5e9ba5824c0afaadb501de36d7585617bffb57",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "037846c60db4b559b9a2293a97ff54796c6aea2b"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a5_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2ef29409b962fbc5ace6e2c58cc3600b74ddaf25",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "6e50387a56911cd1f136433cb5fe38b8625b800b"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "98dafe6b7e782702c90e7f0bdc215366cf633e0b",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "d8add1688a733fc05541847bae870a7deae21163"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a6_s1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ccc4ce52e60825b1e54793174f5ba6fe53ddb508",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "81ca3e0702e304d80a37f7e5749df389f932f20a"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_a6_s2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "93aad386a57e0b090e2b261019bc5c3141dbf3de",
-   "w1x": 72,
-   "h1x": 66
+   "mode": "native",
+   "out_hash": "5c477fdc16dfdf1f37e28a1efb34db8d027609e0"
   },
   {
    "path": "Assets/Art/Decor/OysterBed/oysters_glow.png",
@@ -1988,209 +1834,183 @@
    "path": "Assets/Art/Decor/UFO/ufo_lights_r0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4b5736cacf68306e6d8a63603b283612b1ef20c0",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "221275df18ff9e84e9780cbb69cfd1263a8ad3e9"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2ba0bfd2b591bd0ca000d2a250a2e478d41b3e96",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "f156521be61493aeacb59e4c70d6f570d34bf0e3"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r10.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b5d5cb9e567d9399c677997b13c9ca4eb787fd2d",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "f2e532bc0721244b34d0967f59646fa3f2b3bf74"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r11.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "49a71af86461bf91c899190b9705dd13f9721f11",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "4f104bf489c009d4dee81c92d1b6ee2d237419f2"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r12.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7b0fd6f542c6298984b4a51e71b62b4c9aaf3f1d",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "1f5f0788ff7ab3a5c7779c7f9c927e1f5c8ba750"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "eec4eb780171a2b662fad620930ff3cfe837003e",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "51116d483ed940edf3bdcb0431ee61f61c56fe66"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "02750ee99d5a89b554b559ee1ca5937841ae3a05",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "12be50e60631f05baafab797977e7191c45bc9e5"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r4.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "44f6d9f15846281e64674d95d2c39e511786f6b3",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "dc103815778694ed6911304250f1b1ae18405bb9"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r5.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "889a4c0607ca648758841988049fec6212159c0b",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "209ec8ced78f61bb306a8643ce471d235459eaad"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r6.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "626cd74aa279ab5bc25b6fd690f6fdb8cdea0c0f",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "626cd74aa279ab5bc25b6fd690f6fdb8cdea0c0f"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r7.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "aff7489b8fa4b4634685df66f1c596ecb96867c6",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "4e39e012bef98bfe55e37759cde11f58957a7d51"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r8.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a1e02df8e6aab0cee42f83ea687fea6cb3db35f5",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "f9c625330ec9ad49a2227e299b36b58c49deac5a"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_lights_r9.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7f12f23fedc5fefcd1eb7d9d33812a78032e61ab",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "04d407e754e874319440b581c29806c502040249"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "87e52cf19d4cc6ee398241dd909612ca43c4d6e2",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "a9e416b8da6e7a0d0f1a9ffa975bb74b2e17cc06"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ea2e2f5c3caf058fe65af00cb76d23f35c3c3fbb",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "7b486f9a6e4eab86e7cabcef83a2498dc96bb444"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r10.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4d1c9d4d0bcf690a0a3b7dee7975ed0eabf0c590",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "7a5a7f4df2f113630910ef458eb9f730e7c13a5c"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r11.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "429ceae5447f575a92b9ce14536e35fd1c7bd926",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "e80e8843a751fe1fafdfd6943dd44d0060a4b2d2"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r12.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3c54e46bb050c6835e582bd9ce48b9b7f93a18d7",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "c414132d63caa569b095109d66d850122baf9966"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b3a835777682084ac5eb54f039ed37dd1bf8eb8f",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "f89e1e7e53723b5d03e4f6b0a65bc6867a0ed2b8"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1d4b74b73fbc1441e84697d9e877ecc655438099",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "90d272491d7e207a898c089b975d478084378657"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r4.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2bd078eb24c2a356348a8c9bded27a638a98d6c3",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "c5be81595f7663ee3c3bfc335eab444354b18fb8"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r5.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1c9a01d857f8620f7bbba47faa36516e84c3bce3",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "790c35302f56dee2d1234e0bd44783405495b61d"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r6.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e9ec2b9df706e9d4680045d4034bf0c9e721f802",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "e9ec2b9df706e9d4680045d4034bf0c9e721f802"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r7.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "554b8347497421fc3a24ba8b27fab0d737af0638",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "95f0f4c500c41bdbc3a371c6dd8385c82c0ba9a6"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r8.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1de2bc4e5a3fa36c05cd7c128ddad946e62f615a",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "f26c1c8e44763620e70617a93a79f8d0003f01f4"
   },
   {
    "path": "Assets/Art/Decor/UFO/ufo_r9.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a2f97a0d6e3492c342f0fb8cd89ace096588945a",
-   "w1x": 74,
-   "h1x": 74
+   "mode": "native",
+   "out_hash": "62de54ebcac07491b90b35d8559c8e8ec223dab4"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano.png",
@@ -2204,113 +2024,99 @@
    "path": "Assets/Art/Decor/Volcano/volcano_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "227820ce122ef2b5514d5c99ee730fad9d3bb447",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "2d4c50e2c81f98cc2fc04bedb3fb541d4fb6c795"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2abea188f5dc53684555859108e2a996b4487bb0",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "a2eb0b504e84aa442ed3eafa3005c35a1504a416"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "99320b0a6c4e9b729f2a44eb53b59b09b1f3dff1",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "f78dc19256eb26f80e0ca28d66d7017aa4763fb8"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7c5d7656eb70901830be242d2a16ed0b1f53142d",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "7c5d7656eb70901830be242d2a16ed0b1f53142d"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "67c0f6d383f819dec8769293e835d87454102f54",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "ff7ab4d8b2384a1b3225f17da904f281651e7f5b"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c5274ba3995fd52187b3c24b75ead06f8e9b7ac0",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "90642761c84284496ad91de70f18d44b8433717a"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b90a319d9394bb437f9ef7bbe3c73b985cd458cf",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "926e3060215946d2e0650c41b8bfe3bbbf06b79a"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a0_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0e8f1d5171f3a0d8d906c07fb3d433ca4cab8c71",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "be09d3ee151b8716cd91a29e4001a0f049efe9cf"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a1_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "faea995ec6296f4061ce902ac0d9b3199729bada",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "83e5d32d275c8fd7af37302d243df9e5aca076e9"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a2_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ea1afa436f70732524ffbdc609086764000d8021",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "55257f059cfe1fad84a501089a1aa050b9cdfc0a"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a3_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a97c1b2ed0721869b3ef3027a9edda331e1192ef",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "a97c1b2ed0721869b3ef3027a9edda331e1192ef"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a4_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b2465a51cbfbdce5d3491a592d8b1a43cb6c6712",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "311f4d48bbb563cd17151db40eee3f1ca5b89eb7"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a5_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2db1a239e408aa2360596e24e2102e9a8758136d",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "71cdd619008be89890b8466cff45adef19ea7f11"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_fx_a6_s0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "107a97883a6c12e9133e00084a8bdf9af6a7412d",
-   "w1x": 76,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "6255222586ccc5cc41570cf6d26c5867b5b1ceaf"
   },
   {
    "path": "Assets/Art/Decor/Volcano/volcano_glow.png",
@@ -4765,6 +4571,86 @@
    "out_hash": "1b90a6605d0bd7773c2942c695834fb76accb20b",
    "w1x": 640,
    "h1x": 270
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/fleck_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "4c3f6b922227421d06f228b30b19927e3fa506c1",
+   "w1x": 4,
+   "h1x": 4
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/fleck_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "feaf1a04c71d97003aedc91abf8c4510aa489dba",
+   "w1x": 4,
+   "h1x": 4
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/fleck_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "8ab39256ac3b8a999ba7630508c79a00c7985a3f",
+   "w1x": 4,
+   "h1x": 4
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/fleck_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "ad98e844f58dd1f851b4047fc9c98f15966afd44",
+   "w1x": 4,
+   "h1x": 4
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/sparkle_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "6a7efec64e0bca83003f8843baa78b3b535567b8",
+   "w1x": 7,
+   "h1x": 7
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/sparkle_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "74367c2584f8ec800c6ff5d434db538635de59cd",
+   "w1x": 7,
+   "h1x": 7
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/sparkle_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "f5c2b475cd6ae2dc30b0037aad3499a281b71fc6",
+   "w1x": 7,
+   "h1x": 7
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/sparkle_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "2c8756ca877eea90ec8435e9f6f4ea0f51dfbb5a",
+   "w1x": 7,
+   "h1x": 7
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/sparkle_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "c1feeda0e4711b5c556417ab7c384ea9dd604783",
+   "w1x": 7,
+   "h1x": 7
+  },
+  {
+   "path": "Assets/Resources/AlgaeFX/sparkle_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "5a212a4c9a1d47b6446a946c3b242bb19b1f71fe",
+   "w1x": 7,
+   "h1x": 7
   },
   {
    "path": "Assets/Resources/Care/confetti.png",
@@ -7495,6 +7381,30 @@
    "h1x": 2
   },
   {
+   "path": "Assets/Resources/Grass/clip_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "2ea163dd90c56f4996f2cda7c90d95fb079ab094",
+   "w1x": 2,
+   "h1x": 4
+  },
+  {
+   "path": "Assets/Resources/Grass/clip_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "564d3afa79c14ce6ea126a3e0aec1e79cec8a56a",
+   "w1x": 3,
+   "h1x": 3
+  },
+  {
+   "path": "Assets/Resources/Grass/clip_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "out_hash": "2f1949d7c36f4a23dafc22122fade4d579de43f2",
+   "w1x": 1,
+   "h1x": 3
+  },
+  {
    "path": "Assets/Resources/Merchant/bubble.png",
    "ppu1x": 32,
    "scale": 4,
@@ -7506,33 +7416,29 @@
    "path": "Assets/Resources/Merchant/idle_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d4e5eab40639ca1df2f843c71df33e16e2c6cef3",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "bf3e18e8f4e37c4bf9caf82c22af462bbf928dfa"
   },
   {
    "path": "Assets/Resources/Merchant/idle_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "86db4f28d21e705a5dd287c2a2c04eb92e64d973",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "b1fead7d99d20a9c4f97d6d3f4c3c8cc6b217602"
   },
   {
    "path": "Assets/Resources/Merchant/idle_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "96ec65b66866c67bfd151039a765d5c12e0cb051",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "e93fcc425498a3f9431fff35d9d8934c2a36f62e"
   },
   {
    "path": "Assets/Resources/Merchant/idle_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "46f4f4fc77b0df19cc171326836e4d24083355b2",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "e916701473fee02cdfafcf29f11635efbf94c2dd"
   },
   {
    "path": "Assets/Resources/Merchant/mystery.png",
@@ -7546,225 +7452,197 @@
    "path": "Assets/Resources/Merchant/portrait_idle_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6b6033bb8c8a377c696ecd6aa967944a98a6c9b5",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "36ad507ba3bf443b63fee145df671f339f6b91a9"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_idle_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "301a7fea2e6af11db10481c16750548e1ebb824e",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "dd05dd70a62a1cf128df88d8975eee9f9160ac8f"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_idle_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "65b26692c6b68d05cbc79c1b8de0c68f76ab054d",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "ef7051464aa01aae1c877d337d67c697cfe38522"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_idle_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "70b5171e3dd439ffeca07723becd2e0427c5f1e0",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "c552fdfee0ab9e626ce7b69a7d1a2c4f55507f70"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_wave_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5151a4b51bbd4367b57cb325d5a1dfe6a591f8f8",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "37a31ea03886d141ca039884a3073b79feef96e0"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_wave_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "08d618d76f62e3e9d28d1bbb8cd426fdb45c88e6",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "95640a12de8ccd5f0dc17383ce01301ba2a29291"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_wave_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c66aaf00e645a23fa94b25fde809a5ae08391962",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "0226d0c0403aa343846a98f66bbf0dc157c22fb3"
   },
   {
    "path": "Assets/Resources/Merchant/portrait_wave_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "dc1ce129c652c3ce7fff20067d5ba90d41e1ba8c",
-   "w1x": 92,
-   "h1x": 72
+   "mode": "native",
+   "out_hash": "5090f9a202d9e1d43fafb65a1c6c5129c9b2883b"
   },
   {
    "path": "Assets/Resources/Merchant/walk_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "59ddf3e427f12fb3a49b4a344a4e908407b0b4e4",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "0c29600a7f23c2cd482ef35f48bebc2f881b9534"
   },
   {
    "path": "Assets/Resources/Merchant/walk_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bbe19b48b0334d0925bda106dd14a22700c8f2f4",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "0145cf29c7dee11cfc05822ce4258f80bf8a875c"
   },
   {
    "path": "Assets/Resources/Merchant/walk_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "767ca8b901e8d1efb253dad16f60a230103e45e1",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "18bbade1aeb7b3d68cff5c17ff6a34011a519ba3"
   },
   {
    "path": "Assets/Resources/Merchant/walk_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ee73f1b2366055b22abee97ce0903314d4bfae54",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "c3211ea9700780afa7d654a5f23cf01cfd0c1e32"
   },
   {
    "path": "Assets/Resources/Merchant/wave_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b72e451688ecdc96e44c34068d144a3840e1c9a3",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "0ac5964ec8af05c3c9842d910bad94ce571f7636"
   },
   {
    "path": "Assets/Resources/Merchant/wave_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c730232a5ee6f7620ef7d664a4b03ff0b01d81d7",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "320354fd2b6361d6623be8a971a3d1ee637b52eb"
   },
   {
    "path": "Assets/Resources/Merchant/wave_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "13b2395226cdc48b19327b29d2d3426fa60ca229",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "ab728a33f158830dae8d9a99756d48e094d2074d"
   },
   {
    "path": "Assets/Resources/Merchant/wave_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3121c966dee81fbf9c796746bc97984bc0c90d87",
-   "w1x": 46,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "ef5615e90ac05409784dffb5a31fe5cabea58ff2"
   },
   {
    "path": "Assets/Resources/Olive/idle_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7875c1f947495d7231002deb96af1b0335f81703",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "373cb254bd6bfe6b9c99fe6f2fadadc040959452"
   },
   {
    "path": "Assets/Resources/Olive/idle_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "95790f2e86acbcc9ce6c512ee985a3e871363915",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "c3df068f574583a2703e3d66aa805e38b27208a2"
   },
   {
    "path": "Assets/Resources/Olive/portrait_idle_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c32b360f2c75e125467a186c8f2d285482451455",
-   "w1x": 88,
-   "h1x": 88
+   "mode": "native",
+   "out_hash": "53ae74309ecc79a48c4244e87b9224c3a09a8579"
   },
   {
    "path": "Assets/Resources/Olive/portrait_idle_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fdb5a085e33f8ba648cce500ebc70cda53b1464a",
-   "w1x": 88,
-   "h1x": 88
+   "mode": "native",
+   "out_hash": "4b67b082b16e70715ca57b953fd5ea35324b49ce"
   },
   {
    "path": "Assets/Resources/Olive/portrait_wave_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c32b360f2c75e125467a186c8f2d285482451455",
-   "w1x": 88,
-   "h1x": 88
+   "mode": "native",
+   "out_hash": "53ae74309ecc79a48c4244e87b9224c3a09a8579"
   },
   {
    "path": "Assets/Resources/Olive/portrait_wave_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "afcf90ccef11663b7298cf8aa9f675d52d496b75",
-   "w1x": 88,
-   "h1x": 88
+   "mode": "native",
+   "out_hash": "92d03853ed8624fc1778a9d46dd5a16babc833a8"
   },
   {
    "path": "Assets/Resources/Olive/walk_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2f996b2af26eaa569c7349d4edf8baf625406851",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "924f5e52fa53f951e6bbe0960d7c54bcfea6b7c4"
   },
   {
    "path": "Assets/Resources/Olive/walk_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d39b196dfc5f34056b1bace8baf5dfd783322a8c",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "7467e7dae062ed751d5442c07d544a0819d614df"
   },
   {
    "path": "Assets/Resources/Olive/walk_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9b2e5da0ab63363f66912912074830904c5cc410",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "3ece373065e5faab805dc180bca4ae4cac37b996"
   },
   {
    "path": "Assets/Resources/Olive/walk_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "031f064284c5d4bec66e8f8d3deb52ec8b6b40a1",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "bb6676088a4d770463688f5aaf46b657378d9543"
   },
   {
    "path": "Assets/Resources/Olive/wave_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7875c1f947495d7231002deb96af1b0335f81703",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "373cb254bd6bfe6b9c99fe6f2fadadc040959452"
   },
   {
    "path": "Assets/Resources/Olive/wave_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ee031fea4b633c5c84e9a80dc68dd30cbc1051b7",
-   "w1x": 44,
-   "h1x": 44
+   "mode": "native",
+   "out_hash": "8a50d16c6e94ca73e3f46a9bf0effb1296facce8"
   },
   {
    "path": "Assets/Resources/Tidal/obub_0.png",

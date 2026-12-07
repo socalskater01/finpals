@@ -146,10 +146,15 @@ MonoBehaviour:
   shopArt: {fileID: 21300000, guid: 5e4e35f996c78e34a930466d9966b993, type: 3}
   shellCost: 700
   pearlCost: 4
+  soldByOlive: 0
   groundY: -3.85
   startRow: 1
   halfWidth: 0.875
   halfHeight: 0.6
+  seasonOnly: -1
+  floats: 0
+  rarity: 0
+  mythic: 0
   rotatable:
   - target: {fileID: 5852134080424313157}
     frames:
@@ -160,22 +165,8 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 54fa363485bc5da479acd61edf286e80, type: 3}
     - {fileID: 21300000, guid: 288bfed2edec6b6438703ae02e64db06, type: 3}
     - {fileID: 21300000, guid: 47f3316c098db23479c52721b26f34f7, type: 3}
-    framesMiddle:
-    - {fileID: 21300000, guid: b27ac2660cc50b343a267a457e65a9d9, type: 3}
-    - {fileID: 21300000, guid: 5c734037f90b9574497dab1dd5982903, type: 3}
-    - {fileID: 21300000, guid: 72664678c2bb89247a25b0c205a3675a, type: 3}
-    - {fileID: 21300000, guid: a9a90e88294187a4e9d148ca86f36cef, type: 3}
-    - {fileID: 21300000, guid: 09833e8c2448bc4409a714fd2b6c0b95, type: 3}
-    - {fileID: 21300000, guid: f7b5b21c10a84fb47b9278cd8d804ef1, type: 3}
-    - {fileID: 21300000, guid: 3152ed2b5d9f5554680d738261267808, type: 3}
-    framesBack:
-    - {fileID: 21300000, guid: 65361810bb802fd4dbd7a26539341c79, type: 3}
-    - {fileID: 21300000, guid: 81e0f65df6d2c60449a44b8785564e04, type: 3}
-    - {fileID: 21300000, guid: 0355808af3342804c95899c7d1ca6092, type: 3}
-    - {fileID: 21300000, guid: 68472941d2ce1c540ba8444545b755d2, type: 3}
-    - {fileID: 21300000, guid: 928e38c6307168143adc3542ae8ba1f6, type: 3}
-    - {fileID: 21300000, guid: e83f86661c17a004398bb31e2ef1ce7d, type: 3}
-    - {fileID: 21300000, guid: 97ca7c0cd3b19f449897fa102cb67ae3, type: 3}
+    framesMiddle: []
+    framesBack: []
     framesPerAngle: 1
   rotationStepDeg: 10
   minStep: -3

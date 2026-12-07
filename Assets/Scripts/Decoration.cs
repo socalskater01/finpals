@@ -157,7 +157,10 @@ public class Decoration : ShopItem
         if (layer == null || layer.target == null || layer.frames == null || layer.frames.Length == 0) return false;
         // the pre-drawn smaller frames for this row (falls back to scaling the full-size ones)
         var set = CurrentRow == Row.Back ? layer.framesBack : CurrentRow == Row.Middle ? layer.framesMiddle : null;
-        bool drawn = set != null && set.Length == layer.frames.Length;
+        // (HD: the pre-drawn row copies are only used if they're as detailed as the main frames;
+        //  older low-res copies are skipped and the HD frames are scaled instead)
+        bool drawn = set != null && set.Length == layer.frames.Length && set[0] != null && layer.frames[0] != null
+                     && set[0].pixelsPerUnit >= layer.frames[0].pixelsPerUnit - 0.5f;
         if (!drawn) set = layer.frames;
         float sc = drawn || CurrentRow == Row.Front ? 1f : RowScale;
         layer.target.transform.localScale = new Vector3(sc, sc, 1f);

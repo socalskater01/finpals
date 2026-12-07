@@ -43,6 +43,14 @@ Started 2026-12-06. Checkpoint before the upgrade: commit e86b47d.
       SwimAnimation swells the fish 5% mid-turn. HDArtImporter forces native frames to Single
       sprites (new PNGs arrived auto-sliced/trimmed). Builders unload assets before rewriting
       atlases (Windows IO error 1224 = file still memory-mapped). Gene atlases now ~409 MB RGBA.
-- [ ] native props / critters / merchants
+- [x] props: hd_rotations.py (upscale the upright frame once, rotate the 4x image to every tilt:
+      straight crisp edges; 26 families incl. UFO); decor Row85/Row70 refs cleared, Decoration
+      skips lower-res row copies
+- [x] merchants: Sheldon native (hermit_crab_art.py --hd, s=4 sprite / s=8 portrait, prop_kit
+      render(line=) + hd_light volume); Olive redrawn natively (olive_hd_art.py)
+- [x] seagrass: Seagrass.cs paints at 4x (K=4, blade maths still in art texels); Grass clips +
+      AlgaeFX sprites through the HD pipeline
+- [ ] critters / orca / jelly / snail natively (generic 4x now); AlgaeLayer full-screen texture (32 PPU);
+      prop glows; non-rotated care items (plants, toys, seasonal); delete unused decor Row85/Row70 files
 - [ ] UI pass
 - [ ] review pass (screens: tank, shop, Sheldon, Olive, title, hatchery, photo)

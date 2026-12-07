@@ -62,13 +62,18 @@ def tidy(ids):
     return ids
 
 
-def render(ids, pal, outline, overlay=None, dim=None):
+def render(ids, pal, outline, overlay=None, dim=None, line=1):
     """-> (body RGBA, overlay RGBA). `overlay` ids get their own layer (lights, lava, crystals...);
-    in the body they're drawn with `dim` colours (or their normal palette colour)."""
+    in the body they're drawn with `dim` colours (or their normal palette colour).
+    line: outline thickness (HD art drawn at 4x detail uses 2, with rounded corners)."""
     ids = tidy(ids.copy())
     a = ids != EMPTY
-    dil = a.copy()
-    dil[1:, :] |= a[:-1, :]; dil[:-1, :] |= a[1:, :]; dil[:, 1:] |= a[:, :-1]; dil[:, :-1] |= a[:, 1:]
+    if line > 1:
+        from fish_kit import outline_of
+        dil = a | outline_of(a, line)
+    else:
+        dil = a.copy()
+        dil[1:, :] |= a[:-1, :]; dil[:-1, :] |= a[1:, :]; dil[:, 1:] |= a[:, :-1]; dil[:, :-1] |= a[:, 1:]
     body = np.zeros(ids.shape + (4,), np.uint8)
     for m, col in pal.items():
         body[ids == m, :3] = col
@@ -120,3 +125,26 @@ def glow(w, h, color, strength=(0, 40, 80, 130), falloff=0.46):
 
 def save(img, path):
     Image.fromarray(img.astype(np.uint8)).save(path)
+
+
+def hd_light(img, mask, strength=0.22, sigma=6.0, cell=2, light=(-0.55, -0.83)):
+    """HD volume for a part drawn in flat bands: a rounded-form light from the upper left (edges
+    facing the light brighten, edges facing away darken, the middle stays as painted), stepped
+    and Bayer-dithered in `cell`-px cells so it stays pixel art. img is RGBA (modified copy)."""
+    from hd_kit import blur
+    if not mask.any(): return img
+    b = blur(mask.astype(float), sigma)
+    gy, gx = np.gradient(b)
+    g = np.hypot(gx, gy) + 1e-6
+    nx, ny = -gx / g, -gy / g                                   # outward surface normal
+    lit = nx * light[0] + ny * light[1]
+    edge = np.clip((1.0 - b) * 2.2, 0, 1)                       # 0 deep inside -> 1 at the rim
+    m = 1.0 + strength * np.clip(lit * 1.4, -1, 1) * edge
+    h, w = mask.shape
+    th = BAYER[(np.arange(h)[:, None] // cell) % 4, (np.arange(w)[None, :] // cell) % 4]
+    step = 0.07
+    mq = np.floor((m - 1.0) / step + th) * step + 1.0
+    out = img.copy()
+    sel = mask & (img[..., 3] > 0)
+    out[sel, :3] = np.clip(np.round(img[sel, :3] * mq[sel][:, None]), 0, 255)
+    return out

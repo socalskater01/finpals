@@ -35,7 +35,6 @@ SKIP = [
     "Assets/Art/Offspring12C/", "Assets/Art/Offspring12D/",   # generated gene atlases
     "Assets/Art/AppIcon/", "Assets/Resources/Fonts/", "Assets/Resources/GeneticsDebug/",
     "Assets/Resources/FinpalsNeural/",
-    "Assets/Resources/Grass/", "Assets/Resources/AlgaeFX/",   # sampled by 32-PPU procedural FX (effects pass)
 ]
 SKIP_RE = [re.compile(r"/Row(85|70)/"), re.compile(r"/Depth(85|70)/")]   # pre-drawn sizes: runtime scale now
 NATIVE = []                            # folders painted natively at 4x (added as painters land)

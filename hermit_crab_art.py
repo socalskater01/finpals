@@ -1,6 +1,6 @@
 """SHELDON, the travelling hermit crab merchant (pixel art, 32 PPU), seen side-on, facing right.
 
-    python hermit_crab_art.py
+    python hermit_crab_art.py --hd     (native 4x, 128 PPU; without --hd: the original 32 PPU art)
 
 A plump red-orange hermit crab in a big coral conch, peering through a gold monocle, with a little
 lantern swinging from a stick poked through his shell (that's how you know the shop's open).
@@ -153,10 +153,20 @@ def crab(mode, k, s=1):
     return ids
 
 
-def frame(mode, k, s=1):
+def frame(mode, k, s=1, hd=False):
+    """hd: drawn natively at 4x detail (s is then 4 for the sprite, 8 for the portrait): an outline
+    of proportional weight and a soft dithered volume light on the shell and the crab."""
     ids = crab(mode, k, s)
-    b, _ = render(ids, PAL, OUTLINE)
-    return b
+    if not hd:
+        b, _ = render(ids, PAL, OUTLINE)
+        return b
+    from prop_kit import hd_light
+    b, _ = render(ids, PAL, OUTLINE, line=max(2, s // 2))
+    shell = np.isin(ids, [S0, S1, S2, S3, SB])
+    body = np.isin(ids, [C0, C1, C2, CL, LEG])
+    b = hd_light(b, shell, 0.24, 2.2 * s, cell=max(2, s // 4))
+    b = hd_light(b, body, 0.22, 1.25 * s, cell=max(2, s // 4))
+    return b.astype(np.uint8)
 
 
 def bubble():
@@ -207,6 +217,21 @@ def mystery():
     return b
 
 
+def main_hd():
+    """Native 4x (128 PPU): the walk/idle/wave sprites and the store portraits. The bubble and the
+    mystery shell are tiny hand-placed icons: those go through the generic HD pipeline."""
+    import hd_pipeline
+    out = []
+    for mode in ("walk", "idle", "wave"):
+        for k in range(4):
+            save(frame(mode, k, 4, True), OUT + f"{mode}_{k}.png"); out.append(OUT + f"{mode}_{k}.png")
+    for mode in ("idle", "wave"):
+        for k in range(4):
+            save(frame(mode, k, 8, True), OUT + f"portrait_{mode}_{k}.png"); out.append(OUT + f"portrait_{mode}_{k}.png")
+    hd_pipeline.register_native(out)
+    print("Sheldon drawn at 4x:", len(out), "frames")
+
+
 def main():
     for mode in ("walk", "idle", "wave"):
         for k in range(4):
@@ -220,4 +245,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main_hd() if "--hd" in sys.argv else main()
