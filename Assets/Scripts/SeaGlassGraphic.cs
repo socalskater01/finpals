@@ -7,7 +7,7 @@ public sealed class SeaGlassGraphic : Image
 {
     [SerializeField] float radius = 4;
     public float Radius { get => radius; set { if (radius == value) return; radius = value; SetVerticesDirty(); } }
-    const int Segments = 8, Points = 4 * (Segments + 1);
+    const int Segments = 8;
     Color top, bottom;
     bool gradient;
     // Vertex colors share the standard UI material; no texture or idle animation per panel.
@@ -23,27 +23,47 @@ public sealed class SeaGlassGraphic : Image
         Color result = Color.Lerp(bottom, top, t);
         result.a = color.a; return result;
     }
+    // Pixel style (FINPALS painter): drawn on the UI's 1 unit = 1 art pixel grid. Corners are stepped
+    // pixel circles, the gradient is cut into hard bands, no anti-aliased fringe.
+    const int Bands = 4;
     protected override void OnPopulateMesh(VertexHelper mesh)
     {
         mesh.Clear();
         var rect = rectTransform.rect;
         if (rect.width <= 0 || rect.height <= 0) return;
-        float r = Mathf.Clamp(radius, 0, Mathf.Min(rect.width, rect.height) / 2);
-        float aa = .65f / Mathf.Max(1, canvas != null ? canvas.scaleFactor : 1);
-        var expanded = Rect.MinMaxRect(rect.xMin - aa, rect.yMin - aa, rect.xMax + aa, rect.yMax + aa);
-        mesh.AddVert(rect.center, At(rect.center.y, rect), Vector2.zero);
-        Color clear = color; clear.a = 0;
-        for (int i = 0; i < Points; i++)
+        float x0 = Mathf.Round(rect.xMin), x1 = Mathf.Round(rect.xMax), y0 = Mathf.Round(rect.yMin), y1 = Mathf.Round(rect.yMax);
+        if (x1 - x0 < 1) x1 = x0 + 1;
+        if (y1 - y0 < 1) y1 = y0 + 1;
+        int w = Mathf.RoundToInt(x1 - x0), h = Mathf.RoundToInt(y1 - y0);
+        int r = Mathf.Clamp(Mathf.RoundToInt(radius), 0, Mathf.Min(w, h) / 2);
+        int prevInset = -1, prevBand = -1; float runTop = y1;
+        for (int row = 0; row <= h; row++)                 // rows from the top; row == h flushes
         {
-            var point = Point(rect, r, i);
-            mesh.AddVert(point, At(point.y, rect), Vector2.zero);
-            mesh.AddVert(Point(expanded, r + aa, i), clear, Vector2.zero);
-        }
-        for (int i = 0; i < Points; i++)
-        {
-            int a = 1 + i * 2, b = 1 + ((i + 1) % Points) * 2;
-            mesh.AddTriangle(0, a, b);
-            mesh.AddTriangle(a, a + 1, b); mesh.AddTriangle(b, a + 1, b + 1);
+            int inset = 0, band = 0;
+            if (row < h)
+            {
+                int k = row < r ? row : (row >= h - r ? h - 1 - row : -1);
+                if (k >= 0)
+                {
+                    float dy = r - k - .5f;
+                    inset = r - Mathf.FloorToInt(Mathf.Sqrt(Mathf.Max(0, r * r - dy * dy)) + .5f);
+                }
+                band = gradient ? Mathf.Clamp(Mathf.FloorToInt((1f - (row + .5f) / h) * Bands), 0, Bands - 1) : 0;
+            }
+            if (row > 0 && (row == h || inset != prevInset || band != prevBand))
+            {
+                float top = runTop, bottom = y1 - row;
+                Color c = gradient ? Color.Lerp(this.bottom, this.top, prevBand / (float)(Bands - 1)) : color;
+                c.a = color.a;
+                int v = mesh.currentVertCount;
+                mesh.AddVert(new Vector3(x0 + prevInset, bottom), c, Vector2.zero);
+                mesh.AddVert(new Vector3(x0 + prevInset, top), c, Vector2.zero);
+                mesh.AddVert(new Vector3(x1 - prevInset, top), c, Vector2.zero);
+                mesh.AddVert(new Vector3(x1 - prevInset, bottom), c, Vector2.zero);
+                mesh.AddTriangle(v, v + 1, v + 2); mesh.AddTriangle(v, v + 2, v + 3);
+                runTop = bottom;
+            }
+            prevInset = inset; prevBand = band;
         }
     }
     static Vector2 Point(Rect rect, float r, int index)

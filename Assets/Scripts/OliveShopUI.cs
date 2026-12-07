@@ -240,9 +240,6 @@ public class OliveShopUI : MonoBehaviour
         PixelUI.Label("Name", p, 108, 9, 150, 14, OliveMerchant.NAME, LEAF, PixelUI.FONT_BIG);
         PixelUI.Label("Title", p, 108, 26, 200, 9, "TRAVELLING OCTOPUS GARDENER", MUTED);
         PixelUI.Box("Speech", p, 108, 38, PW - 116, 62, PAPER, LEAF);
-        PixelUI.Fill("tail0", p, 105, 62, 4, 1, LEAF);
-        PixelUI.Fill("tail1", p, 106, 63, 3, 1, PAPER);
-        PixelUI.Fill("tail2", p, 106, 64, 3, 1, LEAF);
         speech = PixelUI.Label("Line", p, 114, 44, PW - 128, 52, "", TEXT);
         speech.horizontalOverflow = HorizontalWrapMode.Wrap;
 
@@ -268,7 +265,7 @@ public class OliveShopUI : MonoBehaviour
         c.box = PixelUI.Box("Card", p, x, y, CW, CH, CARD, DIM);
         c.t = c.box.transform;
         var ask = PixelUI.Button("Ask", c.t, 2, 2, CW - 4, 37, "", () => { if (c.ware != null) { Say(c.ware.blurb); waveT = 0.6f; } });
-        PixelUI.SetBoxColors(ask.GetComponent<Image>(), CARD, CARD);
+        PixelUI.SetBoxColors(ask.GetComponent<Image>(), Color.clear, Color.clear);   // an invisible tap area over the picture
         c.icon = PixelUI.Icon("Icon", c.t, 0, 0, null, Color.white);
         c.icon.raycastTarget = false;
         var q = PixelUI.Label("Ask?", c.t, 5, 4, 10, 9, "?", MUTED, PixelUI.FONT, TextAnchor.UpperLeft);   // tap the picture to ask Olive
@@ -313,8 +310,8 @@ public class OliveShopUI : MonoBehaviour
         PixelUI.SetBoxColors(c.box.GetComponent<Image>(), CARD, rare ? ShopItemCard.Accent(w.item) : DIM);
         if (w == stock.special)
         {
-            var tag = PixelUI.Box("$Tag", c.t, CW - 30, 3, 27, 11, SALE, SALE);
-            PixelUI.Label("label", tag.transform, 0, 2, 27, 7, "-" + w.percentOff + "%", DEEP, PixelUI.FONT, TextAnchor.UpperCenter);
+            var tag = PixelUI.Box("$Tag", c.t, CW - 38, 4, 34, 13, SALE, SALE);       // fits "-25%" with room on both sides
+            PixelUI.Label("label", tag.transform, 0, 0, 34, 13, "-" + w.percentOff + "%", DEEP, PixelUI.FONT, TextAnchor.MiddleCenter);
         }
         // price
         float pw = 0;

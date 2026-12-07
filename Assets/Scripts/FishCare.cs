@@ -242,6 +242,7 @@ public class FishCare : MonoBehaviour
         r.bubble = go.AddComponent<SpriteRenderer>();
         r.bubble.sprite = Resources.Load<Sprite>("Care/" + art);
         r.bubble.sortingLayerName = EconomyHub.Layer; r.bubble.sortingOrder = 60;
+        go.AddComponent<CrispSprite>();             // full-res overlay: keeps the bubble's fine detail
         requests.Add(r);
         sinceLastAsk = 0f;
         AudioManager.Instance?.PlayBubble();

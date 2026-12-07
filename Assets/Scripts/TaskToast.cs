@@ -95,7 +95,7 @@ public class TaskToast : MonoBehaviour
         if (reward)
         {
             float rx = lines > 1 ? PAD + textBox + 4f : x0 + Mathf.Min(textW, textBox) + 4f;
-            icon.rectTransform.sizeDelta = icon.sprite != null ? icon.sprite.rect.size : new Vector2(9, 9);
+            icon.rectTransform.sizeDelta = icon.sprite != null ? new Vector2(Px.ArtW(icon.sprite), Px.ArtH(icon.sprite)) : new Vector2(9, 9);
             icon.rectTransform.anchoredPosition = new Vector2(Mathf.Round(rx), -Mathf.Round((h - icon.rectTransform.sizeDelta.y) * 0.5f));
             PixelUI.Place(amountText.rectTransform, Mathf.Round(rx + iconW + 2f), Mathf.Round((h - 9) * 0.5f), 40, 9);
         }

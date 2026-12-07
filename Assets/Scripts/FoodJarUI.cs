@@ -93,8 +93,8 @@ public class FoodJarUI : MonoBehaviour
             PixelUI.SetBoxColors(slot.GetComponent<Image>(), on ? FinpalsUITheme.Current.BackgroundRaised : PixelUI.BG_BTN,
                 on ? FinpalsUITheme.Current.Seafoam : PixelUI.LINE_DIM);
             var ic = PixelUI.Icon("Icon", slot.transform, 3, 3, FishFood.Icon(k), Color.white);
-            ic.rectTransform.sizeDelta = new Vector2(28, 28); ic.raycastTarget = false;
-            if (ic.sprite != null && Px.ArtW(ic.sprite) < 14) { ic.rectTransform.sizeDelta = new Vector2(24, 24); ic.rectTransform.anchoredPosition = new Vector2(5, -5); }
+            TankMenuStyle.FitIcon(ic, ic.sprite, 3, 2, SLOT_W - 6, 28);   // whole-pixel scale, centred in the slot
+            ic.raycastTarget = false;
             var n = PixelUI.Label("N", slot.transform, 0, 31, SLOT_W, 9, k == FishFood.Kind.Flakes ? "FREE" : "x" + FishFood.Count(k),
                 on ? FinpalsUITheme.Current.Seafoam : PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
             n.raycastTarget = false;

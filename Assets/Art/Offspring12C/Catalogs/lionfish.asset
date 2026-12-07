@@ -47,15 +47,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6948303139033128341, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1047920324763494268, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1b067925bc2da55448501afa9bfe72c3, type: 3}
@@ -90,15 +90,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7833045400739130577, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1047920324763494268, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1b067925bc2da55448501afa9bfe72c3, type: 3}
@@ -129,19 +129,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7833045400739130577, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1047920324763494268, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1b067925bc2da55448501afa9bfe72c3, type: 3}
@@ -153,7 +153,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -270840260349607548, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5166418268727040198, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3501920834850497538, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2525721603353679935, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8394926140162618555, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -173,18 +173,18 @@ MonoBehaviour:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7833045400739130577, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1047920324763494268, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1b067925bc2da55448501afa9bfe72c3, type: 3}
@@ -215,19 +215,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6948303139033128341, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6258676196195268343, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1047920324763494268, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1b067925bc2da55448501afa9bfe72c3, type: 3}
@@ -239,7 +239,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -270840260349607548, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5166418268727040198, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3501920834850497538, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2525721603353679935, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8394926140162618555, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -254,23 +254,23 @@ MonoBehaviour:
     - {fileID: -6384388179821718603, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 556542884072438664, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3790134687742515444, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6990353441187972057, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6948303139033128341, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3495282452435042919, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1b067925bc2da55448501afa9bfe72c3, type: 3}
@@ -305,15 +305,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6948303139033128341, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6258676196195268343, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1047920324763494268, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -340,7 +340,7 @@ MonoBehaviour:
     - {fileID: -8227075927143862122, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7223512755097271370, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -348,15 +348,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -283170122257579129, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7721588089613562491, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -382,8 +382,8 @@ MonoBehaviour:
     - {fileID: 3185748819084867935, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8227075927143862122, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5267764424163578210, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -391,15 +391,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7234489166841622781, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7721588089613562491, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -423,26 +423,26 @@ MonoBehaviour:
     - {fileID: -1009988942034074570, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8849565834876764504, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3185748819084867935, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5267764424163578210, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7223512755097271370, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7234489166841622781, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7721588089613562491, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -454,7 +454,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 8931863341268375672, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1439995982456681906, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4638952587325952314, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4656063820188476605, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8082442365277858452, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -467,25 +467,25 @@ MonoBehaviour:
     - {fileID: 8849565834876764504, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3185748819084867935, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8227075927143862122, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5267764424163578210, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7223512755097271370, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7234489166841622781, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7721588089613562491, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -512,23 +512,23 @@ MonoBehaviour:
     - {fileID: -8227075927143862122, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -283170122257579129, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4442719049587692559, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -540,7 +540,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 8931863341268375672, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1439995982456681906, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4638952587325952314, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4656063820188476605, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8082442365277858452, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -555,23 +555,23 @@ MonoBehaviour:
     - {fileID: -8227075927143862122, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7223512755097271370, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 94657184600424668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -283170122257579129, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7721588089613562491, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5527768881368079528, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5988530967984109716, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 43769e02d9c3ca442a24449c2aa779bb, type: 3}
@@ -598,7 +598,7 @@ MonoBehaviour:
     - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7223512755097271370, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -606,15 +606,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -283170122257579129, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4442719049587692559, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -649,15 +649,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7556969670590521694, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: 7139724033140235479, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -683,7 +683,7 @@ MonoBehaviour:
     - {fileID: 6644329677182340952, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 419049784361496942, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3308555881579323046, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -692,15 +692,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4405552708994339636, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: 7139724033140235479, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -724,26 +724,26 @@ MonoBehaviour:
     - {fileID: -667780757366097827, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 5857072036448684706, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6644329677182340952, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3308555881579323046, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8580374191640783819, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4405552708994339636, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: 7139724033140235479, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -755,7 +755,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 3534666431638286639, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -4548620190983854847, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6355967726657844514, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -935125050677424404, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3969303473588327875, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -768,25 +768,25 @@ MonoBehaviour:
     - {fileID: 5857072036448684706, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6644329677182340952, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 419049784361496942, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3308555881579323046, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8580374191640783819, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4405552708994339636, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: 7139724033140235479, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -817,19 +817,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7556969670590521694, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2891807092970254854, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -841,7 +841,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 3534666431638286639, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -4548620190983854847, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6355967726657844514, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -935125050677424404, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3969303473588327875, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -856,23 +856,23 @@ MonoBehaviour:
     - {fileID: 419049784361496942, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8580374191640783819, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -33859670136669954, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7556969670590521694, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: 7139724033140235479, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1644232446854832058, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f279a8786d1f2a6458df50ec53ce3afe, type: 3}
@@ -907,15 +907,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7556969670590521694, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2891807092970254854, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -942,7 +942,7 @@ MonoBehaviour:
     - {fileID: 4410461500455748016, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2394900858384302402, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1295340257413562270, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -950,15 +950,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 4476007986991873033, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -984,8 +984,8 @@ MonoBehaviour:
     - {fileID: -4266103031243122664, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4410461500455748016, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2394900858384302402, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8052954216623419269, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -993,15 +993,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5126725173330145616, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -1025,26 +1025,26 @@ MonoBehaviour:
     - {fileID: -4229720318563903423, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1185117954155676786, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4266103031243122664, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8052954216623419269, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2394900858384302402, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1295340257413562270, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5126725173330145616, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -1056,7 +1056,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -1615809937020793841, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2276971998111057505, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9083089233348225469, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2945580005948436165, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4663372058144873225, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1069,25 +1069,25 @@ MonoBehaviour:
     - {fileID: -1185117954155676786, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4266103031243122664, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4410461500455748016, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8052954216623419269, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1295340257413562270, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5126725173330145616, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -1113,24 +1113,24 @@ MonoBehaviour:
     - {fileID: -4266103031243122664, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4410461500455748016, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2394900858384302402, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2828279965336584045, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -4982517230956988968, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 4476007986991873033, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -284854169513464338, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -1142,7 +1142,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -1615809937020793841, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2276971998111057505, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9083089233348225469, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2945580005948436165, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4663372058144873225, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1157,23 +1157,23 @@ MonoBehaviour:
     - {fileID: 4410461500455748016, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2394900858384302402, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1295340257413562270, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4018226874810072247, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 4476007986991873033, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1395319769803546826, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7f697ee683aac2548a70fb5dcb2d5af6, type: 3}
@@ -1197,10 +1197,10 @@ MonoBehaviour:
     - {fileID: -4229720318563903423, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1185117954155676786, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4266103031243122664, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2828279965336584045, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -4982517230956988968, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2394900858384302402, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1295340257413562270, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1208,15 +1208,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 4476007986991873033, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -284854169513464338, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1241,9 +1241,9 @@ MonoBehaviour:
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1866100019432596460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3022643285077522858, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3515944862977899201, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2067386201351692048, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1251,15 +1251,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7203724859040336326, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3109149478999407076, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1284,9 +1284,9 @@ MonoBehaviour:
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1866100019432596460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3022643285077522858, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6882589983108806120, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2067386201351692048, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1294,15 +1294,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 974753403337837318, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3109149478999407076, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1326,26 +1326,26 @@ MonoBehaviour:
     - {fileID: 2556151978875127425, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6882589983108806120, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3022643285077522858, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3515944862977899201, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2067386201351692048, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 974753403337837318, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3109149478999407076, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1357,7 +1357,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 4125948000061851502, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7803009160817733636, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3353736924457350299, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5667338681817611784, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3629569546182376878, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1370,25 +1370,25 @@ MonoBehaviour:
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1866100019432596460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6882589983108806120, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3515944862977899201, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2067386201351692048, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 974753403337837318, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3109149478999407076, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1413,25 +1413,25 @@ MonoBehaviour:
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1866100019432596460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3022643285077522858, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2596503059562905587, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2067386201351692048, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7203724859040336326, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4902514212377758810, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1443,7 +1443,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 4125948000061851502, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7803009160817733636, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3353736924457350299, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5667338681817611784, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3629569546182376878, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1456,25 +1456,25 @@ MonoBehaviour:
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1866100019432596460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3022643285077522858, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3515944862977899201, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3917418600648288061, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7203724859040336326, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3109149478999407076, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1395319769803546826, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 1e4ac9bd49c47a44296f39bc31dfd143, type: 3}
@@ -1498,10 +1498,10 @@ MonoBehaviour:
     - {fileID: 2556151978875127425, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 55824184662507427, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7065427518850985420, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2596503059562905587, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3022643285077522858, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 8392215377847295209, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3515944862977899201, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2067386201351692048, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1509,15 +1509,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7203724859040336326, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4902514212377758810, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1542,9 +1542,9 @@ MonoBehaviour:
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1565467739791023421, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5410038175001755903, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8309038435919082499, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1552,15 +1552,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -580158887197612211, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -296850155653129735, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1585,9 +1585,9 @@ MonoBehaviour:
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1565467739791023421, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5410038175001755903, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3208863451166635961, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1595,15 +1595,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7906826729421303191, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -296850155653129735, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1627,26 +1627,26 @@ MonoBehaviour:
     - {fileID: -4766682264150470057, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3208863451166635961, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5410038175001755903, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8309038435919082499, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7906826729421303191, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -296850155653129735, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1658,7 +1658,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 8254939461397523021, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6456777577503085460, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 101106864538934537, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -629183015959810132, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1671,25 +1671,25 @@ MonoBehaviour:
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1565467739791023421, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3208863451166635961, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8309038435919082499, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7906826729421303191, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -296850155653129735, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1714,25 +1714,25 @@ MonoBehaviour:
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1565467739791023421, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5410038175001755903, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5580881142783622454, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -580158887197612211, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1507220389165778761, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1744,7 +1744,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 8254939461397523021, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6456777577503085460, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 101106864538934537, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -629183015959810132, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1757,25 +1757,25 @@ MonoBehaviour:
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1565467739791023421, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5410038175001755903, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8309038435919082499, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7589990736451795029, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -580158887197612211, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -296850155653129735, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5038731336865191804, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b768970f57344f747bcc86dc0a5ce85d, type: 3}
@@ -1799,10 +1799,10 @@ MonoBehaviour:
     - {fileID: -4766682264150470057, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2153429884047270132, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 825611878467288851, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5580881142783622454, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5410038175001755903, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -8309038435919082499, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1810,15 +1810,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -580158887197612211, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1507220389165778761, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5800088885286648330, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -1843,7 +1843,7 @@ MonoBehaviour:
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 782917987752166693, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4343684091041938473, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7955433457863523233, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
@@ -1853,15 +1853,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4296722370829341435, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1425558448284373709, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -1873,7 +1873,7 @@ MonoBehaviour:
     bodyPalette: 13
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -4455191440572703487, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5419022819232344769, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -255963957305441175, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4500178491899271577, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1886,8 +1886,8 @@ MonoBehaviour:
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 782917987752166693, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4343684091041938473, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1681132518296353689, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1896,15 +1896,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 1183840790752599726, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1425558448284373709, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -1916,7 +1916,7 @@ MonoBehaviour:
     bodyPalette: 1
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -4455191440572703487, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5419022819232344769, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -255963957305441175, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4500178491899271577, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1928,26 +1928,26 @@ MonoBehaviour:
     - {fileID: -3513821178204239408, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1681132518296353689, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4343684091041938473, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7955433457863523233, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 1183840790752599726, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1425558448284373709, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -1959,7 +1959,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 1897645472724680722, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5419022819232344769, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -255963957305441175, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2932441509174932026, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -1972,25 +1972,25 @@ MonoBehaviour:
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 782917987752166693, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1681132518296353689, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7955433457863523233, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 1183840790752599726, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1425558448284373709, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -2002,7 +2002,7 @@ MonoBehaviour:
     bodyPalette: 9
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -4455191440572703487, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5419022819232344769, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -255963957305441175, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4500178491899271577, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2015,25 +2015,25 @@ MonoBehaviour:
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 782917987752166693, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4343684091041938473, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 197849502159450241, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4296722370829341435, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8000682957617526807, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -2045,7 +2045,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 1897645472724680722, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5419022819232344769, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -255963957305441175, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2932441509174932026, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2058,25 +2058,25 @@ MonoBehaviour:
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 782917987752166693, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4343684091041938473, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7955433457863523233, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7524131184565062290, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4296722370829341435, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1425558448284373709, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1644232446854832058, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: -5173818816184249383, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 57bc4c52495fa5147a596451fb4b249f, type: 3}
@@ -2088,7 +2088,7 @@ MonoBehaviour:
     bodyPalette: 15
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -4455191440572703487, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -6447584701895240599, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5419022819232344769, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -255963957305441175, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4500178491899271577, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2100,8 +2100,8 @@ MonoBehaviour:
     - {fileID: -3513821178204239408, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1810560096591744526, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4673266192650087943, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 197849502159450241, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4343684091041938473, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -3440795224024367920, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1475040640047145764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7955433457863523233, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
@@ -2111,15 +2111,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -4296722370829341435, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8000682957617526807, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3960301511519863362, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2142,11 +2142,11 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6053443048847660136, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6435971793519018690, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2661759881902341460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2154,15 +2154,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3255875082603877911, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -428887280435004210, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4139050440768063668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2185,11 +2185,11 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6053443048847660136, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6435971793519018690, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7443382419322138990, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2197,15 +2197,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2933685188610176311, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -428887280435004210, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4139050440768063668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2228,27 +2228,27 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7443382419322138990, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6435971793519018690, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2661759881902341460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2933685188610176311, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -428887280435004210, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4139050440768063668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2260,7 +2260,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -8645216054201471241, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -374405873725743460, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2705751922143664752, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6523103757589319098, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7014248596921275312, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2271,27 +2271,27 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6053443048847660136, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7443382419322138990, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -239548610355939211, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2661759881902341460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2933685188610176311, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -428887280435004210, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4139050440768063668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2314,27 +2314,27 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6053443048847660136, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6435971793519018690, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7635491561557044098, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 3025067154465420728, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 39011128206067254, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3255875082603877911, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3902862711336408609, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4139050440768063668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2346,7 +2346,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -8645216054201471241, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -374405873725743460, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2705751922143664752, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6523103757589319098, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 7014248596921275312, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2357,27 +2357,27 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6053443048847660136, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6435971793519018690, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2661759881902341460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6288671466134805980, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7909351734904093052, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8134806609027445636, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1797781003090450635, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3255875082603877911, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -428887280435004210, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3495282452435042919, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 50d21cb91ab426d41807ff5e0849e8df, type: 3}
@@ -2400,11 +2400,11 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 5881707589213123178, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -3307007354632332277, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1063634549576070050, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7635491561557044098, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2696198170425417910, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 3025067154465420728, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6435971793519018690, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2661759881902341460, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7951924684790944286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 7584764581212175667, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -8926192245744743049, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4110547663980206943, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2412,15 +2412,15 @@ MonoBehaviour:
     - {fileID: -9084791998319672685, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3255875082603877911, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -3902862711336408609, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4139050440768063668, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2455,15 +2455,15 @@ MonoBehaviour:
     - {fileID: -5545451235028796971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5263248538739705006, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5832446918809207081, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9191331020213202791, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2498,15 +2498,15 @@ MonoBehaviour:
     - {fileID: -5545451235028796971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 127844347669721475, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5832446918809207081, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9191331020213202791, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2537,19 +2537,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -4737978485115355111, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2112208366150779413, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5370642693368425750, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -174894596414637149, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5545451235028796971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 127844347669721475, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5832446918809207081, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9191331020213202791, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2561,7 +2561,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 7422779372909130676, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 6070848593048690419, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6371469593798953056, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7077870221384247809, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4274063769854907186, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2581,18 +2581,18 @@ MonoBehaviour:
     - {fileID: -4737978485115355111, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2112208366150779413, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -845525268453187925, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2480991763405547349, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -174894596414637149, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 127844347669721475, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5832446918809207081, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9191331020213202791, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2623,19 +2623,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -4737978485115355111, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2112208366150779413, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5370642693368425750, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -174894596414637149, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5545451235028796971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5263248538739705006, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1389570812481120786, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9191331020213202791, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2647,7 +2647,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 7422779372909130676, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 6070848593048690419, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6371469593798953056, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7077870221384247809, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4274063769854907186, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2662,23 +2662,23 @@ MonoBehaviour:
     - {fileID: 3565944042309073194, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2489593665792935649, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6826044042034043906, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7764932152143100134, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -4737978485115355111, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2112208366150779413, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -845525268453187925, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2480991763405547349, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -174894596414637149, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5263248538739705006, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5832446918809207081, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5990333324408500779, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: b3b013b401f20e64a97d1368ba618433, type: 3}
@@ -2713,15 +2713,15 @@ MonoBehaviour:
     - {fileID: -5545451235028796971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -5263248538739705006, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1389570812481120786, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9191331020213202791, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -2750,21 +2750,21 @@ MonoBehaviour:
     - {fileID: -92161687493068966, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6632015789958746766, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 644362815383095668, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2177917449781000944, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3748161407647377513, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2534992823410383058, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -8832104047571575744, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 52718757726713380, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedEyes: 0
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -2793,21 +2793,21 @@ MonoBehaviour:
     - {fileID: 5280730737544154436, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6632015789958746766, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6687107059400005238, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2177917449781000944, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3748161407647377513, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7038694382621571051, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -8832104047571575744, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 52718757726713380, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedEyes: 0
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -2836,21 +2836,21 @@ MonoBehaviour:
     - {fileID: -92161687493068966, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6632015789958746766, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 644362815383095668, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1704824652294868273, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3748161407647377513, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7038694382621571051, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -8832104047571575744, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 52718757726713380, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedEyes: 0
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -2862,7 +2862,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -5021827073575065244, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -2705597954378333990, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2073401740984147960, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2970328661726703091, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1867384264409759580, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2879,21 +2879,21 @@ MonoBehaviour:
     - {fileID: -92161687493068966, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6632015789958746766, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 644362815383095668, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2177917449781000944, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5971567543051402803, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 7038694382621571051, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -8832104047571575744, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 52718757726713380, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedEyes: 0
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -2922,21 +2922,21 @@ MonoBehaviour:
     - {fileID: 2611896298311628228, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6632015789958746766, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 644362815383095668, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1704824652294868273, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3748161407647377513, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2534992823410383058, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2563578629737197775, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 52718757726713380, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedEyes: 0
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -2948,7 +2948,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -5021827073575065244, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -2705597954378333990, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2073401740984147960, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2970328661726703091, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1867384264409759580, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -2963,23 +2963,23 @@ MonoBehaviour:
     - {fileID: -1318104494653933727, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2104126543697021764, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -92161687493068966, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8872284837724712331, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 644362815383095668, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2177917449781000944, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5971567543051402803, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2534992823410383058, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     - {fileID: -8832104047571575744, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -1615119295506351026, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedPatterns: 126
+    expectedEyes: 0
+    expectedEffects: 4
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: f674a22bd68432f4ab74a89202e937ba, type: 3}
@@ -3008,21 +3008,21 @@ MonoBehaviour:
     - {fileID: -92161687493068966, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6632015789958746766, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
-    - {fileID: 6609156803841379001, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6687107059400005238, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2177917449781000944, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3748161407647377513, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 2534992823410383058, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2563578629737197775, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 52718757726713380, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
-    expectedEyes: 15
-    expectedEffects: 14
+    expectedEyes: 0
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3057,15 +3057,15 @@ MonoBehaviour:
     - {fileID: 3455513953629118888, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7030228467548440697, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8259189836039117481, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5982529192401222293, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3100,15 +3100,15 @@ MonoBehaviour:
     - {fileID: 3455513953629118888, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -240155086686975173, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8259189836039117481, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5982529192401222293, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3139,19 +3139,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 5922976681035107674, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8218643637046510285, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4109581739342407740, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5612721857411448055, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3455513953629118888, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -240155086686975173, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8259189836039117481, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5982529192401222293, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3183,18 +3183,18 @@ MonoBehaviour:
     - {fileID: 5922976681035107674, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8218643637046510285, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2483983909084911307, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6168625791553696014, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5612721857411448055, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -240155086686975173, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8259189836039117481, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5982529192401222293, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3225,19 +3225,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 5922976681035107674, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8218643637046510285, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4109581739342407740, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5612721857411448055, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3455513953629118888, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7030228467548440697, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4067581940770626659, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5982529192401222293, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3264,23 +3264,23 @@ MonoBehaviour:
     - {fileID: 1558792247728904809, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6792645754896785119, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8856143083991678537, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7608170341196813571, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: 5922976681035107674, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8218643637046510285, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2483983909084911307, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -6168625791553696014, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5612721857411448055, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7030228467548440697, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8259189836039117481, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4062753753569126175, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: edbba85a48766814594a8a3574c29f39, type: 3}
@@ -3315,15 +3315,15 @@ MonoBehaviour:
     - {fileID: 3455513953629118888, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -7030228467548440697, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4067581940770626659, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5982529192401222293, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3358,15 +3358,15 @@ MonoBehaviour:
     - {fileID: -4088363397326261611, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6825251066789288583, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4255149239988818487, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3181954815425162666, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3401,15 +3401,15 @@ MonoBehaviour:
     - {fileID: -4088363397326261611, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 670206307794657785, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4255149239988818487, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3181954815425162666, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3440,19 +3440,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 1285046467441698789, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6433990929156240937, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1040153873919803568, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 6424022292287498425, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4088363397326261611, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 670206307794657785, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4255149239988818487, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3181954815425162666, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3464,7 +3464,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -1802574370658559617, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -573781712482416331, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7615530276305813981, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2296233881666051223, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2597713464114037785, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -3484,18 +3484,18 @@ MonoBehaviour:
     - {fileID: 1285046467441698789, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6433990929156240937, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 170828960544560472, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4608523255907011238, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 6424022292287498425, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 670206307794657785, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4255149239988818487, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3181954815425162666, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3526,19 +3526,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 1285046467441698789, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6433990929156240937, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1040153873919803568, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 6424022292287498425, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4088363397326261611, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6825251066789288583, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1155904765467815213, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3181954815425162666, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3550,7 +3550,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: -1802574370658559617, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -573781712482416331, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -7615530276305813981, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -2296233881666051223, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2597713464114037785, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -3565,23 +3565,23 @@ MonoBehaviour:
     - {fileID: -1307303740936563496, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8865481298344078206, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 5424386356950106173, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 8279083514828645369, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: 1285046467441698789, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6433990929156240937, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 170828960544560472, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4608523255907011238, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 6424022292287498425, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6825251066789288583, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4255149239988818487, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7627159060355000542, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: ad54e9c8dd3f01448beb27c77a537c1d, type: 3}
@@ -3616,15 +3616,15 @@ MonoBehaviour:
     - {fileID: -4088363397326261611, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6825251066789288583, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1155904765467815213, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3181954815425162666, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3659,15 +3659,15 @@ MonoBehaviour:
     - {fileID: 1640335675491172501, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 716232160839070677, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1500925174270598450, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7539179444762002908, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3702,15 +3702,15 @@ MonoBehaviour:
     - {fileID: 1640335675491172501, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6720746530873148759, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1500925174270598450, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7539179444762002908, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3741,19 +3741,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -2596985446670469208, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8080330477178688507, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -282025721445785488, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7688556428435751183, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1640335675491172501, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6720746530873148759, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1500925174270598450, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7539179444762002908, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3785,18 +3785,18 @@ MonoBehaviour:
     - {fileID: -2596985446670469208, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8080330477178688507, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4038364674198958909, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8313925678784177004, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7688556428435751183, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6720746530873148759, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1500925174270598450, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7539179444762002908, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3827,19 +3827,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: -2596985446670469208, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8080330477178688507, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -282025721445785488, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7688556428435751183, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1640335675491172501, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 716232160839070677, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -630193778236584231, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7539179444762002908, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3866,23 +3866,23 @@ MonoBehaviour:
     - {fileID: -8526118257253759537, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -6045347193967139050, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4255506151418116548, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 293817465419954105, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -2596985446670469208, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8080330477178688507, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4038364674198958909, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8313925678784177004, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7688556428435751183, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 716232160839070677, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 1500925174270598450, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5349933542307025577, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: a356cc6c40985dc46b233b83565be926, type: 3}
@@ -3917,15 +3917,15 @@ MonoBehaviour:
     - {fileID: 1640335675491172501, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 716232160839070677, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -630193778236584231, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7539179444762002908, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -3960,15 +3960,15 @@ MonoBehaviour:
     - {fileID: -4565488707531149066, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 611558238229872407, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2148837160761107091, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4145395491146733354, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -4003,15 +4003,15 @@ MonoBehaviour:
     - {fileID: -4565488707531149066, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3211032618923576136, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2148837160761107091, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4145395491146733354, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -4042,19 +4042,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 3559144166536799971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8407917468206889961, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5963857492989802092, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7318881256682151719, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4565488707531149066, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3211032618923576136, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2148837160761107091, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4145395491146733354, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -4066,7 +4066,7 @@ MonoBehaviour:
     bodyPalette: 4
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 3897634886506758286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1649971856973873014, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1186083489082587892, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2467323534940889705, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2150240008662673447, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4086,18 +4086,18 @@ MonoBehaviour:
     - {fileID: 3559144166536799971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8407917468206889961, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3938169512978322353, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9221668001414958082, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7318881256682151719, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -3211032618923576136, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2148837160761107091, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4145395491146733354, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -4128,19 +4128,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 3559144166536799971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8407917468206889961, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5963857492989802092, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7318881256682151719, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -4565488707531149066, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 611558238229872407, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4577695327874793752, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4145395491146733354, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -4152,7 +4152,7 @@ MonoBehaviour:
     bodyPalette: 14
     fullOverride: {fileID: 0}
     layers:
-    - {fileID: 3897634886506758286, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -1649971856973873014, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -1186083489082587892, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2467323534940889705, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 2150240008662673447, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4167,23 +4167,23 @@ MonoBehaviour:
     - {fileID: -7381542971405230984, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -5934192388776295629, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4451199703190756696, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7255052515348392394, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: 3559144166536799971, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8407917468206889961, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3938169512978322353, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -9221668001414958082, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: -7318881256682151719, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 611558238229872407, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -2148837160761107091, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5920274342115300028, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 7294397384cc6d34098b4ec3290115b3, type: 3}
@@ -4218,15 +4218,15 @@ MonoBehaviour:
     - {fileID: -4565488707531149066, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 611558238229872407, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4577695327874793752, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -4145395491146733354, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4261,15 +4261,15 @@ MonoBehaviour:
     - {fileID: 730747968703151894, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 3153030195643075362, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6731213643787134312, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2326696113049857967, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4304,15 +4304,15 @@ MonoBehaviour:
     - {fileID: 730747968703151894, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6249817259809787695, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6731213643787134312, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2326696113049857967, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4343,19 +4343,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 8879914937494420165, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4912110058160137793, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5392073151692737474, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2085766816128529788, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 730747968703151894, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6249817259809787695, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6731213643787134312, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2326696113049857967, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4387,18 +4387,18 @@ MonoBehaviour:
     - {fileID: 8879914937494420165, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4912110058160137793, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6482980387656785610, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4478048391053199884, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2085766816128529788, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: -6249817259809787695, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6731213643787134312, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2326696113049857967, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4429,19 +4429,19 @@ MonoBehaviour:
     eyeVariants:
     - {fileID: 8879914937494420165, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4912110058160137793, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 5392073151692737474, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2085766816128529788, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 730747968703151894, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 3153030195643075362, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 65657288071930923, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2326696113049857967, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4468,23 +4468,23 @@ MonoBehaviour:
     - {fileID: -1315550723175817534, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8231910101676387322, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: -964210328179577244, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7488067946365136376, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: 8879914937494420165, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4912110058160137793, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 6482980387656785610, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 4478048391053199884, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 2085766816128529788, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 3153030195643075362, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6731213643787134312, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6742716860642605930, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 924b60fe6065f6b418d47f501fcf182a, type: 3}
@@ -4519,15 +4519,15 @@ MonoBehaviour:
     - {fileID: 730747968703151894, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 3153030195643075362, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 65657288071930923, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 2326696113049857967, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4554,7 +4554,7 @@ MonoBehaviour:
     - {fileID: 3007596082954202249, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4493540680560057435, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8534047114843420292, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6039619098077823633, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5425857670575036321, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4012841939348310458, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4562,15 +4562,15 @@ MonoBehaviour:
     - {fileID: 4359527006226793170, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5326217110367459552, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5717887971760696026, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8082769766452883442, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4597,7 +4597,7 @@ MonoBehaviour:
     - {fileID: 3007596082954202249, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4493540680560057435, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3076000519071645849, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6039619098077823633, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5425857670575036321, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1854366107993214275, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4605,15 +4605,15 @@ MonoBehaviour:
     - {fileID: 4359527006226793170, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5656690431810297546, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5717887971760696026, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8082769766452883442, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4640,7 +4640,7 @@ MonoBehaviour:
     - {fileID: 3076000519071645849, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4493540680560057435, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8534047114843420292, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6039619098077823633, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5425857670575036321, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4012841939348310458, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4648,15 +4648,15 @@ MonoBehaviour:
     - {fileID: 4359527006226793170, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5656690431810297546, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5717887971760696026, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8082769766452883442, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4683,7 +4683,7 @@ MonoBehaviour:
     - {fileID: 3007596082954202249, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 3076000519071645849, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8534047114843420292, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6039619098077823633, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5425857670575036321, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4012841939348310458, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4691,15 +4691,15 @@ MonoBehaviour:
     - {fileID: 2283238243323242896, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5656690431810297546, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5717887971760696026, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8082769766452883442, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4726,7 +4726,7 @@ MonoBehaviour:
     - {fileID: 3007596082954202249, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4493540680560057435, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4925427917310609305, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6039619098077823633, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5425857670575036321, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4012841939348310458, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4734,15 +4734,15 @@ MonoBehaviour:
     - {fileID: 4359527006226793170, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5326217110367459552, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3884516809969736506, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8082769766452883442, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4769,7 +4769,7 @@ MonoBehaviour:
     - {fileID: 3007596082954202249, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4493540680560057435, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8534047114843420292, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -7445488659784404363, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4012841939348310458, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4777,15 +4777,15 @@ MonoBehaviour:
     - {fileID: 2283238243323242896, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5326217110367459552, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -5717887971760696026, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 7068018523047118615, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
-    expectedPatterns: 254
+    expectedPatterns: 126
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   - baseSpecies: lionfish
     specialSpecies: 
     source: {fileID: 21300000, guid: 8a59cb297f2ed9440968cffdeb32117d, type: 3}
@@ -4812,7 +4812,7 @@ MonoBehaviour:
     - {fileID: 4925427917310609305, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 4493540680560057435, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 8534047114843420292, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 6039619098077823633, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 5425857670575036321, guid: 66c334d188a09634692537610fe342aa, type: 3}
     eyeVariants:
     - {fileID: -5035354763911312648, guid: 66c334d188a09634692537610fe342aa, type: 3}
     - {fileID: 1854366107993214275, guid: 66c334d188a09634692537610fe342aa, type: 3}
@@ -4820,15 +4820,15 @@ MonoBehaviour:
     - {fileID: 4359527006226793170, guid: 66c334d188a09634692537610fe342aa, type: 3}
     effectVariants:
     - {fileID: 0}
-    - {fileID: 5326217110367459552, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: 3884516809969736506, guid: 66c334d188a09634692537610fe342aa, type: 3}
-    - {fileID: -8082769766452883442, guid: 66c334d188a09634692537610fe342aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     integrityRecorded: 1
     expectsOverride: 0
     expectedLayers: 15
     expectedPatterns: 254
     expectedEyes: 15
-    expectedEffects: 14
+    expectedEffects: 0
   content: {fileID: 11400000, guid: e823dfe31a17e724f8dec03cff971c71, type: 2}
   fry: {fileID: 11400000, guid: c90996e3449ceb04d89ebd47ab4150c9, type: 2}
   juvenile: {fileID: 11400000, guid: 87dfa2fc774465245a7301f7e4424439, type: 2}

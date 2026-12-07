@@ -7,7 +7,8 @@ public sealed class SeaGlassPanel : MonoBehaviour
 {
     public SeaGlassGraphic Background { get; private set; }
     public SeaGlassGraphic Border { get; private set; }
-    SeaGlassGraphic shadow;
+    SeaGlassGraphic shadow, ink;
+    public static readonly Color Ink = new Color32(28, 12, 36, 255);
     float radius;
     FinpalsUITheme palette;
     public FinpalsUITheme.BorderRole BorderRole { get; private set; }
@@ -45,9 +46,11 @@ public sealed class SeaGlassPanel : MonoBehaviour
         if (depth)
         {
             bool window = gameObject.name == "Panel";
-            shadow = Layer("Depth", 0, 0); shadow.rectTransform.anchoredPosition = new Vector2(0, window ? -3.5f : -2);
+            shadow = Layer("Depth", 0, 0); shadow.rectTransform.anchoredPosition = new Vector2(0, window ? -3f : -2);
             shadow.color = window ? FinpalsUITheme.Alpha(theme.Shadow, .6f) : theme.Shadow;
         }
+        ink = Layer("Ink", -1, -1);                         // painter rule: a 1px INK outline around every panel
+        ink.color = Ink;
         Border = Layer("Rim", 0, 0);
         Background = Layer("bg", BorderThickness, BorderThickness);
         SetRadius(radius); SetColors(fill, line);
@@ -65,6 +68,7 @@ public sealed class SeaGlassPanel : MonoBehaviour
         if (Border != null) Border.Radius = value * LayoutUnit;
         ApplyBorder();
         if (shadow != null) shadow.Radius = value * LayoutUnit;
+        if (ink != null) ink.Radius = value * LayoutUnit + 1;
     }
     public void SetColors(Color fill, Color line)
     {
@@ -75,11 +79,12 @@ public sealed class SeaGlassPanel : MonoBehaviour
             fill * new Color(.90f, .90f, .90f, 1));
         Border.SetGradient(line, line * new Color(.72f, .72f, .72f, 1));
         if (shadow != null) shadow.gameObject.SetActive(fill.a > .1f);
+        if (ink != null) { ink.gameObject.SetActive(fill.a > .1f || line.a > .1f); var c = Ink; c.a = Mathf.Max(fill.a, line.a); ink.color = c; }
     }
     public void SetButtonDepth(Color color, bool pressed)
     {
         if (shadow == null) { shadow = Layer("Depth", 0, 0); shadow.transform.SetAsFirstSibling(); shadow.Radius = radius; }
         shadow.color = color;
-        shadow.rectTransform.anchoredPosition = new Vector2(0, pressed ? -.5f : -1.5f) * LayoutUnit;
+        shadow.rectTransform.anchoredPosition = new Vector2(0, Mathf.Round((pressed ? -1f : -2f) * LayoutUnit));
     }
 }

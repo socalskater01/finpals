@@ -7176,10 +7176,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 105
-        height: 106
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7196,12 +7196,12 @@ TextureImporter:
       name: stage_1
       rect:
         serializedVersion: 2
-        x: 946
-        y: 368
-        width: 82
-        height: 90
+        x: 266
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7218,12 +7218,12 @@ TextureImporter:
       name: stage_2
       rect:
         serializedVersion: 2
-        x: 1637
-        y: 252
-        width: 75
-        height: 38
+        x: 530
+        y: 416
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.46, y: 1.1710526}
+      pivot: {x: 0.45625, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7240,12 +7240,12 @@ TextureImporter:
       name: stage_3
       rect:
         serializedVersion: 2
-        x: 611
-        y: 524
-        width: 87
-        height: 102
+        x: 360
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7262,12 +7262,12 @@ TextureImporter:
       name: stage_4
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 974
-        width: 58
-        height: 45
+        x: 340
+        y: 946
+        width: 60
+        height: 44
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.45555556}
+      pivot: {x: 0.60833335, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7284,12 +7284,12 @@ TextureImporter:
       name: stage_5
       rect:
         serializedVersion: 2
-        x: 1645
-        y: 339
-        width: 54
-        height: 38
+        x: 744
+        y: 416
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.6388889, y: 0.35526314}
+      pivot: {x: 0.65178573, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7306,12 +7306,12 @@ TextureImporter:
       name: stage_6
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 752
-        width: 41
-        height: 45
+        x: 406
+        y: 840
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: 0.6219512, y: 0.45555556}
+      pivot: {x: 0.6125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7328,12 +7328,12 @@ TextureImporter:
       name: stage_7
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 995
-        width: 50
-        height: 29
+        x: 340
+        y: 992
+        width: 48
+        height: 28
       alignment: 9
-      pivot: {x: 0.55, y: 0.70689654}
+      pivot: {x: 0.5104167, y: 0.6964286}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7350,12 +7350,12 @@ TextureImporter:
       name: stage_8
       rect:
         serializedVersion: 2
-        x: 1483
-        y: 292
-        width: 55
-        height: 45
+        x: 688
+        y: 458
+        width: 52
+        height: 44
       alignment: 9
-      pivot: {x: 0.59090906, y: 0.45555556}
+      pivot: {x: 0.5480769, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7372,12 +7372,12 @@ TextureImporter:
       name: stage_9
       rect:
         serializedVersion: 2
-        x: 1589
-        y: 339
-        width: 54
-        height: 39
+        x: 918
+        y: 416
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.6574074, y: 0.44871795}
+      pivot: {x: 0.65178573, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7394,12 +7394,12 @@ TextureImporter:
       name: stage_10
       rect:
         serializedVersion: 2
-        x: 1540
-        y: 292
-        width: 55
-        height: 45
+        x: 0
+        y: 996
+        width: 52
+        height: 28
       alignment: 9
-      pivot: {x: 0.59090906, y: 0.45555556}
+      pivot: {x: 0.625, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7416,12 +7416,12 @@ TextureImporter:
       name: stage_11
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 733
-        width: 14
-        height: 14
+        x: 0
+        y: 742
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: -1.75, y: -0.035714287}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7438,12 +7438,12 @@ TextureImporter:
       name: stage_12
       rect:
         serializedVersion: 2
-        x: 841
-        y: 1003
-        width: 14
-        height: 14
+        x: 144
+        y: 1018
+        width: 32
+        height: 4
       alignment: 9
-      pivot: {x: -1.75, y: -0.035714287}
+      pivot: {x: 0.890625, y: -2.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7460,12 +7460,12 @@ TextureImporter:
       name: stage_13
       rect:
         serializedVersion: 2
-        x: 809
-        y: 1003
-        width: 14
-        height: 14
+        x: 0
+        y: 848
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: -1.75, y: -0.035714287}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7482,12 +7482,12 @@ TextureImporter:
       name: stage_14
       rect:
         serializedVersion: 2
-        x: 825
-        y: 1003
-        width: 14
-        height: 14
+        x: 266
+        y: 988
+        width: 56
+        height: 36
       alignment: 9
-      pivot: {x: -1.75, y: -0.035714287}
+      pivot: {x: 0.58035713, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7504,12 +7504,12 @@ TextureImporter:
       name: stage_15
       rect:
         serializedVersion: 2
-        x: 1362
-        y: 202
-        width: 94
-        height: 34
+        x: 318
+        y: 0
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.59042555, y: -0.5147059}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7526,12 +7526,12 @@ TextureImporter:
       name: stage_16
       rect:
         serializedVersion: 2
-        x: 321
-        y: 0
-        width: 103
-        height: 102
+        x: 524
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.5485437, y: 0.49509802}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7548,12 +7548,12 @@ TextureImporter:
       name: stage_17
       rect:
         serializedVersion: 2
-        x: 1235
-        y: 0
-        width: 74
-        height: 86
+        x: 184
+        y: 954
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.4527027, y: 0.49418604}
+      pivot: {x: 0.45625, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7570,12 +7570,12 @@ TextureImporter:
       name: stage_18
       rect:
         serializedVersion: 2
-        x: 214
-        y: 0
-        width: 105
-        height: 106
+        x: 618
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7592,12 +7592,12 @@ TextureImporter:
       name: stage_19
       rect:
         serializedVersion: 2
-        x: 426
-        y: 216
-        width: 88
-        height: 104
+        x: 572
+        y: 458
+        width: 60
+        height: 44
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.60833335, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7614,12 +7614,12 @@ TextureImporter:
       name: stage_20
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 637
-        width: 58
-        height: 47
+        x: 406
+        y: 886
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.6125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7636,12 +7636,12 @@ TextureImporter:
       name: stage_21
       rect:
         serializedVersion: 2
-        x: 780
-        y: 695
-        width: 10
-        height: 10
+        x: 860
+        y: 416
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: -2.65, y: -0.25}
+      pivot: {x: 0.65178573, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7658,12 +7658,12 @@ TextureImporter:
       name: stage_22
       rect:
         serializedVersion: 2
-        x: 1261
-        y: 153
-        width: 104
-        height: 46
+        x: 94
+        y: 424
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.14130434}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7680,12 +7680,12 @@ TextureImporter:
       name: stage_23
       rect:
         serializedVersion: 2
-        x: 780
-        y: 683
-        width: 10
-        height: 10
+        x: 94
+        y: 530
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: -2.65, y: -0.25}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7702,12 +7702,12 @@ TextureImporter:
       name: stage_24
       rect:
         serializedVersion: 2
-        x: 214
-        y: 324
-        width: 105
-        height: 106
+        x: 636
+        y: 0
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7724,12 +7724,12 @@ TextureImporter:
       name: stage_25
       rect:
         serializedVersion: 2
-        x: 518
-        y: 318
-        width: 88
-        height: 104
+        x: 696
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7746,12 +7746,12 @@ TextureImporter:
       name: stage_26
       rect:
         serializedVersion: 2
-        x: 780
-        y: 707
-        width: 10
-        height: 10
+        x: 704
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: -2.65, y: -0.25}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7768,12 +7768,12 @@ TextureImporter:
       name: stage_27
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 686
-        width: 58
-        height: 47
+        x: 94
+        y: 636
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7790,12 +7790,12 @@ TextureImporter:
       name: stage_28
       rect:
         serializedVersion: 2
-        x: 1579
-        y: 153
-        width: 104
-        height: 46
+        x: 94
+        y: 742
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.14130434}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7812,12 +7812,12 @@ TextureImporter:
       name: stage_29
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 735
-        width: 58
-        height: 47
+        x: 424
+        y: 0
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7834,12 +7834,12 @@ TextureImporter:
       name: stage_30
       rect:
         serializedVersion: 2
-        x: 946
-        y: 644
-        width: 78
-        height: 87
+        x: 782
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.42948717, y: 0.5}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7857,11 +7857,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 108
-        width: 105
-        height: 106
+        y: 954
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.45625, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7878,12 +7878,12 @@ TextureImporter:
       name: stage_32
       rect:
         serializedVersion: 2
-        x: 946
-        y: 460
-        width: 82
-        height: 90
+        x: 790
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7900,12 +7900,12 @@ TextureImporter:
       name: stage_33
       rect:
         serializedVersion: 2
-        x: 1560
-        y: 252
-        width: 75
-        height: 38
+        x: 506
+        y: 546
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: 0.46, y: 1.1710526}
+      pivot: {x: 0.6125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7922,12 +7922,12 @@ TextureImporter:
       name: stage_34
       rect:
         serializedVersion: 2
-        x: 611
-        y: 836
-        width: 87
-        height: 102
+        x: 184
+        y: 996
+        width: 48
+        height: 28
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.5104167, y: 0.6964286}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7944,12 +7944,12 @@ TextureImporter:
       name: stage_35
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 880
-        width: 58
-        height: 45
+        x: 742
+        y: 458
+        width: 52
+        height: 44
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.45555556}
+      pivot: {x: 0.5480769, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7966,12 +7966,12 @@ TextureImporter:
       name: stage_36
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 846
-        width: 41
-        height: 45
+        x: 448
+        y: 504
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.6219512, y: 0.45555556}
+      pivot: {x: 0.65178573, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7988,12 +7988,12 @@ TextureImporter:
       name: stage_37
       rect:
         serializedVersion: 2
-        x: 1809
-        y: 380
-        width: 50
-        height: 29
+        x: 0
+        y: 424
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.55, y: 0.70689654}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8010,12 +8010,12 @@ TextureImporter:
       name: stage_38
       rect:
         serializedVersion: 2
-        x: 1426
-        y: 292
-        width: 55
-        height: 45
+        x: 0
+        y: 530
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.59090906, y: 0.45555556}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8032,12 +8032,12 @@ TextureImporter:
       name: stage_39
       rect:
         serializedVersion: 2
-        x: 1477
-        y: 339
-        width: 54
-        height: 39
+        x: 448
+        y: 630
+        width: 56
+        height: 36
       alignment: 9
-      pivot: {x: 0.6574074, y: 0.44871795}
+      pivot: {x: 0.58035713, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8054,12 +8054,12 @@ TextureImporter:
       name: stage_40
       rect:
         serializedVersion: 2
-        x: 1879
-        y: 153
-        width: 95
-        height: 34
+        x: 106
+        y: 0
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.5947368, y: -0.5147059}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8076,12 +8076,12 @@ TextureImporter:
       name: stage_41
       rect:
         serializedVersion: 2
-        x: 214
-        y: 856
-        width: 103
-        height: 102
+        x: 352
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.5485437, y: 0.49509802}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8098,12 +8098,12 @@ TextureImporter:
       name: stage_42
       rect:
         serializedVersion: 2
-        x: 0
-        y: 864
-        width: 105
-        height: 106
+        x: 94
+        y: 954
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.45625, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8120,12 +8120,12 @@ TextureImporter:
       name: stage_43
       rect:
         serializedVersion: 2
-        x: 426
-        y: 534
-        width: 88
+        x: 532
+        y: 106
+        width: 84
         height: 104
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8142,12 +8142,12 @@ TextureImporter:
       name: stage_44
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 588
-        width: 58
-        height: 47
+        x: 448
+        y: 458
+        width: 60
+        height: 44
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.60833335, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8164,12 +8164,12 @@ TextureImporter:
       name: stage_45
       rect:
         serializedVersion: 2
-        x: 107
-        y: 972
-        width: 104
-        height: 47
+        x: 850
+        y: 458
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.65178573, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8186,12 +8186,12 @@ TextureImporter:
       name: stage_46
       rect:
         serializedVersion: 2
-        x: 107
-        y: 0
-        width: 105
-        height: 106
+        x: 94
+        y: 996
+        width: 48
+        height: 28
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.5104167, y: 0.6964286}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8208,12 +8208,12 @@ TextureImporter:
       name: stage_47
       rect:
         serializedVersion: 2
-        x: 518
-        y: 212
-        width: 88
-        height: 104
+        x: 966
+        y: 458
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.65178573, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8230,12 +8230,12 @@ TextureImporter:
       name: stage_48
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 539
-        width: 58
-        height: 47
+        x: 94
+        y: 848
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8252,12 +8252,12 @@ TextureImporter:
       name: stage_49
       rect:
         serializedVersion: 2
-        x: 214
-        y: 960
-        width: 104
-        height: 47
+        x: 94
+        y: 318
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8274,12 +8274,12 @@ TextureImporter:
       name: stage_50
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 441
-        width: 58
-        height: 47
+        x: 742
+        y: 0
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8296,12 +8296,12 @@ TextureImporter:
       name: stage_51
       rect:
         serializedVersion: 2
-        x: 107
-        y: 432
-        width: 105
-        height: 106
+        x: 610
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8318,12 +8318,12 @@ TextureImporter:
       name: stage_52
       rect:
         serializedVersion: 2
-        x: 946
-        y: 552
-        width: 82
-        height: 90
+        x: 448
+        y: 416
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: 0.45625, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8340,12 +8340,12 @@ TextureImporter:
       name: stage_53
       rect:
         serializedVersion: 2
-        x: 1329
-        y: 252
-        width: 75
-        height: 38
+        x: 876
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: 0.46, y: 1.1710526}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8362,12 +8362,12 @@ TextureImporter:
       name: stage_54
       rect:
         serializedVersion: 2
-        x: 701
-        y: 104
-        width: 87
-        height: 102
+        x: 510
+        y: 458
+        width: 60
+        height: 44
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.60833335, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8384,12 +8384,12 @@ TextureImporter:
       name: stage_55
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 833
-        width: 58
-        height: 45
+        x: 908
+        y: 458
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.45555556}
+      pivot: {x: 0.65178573, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8406,12 +8406,12 @@ TextureImporter:
       name: stage_56
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 893
-        width: 41
-        height: 45
+        x: 0
+        y: 318
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.6219512, y: 0.45555556}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8428,12 +8428,12 @@ TextureImporter:
       name: stage_57
       rect:
         serializedVersion: 2
-        x: 1369
-        y: 292
-        width: 55
-        height: 45
+        x: 0
+        y: 636
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.59090906, y: 0.45555556}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8450,12 +8450,12 @@ TextureImporter:
       name: stage_58
       rect:
         serializedVersion: 2
-        x: 1421
-        y: 339
-        width: 54
-        height: 39
+        x: 212
+        y: 0
+        width: 104
+        height: 104
       alignment: 9
-      pivot: {x: 0.6574074, y: 0.44871795}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8472,12 +8472,12 @@ TextureImporter:
       name: stage_59
       rect:
         serializedVersion: 2
-        x: 1685
-        y: 153
-        width: 95
-        height: 34
+        x: 446
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: 0.5947368, y: -0.5147059}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8494,12 +8494,12 @@ TextureImporter:
       name: stage_60
       rect:
         serializedVersion: 2
-        x: 214
-        y: 648
-        width: 103
-        height: 102
+        x: 94
+        y: 106
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.5485437, y: 0.49509802}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8516,12 +8516,12 @@ TextureImporter:
       name: stage_61
       rect:
         serializedVersion: 2
-        x: 0
-        y: 432
-        width: 105
-        height: 106
+        x: 94
+        y: 212
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8538,12 +8538,12 @@ TextureImporter:
       name: stage_62
       rect:
         serializedVersion: 2
-        x: 426
-        y: 640
-        width: 88
+        x: 530
+        y: 0
+        width: 104
         height: 104
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.5432692, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8560,12 +8560,12 @@ TextureImporter:
       name: stage_63
       rect:
         serializedVersion: 2
-        x: 1155
-        y: 104
-        width: 104
-        height: 47
+        x: 438
+        y: 212
+        width: 84
+        height: 96
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.43452382, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8582,12 +8582,12 @@ TextureImporter:
       name: stage_64
       rect:
         serializedVersion: 2
-        x: 0
-        y: 756
-        width: 105
-        height: 106
+        x: 274
+        y: 106
+        width: 84
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.67261904, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8604,12 +8604,12 @@ TextureImporter:
       name: stage_65
       rect:
         serializedVersion: 2
-        x: 426
-        y: 428
+        x: 0
+        y: 212
         width: 88
         height: 104
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8626,12 +8626,12 @@ TextureImporter:
       name: stage_66
       rect:
         serializedVersion: 2
-        x: 1261
-        y: 104
-        width: 104
-        height: 47
+        x: 184
+        y: 106
+        width: 88
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.64204544, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8648,12 +8648,12 @@ TextureImporter:
       name: stage_67
       rect:
         serializedVersion: 2
-        x: 107
-        y: 108
-        width: 105
-        height: 106
+        x: 0
+        y: 106
+        width: 92
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.5706522, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8670,12 +8670,12 @@ TextureImporter:
       name: stage_68
       rect:
         serializedVersion: 2
-        x: 946
-        y: 276
-        width: 82
-        height: 90
+        x: 942
+        y: 212
+        width: 72
+        height: 96
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: 0.4513889, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8692,12 +8692,12 @@ TextureImporter:
       name: stage_69
       rect:
         serializedVersion: 2
-        x: 1483
-        y: 252
-        width: 75
-        height: 38
+        x: 612
+        y: 416
+        width: 68
+        height: 40
       alignment: 9
-      pivot: {x: 0.46, y: 1.1710526}
+      pivot: {x: 0.4779412, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8714,12 +8714,12 @@ TextureImporter:
       name: stage_70
       rect:
         serializedVersion: 2
-        x: 611
-        y: 420
-        width: 87
-        height: 102
+        x: 184
+        y: 530
+        width: 72
+        height: 104
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.7291667, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8736,12 +8736,12 @@ TextureImporter:
       name: stage_71
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 927
-        width: 58
-        height: 45
+        x: 796
+        y: 458
+        width: 52
+        height: 44
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.45555556}
+      pivot: {x: 0.625, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8758,12 +8758,12 @@ TextureImporter:
       name: stage_72
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 705
-        width: 41
-        height: 45
+        x: 552
+        y: 504
+        width: 44
+        height: 40
       alignment: 9
-      pivot: {x: 0.6219512, y: 0.45555556}
+      pivot: {x: 0.64772725, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8780,12 +8780,12 @@ TextureImporter:
       name: stage_73
       rect:
         serializedVersion: 2
-        x: 1757
-        y: 380
-        width: 50
-        height: 29
+        x: 406
+        y: 932
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: 0.55, y: 0.70689654}
+      pivot: {x: 0.5125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8802,12 +8802,12 @@ TextureImporter:
       name: stage_74
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 292
-        width: 55
-        height: 45
+        x: 506
+        y: 1002
+        width: 32
+        height: 20
       alignment: 9
-      pivot: {x: 0.59090906, y: 0.45555556}
+      pivot: {x: 0.640625, y: 0.975}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8824,12 +8824,12 @@ TextureImporter:
       name: stage_75
       rect:
         serializedVersion: 2
-        x: 1365
-        y: 339
-        width: 54
-        height: 39
+        x: 448
+        y: 756
+        width: 52
+        height: 36
       alignment: 9
-      pivot: {x: 0.6574074, y: 0.44871795}
+      pivot: {x: 0.625, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8846,12 +8846,12 @@ TextureImporter:
       name: stage_76
       rect:
         serializedVersion: 2
-        x: 1782
-        y: 153
-        width: 95
-        height: 34
+        x: 448
+        y: 588
+        width: 52
+        height: 40
       alignment: 9
-      pivot: {x: 0.5947368, y: -0.5147059}
+      pivot: {x: 0.625, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8868,12 +8868,12 @@ TextureImporter:
       name: stage_77
       rect:
         serializedVersion: 2
-        x: 321
-        y: 208
-        width: 103
-        height: 102
+        x: 1000
+        y: 370
+        width: 20
+        height: 28
       alignment: 9
-      pivot: {x: 0.5485437, y: 0.49509802}
+      pivot: {x: 1.225, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8890,12 +8890,12 @@ TextureImporter:
       name: stage_78
       rect:
         serializedVersion: 2
-        x: 214
-        y: 540
-        width: 105
-        height: 106
+        x: 184
+        y: 212
+        width: 80
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.65625, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8912,12 +8912,12 @@ TextureImporter:
       name: stage_79
       rect:
         serializedVersion: 2
-        x: 426
-        y: 746
-        width: 88
-        height: 104
+        x: 54
+        y: 1018
+        width: 32
+        height: 4
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.890625, y: -2.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8934,12 +8934,12 @@ TextureImporter:
       name: stage_80
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 392
-        width: 58
-        height: 47
+        x: 184
+        y: 318
+        width: 80
+        height: 104
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.65625, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8956,12 +8956,12 @@ TextureImporter:
       name: stage_81
       rect:
         serializedVersion: 2
-        x: 1155
-        y: 153
-        width: 104
-        height: 47
+        x: 448
+        y: 1004
+        width: 44
+        height: 20
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.64772725, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8978,12 +8978,12 @@ TextureImporter:
       name: stage_82
       rect:
         serializedVersion: 2
-        x: 214
-        y: 432
-        width: 105
-        height: 106
+        x: 184
+        y: 424
+        width: 80
+        height: 104
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.60625, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9000,12 +9000,12 @@ TextureImporter:
       name: stage_83
       rect:
         serializedVersion: 2
-        x: 518
-        y: 424
-        width: 88
-        height: 104
+        x: 584
+        y: 310
+        width: 60
+        height: 96
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.5416667, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9022,12 +9022,12 @@ TextureImporter:
       name: stage_84
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 784
-        width: 58
-        height: 47
+        x: 682
+        y: 416
+        width: 60
+        height: 40
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.5416667, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9044,12 +9044,12 @@ TextureImporter:
       name: stage_85
       rect:
         serializedVersion: 2
-        x: 1791
-        y: 104
-        width: 104
-        height: 47
+        x: 266
+        y: 416
+        width: 68
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.7132353, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9066,12 +9066,12 @@ TextureImporter:
       name: stage_86
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 490
-        width: 58
-        height: 47
+        x: 448
+        y: 958
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: 0.61206895, y: 0.43617022}
+      pivot: {x: 0.7125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9088,12 +9088,12 @@ TextureImporter:
       name: stage_87
       rect:
         serializedVersion: 2
-        x: 214
-        y: 108
-        width: 105
-        height: 106
+        x: 598
+        y: 504
+        width: 44
+        height: 40
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.7386364, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9110,12 +9110,12 @@ TextureImporter:
       name: stage_88
       rect:
         serializedVersion: 2
-        x: 946
-        y: 0
-        width: 82
-        height: 90
+        x: 562
+        y: 928
+        width: 12
+        height: 44
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: 1.375, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9132,12 +9132,12 @@ TextureImporter:
       name: stage_89
       rect:
         serializedVersion: 2
-        x: 1406
-        y: 252
-        width: 75
-        height: 38
+        x: 548
+        y: 906
+        width: 28
+        height: 20
       alignment: 9
-      pivot: {x: 0.46, y: 1.1710526}
+      pivot: {x: 0.58928573, y: 0.975}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9154,12 +9154,12 @@ TextureImporter:
       name: stage_90
       rect:
         serializedVersion: 2
-        x: 611
-        y: 628
-        width: 87
-        height: 102
+        x: 548
+        y: 634
+        width: 32
+        height: 36
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.890625, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9176,12 +9176,12 @@ TextureImporter:
       name: stage_91
       rect:
         serializedVersion: 2
-        x: 1458
-        y: 202
-        width: 94
-        height: 34
+        x: 448
+        y: 832
+        width: 44
+        height: 40
       alignment: 9
-      pivot: {x: 0.59042555, y: -0.5147059}
+      pivot: {x: 0.7386364, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9198,12 +9198,12 @@ TextureImporter:
       name: stage_92
       rect:
         serializedVersion: 2
-        x: 321
-        y: 104
-        width: 103
-        height: 102
+        x: 628
+        y: 564
+        width: 20
+        height: 8
       alignment: 9
-      pivot: {x: 0.5485437, y: 0.49509802}
+      pivot: {x: 1.225, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9220,12 +9220,12 @@ TextureImporter:
       name: stage_93
       rect:
         serializedVersion: 2
-        x: 107
-        y: 216
-        width: 105
-        height: 106
+        x: 838
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: -0.575, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9242,12 +9242,12 @@ TextureImporter:
       name: stage_94
       rect:
         serializedVersion: 2
-        x: 518
-        y: 530
-        width: 88
-        height: 104
+        x: 794
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: -0.575, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9264,12 +9264,12 @@ TextureImporter:
       name: stage_95
       rect:
         serializedVersion: 2
-        x: 1367
-        y: 153
-        width: 104
-        height: 46
+        x: 860
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.14130434}
+      pivot: {x: -0.575, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9286,12 +9286,12 @@ TextureImporter:
       name: stage_96
       rect:
         serializedVersion: 2
-        x: 107
-        y: 540
-        width: 105
-        height: 106
+        x: 816
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: -0.575, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9308,12 +9308,12 @@ TextureImporter:
       name: stage_97
       rect:
         serializedVersion: 2
-        x: 518
-        y: 848
-        width: 88
-        height: 104
+        x: 976
+        y: 560
+        width: 16
+        height: 12
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: -0.96875, y: -0.041666668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9330,12 +9330,12 @@ TextureImporter:
       name: stage_98
       rect:
         serializedVersion: 2
-        x: 1473
-        y: 153
-        width: 104
-        height: 46
+        x: 184
+        y: 848
+        width: 72
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.14130434}
+      pivot: {x: 0.6736111, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9352,12 +9352,12 @@ TextureImporter:
       name: stage_99
       rect:
         serializedVersion: 2
-        x: 107
-        y: 756
-        width: 105
-        height: 106
+        x: 750
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: -1.2916666, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9374,12 +9374,12 @@ TextureImporter:
       name: stage_100
       rect:
         serializedVersion: 2
-        x: 946
-        y: 184
-        width: 82
-        height: 90
+        x: 816
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: -1.2916666, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9396,12 +9396,12 @@ TextureImporter:
       name: stage_101
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 252
-        width: 75
-        height: 38
+        x: 184
+        y: 742
+        width: 72
+        height: 104
       alignment: 9
-      pivot: {x: 0.46, y: 1.1710526}
+      pivot: {x: 0.6736111, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9418,12 +9418,12 @@ TextureImporter:
       name: stage_102
       rect:
         serializedVersion: 2
-        x: 611
-        y: 732
-        width: 87
-        height: 102
+        x: 728
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: -1.2916666, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9440,12 +9440,12 @@ TextureImporter:
       name: stage_103
       rect:
         serializedVersion: 2
-        x: 1649
-        y: 202
-        width: 93
-        height: 34
+        x: 144
+        y: 996
+        width: 36
+        height: 20
       alignment: 9
-      pivot: {x: 0.5860215, y: -0.5147059}
+      pivot: {x: 0.7916667, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9462,12 +9462,12 @@ TextureImporter:
       name: stage_104
       rect:
         serializedVersion: 2
-        x: 321
-        y: 312
-        width: 102
-        height: 102
+        x: 266
+        y: 522
+        width: 68
+        height: 104
       alignment: 9
-      pivot: {x: 0.5441176, y: 0.49509802}
+      pivot: {x: 0.6544118, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9484,12 +9484,12 @@ TextureImporter:
       name: stage_105
       rect:
         serializedVersion: 2
-        x: 107
-        y: 324
-        width: 105
-        height: 106
+        x: 700
+        y: 310
+        width: 56
+        height: 96
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.58035713, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9506,12 +9506,12 @@ TextureImporter:
       name: stage_106
       rect:
         serializedVersion: 2
-        x: 426
-        y: 322
-        width: 88
-        height: 104
+        x: 448
+        y: 714
+        width: 48
+        height: 40
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.59375, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9528,12 +9528,12 @@ TextureImporter:
       name: stage_107
       rect:
         serializedVersion: 2
-        x: 0
-        y: 972
-        width: 104
-        height: 47
+        x: 464
+        y: 310
+        width: 56
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.72321427, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9550,12 +9550,12 @@ TextureImporter:
       name: stage_108
       rect:
         serializedVersion: 2
-        x: 0
-        y: 648
-        width: 105
-        height: 106
+        x: 506
+        y: 638
+        width: 36
+        height: 44
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.7916667, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9572,12 +9572,12 @@ TextureImporter:
       name: stage_109
       rect:
         serializedVersion: 2
-        x: 426
-        y: 852
-        width: 88
-        height: 104
+        x: 506
+        y: 960
+        width: 32
+        height: 40
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.890625, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9594,12 +9594,12 @@ TextureImporter:
       name: stage_110
       rect:
         serializedVersion: 2
-        x: 1367
-        y: 104
-        width: 104
-        height: 47
+        x: 1016
+        y: 258
+        width: 8
+        height: 44
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 1.5625, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9616,12 +9616,12 @@ TextureImporter:
       name: stage_111
       rect:
         serializedVersion: 2
-        x: 0
-        y: 540
-        width: 105
-        height: 106
+        x: 506
+        y: 684
+        width: 36
+        height: 44
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.7916667, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9638,12 +9638,12 @@ TextureImporter:
       name: stage_112
       rect:
         serializedVersion: 2
-        x: 701
-        y: 208
-        width: 87
-        height: 102
+        x: 548
+        y: 710
+        width: 32
+        height: 36
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.765625, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9660,12 +9660,12 @@ TextureImporter:
       name: stage_113
       rect:
         serializedVersion: 2
-        x: 1744
-        y: 202
-        width: 92
-        height: 34
+        x: 686
+        y: 504
+        width: 36
+        height: 40
       alignment: 9
-      pivot: {x: 0.58152175, y: -0.5147059}
+      pivot: {x: 0.7916667, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9682,12 +9682,12 @@ TextureImporter:
       name: stage_114
       rect:
         serializedVersion: 2
-        x: 214
-        y: 752
-        width: 103
-        height: 102
+        x: 548
+        y: 1014
+        width: 20
+        height: 8
       alignment: 9
-      pivot: {x: 0.5485437, y: 0.49509802}
+      pivot: {x: 1.025, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9704,12 +9704,12 @@ TextureImporter:
       name: stage_115
       rect:
         serializedVersion: 2
-        x: 0
-        y: 216
-        width: 105
-        height: 106
+        x: 936
+        y: 546
+        width: 16
+        height: 16
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: -0.46875, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9726,12 +9726,12 @@ TextureImporter:
       name: stage_116
       rect:
         serializedVersion: 2
-        x: 611
-        y: 106
-        width: 88
-        height: 104
+        x: 882
+        y: 546
+        width: 16
+        height: 16
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: -0.46875, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9748,12 +9748,12 @@ TextureImporter:
       name: stage_117
       rect:
         serializedVersion: 2
-        x: 1473
-        y: 104
-        width: 104
-        height: 47
+        x: 918
+        y: 546
+        width: 16
+        height: 16
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: -0.46875, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9770,12 +9770,12 @@ TextureImporter:
       name: stage_118
       rect:
         serializedVersion: 2
-        x: 107
-        y: 648
-        width: 105
-        height: 106
+        x: 900
+        y: 546
+        width: 16
+        height: 16
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: -0.46875, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9792,12 +9792,12 @@ TextureImporter:
       name: stage_119
       rect:
         serializedVersion: 2
-        x: 518
-        y: 742
-        width: 88
-        height: 104
+        x: 82
+        y: 964
+        width: 8
+        height: 8
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: -1.4375, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9814,12 +9814,12 @@ TextureImporter:
       name: stage_120
       rect:
         serializedVersion: 2
-        x: 1579
-        y: 104
-        width: 104
-        height: 47
+        x: 340
+        y: 628
+        width: 60
+        height: 104
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.7416667, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9836,12 +9836,12 @@ TextureImporter:
       name: stage_121
       rect:
         serializedVersion: 2
-        x: 0
-        y: 324
-        width: 105
-        height: 106
+        x: 82
+        y: 954
+        width: 8
+        height: 8
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: -1.4375, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9858,12 +9858,12 @@ TextureImporter:
       name: stage_122
       rect:
         serializedVersion: 2
-        x: 946
-        y: 92
-        width: 82
-        height: 90
+        x: 962
+        y: 106
+        width: 60
+        height: 104
       alignment: 9
-      pivot: {x: 0.43292683, y: 0.49444443}
+      pivot: {x: 0.7416667, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9880,12 +9880,12 @@ TextureImporter:
       name: stage_123
       rect:
         serializedVersion: 2
-        x: 611
-        y: 316
-        width: 87
-        height: 102
+        x: 54
+        y: 996
+        width: 36
+        height: 20
       alignment: 9
-      pivot: {x: 0.64942527, y: 0.49509802}
+      pivot: {x: 0.7916667, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9902,12 +9902,12 @@ TextureImporter:
       name: stage_124
       rect:
         serializedVersion: 2
-        x: 1554
-        y: 202
-        width: 93
-        height: 34
+        x: 266
+        y: 628
+        width: 68
+        height: 104
       alignment: 9
-      pivot: {x: 0.5860215, y: -0.5147059}
+      pivot: {x: 0.5955882, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9924,12 +9924,12 @@ TextureImporter:
       name: stage_125
       rect:
         serializedVersion: 2
-        x: 321
-        y: 416
-        width: 102
-        height: 102
+        x: 812
+        y: 310
+        width: 48
+        height: 96
       alignment: 9
-      pivot: {x: 0.5441176, y: 0.49509802}
+      pivot: {x: 0.5104167, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9946,12 +9946,12 @@ TextureImporter:
       name: stage_126
       rect:
         serializedVersion: 2
-        x: 107
-        y: 864
-        width: 105
-        height: 106
+        x: 506
+        y: 504
+        width: 44
+        height: 40
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.5568182, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9968,12 +9968,12 @@ TextureImporter:
       name: stage_127
       rect:
         serializedVersion: 2
-        x: 611
-        y: 0
-        width: 88
+        x: 646
+        y: 310
+        width: 52
         height: 104
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.77884614, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9990,12 +9990,12 @@ TextureImporter:
       name: stage_128
       rect:
         serializedVersion: 2
-        x: 1685
-        y: 104
-        width: 104
-        height: 47
+        x: 506
+        y: 730
+        width: 36
+        height: 44
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.6805556, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10012,12 +10012,12 @@ TextureImporter:
       name: stage_129
       rect:
         serializedVersion: 2
-        x: 214
-        y: 216
-        width: 105
-        height: 106
+        x: 842
+        y: 504
+        width: 36
+        height: 40
       alignment: 9
-      pivot: {x: 0.54761904, y: 0.495283}
+      pivot: {x: 0.6805556, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10034,12 +10034,12 @@ TextureImporter:
       name: stage_130
       rect:
         serializedVersion: 2
-        x: 518
-        y: 636
-        width: 88
-        height: 104
+        x: 548
+        y: 928
+        width: 12
+        height: 44
       alignment: 9
-      pivot: {x: 0.65340906, y: 0.49519232}
+      pivot: {x: 0.7083333, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10056,12 +10056,12 @@ TextureImporter:
       name: stage_131
       rect:
         serializedVersion: 2
-        x: 1897
-        y: 104
-        width: 104
-        height: 47
+        x: 506
+        y: 776
+        width: 36
+        height: 44
       alignment: 9
-      pivot: {x: 0.55288464, y: -0.11702128}
+      pivot: {x: 0.6805556, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10078,12 +10078,12 @@ TextureImporter:
       name: stage_132
       rect:
         serializedVersion: 2
-        x: 321
-        y: 736
-        width: 92
-        height: 106
+        x: 994
+        y: 504
+        width: 28
+        height: 36
       alignment: 9
-      pivot: {x: 0.58152175, y: 0.495283}
+      pivot: {x: 0.73214287, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10100,12 +10100,12 @@ TextureImporter:
       name: stage_133
       rect:
         serializedVersion: 2
-        x: 1162
-        y: 0
-        width: 71
-        height: 90
+        x: 724
+        y: 504
+        width: 36
+        height: 40
       alignment: 9
-      pivot: {x: 0.471831, y: 0.49444443}
+      pivot: {x: 0.6805556, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10122,12 +10122,12 @@ TextureImporter:
       name: stage_134
       rect:
         serializedVersion: 2
-        x: 1879
-        y: 252
-        width: 66
-        height: 38
+        x: 234
+        y: 996
+        width: 20
+        height: 28
       alignment: 9
-      pivot: {x: 0.50757575, y: 1.1710526}
+      pivot: {x: 0.625, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10144,12 +10144,12 @@ TextureImporter:
       name: stage_135
       rect:
         serializedVersion: 2
-        x: 792
-        y: 428
-        width: 76
-        height: 102
+        x: 706
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.67763156, y: 0.49509802}
+      pivot: {x: -0.375, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10166,12 +10166,12 @@ TextureImporter:
       name: stage_136
       rect:
         serializedVersion: 2
-        x: 1721
-        y: 292
-        width: 51
-        height: 45
+        x: 728
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.65686274, y: 0.45555556}
+      pivot: {x: -0.375, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10188,12 +10188,12 @@ TextureImporter:
       name: stage_137
       rect:
         serializedVersion: 2
-        x: 1451
-        y: 380
-        width: 45
-        height: 38
+        x: 750
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.67777777, y: 0.35526314}
+      pivot: {x: -0.375, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10210,12 +10210,12 @@ TextureImporter:
       name: stage_138
       rect:
         serializedVersion: 2
-        x: 1365
-        y: 523
-        width: 39
-        height: 45
+        x: 772
+        y: 546
+        width: 20
+        height: 16
       alignment: 9
-      pivot: {x: 0.55128205, y: 0.45555556}
+      pivot: {x: -0.375, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10232,12 +10232,12 @@ TextureImporter:
       name: stage_139
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 633
-        width: 47
-        height: 45
+        x: 390
+        y: 1010
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: 0.62765956, y: 0.45555556}
+      pivot: {x: -0.9583333, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10254,12 +10254,12 @@ TextureImporter:
       name: stage_140
       rect:
         serializedVersion: 2
-        x: 1668
-        y: 292
-        width: 51
-        height: 45
+        x: 340
+        y: 840
+        width: 56
+        height: 104
       alignment: 9
-      pivot: {x: 0.65686274, y: 0.45555556}
+      pivot: {x: 0.72321427, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10276,12 +10276,12 @@ TextureImporter:
       name: stage_141
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 778
-        width: 51
-        height: 39
+        x: 88
+        y: 990
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.65686274, y: 0.44871795}
+      pivot: {x: 0.125, y: -2.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10298,12 +10298,12 @@ TextureImporter:
       name: stage_142
       rect:
         serializedVersion: 2
-        x: 1365
-        y: 476
-        width: 40
-        height: 45
+        x: 794
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: 0.7375, y: 0.45555556}
+      pivot: {x: -0.9583333, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10320,12 +10320,12 @@ TextureImporter:
       name: stage_143
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 781
-        width: 13
-        height: 14
+        x: 860
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: -1.5, y: -0.035714287}
+      pivot: {x: -0.9583333, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10342,12 +10342,12 @@ TextureImporter:
       name: stage_144
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 797
-        width: 13
-        height: 14
+        x: 406
+        y: 310
+        width: 56
+        height: 104
       alignment: 9
-      pivot: {x: -1.5, y: -0.035714287}
+      pivot: {x: 0.72321427, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10364,12 +10364,12 @@ TextureImporter:
       name: stage_145
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 813
-        width: 13
-        height: 14
+        x: 838
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: -1.5, y: -0.035714287}
+      pivot: {x: -0.9583333, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10386,12 +10386,12 @@ TextureImporter:
       name: stage_146
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 841
-        width: 13
-        height: 14
+        x: 548
+        y: 974
+        width: 24
+        height: 20
       alignment: 9
-      pivot: {x: -1.5, y: -0.035714287}
+      pivot: {x: 0.6875, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10408,12 +10408,12 @@ TextureImporter:
       name: stage_147
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 252
-        width: 81
-        height: 34
+        x: 848
+        y: 0
+        width: 92
+        height: 104
       alignment: 9
-      pivot: {x: 0.6234568, y: -0.5147059}
+      pivot: {x: 0.52717394, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10430,12 +10430,12 @@ TextureImporter:
       name: stage_148
       rect:
         serializedVersion: 2
-        x: 701
-        y: 0
-        width: 89
-        height: 102
+        x: 868
+        y: 212
+        width: 72
+        height: 96
       alignment: 9
-      pivot: {x: 0.57865167, y: 0.49509802}
+      pivot: {x: 0.39583334, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10452,12 +10452,12 @@ TextureImporter:
       name: stage_149
       rect:
         serializedVersion: 2
-        x: 1584
-        y: 0
-        width: 67
-        height: 86
+        x: 266
+        y: 946
+        width: 68
+        height: 40
       alignment: 9
-      pivot: {x: 0.4402985, y: 0.49418604}
+      pivot: {x: 0.41911766, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10474,12 +10474,12 @@ TextureImporter:
       name: stage_150
       rect:
         serializedVersion: 2
-        x: 321
-        y: 628
-        width: 92
-        height: 106
+        x: 266
+        y: 734
+        width: 68
+        height: 104
       alignment: 9
-      pivot: {x: 0.58152175, y: 0.495283}
+      pivot: {x: 0.6544118, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10496,12 +10496,12 @@ TextureImporter:
       name: stage_151
       rect:
         serializedVersion: 2
-        x: 518
-        y: 106
-        width: 91
-        height: 104
+        x: 634
+        y: 458
+        width: 52
+        height: 44
       alignment: 9
-      pivot: {x: 0.5769231, y: 0.49519232}
+      pivot: {x: 0.5480769, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10518,12 +10518,12 @@ TextureImporter:
       name: stage_152
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 437
-        width: 51
-        height: 47
+        x: 448
+        y: 874
+        width: 44
+        height: 40
       alignment: 9
-      pivot: {x: 0.65686274, y: 0.43617022}
+      pivot: {x: 0.5568182, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10540,12 +10540,12 @@ TextureImporter:
       name: stage_153
       rect:
         serializedVersion: 2
-        x: 415
-        y: 616
-        width: 9
-        height: 10
+        x: 406
+        y: 978
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: -2.3888888, y: -0.25}
+      pivot: {x: 0.4125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10562,12 +10562,12 @@ TextureImporter:
       name: stage_154
       rect:
         serializedVersion: 2
-        x: 518
-        y: 954
-        width: 91
-        height: 47
+        x: 548
+        y: 884
+        width: 32
+        height: 20
       alignment: 9
-      pivot: {x: 0.5769231, y: -0.11702128}
+      pivot: {x: 0.515625, y: 0.975}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10584,12 +10584,12 @@ TextureImporter:
       name: stage_155
       rect:
         serializedVersion: 2
-        x: 415
-        y: 688
-        width: 9
-        height: 10
+        x: 448
+        y: 794
+        width: 52
+        height: 36
       alignment: 9
-      pivot: {x: -2.3888888, y: -0.25}
+      pivot: {x: 0.5480769, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10606,12 +10606,12 @@ TextureImporter:
       name: stage_156
       rect:
         serializedVersion: 2
-        x: 321
-        y: 520
-        width: 92
-        height: 106
+        x: 448
+        y: 546
+        width: 52
+        height: 40
       alignment: 9
-      pivot: {x: 0.58152175, y: 0.495283}
+      pivot: {x: 0.5480769, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10628,12 +10628,12 @@ TextureImporter:
       name: stage_157
       rect:
         serializedVersion: 2
-        x: 518
-        y: 0
-        width: 91
+        x: 266
+        y: 310
+        width: 72
         height: 104
       alignment: 9
-      pivot: {x: 0.5769231, y: 0.49519232}
+      pivot: {x: 0.6180556, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10650,12 +10650,12 @@ TextureImporter:
       name: stage_158
       rect:
         serializedVersion: 2
-        x: 415
-        y: 712
-        width: 9
-        height: 10
+        x: 82
+        y: 990
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: -2.3888888, y: -0.25}
+      pivot: {x: 0.125, y: -2.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10672,12 +10672,12 @@ TextureImporter:
       name: stage_159
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 339
-        width: 51
-        height: 47
+        x: 184
+        y: 636
+        width: 72
+        height: 104
       alignment: 9
-      pivot: {x: 0.65686274, y: 0.43617022}
+      pivot: {x: 0.6180556, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10694,12 +10694,12 @@ TextureImporter:
       name: stage_160
       rect:
         serializedVersion: 2
-        x: 321
-        y: 952
-        width: 91
-        height: 47
+        x: 918
+        y: 504
+        width: 40
+        height: 36
       alignment: 9
-      pivot: {x: 0.5769231, y: -0.11702128}
+      pivot: {x: 0.4125, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10716,12 +10716,12 @@ TextureImporter:
       name: stage_161
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 388
-        width: 51
-        height: 47
+        x: 942
+        y: 0
+        width: 80
+        height: 104
       alignment: 9
-      pivot: {x: 0.65686274, y: 0.43617022}
+      pivot: {x: 0.45625, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10738,12 +10738,12 @@ TextureImporter:
       name: stage_162
       rect:
         serializedVersion: 2
-        x: 1445
-        y: 0
-        width: 68
-        height: 86
+        x: 522
+        y: 310
+        width: 60
+        height: 96
       alignment: 9
-      pivot: {x: 0.49264705, y: 0.49418604}
+      pivot: {x: 0.34166667, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10760,12 +10760,12 @@ TextureImporter:
       name: stage_163
       rect:
         serializedVersion: 2
-        x: 701
-        y: 312
-        width: 79
-        height: 106
+        x: 802
+        y: 416
+        width: 56
+        height: 40
       alignment: 9
-      pivot: {x: 0.613924, y: 0.495283}
+      pivot: {x: 0.36607143, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10782,12 +10782,12 @@ TextureImporter:
       name: stage_164
       rect:
         serializedVersion: 2
-        x: 1838
-        y: 0
+        x: 340
+        y: 522
         width: 60
-        height: 90
+        height: 104
       alignment: 9
-      pivot: {x: 0.525, y: 0.49444443}
+      pivot: {x: 0.60833335, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10804,12 +10804,12 @@ TextureImporter:
       name: stage_165
       rect:
         serializedVersion: 2
-        x: 1944
-        y: 292
-        width: 57
-        height: 38
+        x: 448
+        y: 668
+        width: 44
+        height: 44
       alignment: 9
-      pivot: {x: 0.55263156, y: 1.1710526}
+      pivot: {x: 0.375, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10826,12 +10826,12 @@ TextureImporter:
       name: stage_166
       rect:
         serializedVersion: 2
-        x: 1095
-        y: 0
-        width: 65
-        height: 102
+        x: 582
+        y: 546
+        width: 44
+        height: 28
       alignment: 9
-      pivot: {x: 0.7153846, y: 0.49509802}
+      pivot: {x: 0.4659091, y: 0.5535714}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10848,12 +10848,12 @@ TextureImporter:
       name: stage_167
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 799
-        width: 41
-        height: 45
+        x: 490
+        y: 958
+        width: 12
+        height: 44
       alignment: 9
-      pivot: {x: 0.7195122, y: 0.45555556}
+      pivot: {x: 0.375, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10870,12 +10870,12 @@ TextureImporter:
       name: stage_168
       rect:
         serializedVersion: 2
-        x: 1633
-        y: 380
-        width: 42
-        height: 38
+        x: 506
+        y: 592
+        width: 40
+        height: 44
       alignment: 9
-      pivot: {x: 0.75, y: 0.35526314}
+      pivot: {x: 0.4125, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10892,12 +10892,12 @@ TextureImporter:
       name: stage_169
       rect:
         serializedVersion: 2
-        x: 413
-        y: 892
-        width: 10
-        height: 45
+        x: 548
+        y: 786
+        width: 32
+        height: 36
       alignment: 9
-      pivot: {x: 1.65, y: 0.45555556}
+      pivot: {x: 0.515625, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10914,12 +10914,12 @@ TextureImporter:
       name: stage_170
       rect:
         serializedVersion: 2
-        x: 2003
-        y: 292
-        width: 41
-        height: 45
+        x: 976
+        y: 416
+        width: 48
+        height: 40
       alignment: 9
-      pivot: {x: 0.7195122, y: 0.45555556}
+      pivot: {x: 0.42708334, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10936,12 +10936,12 @@ TextureImporter:
       name: stage_171
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 940
-        width: 41
-        height: 45
+        x: 1000
+        y: 310
+        width: 20
+        height: 28
       alignment: 9
-      pivot: {x: 0.7195122, y: 0.45555556}
+      pivot: {x: 0.425, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10958,12 +10958,12 @@ TextureImporter:
       name: stage_172
       rect:
         serializedVersion: 2
-        x: 1542
-        y: 380
-        width: 43
-        height: 39
+        x: 548
+        y: 996
+        width: 24
+        height: 16
       alignment: 9
-      pivot: {x: 0.73255813, y: 0.44871795}
+      pivot: {x: -0.6458333, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10980,12 +10980,12 @@ TextureImporter:
       name: stage_173
       rect:
         serializedVersion: 2
-        x: 1365
-        y: 862
-        width: 37
-        height: 45
+        x: 654
+        y: 546
+        width: 24
+        height: 16
       alignment: 9
-      pivot: {x: 0.6891892, y: 0.45555556}
+      pivot: {x: -0.6458333, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11002,12 +11002,12 @@ TextureImporter:
       name: stage_174
       rect:
         serializedVersion: 2
-        x: 554
-        y: 1003
-        width: 16
-        height: 14
+        x: 680
+        y: 546
+        width: 24
+        height: 16
       alignment: 9
-      pivot: {x: -0.84375, y: -0.035714287}
+      pivot: {x: -0.6458333, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11024,12 +11024,12 @@ TextureImporter:
       name: stage_175
       rect:
         serializedVersion: 2
-        x: 302
-        y: 1009
-        width: 16
-        height: 14
+        x: 628
+        y: 546
+        width: 24
+        height: 16
       alignment: 9
-      pivot: {x: -0.84375, y: -0.035714287}
+      pivot: {x: -0.6458333, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11046,12 +11046,12 @@ TextureImporter:
       name: stage_176
       rect:
         serializedVersion: 2
-        x: 518
-        y: 1003
-        width: 16
-        height: 14
+        x: 772
+        y: 564
+        width: 12
+        height: 8
       alignment: 9
-      pivot: {x: -0.84375, y: -0.035714287}
+      pivot: {x: -1.9583334, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11068,12 +11068,12 @@ TextureImporter:
       name: stage_177
       rect:
         serializedVersion: 2
-        x: 536
-        y: 1003
-        width: 16
-        height: 14
+        x: 266
+        y: 840
+        width: 64
+        height: 104
       alignment: 9
-      pivot: {x: -0.84375, y: -0.035714287}
+      pivot: {x: 0.5703125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11090,12 +11090,12 @@ TextureImporter:
       name: stage_178
       rect:
         serializedVersion: 2
-        x: 1597
-        y: 292
-        width: 69
-        height: 34
+        x: 706
+        y: 564
+        width: 16
+        height: 8
       alignment: 9
-      pivot: {x: 0.6594203, y: -0.5147059}
+      pivot: {x: -1.21875, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11112,12 +11112,12 @@ TextureImporter:
       name: stage_179
       rect:
         serializedVersion: 2
-        x: 792
-        y: 744
-        width: 75
-        height: 102
+        x: 654
+        y: 564
+        width: 16
+        height: 8
       alignment: 9
-      pivot: {x: 0.62, y: 0.49509802}
+      pivot: {x: -1.21875, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11134,12 +11134,12 @@ TextureImporter:
       name: stage_180
       rect:
         serializedVersion: 2
-        x: 611
-        y: 940
-        width: 56
-        height: 83
+        x: 340
+        y: 310
+        width: 64
+        height: 104
       alignment: 9
-      pivot: {x: 0.52678573, y: 0.4759036}
+      pivot: {x: 0.5703125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11156,12 +11156,12 @@ TextureImporter:
       name: stage_181
       rect:
         serializedVersion: 2
-        x: 701
-        y: 420
-        width: 79
-        height: 106
+        x: 680
+        y: 564
+        width: 16
+        height: 8
       alignment: 9
-      pivot: {x: 0.613924, y: 0.495283}
+      pivot: {x: -1.21875, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11178,12 +11178,12 @@ TextureImporter:
       name: stage_182
       rect:
         serializedVersion: 2
-        x: 792
-        y: 106
-        width: 77
-        height: 104
+        x: 800
+        y: 504
+        width: 40
+        height: 36
       alignment: 9
-      pivot: {x: 0.6168831, y: 0.49519232}
+      pivot: {x: 0.4125, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11200,12 +11200,12 @@ TextureImporter:
       name: stage_183
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 609
-        width: 41
-        height: 47
+        x: 340
+        y: 416
+        width: 64
+        height: 104
       alignment: 9
-      pivot: {x: 0.74390244, y: 0.43617022}
+      pivot: {x: 0.3828125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11222,12 +11222,12 @@ TextureImporter:
       name: stage_184
       rect:
         serializedVersion: 2
-        x: 1014
-        y: 998
-        width: 12
-        height: 10
+        x: 758
+        y: 310
+        width: 52
+        height: 96
       alignment: 9
-      pivot: {x: -1.2916666, y: -0.25}
+      pivot: {x: 0.24038461, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11244,12 +11244,12 @@ TextureImporter:
       name: stage_185
       rect:
         serializedVersion: 2
-        x: 792
-        y: 954
-        width: 77
-        height: 47
+        x: 448
+        y: 916
+        width: 44
+        height: 40
       alignment: 9
-      pivot: {x: 0.6168831, y: -0.11702128}
+      pivot: {x: 0.2840909, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11266,12 +11266,12 @@ TextureImporter:
       name: stage_186
       rect:
         serializedVersion: 2
-        x: 857
-        y: 1003
-        width: 12
-        height: 10
+        x: 406
+        y: 416
+        width: 40
+        height: 104
       alignment: 9
-      pivot: {x: -1.2916666, y: -0.25}
+      pivot: {x: 0.6125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11288,12 +11288,12 @@ TextureImporter:
       name: stage_187
       rect:
         serializedVersion: 2
-        x: 701
-        y: 528
-        width: 79
-        height: 106
+        x: 506
+        y: 822
+        width: 32
+        height: 44
       alignment: 9
-      pivot: {x: 0.613924, y: 0.495283}
+      pivot: {x: 0.265625, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11310,12 +11310,12 @@ TextureImporter:
       name: stage_188
       rect:
         serializedVersion: 2
-        x: 792
-        y: 0
-        width: 77
-        height: 104
+        x: 762
+        y: 504
+        width: 36
+        height: 40
       alignment: 9
-      pivot: {x: 0.6168831, y: 0.49519232}
+      pivot: {x: 0.3472222, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11332,12 +11332,12 @@ TextureImporter:
       name: stage_189
       rect:
         serializedVersion: 2
-        x: 946
-        y: 1014
-        width: 12
-        height: 10
+        x: 494
+        y: 668
+        width: 8
+        height: 44
       alignment: 9
-      pivot: {x: -1.2916666, y: -0.25}
+      pivot: {x: -0.9375, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11354,12 +11354,12 @@ TextureImporter:
       name: stage_190
       rect:
         serializedVersion: 2
-        x: 1312
-        y: 680
-        width: 43
-        height: 47
+        x: 506
+        y: 914
+        width: 32
+        height: 44
       alignment: 9
-      pivot: {x: 0.73255813, y: 0.43617022}
+      pivot: {x: 0.265625, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11376,12 +11376,12 @@ TextureImporter:
       name: stage_191
       rect:
         serializedVersion: 2
-        x: 946
-        y: 949
-        width: 77
-        height: 47
+        x: 548
+        y: 672
+        width: 32
+        height: 36
       alignment: 9
-      pivot: {x: 0.6168831, y: -0.11702128}
+      pivot: {x: 0.390625, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11398,12 +11398,12 @@ TextureImporter:
       name: stage_192
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 511
-        width: 42
-        height: 47
+        x: 548
+        y: 546
+        width: 32
+        height: 40
       alignment: 9
-      pivot: {x: 0.75, y: 0.43617022}
+      pivot: {x: 0.265625, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11420,12 +11420,12 @@ TextureImporter:
       name: stage_193
       rect:
         serializedVersion: 2
-        x: 1095
-        y: 744
-        width: 58
-        height: 86
+        x: 1000
+        y: 340
+        width: 20
+        height: 28
       alignment: 9
-      pivot: {x: 0.5258621, y: 0.49418604}
+      pivot: {x: 0.025, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11442,12 +11442,12 @@ TextureImporter:
       name: stage_194
       rect:
         serializedVersion: 2
-        x: 871
-        y: 320
-        width: 67
-        height: 106
+        x: 324
+        y: 988
+        width: 12
+        height: 16
       alignment: 9
-      pivot: {x: 0.6641791, y: 0.495283}
+      pivot: {x: -1.9583334, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11464,12 +11464,12 @@ TextureImporter:
       name: stage_195
       rect:
         serializedVersion: 2
-        x: 1155
-        y: 202
-        width: 51
-        height: 90
+        x: 324
+        y: 1006
+        width: 12
+        height: 16
       alignment: 9
-      pivot: {x: 0.57843137, y: 0.49444443}
+      pivot: {x: -1.9583334, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11486,12 +11486,12 @@ TextureImporter:
       name: stage_196
       rect:
         serializedVersion: 2
-        x: 1875
-        y: 339
-        width: 48
-        height: 38
+        x: 390
+        y: 992
+        width: 12
+        height: 16
       alignment: 9
-      pivot: {x: 0.6145833, y: 1.1710526}
+      pivot: {x: -1.9583334, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11508,12 +11508,12 @@ TextureImporter:
       name: stage_197
       rect:
         serializedVersion: 2
-        x: 1653
-        y: 0
-        width: 56
-        height: 102
+        x: 998
+        y: 546
+        width: 12
+        height: 16
       alignment: 9
-      pivot: {x: 0.7589286, y: 0.49509802}
+      pivot: {x: -1.9583334, y: -0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11530,12 +11530,12 @@ TextureImporter:
       name: stage_198
       rect:
         serializedVersion: 2
-        x: 1407
-        y: 858
-        width: 33
-        height: 45
+        x: 88
+        y: 974
+        width: 4
+        height: 8
       alignment: 9
-      pivot: {x: 0.8030303, y: 0.45555556}
+      pivot: {x: -6.875, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11552,12 +11552,12 @@ TextureImporter:
       name: stage_199
       rect:
         serializedVersion: 2
-        x: 1971
-        y: 380
-        width: 34
-        height: 38
+        x: 406
+        y: 734
+        width: 40
+        height: 104
       alignment: 9
-      pivot: {x: 0.86764705, y: 0.35526314}
+      pivot: {x: 0.6125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11574,12 +11574,12 @@ TextureImporter:
       name: stage_200
       rect:
         serializedVersion: 2
-        x: 780
-        y: 636
-        width: 10
-        height: 45
+        x: 82
+        y: 974
+        width: 4
+        height: 8
       alignment: 9
-      pivot: {x: 1.25, y: 0.45555556}
+      pivot: {x: -6.875, y: -0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11596,12 +11596,12 @@ TextureImporter:
       name: stage_201
       rect:
         serializedVersion: 2
-        x: 1407
-        y: 764
-        width: 33
-        height: 45
+        x: 406
+        y: 628
+        width: 40
+        height: 104
       alignment: 9
-      pivot: {x: 0.8030303, y: 0.45555556}
+      pivot: {x: 0.6125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11618,12 +11618,12 @@ TextureImporter:
       name: stage_202
       rect:
         serializedVersion: 2
-        x: 1719
-        y: 380
-        width: 36
-        height: 42
+        x: 548
+        y: 824
+        width: 28
+        height: 36
       alignment: 9
-      pivot: {x: 0.8194444, y: 0.41666666}
+      pivot: {x: 0.16071428, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11640,12 +11640,12 @@ TextureImporter:
       name: stage_203
       rect:
         serializedVersion: 2
-        x: 1934
-        y: 380
-        width: 35
-        height: 39
+        x: 340
+        y: 734
+        width: 60
+        height: 104
       alignment: 9
-      pivot: {x: 0.8142857, y: 0.44871795}
+      pivot: {x: 0.40833333, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11662,12 +11662,12 @@ TextureImporter:
       name: stage_204
       rect:
         serializedVersion: 2
-        x: 1444
-        y: 704
-        width: 25
-        height: 45
+        x: 954
+        y: 310
+        width: 44
+        height: 96
       alignment: 9
-      pivot: {x: 0.86, y: 0.45555556}
+      pivot: {x: 0.2840909, y: 0.49479166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11684,12 +11684,12 @@ TextureImporter:
       name: stage_205
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 765
-        width: 13
-        height: 14
+        x: 644
+        y: 504
+        width: 40
+        height: 40
       alignment: 9
-      pivot: {x: -0.7307692, y: -0.035714287}
+      pivot: {x: 0.3125, y: 1.1875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11706,12 +11706,12 @@ TextureImporter:
       name: stage_206
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 873
-        width: 13
-        height: 14
+        x: 406
+        y: 522
+        width: 40
+        height: 104
       alignment: 9
-      pivot: {x: -0.7307692, y: -0.035714287}
+      pivot: {x: 0.6125, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11728,12 +11728,12 @@ TextureImporter:
       name: stage_207
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 857
-        width: 13
-        height: 14
+        x: 506
+        y: 868
+        width: 32
+        height: 44
       alignment: 9
-      pivot: {x: -0.7307692, y: -0.035714287}
+      pivot: {x: 0.265625, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11750,12 +11750,12 @@ TextureImporter:
       name: stage_208
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 749
-        width: 13
-        height: 14
+        x: 880
+        y: 504
+        width: 36
+        height: 40
       alignment: 9
-      pivot: {x: -0.7307692, y: -0.035714287}
+      pivot: {x: 0.3472222, y: 0.3875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11772,12 +11772,12 @@ TextureImporter:
       name: stage_209
       rect:
         serializedVersion: 2
-        x: 1701
-        y: 339
-        width: 59
-        height: 34
+        x: 1016
+        y: 212
+        width: 8
+        height: 44
       alignment: 9
-      pivot: {x: 0.7033898, y: -0.5147059}
+      pivot: {x: -0.9375, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11794,12 +11794,12 @@ TextureImporter:
       name: stage_210
       rect:
         serializedVersion: 2
-        x: 1030
-        y: 654
-        width: 63
-        height: 102
+        x: 548
+        y: 588
+        width: 28
+        height: 44
       alignment: 9
-      pivot: {x: 0.65873015, y: 0.49509802}
+      pivot: {x: 0.30357143, y: 0.4431818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11816,12 +11816,12 @@ TextureImporter:
       name: stage_211
       rect:
         serializedVersion: 2
-        x: 1155
-        y: 754
-        width: 47
-        height: 83
+        x: 548
+        y: 748
+        width: 32
+        height: 36
       alignment: 9
-      pivot: {x: 0.60638297, y: 0.4759036}
+      pivot: {x: 0.390625, y: 0.31944445}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11838,12 +11838,12 @@ TextureImporter:
       name: stage_212
       rect:
         serializedVersion: 2
-        x: 871
-        y: 212
-        width: 67
-        height: 106
+        x: 960
+        y: 504
+        width: 32
+        height: 40
       alignment: 9
-      pivot: {x: 0.6641791, y: 0.495283}
+      pivot: {x: 0.265625, y: 0.4875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11860,12 +11860,12 @@ TextureImporter:
       name: stage_213
       rect:
         serializedVersion: 2
-        x: 871
-        y: 534
-        width: 66
-        height: 104
+        x: 954
+        y: 560
+        width: 20
+        height: 12
       alignment: 9
-      pivot: {x: 0.65909094, y: 0.49519232}
+      pivot: {x: -0.775, y: -0.041666668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11882,12 +11882,12 @@ TextureImporter:
       name: stage_214
       rect:
         serializedVersion: 2
-        x: 1365
-        y: 766
-        width: 36
-        height: 47
+        x: 954
+        y: 546
+        width: 20
+        height: 12
       alignment: 9
-      pivot: {x: 0.8194444, y: 0.43617022}
+      pivot: {x: -0.775, y: -0.041666668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11904,12 +11904,12 @@ TextureImporter:
       name: stage_215
       rect:
         serializedVersion: 2
-        x: 415
-        y: 664
-        width: 9
-        height: 10
+        x: 1000
+        y: 400
+        width: 20
+        height: 12
       alignment: 9
-      pivot: {x: -1.2777778, y: -0.25}
+      pivot: {x: -0.775, y: -0.041666668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11926,12 +11926,12 @@ TextureImporter:
       name: stage_216
       rect:
         serializedVersion: 2
-        x: 1976
-        y: 153
-        width: 66
-        height: 47
+        x: 976
+        y: 546
+        width: 20
+        height: 12
       alignment: 9
-      pivot: {x: 0.65909094, y: -0.11702128}
+      pivot: {x: -0.775, y: -0.041666668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11948,12 +11948,12 @@ TextureImporter:
       name: stage_217
       rect:
         serializedVersion: 2
-        x: 415
-        y: 676
-        width: 9
-        height: 10
+        x: 82
+        y: 984
+        width: 8
+        height: 4
       alignment: 9
-      pivot: {x: -1.2777778, y: -0.25}
+      pivot: {x: -2.9375, y: -1.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11970,12 +11970,12 @@ TextureImporter:
       name: stage_218
       rect:
         serializedVersion: 2
-        x: 871
-        y: 104
-        width: 67
-        height: 106
+        x: 908
+        y: 310
+        width: 44
+        height: 104
       alignment: 9
-      pivot: {x: 0.6641791, y: 0.495283}
+      pivot: {x: 0.5568182, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -11992,12 +11992,12 @@ TextureImporter:
       name: stage_219
       rect:
         serializedVersion: 2
-        x: 871
-        y: 428
-        width: 66
-        height: 104
+        x: 390
+        y: 1020
+        width: 12
+        height: 4
       alignment: 9
-      pivot: {x: 0.65909094, y: 0.49519232}
+      pivot: {x: -1.625, y: -1.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12014,12 +12014,12 @@ TextureImporter:
       name: stage_220
       rect:
         serializedVersion: 2
-        x: 415
-        y: 640
-        width: 9
-        height: 10
+        x: 862
+        y: 310
+        width: 44
+        height: 104
       alignment: 9
-      pivot: {x: -1.2777778, y: -0.25}
+      pivot: {x: 0.5568182, y: 0.49519232}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12036,12 +12036,12 @@ TextureImporter:
       name: stage_221
       rect:
         serializedVersion: 2
-        x: 1365
-        y: 619
-        width: 36
-        height: 47
+        x: 548
+        y: 862
+        width: 32
+        height: 20
       alignment: 9
-      pivot: {x: 0.8194444, y: 0.43617022}
+      pivot: {x: 0.390625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12050,3482 +12050,6 @@ TextureImporter:
       bones: []
       spriteID: b71cf0e1b42f87d80800000000000000
       internalID: -8252579912715615877
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_222
-      rect:
-        serializedVersion: 2
-        x: 871
-        y: 970
-        width: 66
-        height: 47
-      alignment: 9
-      pivot: {x: 0.65909094, y: -0.11702128}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: baca5648e918f2e50800000000000000
-      internalID: 6786785681296698539
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_223
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 570
-        width: 36
-        height: 47
-      alignment: 9
-      pivot: {x: 0.8194444, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 551a17f5719f08760800000000000000
-      internalID: 7458234861706387797
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_224
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 571
-        width: 48
-        height: 87
-      alignment: 9
-      pivot: {x: 0.6145833, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1681071b069153770800000000000000
-      internalID: 8589799767363557473
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_225
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 0
-        width: 63
-        height: 106
-      alignment: 9
-      pivot: {x: 0.6269841, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1296e6b1bb51151d0800000000000000
-      internalID: -3363883553305761503
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_226
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 388
-        width: 48
-        height: 90
-      alignment: 9
-      pivot: {x: 0.53125, y: 0.49444443}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c3affe2fd6783ae20800000000000000
-      internalID: 3360678653245520444
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_227
-      rect:
-        serializedVersion: 2
-        x: 1587
-        y: 380
-        width: 44
-        height: 38
-      alignment: 9
-      pivot: {x: 0.57954544, y: 1.1710526}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca1372a69eb19cc20800000000000000
-      internalID: 3227141297309954476
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_228
-      rect:
-        serializedVersion: 2
-        x: 1961
-        y: 0
-        width: 51
-        height: 102
-      alignment: 9
-      pivot: {x: 0.7352941, y: 0.49509802}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 48476a7ad7c08e1b0800000000000000
-      internalID: -5627234000576285564
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_229
-      rect:
-        serializedVersion: 2
-        x: 1444
-        y: 425
-        width: 32
-        height: 45
-      alignment: 9
-      pivot: {x: 0.703125, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 296d8def00d743ad0800000000000000
-      internalID: -2723414431423211886
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_230
-      rect:
-        serializedVersion: 2
-        x: 2013
-        y: 252
-        width: 35
-        height: 38
-      alignment: 9
-      pivot: {x: 0.7285714, y: 0.35526314}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e9fb93143a64fb180800000000000000
-      internalID: -9097475055277195362
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_231
-      rect:
-        serializedVersion: 2
-        x: 414
-        y: 952
-        width: 10
-        height: 45
-      alignment: 9
-      pivot: {x: 0.75, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e9e5e145ab77f2c0800000000000000
-      internalID: -4397910561398593050
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_232
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 811
-        width: 33
-        height: 45
-      alignment: 9
-      pivot: {x: 0.7121212, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31e152c18b46f6d00800000000000000
-      internalID: 968103186816900627
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_233
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 571
-        width: 35
-        height: 45
-      alignment: 9
-      pivot: {x: 0.7285714, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: db5720c2d3158b100800000000000000
-      internalID: 123938312925902269
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_234
-      rect:
-        serializedVersion: 2
-        x: 2007
-        y: 380
-        width: 33
-        height: 39
-      alignment: 9
-      pivot: {x: 0.7121212, y: 0.44871795}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4be648e179ed84820800000000000000
-      internalID: 2902814700473708212
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_235
-      rect:
-        serializedVersion: 2
-        x: 1444
-        y: 610
-        width: 26
-        height: 45
-      alignment: 9
-      pivot: {x: 0.6730769, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a8c4e687020c3ae80800000000000000
-      internalID: -8168474053427966838
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_236
-      rect:
-        serializedVersion: 2
-        x: 409
-        y: 1001
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -0.6333333, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 54b338fd333fef090800000000000000
-      internalID: -7998688484044620987
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_237
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 1003
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -0.6333333, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 284b2b5b0212f0dc0800000000000000
-      internalID: -3670678746912607102
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_238
-      rect:
-        serializedVersion: 2
-        x: 589
-        y: 1003
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -0.6333333, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44b77ea3a2d649c00800000000000000
-      internalID: 906469453152615236
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_239
-      rect:
-        serializedVersion: 2
-        x: 572
-        y: 1003
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -0.6333333, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b87689cfc439a9360800000000000000
-      internalID: 7177210915032950667
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_240
-      rect:
-        serializedVersion: 2
-        x: 1818
-        y: 339
-        width: 55
-        height: 34
-      alignment: 9
-      pivot: {x: 0.6818182, y: -0.5147059}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 32f9fede5016be030800000000000000
-      internalID: 3525017811442179875
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_241
-      rect:
-        serializedVersion: 2
-        x: 1383
-        y: 0
-        width: 60
-        height: 102
-      alignment: 9
-      pivot: {x: 0.625, y: 0.49509802}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 684151c4f331a7990800000000000000
-      internalID: -7387571076167560058
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_242
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 927
-        width: 44
-        height: 83
-      alignment: 9
-      pivot: {x: 0.57954544, y: 0.4759036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: adbcbc30306138610800000000000000
-      internalID: 1622164492987911130
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_243
-      rect:
-        serializedVersion: 2
-        x: 946
-        y: 733
-        width: 63
-        height: 106
-      alignment: 9
-      pivot: {x: 0.6269841, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 971dac001c0c77230800000000000000
-      internalID: 3636587159299477881
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_244
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 426
-        width: 53
-        height: 104
-      alignment: 9
-      pivot: {x: 0.7264151, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 067270a6434238190800000000000000
-      internalID: -7961479908725151904
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_245
-      rect:
-        serializedVersion: 2
-        x: 2014
-        y: 49
-        width: 33
-        height: 47
-      alignment: 9
-      pivot: {x: 0.7121212, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: af8c6cb9244dd9790800000000000000
-      internalID: -7521622420092434182
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_246
-      rect:
-        serializedVersion: 2
-        x: 1179
-        y: 92
-        width: 11
-        height: 10
-      alignment: 9
-      pivot: {x: -1.0454545, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a3f7851ffdc6ddf20800000000000000
-      internalID: 3449032598718283578
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_247
-      rect:
-        serializedVersion: 2
-        x: 1964
-        y: 202
-        width: 61
-        height: 47
-      alignment: 9
-      pivot: {x: 0.63114756, y: -0.11702128}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 473c4688d061c8d90800000000000000
-      internalID: -7094271065636682892
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_248
-      rect:
-        serializedVersion: 2
-        x: 1014
-        y: 1010
-        width: 11
-        height: 10
-      alignment: 9
-      pivot: {x: -1.0454545, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 838e1cb8a17dd9210800000000000000
-      internalID: 1341464773040138296
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_249
-      rect:
-        serializedVersion: 2
-        x: 946
-        y: 841
-        width: 63
-        height: 106
-      alignment: 9
-      pivot: {x: 0.6269841, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e28e6b2505d5ad140800000000000000
-      internalID: 4745207756954724398
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_250
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 532
-        width: 53
-        height: 104
-      alignment: 9
-      pivot: {x: 0.7264151, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b0702cc84bbad6060800000000000000
-      internalID: 6948398592046532363
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_251
-      rect:
-        serializedVersion: 2
-        x: 413
-        y: 939
-        width: 11
-        height: 10
-      alignment: 9
-      pivot: {x: -1.0454545, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 433fb58b7c8845600800000000000000
-      internalID: 456139853644165940
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_252
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 425
-        width: 35
-        height: 47
-      alignment: 9
-      pivot: {x: 0.7285714, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3083838ae02a24810800000000000000
-      internalID: 1748137789208672259
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_253
-      rect:
-        serializedVersion: 2
-        x: 1901
-        y: 202
-        width: 61
-        height: 47
-      alignment: 9
-      pivot: {x: 0.63114756, y: -0.11702128}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 48347e6a5d09735a0800000000000000
-      internalID: -6541600686429748348
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_254
-      rect:
-        serializedVersion: 2
-        x: 2014
-        y: 0
-        width: 33
-        height: 47
-      alignment: 9
-      pivot: {x: 0.74242425, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 367a9895938da8300800000000000000
-      internalID: 255254069726783331
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_255
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 839
-        width: 43
-        height: 86
-      alignment: 9
-      pivot: {x: 0.5697674, y: 0.49418604}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2bab917937fb6aa0800000000000000
-      internalID: -6166563438662538453
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_256
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 108
-        width: 90
-        height: 106
-      alignment: 9
-      pivot: {x: 0.51666665, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28b4895463703e990800000000000000
-      internalID: -7358029436516021374
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_257
-      rect:
-        serializedVersion: 2
-        x: 1311
-        y: 0
-        width: 70
-        height: 90
-      alignment: 9
-      pivot: {x: 0.39285713, y: 0.49444443}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca189e565b157d880800000000000000
-      internalID: -8586304325017828948
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_258
-      rect:
-        serializedVersion: 2
-        x: 1947
-        y: 252
-        width: 64
-        height: 38
-      alignment: 9
-      pivot: {x: 0.4140625, y: 1.1710526}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bd01f1f621f23f030800000000000000
-      internalID: 3527214689381454043
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_259
-      rect:
-        serializedVersion: 2
-        x: 871
-        y: 0
-        width: 73
-        height: 102
-      alignment: 9
-      pivot: {x: 0.6232877, y: 0.49509802}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: faa4073148f7a30e0800000000000000
-      internalID: -2289377255325939025
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_260
-      rect:
-        serializedVersion: 2
-        x: 1893
-        y: 292
-        width: 49
-        height: 45
-      alignment: 9
-      pivot: {x: 0.5408163, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 627c1185cb9083b50800000000000000
-      internalID: 6573014360683300646
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_261
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 860
-        width: 49
-        height: 38
-      alignment: 9
-      pivot: {x: 0.56122446, y: 0.35526314}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7bda866410912b760800000000000000
-      internalID: 7472062225028001207
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_262
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 815
-        width: 37
-        height: 45
-      alignment: 9
-      pivot: {x: 0.3918919, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c9a25b9a54947c8e0800000000000000
-      internalID: -1673288172996056420
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_263
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 900
-        width: 41
-        height: 45
-      alignment: 9
-      pivot: {x: 0.597561, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1b01cf47e7e65b3c0800000000000000
-      internalID: -4344444776121364303
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_264
-      rect:
-        serializedVersion: 2
-        x: 1841
-        y: 292
-        width: 50
-        height: 45
-      alignment: 9
-      pivot: {x: 0.55, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 56a1be79b29885840800000000000000
-      internalID: 5213067389006715493
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_265
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 819
-        width: 50
-        height: 39
-      alignment: 9
-      pivot: {x: 0.55, y: 0.44871795}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b5225604bb5de3490800000000000000
-      internalID: -7764533707324186021
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_266
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 658
-        width: 42
-        height: 45
-      alignment: 9
-      pivot: {x: 0.5833333, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 773b908c25db6b010800000000000000
-      internalID: 1204358113609233271
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_267
-      rect:
-        serializedVersion: 2
-        x: 946
-        y: 998
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.7307693, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66cbfc8150a803490800000000000000
-      internalID: -7768557602718368666
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_268
-      rect:
-        serializedVersion: 2
-        x: 1011
-        y: 921
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.7307693, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bb72684ff84334320800000000000000
-      internalID: 2540932407654492091
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_269
-      rect:
-        serializedVersion: 2
-        x: 1011
-        y: 905
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.7307693, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9addd3d589cd9f520800000000000000
-      internalID: 2736460795561762217
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_270
-      rect:
-        serializedVersion: 2
-        x: 1011
-        y: 889
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.7307693, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6cdf1ed46909ecd0800000000000000
-      internalID: -2528479386963813265
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_271
-      rect:
-        serializedVersion: 2
-        x: 1797
-        y: 252
-        width: 80
-        height: 34
-      alignment: 9
-      pivot: {x: 0.56875, y: -0.5147059}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10823583541da2510800000000000000
-      internalID: 1525261519046256641
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_272
-      rect:
-        serializedVersion: 2
-        x: 611
-        y: 212
-        width: 88
-        height: 102
-      alignment: 9
-      pivot: {x: 0.51704544, y: 0.49509802}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 108bf3fcad172e4d0800000000000000
-      internalID: -3106795608338352127
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_273
-      rect:
-        serializedVersion: 2
-        x: 1711
-        y: 0
-        width: 64
-        height: 86
-      alignment: 9
-      pivot: {x: 0.3984375, y: 0.49418604}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d38f93574b8667350800000000000000
-      internalID: 6014109476670011453
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_274
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 0
-        width: 90
-        height: 106
-      alignment: 9
-      pivot: {x: 0.51666665, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9b2682e790c6018f0800000000000000
-      internalID: -571838364648971591
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_275
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 638
-        width: 74
-        height: 104
-      alignment: 9
-      pivot: {x: 0.6148649, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae9bb0986b1ae57d0800000000000000
-      internalID: -2927724902388876822
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_276
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 486
-        width: 50
-        height: 47
-      alignment: 9
-      pivot: {x: 0.55, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: da87c5139493df820800000000000000
-      internalID: 2953579917148453037
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_277
-      rect:
-        serializedVersion: 2
-        x: 415
-        y: 652
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -2.7222223, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cdf33a4e2d8c7ae40800000000000000
-      internalID: 5667719464173649884
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_278
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 958
-        width: 88
-        height: 47
-      alignment: 9
-      pivot: {x: 0.51704544, y: -0.11702128}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 82d96fc2d8915a4b0800000000000000
-      internalID: -5429905681589822168
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_279
-      rect:
-        serializedVersion: 2
-        x: 415
-        y: 700
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -2.7222223, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d477e3aea9627eec0800000000000000
-      internalID: -3537816535479453875
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_280
-      rect:
-        serializedVersion: 2
-        x: 321
-        y: 844
-        width: 90
-        height: 106
-      alignment: 9
-      pivot: {x: 0.51666665, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 93a990987329b46b0800000000000000
-      internalID: -5310990568333403591
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_281
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 532
-        width: 74
-        height: 104
-      alignment: 9
-      pivot: {x: 0.6148649, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c9b1af3b3e931b2c0800000000000000
-      internalID: -4417686109333873764
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_282
-      rect:
-        serializedVersion: 2
-        x: 415
-        y: 628
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -2.7222223, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b272022c058628070800000000000000
-      internalID: 8107156975283873579
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_283
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 535
-        width: 50
-        height: 47
-      alignment: 9
-      pivot: {x: 0.55, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c11f3e6aa6532e150800000000000000
-      internalID: 5900337193991532828
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_284
-      rect:
-        serializedVersion: 2
-        x: 701
-        y: 966
-        width: 88
-        height: 47
-      alignment: 9
-      pivot: {x: 0.51704544, y: -0.11702128}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9131054c47d4fe110800000000000000
-      internalID: 1292336781983748889
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_285
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 584
-        width: 49
-        height: 47
-      alignment: 9
-      pivot: {x: 0.5408163, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d4ede77715e378a20800000000000000
-      internalID: 3064486591066988109
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_286
-      rect:
-        serializedVersion: 2
-        x: 1515
-        y: 0
-        width: 67
-        height: 87
-      alignment: 9
-      pivot: {x: 0.41044775, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5cb69a0a7072c7c0800000000000000
-      internalID: -4052553045214053284
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_287
-      rect:
-        serializedVersion: 2
-        x: 701
-        y: 746
-        width: 77
-        height: 108
-      alignment: 9
-      pivot: {x: 0.47402596, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f3d3bc44486293210800000000000000
-      internalID: 1313123115886918975
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_288
-      rect:
-        serializedVersion: 2
-        x: 1777
-        y: 0
-        width: 59
-        height: 92
-      alignment: 9
-      pivot: {x: 0.34745762, y: 0.49456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c8a8ea43bc4be45c0800000000000000
-      internalID: -4229244215199102324
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_289
-      rect:
-        serializedVersion: 2
-        x: 1533
-        y: 339
-        width: 54
-        height: 39
-      alignment: 9
-      pivot: {x: 0.3611111, y: 1.1666666}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 24bbb9bd87c96d870800000000000000
-      internalID: 8707318972461857602
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_290
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 864
-        width: 60
-        height: 104
-      alignment: 9
-      pivot: {x: 0.575, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2b3287e9ac35f1370800000000000000
-      internalID: 8295441168346915762
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_291
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 428
-        width: 40
-        height: 46
-      alignment: 9
-      pivot: {x: 0.4375, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b1a1c85af6c4a1800800000000000000
-      internalID: 583863144100403739
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_292
-      rect:
-        serializedVersion: 2
-        x: 1498
-        y: 380
-        width: 42
-        height: 40
-      alignment: 9
-      pivot: {x: 0.4642857, y: 0.3625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1ef71855aa9fe9dc0800000000000000
-      internalID: -3630189739639734303
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_293
-      rect:
-        serializedVersion: 2
-        x: 413
-        y: 844
-        width: 10
-        height: 46
-      alignment: 9
-      pivot: {x: 0.45, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2aa46fc09d2275a90800000000000000
-      internalID: -7325347953274107230
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_294
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 380
-        width: 40
-        height: 46
-      alignment: 9
-      pivot: {x: 0.4375, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 12a100aea82c7c940800000000000000
-      internalID: 5316431787021310497
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_295
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 947
-        width: 40
-        height: 46
-      alignment: 9
-      pivot: {x: 0.4375, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f5812c9e3aad793c0800000000000000
-      internalID: -4352770117293959073
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_296
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 380
-        width: 42
-        height: 43
-      alignment: 9
-      pivot: {x: 0.4642857, y: 0.40697673}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80eb9260bf5ac2680800000000000000
-      internalID: -8778459076093166072
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_297
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 909
-        width: 36
-        height: 46
-      alignment: 9
-      pivot: {x: 0.375, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42d838401c0fbdbb0800000000000000
-      internalID: -4910066256922309340
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_298
-      rect:
-        serializedVersion: 2
-        x: 447
-        y: 1007
-        width: 19
-        height: 14
-      alignment: 9
-      pivot: {x: -1.0263158, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf9143e416de3a670800000000000000
-      internalID: 8548937519858981371
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_299
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 1007
-        width: 19
-        height: 14
-      alignment: 9
-      pivot: {x: -1.0263158, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2659c3feba760bfd0800000000000000
-      internalID: -2328247019199752862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_300
-      rect:
-        serializedVersion: 2
-        x: 468
-        y: 1007
-        width: 19
-        height: 14
-      alignment: 9
-      pivot: {x: -1.0263158, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 23560b23545605c00800000000000000
-      internalID: 887320474469557554
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_301
-      rect:
-        serializedVersion: 2
-        x: 489
-        y: 1007
-        width: 19
-        height: 14
-      alignment: 9
-      pivot: {x: -1.0263158, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9307d3d582efe85a0800000000000000
-      internalID: -6516992161442074567
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_302
-      rect:
-        serializedVersion: 2
-        x: 1774
-        y: 292
-        width: 65
-        height: 35
-      alignment: 9
-      pivot: {x: 0.5153846, y: -0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 23e0458213d4f2db0800000000000000
-      internalID: -4814544603110437326
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_303
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 848
-        width: 73
-        height: 104
-      alignment: 9
-      pivot: {x: 0.47260273, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 478352418669eb620800000000000000
-      internalID: 2791834192775034996
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_304
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 832
-        width: 56
-        height: 86
-      alignment: 9
-      pivot: {x: 0.3125, y: 0.49418604}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ece224681d6dd8f50800000000000000
-      internalID: 6885395600708349646
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_305
-      rect:
-        serializedVersion: 2
-        x: 701
-        y: 636
-        width: 77
-        height: 108
-      alignment: 9
-      pivot: {x: 0.47402596, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6572a36f189cbe730800000000000000
-      internalID: 4029535851632011094
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_306
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 320
-        width: 75
-        height: 106
-      alignment: 9
-      pivot: {x: 0.47333333, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1d3fbf4596543e480800000000000000
-      internalID: -8871170522290064431
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_307
-      rect:
-        serializedVersion: 2
-        x: 2003
-        y: 104
-        width: 43
-        height: 47
-      alignment: 9
-      pivot: {x: 0.47674417, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7f876c2e344463360800000000000000
-      internalID: 7148976516855396599
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_308
-      rect:
-        serializedVersion: 2
-        x: 1162
-        y: 92
-        width: 15
-        height: 10
-      alignment: 9
-      pivot: {x: -1.4333333, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: daac7a3dcf860dde0800000000000000
-      internalID: -1310432056472778067
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_309
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 202
-        width: 75
-        height: 48
-      alignment: 9
-      pivot: {x: 0.47333333, y: -0.114583336}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f614acb04adecec30800000000000000
-      internalID: 4390145025607614831
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_310
-      rect:
-        serializedVersion: 2
-        x: 997
-        y: 1010
-        width: 15
-        height: 10
-      alignment: 9
-      pivot: {x: -1.4333333, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fe314c20869c4d990800000000000000
-      internalID: -7362038042283731985
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_311
-      rect:
-        serializedVersion: 2
-        x: 701
-        y: 856
-        width: 77
-        height: 108
-      alignment: 9
-      pivot: {x: 0.47402596, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3bb8b8f1e627842d0800000000000000
-      internalID: -3294257310120309837
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_312
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 212
-        width: 75
-        height: 106
-      alignment: 9
-      pivot: {x: 0.47333333, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: abeffc04815d719a0800000000000000
-      internalID: -6262302456692080966
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_313
-      rect:
-        serializedVersion: 2
-        x: 997
-        y: 998
-        width: 15
-        height: 10
-      alignment: 9
-      pivot: {x: -1.4333333, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b74e7f78ccf5b7df0800000000000000
-      internalID: -181446027919235973
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_314
-      rect:
-        serializedVersion: 2
-        x: 1312
-        y: 729
-        width: 43
-        height: 47
-      alignment: 9
-      pivot: {x: 0.47674417, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8b5edc07f57509c60800000000000000
-      internalID: 7822848620168603064
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_315
-      rect:
-        serializedVersion: 2
-        x: 1285
-        y: 202
-        width: 75
-        height: 48
-      alignment: 9
-      pivot: {x: 0.47333333, y: -0.114583336}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: beca38d31e7e498a0800000000000000
-      internalID: -6299155024198783765
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_316
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 560
-        width: 42
-        height: 47
-      alignment: 9
-      pivot: {x: 0.4642857, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1e634898ee12dc670800000000000000
-      internalID: 8560535775094257377
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_317
-      rect:
-        serializedVersion: 2
-        x: 1900
-        y: 0
-        width: 59
-        height: 89
-      alignment: 9
-      pivot: {x: 0.33050847, y: 0.48876405}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 720dcf0a6b20f9ed0800000000000000
-      internalID: -2405200692584329177
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_318
-      rect:
-        serializedVersion: 2
-        x: 871
-        y: 860
-        width: 63
-        height: 108
-      alignment: 9
-      pivot: {x: 0.42063493, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 32c3f5b7eb1b03d10800000000000000
-      internalID: 2103376457653763107
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_319
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 294
-        width: 48
-        height: 92
-      alignment: 9
-      pivot: {x: 0.28125, y: 0.49456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5ec271ade89f24ee0800000000000000
-      internalID: -1278184952280175387
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_320
-      rect:
-        serializedVersion: 2
-        x: 1978
-        y: 339
-        width: 44
-        height: 39
-      alignment: 9
-      pivot: {x: 0.3068182, y: 1.1666666}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fc95cfa279539ce70800000000000000
-      internalID: 9135892242475276751
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_321
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 638
-        width: 48
-        height: 104
-      alignment: 9
-      pivot: {x: 0.53125, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6efb1e67ed1126740800000000000000
-      internalID: 5143693371585445862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_322
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 618
-        width: 33
-        height: 46
-      alignment: 9
-      pivot: {x: 0.3181818, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: db32afffd4f831840800000000000000
-      internalID: 5193652360458150845
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_323
-      rect:
-        serializedVersion: 2
-        x: 1861
-        y: 380
-        width: 36
-        height: 40
-      alignment: 9
-      pivot: {x: 0.375, y: 0.3625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 14902149360b61000800000000000000
-      internalID: 6386391220095297
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_324
-      rect:
-        serializedVersion: 2
-        x: 415
-        y: 520
-        width: 9
-        height: 46
-      alignment: 9
-      pivot: {x: -0.6111111, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff2f3e02a6aaf6ad0800000000000000
-      internalID: -2706757478231313665
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_325
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 523
-        width: 35
-        height: 46
-      alignment: 9
-      pivot: {x: 0.35714287, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10f6b059879cd2af0800000000000000
-      internalID: -419457670541775103
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_326
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 957
-        width: 36
-        height: 46
-      alignment: 9
-      pivot: {x: 0.375, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79e0b0fabc96dbdf0800000000000000
-      internalID: -162857687979454825
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_327
-      rect:
-        serializedVersion: 2
-        x: 1899
-        y: 380
-        width: 33
-        height: 43
-      alignment: 9
-      pivot: {x: 0.3181818, y: 0.40697673}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 416b20816caf860e0800000000000000
-      internalID: -2276293882922486252
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_328
-      rect:
-        serializedVersion: 2
-        x: 1444
-        y: 657
-        width: 26
-        height: 45
-      alignment: 9
-      pivot: {x: 0.17307693, y: 0.45555556}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 90578a3700011ac40800000000000000
-      internalID: 5521712212259403017
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_329
-      rect:
-        serializedVersion: 2
-        x: 321
-        y: 1001
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.825, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80dcc48030c962050800000000000000
-      internalID: 5775475108987325704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_330
-      rect:
-        serializedVersion: 2
-        x: 343
-        y: 1001
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.825, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 777622ce4302f1e30800000000000000
-      internalID: 4476331966301628279
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_331
-      rect:
-        serializedVersion: 2
-        x: 365
-        y: 1001
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.825, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a254eab410a009740800000000000000
-      internalID: 5156632574020175146
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_332
-      rect:
-        serializedVersion: 2
-        x: 387
-        y: 1001
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.825, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 102da29c4910ec2b0800000000000000
-      internalID: -5562506751214169599
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_333
-      rect:
-        serializedVersion: 2
-        x: 1762
-        y: 339
-        width: 54
-        height: 35
-      alignment: 9
-      pivot: {x: 0.4722222, y: -0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3a8fbd29416d1e0d0800000000000000
-      internalID: -3395197260209063773
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_334
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 758
-        width: 60
-        height: 104
-      alignment: 9
-      pivot: {x: 0.425, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e08e02fafdc8f1790800000000000000
-      internalID: -7557166757360637938
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_335
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 252
-        width: 42
-        height: 83
-      alignment: 9
-      pivot: {x: 0.27380952, y: 0.5120482}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 196f0f0c97d32ae70800000000000000
-      internalID: 9124923388143400593
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_336
-      rect:
-        serializedVersion: 2
-        x: 871
-        y: 750
-        width: 63
-        height: 108
-      alignment: 9
-      pivot: {x: 0.42063493, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d661a72a338838c60800000000000000
-      internalID: 7819243133395932781
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_337
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 438
-        width: 61
-        height: 106
-      alignment: 9
-      pivot: {x: 0.4180328, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9547b2dab0af0eeb0800000000000000
-      internalID: -4692475883663166375
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_338
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 717
-        width: 36
-        height: 47
-      alignment: 9
-      pivot: {x: 0.375, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df9a510ba34b20ed0800000000000000
-      internalID: -2449197083180815875
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_339
-      rect:
-        serializedVersion: 2
-        x: 979
-        y: 1010
-        width: 16
-        height: 10
-      alignment: 9
-      pivot: {x: -1.15625, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 690698b7816acf250800000000000000
-      internalID: 5979837029323202710
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_340
-      rect:
-        serializedVersion: 2
-        x: 1838
-        y: 202
-        width: 61
-        height: 48
-      alignment: 9
-      pivot: {x: 0.4180328, y: -0.114583336}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 54276dcfaaca049b0800000000000000
-      internalID: -5097884927797071291
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_341
-      rect:
-        serializedVersion: 2
-        x: 1011
-        y: 829
-        width: 16
-        height: 10
-      alignment: 9
-      pivot: {x: -1.15625, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 77328ccd51564d830800000000000000
-      internalID: 4095009105759445879
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_342
-      rect:
-        serializedVersion: 2
-        x: 871
-        y: 640
-        width: 63
-        height: 108
-      alignment: 9
-      pivot: {x: 0.42063493, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 68c375b757875c500800000000000000
-      internalID: 415870986577460358
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_343
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 546
-        width: 61
-        height: 106
-      alignment: 9
-      pivot: {x: 0.4180328, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4ab3dab210b9c0a60800000000000000
-      internalID: 7641653097070934948
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_344
-      rect:
-        serializedVersion: 2
-        x: 979
-        y: 998
-        width: 16
-        height: 10
-      alignment: 9
-      pivot: {x: -1.15625, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 34fd93f374e67aa00800000000000000
-      internalID: 767703513772449603
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_345
-      rect:
-        serializedVersion: 2
-        x: 1365
-        y: 668
-        width: 36
-        height: 47
-      alignment: 9
-      pivot: {x: 0.375, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 77e315ed519a32860800000000000000
-      internalID: 7504027315518652023
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_346
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 970
-        width: 61
-        height: 48
-      alignment: 9
-      pivot: {x: 0.4180328, y: -0.114583336}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3fc8ba2a3a5cf64e0800000000000000
-      internalID: -1986151604047606541
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_347
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 474
-        width: 35
-        height: 47
-      alignment: 9
-      pivot: {x: 0.35714287, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1de75d97727c13b20800000000000000
-      internalID: 3112487789851410129
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_348
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 480
-        width: 47
-        height: 89
-      alignment: 9
-      pivot: {x: 0.26595744, y: 0.48876405}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2a99c958fb99f52e0800000000000000
-      internalID: -2134818650490889822
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_349
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 218
-        width: 60
-        height: 108
-      alignment: 9
-      pivot: {x: 0.44166666, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5ec662984da3c5fa0800000000000000
-      internalID: -5810704734706307867
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_350
-      rect:
-        serializedVersion: 2
-        x: 1155
-        y: 660
-        width: 45
-        height: 92
-      alignment: 9
-      pivot: {x: 0.3, y: 0.49456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 88818416f53b3b0f0800000000000000
-      internalID: -1102340261540259704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_351
-      rect:
-        serializedVersion: 2
-        x: 1677
-        y: 380
-        width: 40
-        height: 39
-      alignment: 9
-      pivot: {x: 0.3375, y: 1.1666666}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 072dde7bd2a635f40800000000000000
-      internalID: 5716029096655180400
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_352
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 920
-        width: 46
-        height: 104
-      alignment: 9
-      pivot: {x: 0.5543478, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: be1850368b5d902e0800000000000000
-      internalID: -2158959558435438101
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_353
-      rect:
-        serializedVersion: 2
-        x: 1444
-        y: 472
-        width: 31
-        height: 46
-      alignment: 9
-      pivot: {x: 0.4032258, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6698e02def1275870800000000000000
-      internalID: 8671436985854757222
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_354
-      rect:
-        serializedVersion: 2
-        x: 1444
-        y: 568
-        width: 32
-        height: 40
-      alignment: 9
-      pivot: {x: 0.421875, y: 0.3625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1500cc0e009b67e30800000000000000
-      internalID: 4500988291025993809
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_355
-      rect:
-        serializedVersion: 2
-        x: 415
-        y: 568
-        width: 9
-        height: 46
-      alignment: 9
-      pivot: {x: -0.6111111, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: afb3be1f4b959a8d0800000000000000
-      internalID: -2834635856765305862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_356
-      rect:
-        serializedVersion: 2
-        x: 1444
-        y: 520
-        width: 31
-        height: 46
-      alignment: 9
-      pivot: {x: 0.4032258, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2b89df56162149730800000000000000
-      internalID: 4004846178171459762
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_357
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 905
-        width: 32
-        height: 46
-      alignment: 9
-      pivot: {x: 0.421875, y: 0.4456522}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 884bafd684a9f5600800000000000000
-      internalID: 459255322888549512
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_358
-      rect:
-        serializedVersion: 2
-        x: 669
-        y: 940
-        width: 29
-        height: 43
-      alignment: 9
-      pivot: {x: 0.36206895, y: 0.40697673}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 40f802aea293ddfe0800000000000000
-      internalID: -1162710272312307964
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_359
-      rect:
-        serializedVersion: 2
-        x: 669
-        y: 985
-        width: 23
-        height: 28
-      alignment: 9
-      pivot: {x: 0.19565217, y: 0.125}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20526c1bc075e04f0800000000000000
-      internalID: -860654766747409150
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_360
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 1009
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.725, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff48563c151573870800000000000000
-      internalID: 8662481819882849535
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_361
-      rect:
-        serializedVersion: 2
-        x: 258
-        y: 1009
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.725, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 796b11969651348e0800000000000000
-      internalID: -1710499890992138601
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_362
-      rect:
-        serializedVersion: 2
-        x: 236
-        y: 1009
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.725, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df54e2978183ac030800000000000000
-      internalID: 3515684136879539709
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_363
-      rect:
-        serializedVersion: 2
-        x: 214
-        y: 1009
-        width: 20
-        height: 14
-      alignment: 9
-      pivot: {x: -0.725, y: -0.035714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: da2f54f92292f7c80800000000000000
-      internalID: -8322888357679598931
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_364
-      rect:
-        serializedVersion: 2
-        x: 1925
-        y: 339
-        width: 51
-        height: 35
-      alignment: 9
-      pivot: {x: 0.5, y: -0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5b1dc10609017c270800000000000000
-      internalID: 8270597452963041717
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_365
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 320
-        width: 57
-        height: 104
-      alignment: 9
-      pivot: {x: 0.4473684, y: 0.49519232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a0d2de487d982d950800000000000000
-      internalID: 6472387173225934090
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_366
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 426
-        width: 35
-        height: 83
-      alignment: 9
-      pivot: {x: 0.32857144, y: 0.5120482}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9bcaf6259563e13d0800000000000000
-      internalID: -3234087725142397767
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_367
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 108
-        width: 60
-        height: 108
-      alignment: 9
-      pivot: {x: 0.44166666, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1db9699d638b16780800000000000000
-      internalID: -8691463260130075695
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_368
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 104
-        width: 58
-        height: 106
-      alignment: 9
-      pivot: {x: 0.43965518, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0ab24ff4149b48460800000000000000
-      internalID: 7243117790884015008
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_369
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 715
-        width: 32
-        height: 47
-      alignment: 9
-      pivot: {x: 0.421875, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d2bc8629b74aa5d90800000000000000
-      internalID: -7108188211206632659
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_370
-      rect:
-        serializedVersion: 2
-        x: 961
-        y: 1010
-        width: 16
-        height: 10
-      alignment: 9
-      pivot: {x: -1.03125, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c480f0983d62d72a0800000000000000
-      internalID: -6738186777496975284
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_371
-      rect:
-        serializedVersion: 2
-        x: 1252
-        y: 342
-        width: 58
-        height: 48
-      alignment: 9
-      pivot: {x: 0.43965518, y: -0.114583336}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5729c5492699b1000800000000000000
-      internalID: 7768473046127221
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_372
-      rect:
-        serializedVersion: 2
-        x: 1011
-        y: 937
-        width: 16
-        height: 10
-      alignment: 9
-      pivot: {x: -1.03125, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 718fe03452fac87d0800000000000000
-      internalID: -2914762284241848297
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_373
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 328
-        width: 60
-        height: 108
-      alignment: 9
-      pivot: {x: 0.44166666, y: 0.49537036}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4ca7bb4c80dab2920800000000000000
-      internalID: 2966655032725568196
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_374
-      rect:
-        serializedVersion: 2
-        x: 1095
-        y: 212
-        width: 58
-        height: 106
-      alignment: 9
-      pivot: {x: 0.43965518, y: 0.495283}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 91e60698473ac9450800000000000000
-      internalID: 6096927716469141017
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_375
-      rect:
-        serializedVersion: 2
-        x: 961
-        y: 998
-        width: 16
-        height: 10
-      alignment: 9
-      pivot: {x: -1.03125, y: -0.25}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3755a31a75a406ac0800000000000000
-      internalID: -3864006740056320653
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_376
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 666
-        width: 32
-        height: 47
-      alignment: 9
-      pivot: {x: 0.421875, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c4f043751e78212b0800000000000000
-      internalID: -5615276383477166260
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_377
-      rect:
-        serializedVersion: 2
-        x: 1252
-        y: 292
-        width: 58
-        height: 48
-      alignment: 9
-      pivot: {x: 0.43965518, y: -0.114583336}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 29e4d5d529519a3d0800000000000000
-      internalID: -3194998742266851694
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_378
-      rect:
-        serializedVersion: 2
-        x: 1407
-        y: 953
-        width: 31
-        height: 47
-      alignment: 9
-      pivot: {x: 0.4032258, y: 0.43617022}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce57febeecac62cc0800000000000000
-      internalID: -3736075850786834964
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stage_379
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 337
-        width: 40
-        height: 87
-      alignment: 9
-      pivot: {x: 0.3125, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1c6b92abd516a4b10800000000000000
-      internalID: 1966491242483791553
       vertices: []
       indices: 
       edges: []

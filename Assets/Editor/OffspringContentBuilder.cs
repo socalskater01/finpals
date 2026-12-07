@@ -208,6 +208,7 @@ public static class OffspringContentBuilder
     static Sprite[] Resolve(string[] names,Dictionary<string,Sprite> map)=>names.Select(s=>s==null?null:map[s]).ToArray();
     static string Add(List<Tile> tiles,string key,Sprite source,Texture2D texture)
     {
+        PixelGridSnap.Snap(texture,K);   // 1x pixel grid: layers line up with the pixelized source frames
         var pixels=texture.GetPixels32();int width=texture.width,height=texture.height,x0=width,y0=height,x1=-1,y1=-1;
         for(int y=0;y<height;y++)for(int x=0;x<width;x++)if(pixels[y*width+x].a>0){x0=Mathf.Min(x0,x);y0=Mathf.Min(y0,y);x1=Mathf.Max(x1,x);y1=Mathf.Max(y1,y);}
         if(x1<0){Object.DestroyImmediate(texture);return null;}

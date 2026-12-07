@@ -13,6 +13,7 @@ public sealed class GoldPrimaryButton : MonoBehaviour, IPointerDownHandler, IPoi
     Color fill, rim, text;
     bool primary, pressed, initialized;
     public bool IsPrimary => primary;
+    static readonly Color RimTop = new Color32(230, 150, 52, 255), RimBottom = new Color32(184, 98, 30, 255);
     public static void Apply(Button button, bool primary, Color secondaryFill, Color secondaryRim, Color secondaryText)
     {
         var style = button.GetComponent<GoldPrimaryButton>();
@@ -39,6 +40,7 @@ public sealed class GoldPrimaryButton : MonoBehaviour, IPointerDownHandler, IPoi
         var t = FinpalsUITheme.Current;
         panel.SetColors(primary ? (pressed ? t.GoldPressed : t.ButtonPrimary) : fill, primary ? t.GoldHighlight : rim);
         if (primary) panel.Background.SetGradient(pressed ? t.ButtonPrimary : t.GoldHighlight, pressed ? t.GoldPressed : t.GoldLower);
+        if (primary) panel.Border.SetGradient(RimTop, RimBottom);      // warm amber rim: no washed-out grey/blue edge
         panel.SetButtonDepth(primary ? t.GoldShadow : t.Shadow, pressed);
         label.color = primary ? t.GoldText : text;
     }

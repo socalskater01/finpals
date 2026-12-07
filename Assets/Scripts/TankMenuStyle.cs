@@ -79,8 +79,9 @@ public static class TankMenuStyle
     public static void FitIcon(Image image, Sprite sprite, float x, float y, float width, float height)
     {
         image.sprite = sprite;
-        Vector2 size = sprite != null ? sprite.rect.size : new Vector2(16, 16);
-        float scale = Mathf.Min(1f, width / size.x, height / size.y);
+        Vector2 size = sprite != null ? new Vector2(Px.ArtW(sprite), Px.ArtH(sprite)) : new Vector2(16, 16);   // art pixels
+        float fit = Mathf.Min(width / size.x, height / size.y);
+        float scale = fit >= 1f ? Mathf.Min(3f, Mathf.Floor(fit)) : fit;   // whole art-pixel steps when it fits
         size = new Vector2(Mathf.Round(size.x * scale), Mathf.Round(size.y * scale));
         PixelUI.Place(image.rectTransform, x + Mathf.Round((width - size.x) / 2),
             y + Mathf.Round((height - size.y) / 2), size.x, size.y);

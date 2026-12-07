@@ -40,7 +40,7 @@ public static class FishStageContentBuilder
                             if(sprite==null)return null;
                             string key=sprite.GetInstanceID()+":"+layer+":"+original.source.pivot;
                             if(cache.TryGetValue(key,out var found))return found;
-                            var rendered=Redraw(sprite,original.source,stage,layer);var px=rendered.GetPixels32();int x0=rendered.width,y0=rendered.height,x1=-1,y1=-1;
+                            var rendered=Redraw(sprite,original.source,stage,layer);PixelGridSnap.Snap(rendered,Mathf.Max(1,Mathf.RoundToInt(original.source.pixelsPerUnit/32f)));var px=rendered.GetPixels32();int x0=rendered.width,y0=rendered.height,x1=-1,y1=-1;
                             for(int y=0;y<rendered.height;y++)for(int x=0;x<rendered.width;x++)if(px[y*rendered.width+x].a>0){x0=Math.Min(x0,x);y0=Math.Min(y0,y);x1=Math.Max(x1,x);y1=Math.Max(y1,y);}
                             if(x1<0){Object.DestroyImmediate(rendered);cache.Add(key,null);return null;}
                             var cropped=new Texture2D(x1-x0+1,y1-y0+1,TextureFormat.RGBA32,false);cropped.SetPixels(rendered.GetPixels(x0,y0,cropped.width,cropped.height));cropped.Apply();Object.DestroyImmediate(rendered);

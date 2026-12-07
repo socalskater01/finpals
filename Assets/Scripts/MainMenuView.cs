@@ -14,7 +14,7 @@ public sealed class MainMenuView : MonoBehaviour
     static Color Pale => FinpalsUITheme.Current.TextPrimary;
     static Color Navy => FinpalsUITheme.Current.ButtonSecondary;
     static Color Aqua => FinpalsUITheme.Current.TextSecondary;
-    const float PrimaryWidth = 94, LandingPrimaryWidth = 108, SecondaryWidth = 68;
+    const float PrimaryWidth = 94, LandingPrimaryWidth = 108, SecondaryWidth = 72;
 
     public Text TipText { get; private set; }
     public Text Instruction { get; private set; }
@@ -74,6 +74,7 @@ public sealed class MainMenuView : MonoBehaviour
         subtitle.UpdateMeshPadding();
         subtitle.text = "A POCKET AQUARIUM";
         subtitle.characterSpacing = 6;
+        subtitle.wordSpacing = 22;                      // the gap between words reads wider than the letter spacing
         subtitle.ForceMeshUpdate();
         var underline = PixelUI.Rect("SubtitleUnderline", brand, 0, 0, subtitle.preferredWidth + 10, 2.5f);
         Top(underline, 0, 68);
@@ -171,7 +172,7 @@ public sealed class MainMenuView : MonoBehaviour
         fishPresentation.Focus(quiet);
     }
 
-    public static string FormatTip(string tip) => "<b><color=#F5F0E6>Tips:</color></b> " + tip;
+    public static string FormatTip(string tip) => "<b><color=#F5F0E6>TIP:</color></b> " + tip;
 
     void LateUpdate()
     {
@@ -200,8 +201,7 @@ public sealed class MainMenuView : MonoBehaviour
     {
         settings.Open();
         // Reuse the existing panel without exposing its Tank-only save-and-return action.
-        var titleAction = settings.transform.Find("Settings/Panel/Title");
-        if (titleAction != null) titleAction.gameObject.SetActive(false);
+        settings.HideTitleButton();
     }
 
     void Update()

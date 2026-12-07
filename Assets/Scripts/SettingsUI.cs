@@ -8,7 +8,7 @@ using UnityEngine.UI;
 // Sea Glass presentation with the original setting callbacks.
 public class SettingsUI : MonoBehaviour
 {
-    const int PW = 300, PH = 262;
+    const int PW = 300, PH = 272;
 
     public bool IsOpen { get; private set; }
     public System.Action OnClosed;
@@ -53,43 +53,64 @@ public class SettingsUI : MonoBehaviour
         prt.anchorMin = prt.anchorMax = prt.pivot = new Vector2(.5f, .5f); prt.anchoredPosition = Vector2.zero;
         var p = prt.transform;
         PixelUI.Label("title", p, 0, 10, PW, 16, "SETTINGS", PixelUI.TEXT, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
-        PixelUI.Box("VolumeRow", p, 10, 34, 280, 36, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Box("MuteRow", p, 10, 74, 280, 32, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Box("LightsRow", p, 10, 110, 280, 34, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Label("vl", p, 22, 48, 78, 9, "VOLUME", PixelUI.TEXT);
-        volume = MakeSlider(p, 108, 39, 136, 0f, 1f, v => { GameSettings.MasterVolume = v; GameSettings.Changed(); volumeVal.text = Mathf.RoundToInt(v * 100) + "%"; });
-        volumeVal = PixelUI.Label("vv", p, 250, 48, 32, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperRight);
-        PixelUI.Label("ml", p, 22, 86, 78, 9, "MUTE", PixelUI.TEXT);
-        mute = MakeToggle(p, 108, 79, on => { GameSettings.Muted = on; GameSettings.Changed(); });
-        PixelUI.Label("ll", p, 22, 123, 78, 9, "LIGHTS", PixelUI.TEXT);
-        var mb = PixelUI.Button("Manual", p, 100, 115, 62, 24, "MANUAL", () => { GameSettings.LightsAuto = false; GameSettings.LightsClock = false; GameSettings.Changed(); Refresh(); });
-        var ab = PixelUI.Button("Auto", p, 166, 115, 52, 24, "AUTO", () => { GameSettings.LightsAuto = true; GameSettings.LightsClock = false; GameSettings.Changed(); Refresh(); });
-        var cb = PixelUI.Button("Clock", p, 222, 115, 60, 24, "CLOCK", () => { GameSettings.LightsClock = true; GameSettings.LightsAuto = false; GameSettings.Changed(); Refresh(); });
+        // one grid: equal rows (RH tall, RG apart), labels centred in each row, every control
+        // starting on the same column (CX), segment buttons all the same width
+        var card = FinpalsUITheme.Current.BackgroundCard;
+        float Row(int i) => 34 + i * (RH + RG);
+        float LabelY(float ry) => ry + (RH - 9) * 0.5f;
+        float CtlY(float ry, float ch) => ry + Mathf.Round((RH - ch) * 0.5f);
+        float r0 = Row(0), r1 = Row(1), r2 = Row(2), r3 = Row(3), r4 = Row(4);
+        PixelUI.Box("VolumeRow", p, 10, r0, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Box("MuteRow", p, 10, r1, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Box("LightsRow", p, 10, r2, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Label("vl", p, 22, LabelY(r0), 78, 9, "VOLUME", PixelUI.TEXT);
+        volume = MakeSlider(p, CX, CtlY(r0, 24), 136, 0f, 1f, v => { GameSettings.MasterVolume = v; GameSettings.Changed(); volumeVal.text = Mathf.RoundToInt(v * 100) + "%"; });
+        volumeVal = PixelUI.Label("vv", p, PW - 52, LabelY(r0), 32, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.MiddleRight);
+        PixelUI.Label("ml", p, 22, LabelY(r1), 78, 9, "MUTE", PixelUI.TEXT);
+        mute = MakeToggle(p, CX, CtlY(r1, 22), on => { GameSettings.Muted = on; GameSettings.Changed(); });
+        PixelUI.Label("ll", p, 22, LabelY(r2), 78, 9, "LIGHTS", PixelUI.TEXT);
+        var mb = PixelUI.Button("Manual", p, Seg(0), CtlY(r2, BH), SW, BH, "MANUAL", () => { GameSettings.LightsAuto = false; GameSettings.LightsClock = false; GameSettings.Changed(); Refresh(); });
+        var ab = PixelUI.Button("Auto", p, Seg(1), CtlY(r2, BH), SW, BH, "AUTO", () => { GameSettings.LightsAuto = true; GameSettings.LightsClock = false; GameSettings.Changed(); Refresh(); });
+        var cb = PixelUI.Button("Clock", p, Seg(2), CtlY(r2, BH), SW, BH, "CLOCK", () => { GameSettings.LightsClock = true; GameSettings.LightsAuto = false; GameSettings.Changed(); Refresh(); });
         manualBtn = mb.GetComponent<Image>(); autoBtn = ab.GetComponent<Image>(); clockBtn = cb.GetComponent<Image>();
         manualLbl = mb.transform.Find("label").GetComponent<Text>(); autoLbl = ab.transform.Find("label").GetComponent<Text>(); clockLbl = cb.transform.Find("label").GetComponent<Text>();
         clockRow = PixelUI.Rect("ClockRow", p, 0, 0, PW, PH).gameObject;
-        PixelUI.Box("Row", clockRow.transform, 10, 150, 280, 34, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Label("ck", clockRow.transform, 22, 158, 260, 9, "FOLLOWS THE REAL TIME OF DAY:", PixelUI.TEXT);
-        PixelUI.Label("ck2", clockRow.transform, 22, 170, 260, 9, "DIMS IN THE EVENING, DARK AT NIGHT", PixelUI.MUTED);
+        PixelUI.Box("Row", clockRow.transform, 10, r3, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Label("ck", clockRow.transform, 10, r3 + RH * 0.5f - 11, PW - 20, 9, "FOLLOWS THE REAL TIME OF DAY", PixelUI.TEXT, PixelUI.FONT, TextAnchor.MiddleCenter);
+        PixelUI.Label("ck2", clockRow.transform, 10, r3 + RH * 0.5f + 2, PW - 20, 9, "DIMS IN THE EVENING, DARK AT NIGHT", PixelUI.MUTED, PixelUI.FONT, TextAnchor.MiddleCenter);
         lightRow = PixelUI.Rect("LightRow", p, 0, 0, PW, PH).gameObject;
-        PixelUI.Box("Row", lightRow.transform, 10, 150, 280, 34, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Label("lsw", lightRow.transform, 22, 164, 78, 9, "LIGHT", PixelUI.TEXT);
-        var onB = PixelUI.Button("On", lightRow.transform, 108, 155, 56, 24, "ON", () => SetLight(true));
-        var offB = PixelUI.Button("Off", lightRow.transform, 172, 155, 56, 24, "OFF", () => SetLight(false));
+        PixelUI.Box("Row", lightRow.transform, 10, r3, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Label("lsw", lightRow.transform, 22, LabelY(r3), 78, 9, "LIGHT", PixelUI.TEXT);
+        var onB = PixelUI.Button("On", lightRow.transform, Seg(0), CtlY(r3, BH), SW, BH, "ON", () => SetLight(true));
+        var offB = PixelUI.Button("Off", lightRow.transform, Seg(1), CtlY(r3, BH), SW, BH, "OFF", () => SetLight(false));
         onBtn = onB.GetComponent<Image>(); offBtn = offB.GetComponent<Image>();
         onLbl = onB.transform.Find("label").GetComponent<Text>(); offLbl = offB.transform.Find("label").GetComponent<Text>();
         delayRow = PixelUI.Rect("DelayRow", p, 0, 0, PW, PH).gameObject;
-        PixelUI.Box("Row", delayRow.transform, 10, 150, 280, 34, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Label("dl", delayRow.transform, 22, 164, 78, 9, "AUTO OFF", PixelUI.TEXT);
-        delay = MakeSlider(delayRow.transform, 108, 155, 136, 5f, 120f, v => { GameSettings.AutoDelay = Mathf.Round(v); GameSettings.Changed(); delayVal.text = Mathf.RoundToInt(GameSettings.AutoDelay) + "S"; });
-        delayVal = PixelUI.Label("dv", delayRow.transform, 250, 164, 32, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperRight);
-        PixelUI.Box("CalmRow", p, 10, 188, 280, 32, FinpalsUITheme.Current.BackgroundCard, PixelUI.LINE_DIM);
-        PixelUI.Label("cl", p, 22, 200, 84, 9, "CALM TANK", PixelUI.TEXT);
-        calm = MakeToggle(p, 108, 193, on => { GameSettings.CalmTank = on; GameSettings.Changed(); });
-        PixelUI.Label("ch", p, 138, 200, 146, 9, "QUIET, FOR WATCHING", PixelUI.MUTED);
-        PixelUI.Button("Title", p, 18, PH - 34, 110, 26, "TITLE SCREEN", ToTitle);
-        PixelUI.Button("Back", p, PW - 90, PH - 34, 72, 26, "BACK", Close);
+        PixelUI.Box("Row", delayRow.transform, 10, r3, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Label("dl", delayRow.transform, 22, LabelY(r3), 78, 9, "AUTO OFF", PixelUI.TEXT);
+        delay = MakeSlider(delayRow.transform, CX, CtlY(r3, 24), 136, 5f, 120f, v => { GameSettings.AutoDelay = Mathf.Round(v); GameSettings.Changed(); delayVal.text = Mathf.RoundToInt(GameSettings.AutoDelay) + "S"; });
+        delayVal = PixelUI.Label("dv", delayRow.transform, PW - 52, LabelY(r3), 32, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.MiddleRight);
+        PixelUI.Box("CalmRow", p, 10, r4, PW - 20, RH, card, PixelUI.LINE_DIM);
+        PixelUI.Label("cl", p, 22, LabelY(r4), 84, 9, "CALM TANK", PixelUI.TEXT);
+        calm = MakeToggle(p, CX, CtlY(r4, 22), on => { GameSettings.CalmTank = on; GameSettings.Changed(); });
+        PixelUI.Label("ch", p, CX + 30, LabelY(r4), 150, 9, "QUIET, FOR WATCHING", PixelUI.MUTED);
+        float by = PH - 34;
+        PixelUI.Button("Title", p, 18, by, 116, 26, "TITLE SCREEN", ToTitle);
+        PixelUI.Button("Back", p, PW - 18 - 116, by, 116, 26, "BACK", Close);
     }
+
+    // The title screen has no "back to title": hide that button and centre BACK on its own.
+    public void HideTitleButton()
+    {
+        var panel = transform.Find("Settings/Panel");
+        if (panel == null) return;
+        var t = panel.Find("Title"); if (t != null) t.gameObject.SetActive(false);
+        var b = panel.Find("Back") as RectTransform;
+        if (b != null) b.anchoredPosition = new Vector2((PW - b.sizeDelta.x) * 0.5f, b.anchoredPosition.y);
+    }
+
+    const float RH = 34, RG = 6, CX = 104, BH = 24, SW = 56, SG = 4;
+    static float Seg(int i) => CX + i * (SW + SG);
 
     void Refresh()
     {

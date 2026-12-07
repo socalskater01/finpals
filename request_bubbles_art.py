@@ -77,24 +77,34 @@ class Emblem:
         return self
 
 
+def rrect(x0, y0, x1, y1, r):
+    """Soft square: a rectangle with rounded corners (layout units)."""
+    dx = np.maximum(np.maximum(x0 + r - X, 0), X - (x1 - r))
+    dy = np.maximum(np.maximum(y0 + r - Y, 0), Y - (y1 - r))
+    return (X >= x0) & (X <= x1) & (Y >= y0) & (Y <= y1) & (dx * dx + dy * dy <= r * r)
+
+
+INK = (20, 14, 26)
+
+
 def bubble_base(tint):
     img = np.zeros((H, W, 4), np.uint8)
-    body = ell(28, 19.5, 25.5, 17.0)
-    tail1 = circ(12.5, 40.5, 3.6)
-    tail2 = circ(6.5, 45.0, 2.1)
+    body = rrect(2.5, 2.5, 53.5, 36.5, 6.5)
+    tail1 = rrect(9.0, 38.4, 16.0, 43.6, 2.2)
+    tail2 = rrect(4.2, 43.6, 8.6, 46.2, 1.4)
     shape = body | tail1 | tail2
     img[shape] = (255, 255, 255, 255)
-    # soft cool shade along the lower edge, a shine at the top left
-    shade = body & ~ell(28, 17.8, 24.0, 15.6)
+    # soft cool shade along the bottom and right edges, a shine at the top left
+    shade = body & ~rrect(2.5, 2.5, 52.2, 35.0, 6.0)
     img[shade] = (226, 236, 248, 255)
-    img[(tail1 | tail2) & (Y > 41)] = (226, 236, 248, 255)
-    img[ell(14.5, 8.5, 5.0, 2.0, -0.45) & body] = (255, 255, 255, 255)
+    img[(tail1 & (Y > 41.8)) | (tail2 & (Y > 45.0))] = (226, 236, 248, 255)
+    img[rrect(7.0, 6.0, 15.0, 8.0, 1.0) | rrect(6.0, 9.4, 8.0, 12.6, 1.0)] = (255, 255, 255, 255)
     # the tinted badge behind the emblem
     badge = circ(CX, CY, 13.0)
     img[badge] = tint + (255,)
     img[badge & ~circ(CX, CY - 0.8, 12.2)] = darker(tint, 0.9) + (255,)
     ol = outline_of(shape, 2)
-    img[ol] = NAVY + (255,)
+    img[ol] = INK + (255,)
     return img
 
 

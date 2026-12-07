@@ -120,7 +120,7 @@ public static class PixelUI
     {
         var box = Box(name, parent, x, y, w, h, BG_BTN, LINE);
         var fill = box.transform.Find("bg").GetComponent<Image>();
-        Label("label", box.transform, 0, (h - 7) * 0.5f, w, 7, label, LINE, FONT, TextAnchor.UpperCenter);
+        Label("label", box.transform, 0, 0, w, h, label, TEXT, FONT, TextAnchor.MiddleCenter);   // every button: light text, centred both ways
         var b = box.gameObject.AddComponent<UnityEngine.UI.Button>();
         b.targetGraphic = fill;
         SeaGlassUI.ButtonStates(b);

@@ -71,7 +71,7 @@ public class PhotoMode : MonoBehaviour
     float hintFor, flashA, polaroidFor;
     InputField captionInput;
 
-    int FrameIx { get => Mathf.Clamp(PlayerPrefs.GetInt(K_FRAME, 1), 0, Frames.Length - 1); set => PlayerPrefs.SetInt(K_FRAME, value); }
+    int FrameIx { get => Mathf.Clamp(PlayerPrefs.GetInt(K_FRAME, 0), 0, Frames.Length - 1); set => PlayerPrefs.SetInt(K_FRAME, value); }
     int FilterIx { get => Mathf.Clamp(PlayerPrefs.GetInt(K_FILTER, 0), 0, Filters.Length - 1); set => PlayerPrefs.SetInt(K_FILTER, value); }
     static string CaptionText { get => PlayerPrefs.GetString(K_CAPTION, "MY TANK"); set => PlayerPrefs.SetString(K_CAPTION, value); }
     static bool ShowDate { get => PlayerPrefs.GetInt(K_DATE, 1) == 1; set => PlayerPrefs.SetInt(K_DATE, value ? 1 : 0); }

@@ -28,7 +28,7 @@ public class UpgradesUI : MonoBehaviour
     readonly List<ShopItemCard> cards = new List<ShopItemCard>();
     readonly Button[] tabButtons = new Button[5];
     readonly float[] scrollOffsets = new float[7];
-    static readonly string[] TAB_NAMES = { "FISH", "FRY", "CRITTERS", "DECORATIONS", "EFFECTS" };
+    static readonly string[] TAB_NAMES = { "FISH", "FRY", "CRITTERS", "DECOR", "EFFECTS" };
     static readonly string[] CRITTER_TYPES = { "ALL", "SEAHORSES", "HELPERS", "PETS" };
     static readonly string[] EFFECT_TYPES = { "ALL", "AURAS", "LIGHTING", "BACKDROPS", "TRAILS", "GLOWS", "FISH EXTRAS" };
     // FISH EXTRAS = sheens, buddies, toppers and mood bubbles
@@ -187,11 +187,6 @@ public class UpgradesUI : MonoBehaviour
         help = TankMenuStyle.Button("HowToEarn", p, 0, 184, 90, 15, "HOW TO EARN", () => { earn.SetActive(true); RefreshEarn(); });
         buy = TankMenuStyle.Button("BuyPearls", p, 100, 184, 84, 15, "BUY PEARLS", () => CurrencyManager.Instance?.BuyPearls());
         filter = TankMenuStyle.Button("CatalogFilter", p, 0, 0, 148, 24, "RARITY: ALL", CycleFilter);
-        foreach (var utility in new[] { help, buy })
-        {
-            PixelUI.SetBoxColors(utility.GetComponent<Image>(), TankMenuStyle.Navy, Color.clear);
-            utility.transform.Find("label").GetComponent<Text>().color = TankMenuStyle.Muted;
-        }
         scrollHint = PixelUI.Label("ScrollHint", p, 242, 188, 196, 9, "SCROLL FOR MORE", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.UpperRight);
         BuildConfirm(); BuildEarn(); BuildPicker(); HideModals();
     }
@@ -365,8 +360,9 @@ public class UpgradesUI : MonoBehaviour
             FishCollectionUI.Preview(confirmPreview,offer.Genes,offer.Stage,0,0,160,46);
         }
         cIcon.sprite = art;
-        var size = art != null ? art.rect.size : new Vector2(24, 16);
-        if (size.y > 46) size *= 46f / size.y;
+        var size = art != null ? new Vector2(Px.ArtW(art), Px.ArtH(art)) : new Vector2(24, 16);   // art pixels
+        float fit = Mathf.Min(220f / size.x, 46f / size.y);
+        size *= fit >= 1f ? Mathf.Min(2f, Mathf.Floor(fit)) : fit;                            // whole-pixel steps
         cIcon.rectTransform.sizeDelta = new Vector2(Mathf.Round(size.x), Mathf.Round(size.y));
         cIcon.rectTransform.anchoredPosition = new Vector2(Mathf.Round((230 - size.x) * 0.5f), -(6 + Mathf.Round((46 - size.y) * 0.5f)));
         cName.text = item.displayName.ToUpperInvariant();

@@ -31,7 +31,9 @@ public class PlacementUI : MonoBehaviour
             var ic = rowIcon[i];
             ic.sprite = d.ShopIcon;
             if (ic.sprite == null) continue;
-            var sz = ic.sprite.rect.size;                             // native size: stays pixel-crisp
+            var sz = new Vector2(Px.ArtW(ic.sprite), Px.ArtH(ic.sprite));   // art size (1 art px = 1 UI unit): pixel-crisp
+            float k = Mathf.Min(1f, 58f / sz.x, 18f / sz.y);
+            sz = new Vector2(Mathf.Round(sz.x * k), Mathf.Round(sz.y * k));
             ic.rectTransform.sizeDelta = sz;
             ic.rectTransform.anchoredPosition = new Vector2(Mathf.Round((58 - sz.x) * 0.5f), -Mathf.Round(2 + (18 - sz.y) * 0.5f));
         }

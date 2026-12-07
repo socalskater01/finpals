@@ -169,7 +169,7 @@ def ramp_pick(pal, inten, dith, mask, shift=None):
     return np.array(pal)[idx][mask]
 
 
-def render(L, phase=0.0, roll=0.0, yaw=0.0, adult=False, glide=False, size=None):
+def render(L, phase=0.0, roll=0.0, yaw=0.0, adult=False, glide=False, size=None, raw=False):
     pal = PALS["adult" if adult else "baby"]
     bt = 0.21 if adult else 0.25
     P = model(L, phase, adult, glide)
@@ -218,6 +218,11 @@ def render(L, phase=0.0, roll=0.0, yaw=0.0, adult=False, glide=False, size=None)
     inten = 0.22 + 0.78 * diff
     dith = BAYER[iy % 4, ix % 4]
     spec = (nw @ HALF)
+    if raw:                                          # hand the geometry to pixel_painter (unified style)
+        m = mat == CARA
+        return dict(mat=mat, part=part, lit=diff, spec=spec, pb=pb, depth=best_t,
+                    scute=np.where(m, scute_id(pb, L, bt), -1),
+                    plate=np.where(mat == PLAS, plas_id(pb, L), -1))
     rgb = np.zeros((H, W, 3), int)
 
     # ---- carapace: per-scute bevel, crisp seams, wet glint
@@ -286,17 +291,60 @@ def render(L, phase=0.0, roll=0.0, yaw=0.0, adult=False, glide=False, size=None)
     return img
 
 
+PAINT = True                                   # 1x pixel grid via pixel_painter (the unified style)
+
+
+def painted(L, phase=0.0, roll=0.0, yaw=0.0, adult=False, glide=False, size=None):
+    """render on the 1x art grid and finish with pixel_painter; returns a 4x (128 PPU) image of `size`."""
+    global S
+    import pixel_painter as pp
+    W4, H4 = size
+    keep, S = S, 1
+    try:
+        b = render(L, phase, roll=roll, yaw=yaw, adult=adult, glide=glide, size=(W4 // 4, H4 // 4), raw=True)
+    finally:
+        S = keep
+    H, W = b["mat"].shape
+    p = pp.Painter(W, H)
+    names = {CARA: "straw" if adult else "green", UNDER: "brown" if adult else "moss", PLAS: "cream",
+             SKIN: "green" if adult else "teal", FLIP: "green" if adult else "teal", EYE: "teal"}
+    for k, name in names.items():
+        p.mat[b["mat"] == k] = name
+    p.lit = np.clip(b["lit"] * 0.85 + 0.24, 0, 1)
+    p.part = b["part"]
+    cara = b["mat"] == CARA
+    seams = edges(b["scute"], cara) | edges(b["plate"], b["mat"] == PLAS)
+    p.mark(seams, tone=0)
+    sc = b["scute"]
+    for sid in np.unique(sc[cara & ~seams]):                # each plate one flat colour + a lit top edge
+        m = cara & ~seams & (sc == sid)
+        t = max(1, min(2, int(np.digitize(min(1.0, p.lit[m].mean() + 0.18), (0.3, 0.62, 0.9)))))
+        p.mark(m, tone=t)
+        p.mark(m & ~np.roll(m, 1, 0), tone=t + 1)
+    p.mark(b["mat"] == UNDER, tone=0)
+    em = b["mat"] == EYE
+    for part in set(b["part"][em].tolist()):
+        ys, xs = np.nonzero(em & (b["part"] == part))
+        if len(xs) < 1: continue
+        p.eye(xs.mean() + 0.5, ys.mean() + 0.5, 0.75 if not adult else 1.0)
+    img = pp.to_screen(p.finish(), 4)
+    out = np.zeros((H4, W4, 4), np.uint8)
+    out[:img.shape[0], :img.shape[1]] = img[:H4, :W4]
+    return out
+
+
 def frames(L, adult=False):
-    size = (int(2.3 * L * S) // 2 * 2, int(2.0 * L * S) // 2 * 2)
+    size = (int(2.3 * L * S) // 8 * 8, int(2.0 * L * S) // 8 * 8)
+    R = painted if PAINT else render
     out = {}
     n = 6
     for k in range(n):
-        out[f"f{k}"] = render(L, 2 * math.pi * k / n, adult=adult, size=size)
+        out[f"f{k}"] = R(L, 2 * math.pi * k / n, adult=adult, size=size)
     if not adult:
         for k in range(16):
-            out[f"roll{k}"] = render(L, 0, roll=2 * math.pi * k / 16, glide=True, size=size)
+            out[f"roll{k}"] = R(L, 0, roll=2 * math.pi * k / 16, glide=True, size=size)
         for k in range(7):
-            out[f"turn{k}"] = render(L, 0, yaw=math.pi * k / 6, glide=True, size=size)
+            out[f"turn{k}"] = R(L, 0, yaw=math.pi * k / 6, glide=True, size=size)
     # one shared, centred canvas: trim symmetric empty margins
     a = np.zeros(next(iter(out.values())).shape[:2], bool)
     for im in out.values(): a |= im[..., 3] > 0
@@ -304,6 +352,7 @@ def frames(L, adult=False):
     H, W = a.shape
     mx = min(xs.min(), W - 1 - xs.max()) - 2; my = min(ys.min(), H - 1 - ys.max()) - 2
     mx, my = max(0, mx), max(0, my)
+    if PAINT: mx, my = mx // 4 * 4, my // 4 * 4                  # keep the 1x grid
     return {k: v[my:H - my, mx:W - mx] for k, v in out.items()}
 
 
@@ -339,7 +388,7 @@ def main():
     for i, r in enumerate((2.6, 3.8, 5.4)):
         save(bubble(r), RES + f"wake_bubble_{i}.png")
     # shop art: a 3/4 view (yawed a little toward you, a touch rolled so the shell top shows)
-    shop = render(30, 0.8, roll=math.radians(18), yaw=math.radians(28), size=(int(2.3 * 30 * S), int(2.0 * 30 * S)))
+    shop = (painted if PAINT else render)(30, 0.8, roll=math.radians(18), yaw=math.radians(28), size=(int(2.3 * 30 * S) // 4 * 4, int(2.0 * 30 * S) // 4 * 4))
     a = shop[..., 3] > 0; ys, xs = np.nonzero(a)
     shop = shop[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
     save(shop, ART + "turtle_shop.png")
@@ -347,7 +396,7 @@ def main():
     ic.thumbnail((24 * S, 16 * S), Image.NEAREST)
     canvas = Image.new("RGBA", (26 * S, 18 * S))
     canvas.alpha_composite(ic, ((26 * S - ic.width) // 2, (18 * S - ic.height) // 2))
-    small = render(13, 0.8, roll=math.radians(18), yaw=math.radians(28), size=(int(2.3 * 13 * S), int(2.0 * 13 * S)))
+    small = (painted if PAINT else render)(13, 0.8, roll=math.radians(18), yaw=math.radians(28), size=(int(2.3 * 13 * S) // 4 * 4, int(2.0 * 13 * S) // 4 * 4))
     a = small[..., 3] > 0; ys, xs = np.nonzero(a)
     small = small[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
     canvas = Image.new("RGBA", (26 * S, 18 * S))

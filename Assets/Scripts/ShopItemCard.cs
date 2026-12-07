@@ -58,7 +58,7 @@ public sealed class ShopItemCard : MonoBehaviour, IPointerEnterHandler, IPointer
             description.horizontalOverflow = HorizontalWrapMode.Wrap;
         }
         card.state = PixelUI.Label("State", rt, textX, tank ? 66 : 51, textWidth, 9, "", TankMenuStyle.Muted);
-        Price(rt, tank ? 96 : 9, 67, item);
+        Price(rt, tank ? 96 : 9, 73, item);                    // centred on the action button (66 + 24/2)
         card.Action = TankMenuStyle.Button("Action", rt, width - 89, 66, 80, 24, "", action);
         card.actionLabel = card.Action.transform.Find("label").GetComponent<Text>();
         if (item.ShopRarity == FishRarity.Tidal)              // the rolling-wave rim, foam crest and bubbles
@@ -187,7 +187,7 @@ public sealed class ShopItemCard : MonoBehaviour, IPointerEnterHandler, IPointer
 
     static void FitArt(Image image, Sprite sprite, float x, float y, float width, float height)
     {
-        Vector2 size = sprite != null ? sprite.rect.size : new Vector2(16, 16);
+        Vector2 size = sprite != null ? new Vector2(Px.ArtW(sprite), Px.ArtH(sprite)) : new Vector2(16, 16);   // art pixels
         float fit = Mathf.Min(width / size.x, height / size.y);
         float scale = fit >= 1 ? Mathf.Min(2, Mathf.Floor(fit)) : fit;
         size = new Vector2(Mathf.Round(size.x * scale), Mathf.Round(size.y * scale));

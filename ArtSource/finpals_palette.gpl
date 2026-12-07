@@ -1,0 +1,81 @@
+GIMP Palette
+Name: FINPALS (shared painter + reference jar darks)
+Columns: 4
+#
+ 28  12  36	INK
+252 248 236	WHITE
+240 228 206	EYE
+137  31  49	orange 0
+224  61  25	orange 1
+251 123  28	orange 2
+255 203 107	orange 3
+135  72  22	gold 0
+224 152  27	gold 1
+251 203  71	gold 2
+255 244 185	gold 3
+170 122 107	cream 0
+230 194 149	cream 1
+248 228 183	cream 2
+255 248 221	cream 3
+134  34  93	pink 0
+221  78 132	pink 1
+248 139 167	pink 2
+255 213 223	pink 3
+ 90  21  90	magenta 0
+162   8 147	magenta 1
+204  49 165	magenta 2
+242 133 211	magenta 3
+112  45  67	rose 0
+181 106 106	rose 1
+217 149 133	rose 2
+242 201 180	rose 3
+108  41  39	clay 0
+190  84  53	clay 1
+223 126  74	clay 2
+246 186 131	clay 3
+114  76  33	straw 0
+196 142  58	straw 1
+232 188  97	straw 2
+252 230 167	straw 3
+ 67  49  19	brown 0
+121  96  52	brown 1
+156 119  59	brown 2
+194 157  93	brown 3
+ 25  72  85	teal 0
+ 36 146 146	teal 1
+ 50 187 161	teal 2
+151 234 198	teal 3
+ 16  92  87	glow 0
+ 36 175 147	glow 1
+ 30 206 155	glow 2
+169 251 216	glow 3
+ 30  72  47	green 0
+ 47 140  65	green 1
+ 89 178  74	green 2
+173 221 119	green 3
+ 26  49  34	moss 0
+ 25 127  38	moss 1
+ 51 156  56	moss 2
+116 187  83	moss 3
+ 35  40 101	blue 0
+ 47  97 195	blue 1
+ 83 149 237	blue 2
+174 215 255	blue 3
+ 47  14  62	plum 0
+ 89  22 108	plum 1
+126  43 139	plum 2
+162 103 173	plum 3
+ 72  57  90	mauve 0
+127 105 149	mauve 1
+150 125 164	mauve 2
+194 179 204	mauve 3
+ 59  54  76	stone 0
+113 118 134	stone 1
+153 155 165	stone 2
+198 200 204	stone 3
+  6   4  10	jar dark
+ 18   6  24	jar dark
+ 27  12  28	jar dark
+ 38  25  42	jar dark
+ 14  26  24	jar dark
+ 30  56  18	jar dark

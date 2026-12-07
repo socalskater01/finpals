@@ -12986,6 +12986,9 @@ TextureImporter:
   - first:
       213: 8140135551023651511
     second: ff374f5a99f38da4a9dcea5a354390fa_glow_Midnight Comet
+  - first:
+      213: 3392930134199938300
+    second: 594bc31cb0db2a347ba72c70c2c72e33_mark_Aurora Ribbon
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -13123,12 +13126,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_l0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 308
         y: 0
         width: 152
         height: 88
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13145,12 +13148,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_l1
       rect:
         serializedVersion: 2
-        x: 1761
-        y: 176
+        x: 830
+        y: 454
         width: 112
-        height: 58
+        height: 56
       alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
+      pivot: {x: 0.3794643, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13167,12 +13170,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_l2
       rect:
         serializedVersion: 2
-        x: 1419
-        y: 236
-        width: 109
-        height: 23
+        x: 676
+        y: 636
+        width: 104
+        height: 24
       alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
+      pivot: {x: 0.37019232, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13189,8 +13192,8 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_l3
       rect:
         serializedVersion: 2
-        x: 462
-        y: 788
+        x: 154
+        y: 360
         width: 148
         height: 84
       alignment: 9
@@ -13211,12 +13214,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p1
       rect:
         serializedVersion: 2
-        x: 1896
-        y: 425
-        width: 82
-        height: 37
+        x: 832
+        y: 594
+        width: 80
+        height: 36
       alignment: 9
-      pivot: {x: 0.50609756, y: 0.44594595}
+      pivot: {x: 0.53125, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13233,12 +13236,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p2
       rect:
         serializedVersion: 2
-        x: 1755
-        y: 572
-        width: 82
-        height: 26
+        x: 800
+        y: 746
+        width: 72
+        height: 24
       alignment: 9
-      pivot: {x: 0.50609756, y: 0.63461536}
+      pivot: {x: 0.47916666, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13255,12 +13258,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p3
       rect:
         serializedVersion: 2
-        x: 1880
-        y: 643
+        x: 668
+        y: 830
         width: 52
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: 0.7019231, y: 0.44594595}
+      pivot: {x: 0.74038464, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13277,12 +13280,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p4
       rect:
         serializedVersion: 2
-        x: 1745
-        y: 478
-        width: 79
-        height: 35
+        x: 598
+        y: 636
+        width: 76
+        height: 36
       alignment: 9
-      pivot: {x: 0.48734176, y: 0.41428572}
+      pivot: {x: 0.5065789, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13299,12 +13302,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p5
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 478
-        width: 82
-        height: 37
+        x: 888
+        y: 636
+        width: 68
+        height: 36
       alignment: 9
-      pivot: {x: 0.50609756, y: 0.44594595}
+      pivot: {x: 0.5661765, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13321,12 +13324,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p6
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 907
-        width: 79
+        x: 668
+        y: 674
+        width: 72
         height: 32
       alignment: 9
-      pivot: {x: 0.48734176, y: 0.484375}
+      pivot: {x: 0.5347222, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13343,12 +13346,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_p7
       rect:
         serializedVersion: 2
-        x: 614
-        y: 1006
-        width: 79
-        height: 18
+        x: 236
+        y: 1012
+        width: 44
+        height: 12
       alignment: 9
-      pivot: {x: 0.48734176, y: 0.5277778}
+      pivot: {x: 0.5113636, y: 0.45833334}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13362,169 +13365,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_e0
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 208
-        width: 14
-        height: 14
-      alignment: 9
-      pivot: {x: -3.607143, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d0294cba348903ed0800000000000000
-      internalID: -2436279981995421171
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_e1
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 158
-        width: 14
-        height: 14
-      alignment: 9
-      pivot: {x: -3.607143, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d682a858293ef970800000000000000
-      internalID: 8790526368122308304
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_e2
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 192
-        width: 14
-        height: 14
-      alignment: 9
-      pivot: {x: -3.607143, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fec7abc612c570f40800000000000000
-      internalID: 5694621552461118703
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_e3
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 176
-        width: 14
-        height: 14
-      alignment: 9
-      pivot: {x: -3.607143, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4d6baa5971d496c80800000000000000
-      internalID: -8329041272154442028
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_g1
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 566
-        width: 122
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ee7486d8ebba7060800000000000000
-      internalID: 6952075583505596131
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_g2
-      rect:
-        serializedVersion: 2
-        x: 764
-        y: 0
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f9d6827a57b7ee300800000000000000
-      internalID: 283299571816754591
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_g3
-      rect:
-        serializedVersion: 2
-        x: 1875
-        y: 176
-        width: 107
-        height: 55
-      alignment: 9
-      pivot: {x: 0.3598131, y: 0.48181817}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 38b946c73cca204e0800000000000000
-      internalID: -2016859727502992509
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 524050d7b01bc4248992712cd9a7e200_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 154
-        y: 630
-        width: 152
-        height: 88
+        x: 508
+        y: 594
+        width: 88
+        height: 64
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.89204544, y: 0.5859375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13541,12 +13390,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 796
-        width: 150
-        height: 86
+        x: 454
+        y: 94
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13563,12 +13412,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_mark_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 517
-        width: 79
-        height: 38
+        x: 0
+        y: 1020
+        width: 76
+        height: 4
       alignment: 9
-      pivot: {x: 0.51265824, y: 0.43421054}
+      pivot: {x: 0.5065789, y: -1.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13582,81 +13431,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 536
-        width: 10
-        height: 10
-      alignment: 9
-      pivot: {x: -5.25, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2abd92d20e7d841c0800000000000000
-      internalID: -4519124868235928670
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1488
-        y: 384
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8fe890a77f8c4e570800000000000000
-      internalID: 8495135762357522168
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 518
-        width: 10
-        height: 10
-      alignment: 9
-      pivot: {x: -5.25, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b14bc9b0356dbf230800000000000000
-      internalID: 3673765573216220187
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 524050d7b01bc4248992712cd9a7e200_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 308
-        y: 90
-        width: 152
-        height: 88
+        x: 418
+        y: 946
+        width: 88
+        height: 64
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.89204544, y: 0.5859375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13673,12 +13456,12 @@ TextureImporter:
       name: 524050d7b01bc4248992712cd9a7e200_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 462
-        y: 0
-        width: 150
-        height: 86
+        x: 604
+        y: 94
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13692,37 +13475,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 506
-        width: 10
-        height: 10
-      alignment: 9
-      pivot: {x: -5.25, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 93b4a381670bd22f0800000000000000
-      internalID: -995945921319908551
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 524050d7b01bc4248992712cd9a7e200_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1340
-        y: 954
-        width: 82
-        height: 38
+        x: 914
+        y: 594
+        width: 80
+        height: 36
       alignment: 9
-      pivot: {x: 0.50609756, y: 0.43421054}
+      pivot: {x: 0.53125, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13736,81 +13497,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1784
-        y: 343
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 85218c483c0a2f4b0800000000000000
-      internalID: -5408083440911773096
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1661
-        y: 478
-        width: 82
-        height: 34
-      alignment: 9
-      pivot: {x: 0.50609756, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e2f581b3950e3c7e0800000000000000
-      internalID: -1746305556641456338
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 524050d7b01bc4248992712cd9a7e200_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 261
-        width: 105
-        height: 56
-      alignment: 9
-      pivot: {x: 0.37619048, y: 0.49107143}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 23df1d80524b5aa70800000000000000
-      internalID: 8837667914939235634
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ee04b48bf3102a646a57df56570b2ee0_l0
       rect:
         serializedVersion: 2
         x: 0
-        y: 630
+        y: 364
         width: 152
         height: 88
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -13824,55 +13519,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_l1
-      rect:
-        serializedVersion: 2
-        x: 1419
-        y: 176
-        width: 112
-        height: 58
-      alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2c4382628d03ff50800000000000000
-      internalID: 6913884706593524780
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_l2
-      rect:
-        serializedVersion: 2
-        x: 1647
-        y: 236
-        width: 109
-        height: 23
-      alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ebf751396731709e0800000000000000
-      internalID: -1655332938040639554
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ee04b48bf3102a646a57df56570b2ee0_l3
       rect:
         serializedVersion: 2
-        x: 614
-        y: 688
+        x: 154
+        y: 446
         width: 148
         height: 84
       alignment: 9
@@ -13890,191 +13541,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_p1
-      rect:
-        serializedVersion: 2
-        x: 1812
-        y: 425
-        width: 82
-        height: 37
-      alignment: 9
-      pivot: {x: 0.50609756, y: 0.44594595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6c9ba87221434b90800000000000000
-      internalID: -7258886558081901457
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_p2
-      rect:
-        serializedVersion: 2
-        x: 1839
-        y: 572
-        width: 82
-        height: 26
-      alignment: 9
-      pivot: {x: 0.50609756, y: 0.63461536}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae0aa6de33b79f9a0800000000000000
-      internalID: -6198787949142040342
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_p3
-      rect:
-        serializedVersion: 2
-        x: 1664
-        y: 643
-        width: 52
-        height: 37
-      alignment: 9
-      pivot: {x: 0.7019231, y: 0.44594595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 52af2acb5b8e7e240800000000000000
-      internalID: 4821077793374927397
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_p4
-      rect:
-        serializedVersion: 2
-        x: 1907
-        y: 478
-        width: 79
-        height: 35
-      alignment: 9
-      pivot: {x: 0.48734176, y: 0.41428572}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 01f6a1667f5062970800000000000000
-      internalID: 8729671487832354576
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_p5
-      rect:
-        serializedVersion: 2
-        x: 1728
-        y: 425
-        width: 82
-        height: 37
-      alignment: 9
-      pivot: {x: 0.50609756, y: 0.44594595}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bed704689aaa0b9a0800000000000000
-      internalID: -6219283440320086549
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_p6
-      rect:
-        serializedVersion: 2
-        x: 1468
-        y: 941
-        width: 79
-        height: 32
-      alignment: 9
-      pivot: {x: 0.48734176, y: 0.484375}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 748bf0ec78defb580800000000000000
-      internalID: -8809061178579896249
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_g1
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 536
-        width: 122
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d72e45d00582e6af0800000000000000
-      internalID: -401338992503233923
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_g2
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 172
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4f1737379f4d7e110800000000000000
-      internalID: 1290233986113827316
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ee04b48bf3102a646a57df56570b2ee0_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 0
-        y: 360
-        width: 152
-        height: 88
+        x: 1018
+        y: 196
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: -1.375, y: 9.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14091,12 +13566,12 @@ TextureImporter:
       name: ee04b48bf3102a646a57df56570b2ee0_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 268
-        width: 150
-        height: 86
+        x: 304
+        y: 184
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14110,37 +13585,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 308
-        y: 972
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f3436c9699ed609d0800000000000000
-      internalID: -2808312567132965825
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ee04b48bf3102a646a57df56570b2ee0_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 308
-        y: 0
-        width: 152
-        height: 88
+        x: 418
+        y: 876
+        width: 88
+        height: 68
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.89204544, y: 0.5514706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14157,12 +13610,12 @@ TextureImporter:
       name: ee04b48bf3102a646a57df56570b2ee0_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 308
-        y: 532
-        width: 150
-        height: 86
+        x: 604
+        y: 184
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14176,37 +13629,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ee04b48bf3102a646a57df56570b2ee0_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1488
-        y: 302
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ef02a169bbfc43010800000000000000
-      internalID: 1167786607979929854
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 594bc31cb0db2a347ba72c70c2c72e33_l0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 900
+        x: 154
+        y: 0
         width: 152
-        height: 88
+        height: 92
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.49456522}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14223,12 +13654,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_l1
       rect:
         serializedVersion: 2
-        x: 914
-        y: 965
+        x: 716
+        y: 454
         width: 112
-        height: 58
+        height: 60
       alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
+      pivot: {x: 0.3794643, y: 0.49166667}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14245,12 +13676,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_l2
       rect:
         serializedVersion: 2
-        x: 1852
-        y: 517
-        width: 109
-        height: 23
+        x: 782
+        y: 636
+        width: 104
+        height: 24
       alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
+      pivot: {x: 0.37019232, y: 1.2291666}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14267,12 +13698,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_l3
       rect:
         serializedVersion: 2
-        x: 614
-        y: 774
+        x: 0
+        y: 634
         width: 148
-        height: 84
+        height: 88
       alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14289,12 +13720,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_p1
       rect:
         serializedVersion: 2
-        x: 1644
-        y: 425
-        width: 82
-        height: 37
+        x: 154
+        y: 970
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.50609756, y: 0.44594595}
+      pivot: {x: 0.53125, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14311,12 +13742,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_p2
       rect:
         serializedVersion: 2
-        x: 1963
-        y: 517
-        width: 82
-        height: 26
+        x: 236
+        y: 970
+        width: 64
+        height: 40
       alignment: 9
-      pivot: {x: 0.50609756, y: 0.63461536}
+      pivot: {x: 0.4140625, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14333,12 +13764,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_p3
       rect:
         serializedVersion: 2
-        x: 1826
-        y: 643
+        x: 668
+        y: 750
         width: 52
-        height: 37
+        height: 40
       alignment: 9
-      pivot: {x: 0.7019231, y: 0.44594595}
+      pivot: {x: 0.74038464, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14355,12 +13786,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_p4
       rect:
         serializedVersion: 2
-        x: 1826
-        y: 478
-        width: 79
-        height: 35
+        x: 754
+        y: 594
+        width: 76
+        height: 40
       alignment: 9
-      pivot: {x: 0.48734176, y: 0.41428572}
+      pivot: {x: 0.5065789, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14374,15 +13805,37 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: 594bc31cb0db2a347ba72c70c2c72e33_p5
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 766
+        width: 60
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5083333, y: 0.4375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a65336d6b2f6ba10800000000000000
+      internalID: 1924992757839124132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: 594bc31cb0db2a347ba72c70c2c72e33_p6
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 873
-        width: 79
-        height: 32
+        x: 598
+        y: 594
+        width: 76
+        height: 40
       alignment: 9
-      pivot: {x: 0.48734176, y: 0.484375}
+      pivot: {x: 0.55921054, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14396,45 +13849,23 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 594bc31cb0db2a347ba72c70c2c72e33_g1
+      name: 594bc31cb0db2a347ba72c70c2c72e33_p7
       rect:
         serializedVersion: 2
-        x: 1340
-        y: 656
-        width: 122
-        height: 28
+        x: 722
+        y: 992
+        width: 48
+        height: 32
       alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
+      pivot: {x: 0.5520833, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dd1c83629cbf2ccc0800000000000000
-      internalID: -3692111903142133283
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 594bc31cb0db2a347ba72c70c2c72e33_g2
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 86
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 907a7fbef9d7f5530800000000000000
-      internalID: 3845930732609840905
+      spriteID: f15b1ef5a85d11f40800000000000000
+      internalID: 5697569793891218719
       vertices: []
       indices: 
       edges: []
@@ -14443,12 +13874,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 0
-        y: 90
-        width: 152
-        height: 88
+        x: 1018
+        y: 190
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 4.625, y: 11.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14465,12 +13896,12 @@ TextureImporter:
       name: 594bc31cb0db2a347ba72c70c2c72e33_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 462
-        y: 528
-        width: 150
-        height: 86
+        x: 0
+        y: 454
+        width: 152
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14484,37 +13915,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 594bc31cb0db2a347ba72c70c2c72e33_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1488
-        y: 343
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1e077ebe1224b7a20800000000000000
-      internalID: 3061113085187551457
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 594bc31cb0db2a347ba72c70c2c72e33_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 0
-        y: 540
-        width: 152
-        height: 88
+        x: 830
+        y: 512
+        width: 56
+        height: 20
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 1.2589285, y: 2.275}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14532,11 +13941,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 462
-        y: 176
-        width: 150
-        height: 86
+        y: 0
+        width: 152
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14550,23 +13959,23 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 594bc31cb0db2a347ba72c70c2c72e33_glow_Aurora Ribbon
+      name: 594bc31cb0db2a347ba72c70c2c72e33_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1340
-        y: 384
-        width: 146
-        height: 39
+        x: 304
+        y: 970
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
+      pivot: {x: 0.53125, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6044f3b12004273b0800000000000000
-      internalID: -5516276215784193018
+      spriteID: cfca4b40bfb161f20800000000000000
+      internalID: 3392930134199938300
       vertices: []
       indices: 
       edges: []
@@ -14576,11 +13985,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 720
+        y: 544
         width: 152
         height: 88
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14597,12 +14006,12 @@ TextureImporter:
       name: 6a8d1467adccb1d43b26852fedcb1984_l1
       rect:
         serializedVersion: 2
-        x: 1533
-        y: 176
+        x: 508
+        y: 536
         width: 112
-        height: 58
+        height: 56
       alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
+      pivot: {x: 0.3794643, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14616,33 +14025,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6a8d1467adccb1d43b26852fedcb1984_l2
-      rect:
-        serializedVersion: 2
-        x: 1761
-        y: 236
-        width: 109
-        height: 23
-      alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9dba9a713363a56a0800000000000000
-      internalID: -6459791122441327655
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6a8d1467adccb1d43b26852fedcb1984_l3
       rect:
         serializedVersion: 2
-        x: 614
-        y: 258
+        x: 154
+        y: 618
         width: 148
         height: 84
       alignment: 9
@@ -14660,81 +14047,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6a8d1467adccb1d43b26852fedcb1984_g1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 990
-        width: 122
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3a06eec6ec5a2edd0800000000000000
-      internalID: -2458220140581461853
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6a8d1467adccb1d43b26852fedcb1984_g2
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 344
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7d8ef874a57f1d030800000000000000
-      internalID: 3517864751072798935
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6a8d1467adccb1d43b26852fedcb1984_outline_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 154
-        y: 720
-        width: 152
-        height: 88
-      alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7aa6aa323139c7cd0800000000000000
-      internalID: -2559008777841251673
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6a8d1467adccb1d43b26852fedcb1984_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 180
-        width: 150
-        height: 86
+        x: 154
+        y: 184
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14748,37 +14069,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6a8d1467adccb1d43b26852fedcb1984_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 302
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf486434afbc5e550800000000000000
-      internalID: 6189577538621572347
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6a8d1467adccb1d43b26852fedcb1984_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 0
-        y: 270
-        width: 152
-        height: 88
+        x: 288
+        y: 790
+        width: 12
+        height: 60
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 6.5416665, y: 0.49166667}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14795,12 +14094,12 @@ TextureImporter:
       name: 6a8d1467adccb1d43b26852fedcb1984_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 308
-        y: 356
-        width: 150
-        height: 86
+        x: 154
+        y: 94
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14814,37 +14113,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6a8d1467adccb1d43b26852fedcb1984_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1636
-        y: 261
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff8f505d55c6e6990800000000000000
-      internalID: -7390850822566446849
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: bde46cf8242601b48a7feb3a8b7a7865_l0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 810
+        x: 770
+        y: 0
         width: 152
         height: 88
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14858,55 +14135,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: bde46cf8242601b48a7feb3a8b7a7865_l1
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 946
-        width: 112
-        height: 58
-      alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a6114fd90d88922c0800000000000000
-      internalID: -4455879926721801878
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: bde46cf8242601b48a7feb3a8b7a7865_l2
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 547
-        width: 109
-        height: 23
-      alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7ad2bdba87f3a4f80800000000000000
-      internalID: -8121609190497374809
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: bde46cf8242601b48a7feb3a8b7a7865_l3
       rect:
         serializedVersion: 2
-        x: 614
-        y: 430
+        x: 154
+        y: 704
         width: 148
         height: 84
       alignment: 9
@@ -14924,59 +14157,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: bde46cf8242601b48a7feb3a8b7a7865_g1
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 596
-        width: 122
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df5c4129f8f913fa0800000000000000
-      internalID: -5822697404233366019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: bde46cf8242601b48a7feb3a8b7a7865_g2
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 516
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3874559fcbdcfde40800000000000000
-      internalID: 5683487466285516675
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: bde46cf8242601b48a7feb3a8b7a7865_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 154
-        y: 450
-        width: 152
-        height: 88
+        x: 508
+        y: 660
+        width: 84
+        height: 64
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.9345238, y: 0.5859375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -14993,12 +14182,12 @@ TextureImporter:
       name: bde46cf8242601b48a7feb3a8b7a7865_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 708
-        width: 150
-        height: 86
+        x: 754
+        y: 184
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15012,37 +14201,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: bde46cf8242601b48a7feb3a8b7a7865_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 764
-        y: 978
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 12d28cb64bf7d6c80800000000000000
-      internalID: -8327859723059057375
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: bde46cf8242601b48a7feb3a8b7a7865_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 154
-        y: 900
-        width: 152
-        height: 88
+        x: 508
+        y: 726
+        width: 84
+        height: 64
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.9345238, y: 0.5859375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15059,12 +14226,12 @@ TextureImporter:
       name: bde46cf8242601b48a7feb3a8b7a7865_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 462
-        y: 264
-        width: 150
-        height: 86
+        x: 304
+        y: 94
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15078,37 +14245,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: bde46cf8242601b48a7feb3a8b7a7865_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1636
-        y: 343
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6024b4682af12e4e0800000000000000
-      internalID: -1953964505427131898
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: c36afbbb2bfdec2419861a1919bae82b_l0
       rect:
         serializedVersion: 2
-        x: 154
-        y: 180
+        x: 0
+        y: 274
         width: 152
         height: 88
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15122,55 +14267,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: c36afbbb2bfdec2419861a1919bae82b_l1
-      rect:
-        serializedVersion: 2
-        x: 1647
-        y: 176
-        width: 112
-        height: 58
-      alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b25621feebb8750f0800000000000000
-      internalID: -1128279529462012629
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: c36afbbb2bfdec2419861a1919bae82b_l2
-      rect:
-        serializedVersion: 2
-        x: 1741
-        y: 517
-        width: 109
-        height: 23
-      alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ad21104074b106ec0800000000000000
-      internalID: -3575828112308366630
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: c36afbbb2bfdec2419861a1919bae82b_l3
       rect:
         serializedVersion: 2
-        x: 614
-        y: 860
+        x: 154
+        y: 274
         width: 148
         height: 84
       alignment: 9
@@ -15188,59 +14289,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: c36afbbb2bfdec2419861a1919bae82b_g1
-      rect:
-        serializedVersion: 2
-        x: 154
-        y: 990
-        width: 122
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d273806dd74ca3810800000000000000
-      internalID: 1745923850300307245
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: c36afbbb2bfdec2419861a1919bae82b_g2
-      rect:
-        serializedVersion: 2
-        x: 462
-        y: 616
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4916a3334b7755bb0800000000000000
-      internalID: -4947916999759339116
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: c36afbbb2bfdec2419861a1919bae82b_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 154
-        y: 360
-        width: 152
-        height: 88
+        x: 98
+        y: 1020
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: -0.375, y: 9.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15257,12 +14314,12 @@ TextureImporter:
       name: c36afbbb2bfdec2419861a1919bae82b_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 462
-        y: 440
-        width: 150
-        height: 86
+        x: 0
+        y: 904
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15276,37 +14333,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: c36afbbb2bfdec2419861a1919bae82b_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1488
-        y: 261
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dbeab02e6059b1f20800000000000000
-      internalID: 3394470600948559549
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: c36afbbb2bfdec2419861a1919bae82b_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 154
-        y: 810
-        width: 152
-        height: 88
+        x: 508
+        y: 792
+        width: 84
+        height: 60
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.9345238, y: 0.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15323,12 +14358,12 @@ TextureImporter:
       name: c36afbbb2bfdec2419861a1919bae82b_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 308
-        y: 620
-        width: 150
-        height: 86
+        x: 0
+        y: 814
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15342,37 +14377,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: c36afbbb2bfdec2419861a1919bae82b_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 343
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 064076ef49d7ffa10800000000000000
-      internalID: 1945411642924139616
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 04a28f2ef159b8d43bf2cc575af00d34_l0
       rect:
         serializedVersion: 2
-        x: 154
-        y: 90
+        x: 0
+        y: 0
         width: 152
-        height: 88
+        height: 92
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.49456522}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15386,15 +14399,59 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: 04a28f2ef159b8d43bf2cc575af00d34_l1
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 454
+        width: 112
+        height: 60
+      alignment: 9
+      pivot: {x: 0.3794643, y: 0.49166667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34a3f767161296e0800000000000000
+      internalID: -1832377808602291139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04a28f2ef159b8d43bf2cc575af00d34_l2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 994
+        width: 108
+        height: 24
+      alignment: 9
+      pivot: {x: 0.3935185, y: 1.2291666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6dc34bca0817230800000000000000
+      internalID: 3634827853511317209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: 04a28f2ef159b8d43bf2cc575af00d34_l3
       rect:
         serializedVersion: 2
-        x: 462
-        y: 702
+        x: 0
+        y: 724
         width: 148
-        height: 84
+        height: 88
       alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15408,45 +14465,89 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04a28f2ef159b8d43bf2cc575af00d34_g1
+      name: 04a28f2ef159b8d43bf2cc575af00d34_p1
       rect:
         serializedVersion: 2
-        x: 1340
-        y: 506
-        width: 122
-        height: 28
+        x: 508
+        y: 970
+        width: 80
+        height: 40
       alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
+      pivot: {x: 0.53125, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a4d294dae9d917860800000000000000
-      internalID: 7525969757150457162
+      spriteID: 42f51cffed5d562d0800000000000000
+      internalID: -3285985199346589916
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04a28f2ef159b8d43bf2cc575af00d34_g2
+      name: 04a28f2ef159b8d43bf2cc575af00d34_p3
       rect:
         serializedVersion: 2
-        x: 462
-        y: 874
-        width: 148
-        height: 84
+        x: 668
+        y: 708
+        width: 52
+        height: 40
       alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
+      pivot: {x: 0.74038464, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6709218a16f76f340800000000000000
-      internalID: 4897241702220337270
+      spriteID: f7f3c06f158b0add0800000000000000
+      internalID: -2476777132893913217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04a28f2ef159b8d43bf2cc575af00d34_p5
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 674
+        width: 68
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5661765, y: 0.4375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc88ec016f3f5f370800000000000000
+      internalID: 8355852921825298636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04a28f2ef159b8d43bf2cc575af00d34_p6
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 594
+        width: 76
+        height: 40
+      alignment: 9
+      pivot: {x: 0.55921054, y: 0.4375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c5f9e0f46b51af0800000000000000
+      internalID: -426234139052647372
       vertices: []
       indices: 
       edges: []
@@ -15455,12 +14556,12 @@ TextureImporter:
       name: 04a28f2ef159b8d43bf2cc575af00d34_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 154
-        y: 0
-        width: 152
-        height: 88
+        x: 1018
+        y: 208
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 5.625, y: 11.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15477,12 +14578,12 @@ TextureImporter:
       name: 04a28f2ef159b8d43bf2cc575af00d34_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 444
-        width: 150
-        height: 86
+        x: 616
+        y: 0
+        width: 152
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15496,37 +14597,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04a28f2ef159b8d43bf2cc575af00d34_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1784
-        y: 261
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c0f443f11f20c6610800000000000000
-      internalID: 1615669600953061132
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 04a28f2ef159b8d43bf2cc575af00d34_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 0
-        y: 180
-        width: 152
-        height: 88
+        x: 888
+        y: 512
+        width: 52
+        height: 20
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 1.3557693, y: 2.275}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15543,12 +14622,12 @@ TextureImporter:
       name: 04a28f2ef159b8d43bf2cc575af00d34_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 462
-        y: 352
-        width: 150
-        height: 86
+        x: 0
+        y: 94
+        width: 152
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15562,37 +14641,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04a28f2ef159b8d43bf2cc575af00d34_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1784
-        y: 302
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a56d535b8e4b11ea0800000000000000
-      internalID: -5903738724940392870
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 1a2c9f80ed49c3e418d744cd1dc60d1f_l0
       rect:
         serializedVersion: 2
-        x: 154
-        y: 540
+        x: 0
+        y: 184
         width: 152
         height: 88
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 0.51644737, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15606,55 +14663,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_l1
-      rect:
-        serializedVersion: 2
-        x: 462
-        y: 960
-        width: 112
-        height: 58
-      alignment: 9
-      pivot: {x: 0.3705357, y: 0.49137932}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e2e1ba41e55f1ee60800000000000000
-      internalID: 7989936998354460206
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_l2
-      rect:
-        serializedVersion: 2
-        x: 1533
-        y: 236
-        width: 109
-        height: 23
-      alignment: 9
-      pivot: {x: 0.36238533, y: 1.2391304}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7949910a25071c0f0800000000000000
-      internalID: -1098473333926030185
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 1a2c9f80ed49c3e418d744cd1dc60d1f_l3
       rect:
         serializedVersion: 2
-        x: 614
-        y: 602
+        x: 154
+        y: 532
         width: 148
         height: 84
       alignment: 9
@@ -15672,81 +14685,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_g1
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 626
-        width: 122
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6106557, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 499c20d977b9418f0800000000000000
-      internalID: -570660314731591276
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_g2
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 0
-        width: 148
-        height: 84
-      alignment: 9
-      pivot: {x: 0.5033784, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d3b3d1800ba72be0800000000000000
-      internalID: -1502043932038286376
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_outline_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 154
-        y: 270
-        width: 152
-        height: 88
-      alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7bc54a8ec73e7c450800000000000000
-      internalID: 6109101545169902775
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 1a2c9f80ed49c3e418d744cd1dc60d1f_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 884
-        width: 150
-        height: 86
+        x: 754
+        y: 94
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15760,37 +14707,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 261
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8295ca7dfc47efc80800000000000000
-      internalID: -8287057828289685208
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 1a2c9f80ed49c3e418d744cd1dc60d1f_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 0
-        y: 450
-        width: 152
-        height: 88
+        x: 288
+        y: 880
+        width: 12
+        height: 52
       alignment: 9
-      pivot: {x: 0.50328946, y: 0.4943182}
+      pivot: {x: 6.5416665, y: 0.5673077}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15807,12 +14732,12 @@ TextureImporter:
       name: 1a2c9f80ed49c3e418d744cd1dc60d1f_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 462
-        y: 88
-        width: 150
-        height: 86
+        x: 454
+        y: 184
+        width: 148
+        height: 88
       alignment: 9
-      pivot: {x: 0.50333333, y: 0.49418604}
+      pivot: {x: 0.5033784, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15826,37 +14751,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 1a2c9f80ed49c3e418d744cd1dc60d1f_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1636
-        y: 302
-        width: 146
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5171233, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 413defde5ef7cb860800000000000000
-      internalID: 7547047701083247380
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 23a92165aefadce438b0d6b6466b5b51_l0
       rect:
         serializedVersion: 2
-        x: 764
-        y: 446
+        x: 154
+        y: 880
         width: 132
         height: 88
       alignment: 9
-      pivot: {x: 0.53409094, y: 0.4943182}
+      pivot: {x: 0.53409094, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15873,12 +14776,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_l1
       rect:
         serializedVersion: 2
-        x: 1233
-        y: 379
-        width: 97
-        height: 58
+        x: 720
+        y: 536
+        width: 96
+        height: 56
       alignment: 9
-      pivot: {x: 0.4072165, y: 0.49137932}
+      pivot: {x: 0.40104166, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15895,12 +14798,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_l2
       rect:
         serializedVersion: 2
-        x: 1875
-        y: 233
-        width: 94
-        height: 23
+        x: 836
+        y: 674
+        width: 92
+        height: 24
       alignment: 9
-      pivot: {x: 0.40957448, y: 1.2391304}
+      pivot: {x: 0.41847825, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15917,12 +14820,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_l3
       rect:
         serializedVersion: 2
-        x: 914
-        y: 86
-        width: 128
+        x: 706
+        y: 274
+        width: 124
         height: 84
       alignment: 9
-      pivot: {x: 0.53515625, y: 0.4940476}
+      pivot: {x: 0.5685484, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15939,12 +14842,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p1
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 717
-        width: 69
-        height: 37
+        x: 598
+        y: 808
+        width: 64
+        height: 36
       alignment: 9
-      pivot: {x: 0.557971, y: 0.44594595}
+      pivot: {x: 0.6015625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15961,12 +14864,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p2
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 682
-        width: 70
-        height: 26
+        x: 944
+        y: 746
+        width: 64
+        height: 24
       alignment: 9
-      pivot: {x: 0.5642857, y: 0.63461536}
+      pivot: {x: 0.6015625, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -15983,12 +14886,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p3
       rect:
         serializedVersion: 2
-        x: 1718
-        y: 643
+        x: 668
+        y: 906
         width: 52
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: 0.58653843, y: 0.44594595}
+      pivot: {x: 0.58653843, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16005,12 +14908,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p4
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 606
-        width: 63
-        height: 35
+        x: 904
+        y: 708
+        width: 60
+        height: 32
       alignment: 9
-      pivot: {x: 0.515873, y: 0.41428572}
+      pivot: {x: 0.5083333, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16027,12 +14930,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p5
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 795
-        width: 69
-        height: 37
+        x: 598
+        y: 918
+        width: 68
+        height: 32
       alignment: 9
-      pivot: {x: 0.557971, y: 0.44594595}
+      pivot: {x: 0.5661765, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16049,12 +14952,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p6
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 572
-        width: 70
+        x: 842
+        y: 708
+        width: 60
         height: 32
       alignment: 9
-      pivot: {x: 0.5642857, y: 0.484375}
+      pivot: {x: 0.575, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16071,12 +14974,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_p7
       rect:
         serializedVersion: 2
-        x: 1827
-        y: 547
-        width: 65
-        height: 23
+        x: 602
+        y: 516
+        width: 64
+        height: 16
       alignment: 9
-      pivot: {x: 0.54615384, y: 0.41304347}
+      pivot: {x: 0.5390625, y: 0.59375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16090,169 +14993,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_e0
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 388
-        width: 12
-        height: 14
-      alignment: 9
-      pivot: {x: -3.375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1bc55555f1edca560800000000000000
-      internalID: 7326474919981964465
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_e1
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 404
-        width: 12
-        height: 14
-      alignment: 9
-      pivot: {x: -3.375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 218769e60eaf54d40800000000000000
-      internalID: 5568132356148459538
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_e2
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 420
-        width: 12
-        height: 14
-      alignment: 9
-      pivot: {x: -3.375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 800219d97dcaa0900800000000000000
-      internalID: 651523138169937928
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_e3
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 372
-        width: 12
-        height: 14
-      alignment: 9
-      pivot: {x: -3.375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f39f9bc7ed6e85e40800000000000000
-      internalID: 5645515976158607679
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_g1
-      rect:
-        serializedVersion: 2
-        x: 1552
-        y: 478
-        width: 107
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6401869, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 85a19ed0175ced8e0800000000000000
-      internalID: -1666677722725148072
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_g2
-      rect:
-        serializedVersion: 2
-        x: 914
-        y: 172
-        width: 128
-        height: 84
-      alignment: 9
-      pivot: {x: 0.53515625, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 767ae6d7dce973ea0800000000000000
-      internalID: -5893066981981116569
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_g3
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 553
-        width: 90
-        height: 54
-      alignment: 9
-      pivot: {x: 0.42777777, y: 0.4722222}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: da25fb889ade81260800000000000000
-      internalID: 7068660927557489325
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 23a92165aefadce438b0d6b6466b5b51_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 764
-        y: 86
-        width: 132
-        height: 88
+        x: 1018
+        y: 184
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.53409094, y: 0.4943182}
+      pivot: {x: 5.625, y: 8.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16269,12 +15018,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 764
-        y: 714
-        width: 130
-        height: 86
+        x: 438
+        y: 274
+        width: 132
+        height: 88
       alignment: 9
-      pivot: {x: 0.5346154, y: 0.49418604}
+      pivot: {x: 0.53409094, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16291,12 +15040,12 @@ TextureImporter:
       name: 23a92165aefadce438b0d6b6466b5b51_mark_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 677
-        width: 69
-        height: 38
+        x: 786
+        y: 446
+        width: 48
+        height: 4
       alignment: 9
-      pivot: {x: 0.57246375, y: 0.43421054}
+      pivot: {x: 0.8020833, y: -1.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16310,147 +15059,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 775
-        width: 8
-        height: 10
-      alignment: 9
-      pivot: {x: -5.3125, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 43cd4207ca3ae4660800000000000000
-      internalID: 7372009601063246900
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1636
-        y: 384
-        width: 127
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5472441, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05188f2629eb58be0800000000000000
-      internalID: -1475563766959013552
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 608
-        width: 8
-        height: 10
-      alignment: 9
-      pivot: {x: -5.3125, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd9adb081e531d210800000000000000
-      internalID: 1355924205459057116
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 764
-        y: 356
-        width: 132
-        height: 88
-      alignment: 9
-      pivot: {x: 0.53409094, y: 0.4943182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05ab20afbdea4a180800000000000000
-      internalID: -9104960286820746672
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_fin_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 764
-        y: 626
-        width: 130
-        height: 86
-      alignment: 9
-      pivot: {x: 0.5346154, y: 0.49418604}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b8ce6482226e6cff0800000000000000
-      internalID: -16072514270204789
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 787
-        width: 8
-        height: 10
-      alignment: 9
-      pivot: {x: -5.3125, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 827ada55e1cf59b00800000000000000
-      internalID: 834850513163757352
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 23a92165aefadce438b0d6b6466b5b51_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 557
-        width: 70
-        height: 38
+        x: 598
+        y: 952
+        width: 60
+        height: 36
       alignment: 9
-      pivot: {x: 0.5642857, y: 0.43421054}
+      pivot: {x: 0.5083333, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16464,81 +15081,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1765
-        y: 384
-        width: 127
-        height: 39
-      alignment: 9
-      pivot: {x: 0.5472441, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a49850c0dc486ce00800000000000000
-      internalID: 1064684378124552522
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1980
-        y: 425
-        width: 68
-        height: 34
-      alignment: 9
-      pivot: {x: 0.5661765, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 953fd6f83b7aaad70800000000000000
-      internalID: 9055234390429135705
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 23a92165aefadce438b0d6b6466b5b51_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 496
-        width: 93
-        height: 55
-      alignment: 9
-      pivot: {x: 0.4032258, y: 0.48181817}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca78570cda0354cb0800000000000000
-      internalID: -4880441098369661012
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 5c662398657fb56478f1f32f4c22e544_l0
       rect:
         serializedVersion: 2
-        x: 914
-        y: 344
-        width: 112
-        height: 87
+        x: 904
+        y: 94
+        width: 116
+        height: 88
       alignment: 9
-      pivot: {x: 0.57589287, y: 0.48850575}
+      pivot: {x: 0.57327586, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16555,12 +15106,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_l1
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 603
-        width: 82
-        height: 57
+        x: 818
+        y: 536
+        width: 84
+        height: 56
       alignment: 9
-      pivot: {x: 0.4695122, y: 0.48245615}
+      pivot: {x: 0.45833334, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16577,12 +15128,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_l2
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 1002
+        x: 942
+        y: 332
         width: 80
-        height: 22
+        height: 24
       alignment: 9
-      pivot: {x: 0.46875, y: 1.25}
+      pivot: {x: 0.48125, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16599,12 +15150,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_l3
       rect:
         serializedVersion: 2
-        x: 1378
-        y: 0
-        width: 108
-        height: 83
+        x: 304
+        y: 884
+        width: 96
+        height: 84
       alignment: 9
-      pivot: {x: 0.5787037, y: 0.48795182}
+      pivot: {x: 0.6510417, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16621,12 +15172,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p1
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 732
-        width: 55
-        height: 37
+        x: 722
+        y: 708
+        width: 56
+        height: 36
       alignment: 9
-      pivot: {x: 0.6090909, y: 0.44594595}
+      pivot: {x: 0.6160714, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16643,12 +15194,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p2
       rect:
         serializedVersion: 2
-        x: 1821
-        y: 710
-        width: 57
-        height: 27
+        x: 946
+        y: 810
+        width: 56
+        height: 24
       alignment: 9
-      pivot: {x: 0.6403509, y: 0.6111111}
+      pivot: {x: 0.6875, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16665,12 +15216,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p3
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 749
-        width: 46
-        height: 37
+        x: 974
+        y: 364
+        width: 48
+        height: 36
       alignment: 9
-      pivot: {x: 0.5326087, y: 0.44594595}
+      pivot: {x: 0.5520833, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16687,12 +15238,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p4
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 978
-        width: 41
-        height: 29
+        x: 910
+        y: 862
+        width: 40
+        height: 32
       alignment: 9
-      pivot: {x: 0.64634144, y: 0.46551725}
+      pivot: {x: 0.6625, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16709,12 +15260,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p5
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 807
-        width: 54
-        height: 37
+        x: 966
+        y: 708
+        width: 56
+        height: 32
       alignment: 9
-      pivot: {x: 0.6018519, y: 0.44594595}
+      pivot: {x: 0.6160714, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16731,12 +15282,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p6
       rect:
         serializedVersion: 2
-        x: 1890
-        y: 606
+        x: 930
+        y: 674
         width: 60
         height: 32
       alignment: 9
-      pivot: {x: 0.64166665, y: 0.453125}
+      pivot: {x: 0.64166665, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16753,12 +15304,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_p7
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 970
-        width: 46
-        height: 27
+        x: 304
+        y: 1012
+        width: 44
+        height: 12
       alignment: 9
-      pivot: {x: 0.6630435, y: 0.3888889}
+      pivot: {x: 0.6931818, y: 0.7916667}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16772,169 +15323,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_e0
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 674
-        width: 16
-        height: 14
-      alignment: 9
-      pivot: {x: -1.84375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ad4dcdf0944670d90800000000000000
-      internalID: -7131621219956370214
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_e1
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 626
-        width: 16
-        height: 14
-      alignment: 9
-      pivot: {x: -1.84375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44d10e094c302ad10800000000000000
-      internalID: 2135273316106116420
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_e2
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 642
-        width: 16
-        height: 14
-      alignment: 9
-      pivot: {x: -1.84375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 63c21a2f4787e0b10800000000000000
-      internalID: 1949628132380191798
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_e3
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 658
-        width: 16
-        height: 14
-      alignment: 9
-      pivot: {x: -1.84375, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8fba9257d94499160800000000000000
-      internalID: 7032727736181959672
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_g1
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 517
-        width: 96
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6510417, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c4ccc88894841d180800000000000000
-      internalID: -9092406692023579572
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_g2
-      rect:
-        serializedVersion: 2
-        x: 1488
-        y: 0
-        width: 108
-        height: 83
-      alignment: 9
-      pivot: {x: 0.5787037, y: 0.48795182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a72106f2d6b999200800000000000000
-      internalID: 187351752761152122
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_g3
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 891
-        width: 75
-        height: 52
-      alignment: 9
-      pivot: {x: 0.5, y: 0.43269232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ebc58d5b2508a0790800000000000000
-      internalID: -7563091531488797506
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 5c662398657fb56478f1f32f4c22e544_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 914
-        y: 522
-        width: 112
-        height: 87
+        x: 92
+        y: 1020
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.57589287, y: 0.48850575}
+      pivot: {x: 3.625, y: -7.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16951,12 +15348,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 914
-        y: 878
-        width: 110
-        height: 85
+        x: 904
+        y: 184
+        width: 112
+        height: 88
       alignment: 9
-      pivot: {x: 0.5772727, y: 0.4882353}
+      pivot: {x: 0.55803573, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16973,12 +15370,12 @@ TextureImporter:
       name: 5c662398657fb56478f1f32f4c22e544_mark_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 652
-        width: 59
-        height: 38
+        x: 974
+        y: 440
+        width: 48
+        height: 4
       alignment: 9
-      pivot: {x: 0.65254235, y: 0.43421054}
+      pivot: {x: 0.8020833, y: -1.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -16992,81 +15389,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 447
-        y: 1013
-        width: 12
-        height: 10
-      alignment: 9
-      pivot: {x: -2.625, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b5e037aacf73c12e0800000000000000
-      internalID: -2153784963458986405
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1932
-        y: 261
-        width: 108
-        height: 38
-      alignment: 9
-      pivot: {x: 0.587963, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a262f5082381c5b30800000000000000
-      internalID: 4277320351276279338
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 446
-        width: 12
-        height: 10
-      alignment: 9
-      pivot: {x: -2.625, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 201fff1297d26e5c0800000000000000
-      internalID: -4186608805309583102
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 5c662398657fb56478f1f32f4c22e544_outline_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 914
-        y: 433
-        width: 112
-        height: 87
+        x: 154
+        y: 1012
+        width: 56
+        height: 12
       alignment: 9
-      pivot: {x: 0.57589287, y: 0.48850575}
+      pivot: {x: 1.1875, y: -1.875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17080,59 +15411,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_fin_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 0
-        width: 110
-        height: 85
-      alignment: 9
-      pivot: {x: 0.5772727, y: 0.4882353}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cefdca7abff948390800000000000000
-      internalID: -7816947150009606164
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 458
-        width: 12
-        height: 10
-      alignment: 9
-      pivot: {x: -2.625, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5f423dcb3373f83e0800000000000000
-      internalID: -2049358610079472395
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 5c662398657fb56478f1f32f4c22e544_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 572
-        width: 60
-        height: 38
+        x: 668
+        y: 868
+        width: 52
+        height: 36
       alignment: 9
-      pivot: {x: 0.64166665, y: 0.43421054}
+      pivot: {x: 0.58653843, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17146,81 +15433,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1932
-        y: 302
-        width: 108
-        height: 38
-      alignment: 9
-      pivot: {x: 0.587963, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f21ced109c706040800000000000000
-      internalID: 4638844574610756344
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 771
-        width: 59
-        height: 34
-      alignment: 9
-      pivot: {x: 0.65254235, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0be2ad2d0d6496d0800000000000000
-      internalID: -2984640749672142066
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 5c662398657fb56478f1f32f4c22e544_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 775
-        width: 76
-        height: 55
-      alignment: 9
-      pivot: {x: 0.49342105, y: 0.48181817}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9bae7136bda442c80800000000000000
-      internalID: -8348465503117251911
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 871010c86504c0f479cae436992bdd14_l0
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 87
+        x: 924
+        y: 0
         width: 96
-        height: 87
+        height: 88
       alignment: 9
-      pivot: {x: 0.609375, y: 0.48850575}
+      pivot: {x: 0.609375, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17237,12 +15458,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_l1
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 832
-        width: 71
-        height: 57
+        x: 944
+        y: 454
+        width: 68
+        height: 56
       alignment: 9
-      pivot: {x: 0.5140845, y: 0.48245615}
+      pivot: {x: 0.50735295, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17259,12 +15480,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_l2
       rect:
         serializedVersion: 2
-        x: 1756
-        y: 547
-        width: 69
-        height: 22
+        x: 874
+        y: 746
+        width: 68
+        height: 24
       alignment: 9
-      pivot: {x: 0.51449275, y: 1.25}
+      pivot: {x: 0.50735295, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17281,12 +15502,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_l3
       rect:
         serializedVersion: 2
-        x: 1612
-        y: 87
-        width: 92
-        height: 83
+        x: 786
+        y: 364
+        width: 96
+        height: 80
       alignment: 9
-      pivot: {x: 0.61413044, y: 0.48795182}
+      pivot: {x: 0.609375, y: 0.46875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17303,12 +15524,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p1
       rect:
         serializedVersion: 2
-        x: 2006
-        y: 643
-        width: 42
-        height: 37
+        x: 780
+        y: 810
+        width: 40
+        height: 36
       alignment: 9
-      pivot: {x: 0.6785714, y: 0.44594595}
+      pivot: {x: 0.6625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17325,12 +15546,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p2
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 920
-        width: 45
-        height: 27
+        x: 926
+        y: 836
+        width: 44
+        height: 24
       alignment: 9
-      pivot: {x: 0.67777777, y: 0.6111111}
+      pivot: {x: 0.6931818, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17347,12 +15568,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p3
       rect:
         serializedVersion: 2
-        x: 898
-        y: 125
+        x: 288
+        y: 934
         width: 12
-        height: 31
+        height: 32
       alignment: 9
-      pivot: {x: 1.5416666, y: 0.5322581}
+      pivot: {x: 1.5416666, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17369,12 +15590,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p4
       rect:
         serializedVersion: 2
-        x: 576
-        y: 960
+        x: 952
+        y: 862
         width: 36
-        height: 29
+        height: 32
       alignment: 9
-      pivot: {x: 0.5694444, y: 0.46551725}
+      pivot: {x: 0.5138889, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17391,12 +15612,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p5
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 922
-        width: 49
-        height: 37
+        x: 822
+        y: 942
+        width: 40
+        height: 32
       alignment: 9
-      pivot: {x: 0.7244898, y: 0.44594595}
+      pivot: {x: 0.6625, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17413,12 +15634,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p6
       rect:
         serializedVersion: 2
-        x: 1767
-        y: 710
+        x: 668
+        y: 982
         width: 52
         height: 32
       alignment: 9
-      pivot: {x: 0.7019231, y: 0.453125}
+      pivot: {x: 0.66346157, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17435,12 +15656,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_p7
       rect:
         serializedVersion: 2
-        x: 124
-        y: 990
-        width: 28
-        height: 31
+        x: 868
+        y: 926
+        width: 24
+        height: 32
       alignment: 9
-      pivot: {x: 0.9464286, y: 0.33870968}
+      pivot: {x: 0.9375, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17454,191 +15675,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_e0
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 240
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.6538461, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 18622fd49689198f0800000000000000
-      internalID: -535479302633675135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_e1
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 266
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.6538461, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df96634fd57276f40800000000000000
-      internalID: 5721585136080153085
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_e2
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 356
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.6538461, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d8d9f3b14a53ea790800000000000000
-      internalID: -7517011749086716531
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_e3
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 298
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -1.6538461, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f7db8ccd261ee84c0800000000000000
-      internalID: -4283238380855575169
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_g1
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 994
-        width: 81
-        height: 28
-      alignment: 9
-      pivot: {x: 0.69753087, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b40179f4e22f514e0800000000000000
-      internalID: -2011435377833340853
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_g2
-      rect:
-        serializedVersion: 2
-        x: 1518
-        y: 87
-        width: 92
-        height: 83
-      alignment: 9
-      pivot: {x: 0.61413044, y: 0.48795182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 23f3746fb5ec0e070800000000000000
-      internalID: 8133727821400325938
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_g3
-      rect:
-        serializedVersion: 2
-        x: 1406
-        y: 686
-        width: 52
-        height: 52
-      alignment: 9
-      pivot: {x: 0.5480769, y: 0.43269232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e49139d16dc497540800000000000000
-      internalID: 5006116943301908814
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_outline_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 265
-        width: 96
-        height: 87
-      alignment: 9
-      pivot: {x: 0.609375, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6bf085d360cd23190800000000000000
-      internalID: -7984077270017372234
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 871010c86504c0f479cae436992bdd14_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1816
-        y: 0
-        width: 94
-        height: 85
+        x: 304
+        y: 704
+        width: 96
+        height: 88
       alignment: 9
-      pivot: {x: 0.61170214, y: 0.4882353}
+      pivot: {x: 0.609375, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17655,12 +15700,12 @@ TextureImporter:
       name: 871010c86504c0f479cae436992bdd14_mark_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 846
-        width: 52
-        height: 38
+        x: 110
+        y: 1020
+        width: 40
+        height: 4
       alignment: 9
-      pivot: {x: 0.7019231, y: 0.43421054}
+      pivot: {x: 0.7625, y: -1.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17674,147 +15719,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 596
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -2.6111112, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5b97e77a07ea49070800000000000000
-      internalID: 8112300627670759861
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 830
-        width: 91
-        height: 38
-      alignment: 9
-      pivot: {x: 0.6318681, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b40da772476385f00800000000000000
-      internalID: 1105693581025923147
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 548
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -2.6111112, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19b055d8b5228e9d0800000000000000
-      internalID: -2744906196273788015
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 176
-        width: 96
-        height: 87
-      alignment: 9
-      pivot: {x: 0.609375, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2263b463407c41710800000000000000
-      internalID: 1663172983311250978
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_fin_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 1912
-        y: 0
-        width: 94
-        height: 85
-      alignment: 9
-      pivot: {x: 0.61170214, y: 0.4882353}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc20d77494911fc70800000000000000
-      internalID: 9003004932613014221
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 584
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -2.6111112, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 83233f562ae491400800000000000000
-      internalID: 295353709971583544
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 871010c86504c0f479cae436992bdd14_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 643
-        width: 51
-        height: 38
+        x: 780
+        y: 962
+        width: 40
+        height: 36
       alignment: 9
-      pivot: {x: 0.6960784, y: 0.43421054}
+      pivot: {x: 0.6625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17828,81 +15741,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 977
-        width: 91
-        height: 38
-      alignment: 9
-      pivot: {x: 0.6318681, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c9d9afbb66d591210800000000000000
-      internalID: 1304176262922280348
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1714
-        y: 746
-        width: 50
-        height: 34
-      alignment: 9
-      pivot: {x: 0.71, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c27db5fbe967e0e0800000000000000
-      internalID: -2240705827432467769
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 871010c86504c0f479cae436992bdd14_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 663
-        width: 69
-        height: 54
-      alignment: 9
-      pivot: {x: 0.51449275, y: 0.4722222}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1e1b104688db20850800000000000000
-      internalID: 6341839618782114273
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: fe3b27b4c234d99439aeba59cd2de0e3_l0
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 799
-        width: 91
-        height: 87
+        x: 418
+        y: 364
+        width: 88
+        height: 88
       alignment: 9
-      pivot: {x: 0.56593406, y: 0.48850575}
+      pivot: {x: 0.5738636, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17919,12 +15766,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_l1
       rect:
         serializedVersion: 2
-        x: 1979
-        y: 87
-        width: 67
-        height: 57
+        x: 508
+        y: 854
+        width: 64
+        height: 56
       alignment: 9
-      pivot: {x: 0.4552239, y: 0.48245615}
+      pivot: {x: 0.4765625, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17941,12 +15788,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_l2
       rect:
         serializedVersion: 2
-        x: 1894
-        y: 547
-        width: 65
-        height: 22
+        x: 884
+        y: 810
+        width: 60
+        height: 24
       alignment: 9
-      pivot: {x: 0.45384616, y: 1.25}
+      pivot: {x: 0.44166666, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17963,12 +15810,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_l3
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 348
-        width: 87
-        height: 83
+        x: 418
+        y: 794
+        width: 88
+        height: 80
       alignment: 9
-      pivot: {x: 0.5689655, y: 0.48795182}
+      pivot: {x: 0.5738636, y: 0.46875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -17985,12 +15832,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p1
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 863
-        width: 41
-        height: 37
+        x: 822
+        y: 904
+        width: 36
+        height: 36
       alignment: 9
-      pivot: {x: 0.5487805, y: 0.44594595}
+      pivot: {x: 0.5138889, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18007,12 +15854,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p2
       rect:
         serializedVersion: 2
-        x: 1983
-        y: 710
-        width: 42
-        height: 27
+        x: 780
+        y: 1000
+        width: 40
+        height: 24
       alignment: 9
-      pivot: {x: 0.5595238, y: 0.6111111}
+      pivot: {x: 0.5625, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18029,12 +15876,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p3
       rect:
         serializedVersion: 2
-        x: 728
-        y: 979
+        x: 402
+        y: 742
         width: 12
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: 0.9583333, y: 0.44594595}
+      pivot: {x: 0.875, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18051,12 +15898,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p4
       rect:
         serializedVersion: 2
-        x: 576
-        y: 991
-        width: 32
-        height: 29
+        x: 990
+        y: 862
+        width: 28
+        height: 28
       alignment: 9
-      pivot: {x: 0.421875, y: 0.46551725}
+      pivot: {x: 0.375, y: 0.48214287}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18073,12 +15920,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p5
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 961
-        width: 48
-        height: 37
+        x: 722
+        y: 916
+        width: 44
+        height: 36
       alignment: 9
-      pivot: {x: 0.6145833, y: 0.44594595}
+      pivot: {x: 0.6931818, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18095,12 +15942,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p6
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 852
-        width: 49
+        x: 822
+        y: 836
+        width: 44
         height: 32
       alignment: 9
-      pivot: {x: 0.622449, y: 0.453125}
+      pivot: {x: 0.6931818, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18117,12 +15964,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_p7
       rect:
         serializedVersion: 2
-        x: 278
-        y: 990
+        x: 996
+        y: 594
         width: 28
-        height: 31
+        height: 32
       alignment: 9
-      pivot: {x: 0.6964286, y: 0.33870968}
+      pivot: {x: 0.66071427, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18136,169 +15983,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_e0
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 730
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -1.4333333, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7fd6e544c837b1e40800000000000000
-      internalID: 5628219205609221623
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_e1
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 690
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -1.4333333, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c0a6d09da1476540800000000000000
-      internalID: 5001038124933357767
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_e2
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 714
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -1.4333333, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 60f760feb0dbe77e0800000000000000
-      internalID: -1765766144930185466
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_e3
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 746
-        width: 15
-        height: 14
-      alignment: 9
-      pivot: {x: -1.4333333, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 566e5fab5ccd8ad70800000000000000
-      internalID: 9054729792631727717
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_g1
-      rect:
-        serializedVersion: 2
-        x: 1741
-        y: 606
-        width: 74
-        height: 28
-      alignment: 9
-      pivot: {x: 0.6689189, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 32025941730d582a0800000000000000
-      internalID: -6735748732675612637
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_g2
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 263
-        width: 87
-        height: 83
-      alignment: 9
-      pivot: {x: 0.5689655, y: 0.48795182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 800c064cdfc063940800000000000000
-      internalID: 5275418297572048904
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_g3
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 950
-        width: 65
-        height: 52
-      alignment: 9
-      pivot: {x: 0.43846154, y: 0.43269232}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b30d38b6b37b63d30800000000000000
-      internalID: 4410914350890733627
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: fe3b27b4c234d99439aeba59cd2de0e3_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1235
-        y: 87
-        width: 91
-        height: 87
+        x: 104
+        y: 1020
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: 0.56593406, y: 0.48850575}
+      pivot: {x: 0.625, y: -10.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18315,12 +16008,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1888
-        y: 87
-        width: 89
-        height: 85
+        x: 418
+        y: 626
+        width: 88
+        height: 84
       alignment: 9
-      pivot: {x: 0.5674157, y: 0.4882353}
+      pivot: {x: 0.5738636, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18337,12 +16030,12 @@ TextureImporter:
       name: fe3b27b4c234d99439aeba59cd2de0e3_mark_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 763
-        width: 49
-        height: 38
+        x: 78
+        y: 1020
+        width: 12
+        height: 4
       alignment: 9
-      pivot: {x: 0.622449, y: 0.43421054}
+      pivot: {x: 0.20833333, y: -1.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18356,103 +16049,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 470
-        width: 11
-        height: 10
-      alignment: 9
-      pivot: {x: -2.1363637, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 703264cdca9495040800000000000000
-      internalID: 4636818298133422855
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 740
-        width: 86
-        height: 38
-      alignment: 9
-      pivot: {x: 0.5872093, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5246ac64a9d1cf070800000000000000
-      internalID: 8141414774828852261
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 482
-        width: 11
-        height: 10
-      alignment: 9
-      pivot: {x: -2.1363637, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 978bc10d5210c2800800000000000000
-      internalID: 588846913195653241
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 87
-        width: 91
-        height: 87
-      alignment: 9
-      pivot: {x: 0.56593406, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42b20eac4ca5746b0800000000000000
-      internalID: -5312177434196432092
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: fe3b27b4c234d99439aeba59cd2de0e3_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 176
-        width: 89
-        height: 85
+        x: 418
+        y: 540
+        width: 88
+        height: 84
       alignment: 9
-      pivot: {x: 0.5674157, y: 0.4882353}
+      pivot: {x: 0.5738636, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18466,37 +16071,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 494
-        width: 11
-        height: 10
-      alignment: 9
-      pivot: {x: -2.1363637, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 375771ea37c255970800000000000000
-      internalID: 8742943126963320179
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: fe3b27b4c234d99439aeba59cd2de0e3_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 723
-        width: 49
-        height: 38
+        x: 780
+        y: 848
+        width: 40
+        height: 36
       alignment: 9
-      pivot: {x: 0.622449, y: 0.43421054}
+      pivot: {x: 0.6625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18510,81 +16093,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 860
-        width: 86
-        height: 38
-      alignment: 9
-      pivot: {x: 0.5872093, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d824b746892e18a20800000000000000
-      internalID: 3062978365737353869
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1664
-        y: 827
-        width: 47
-        height: 34
-      alignment: 9
-      pivot: {x: 0.62765956, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee8c4880a91935e90800000000000000
-      internalID: -7038121701896042258
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fe3b27b4c234d99439aeba59cd2de0e3_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1984
-        y: 176
-        width: 63
-        height: 55
-      alignment: 9
-      pivot: {x: 0.46825397, y: 0.48181817}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9e1c9b3aad5abc4e0800000000000000
-      internalID: -1960290854321405463
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 9e33decc07a1c0548990fb09fe3a7ba8_l0
       rect:
         serializedVersion: 2
-        x: 764
-        y: 176
+        x: 572
+        y: 274
         width: 132
         height: 88
       alignment: 9
-      pivot: {x: 0.47348484, y: 0.4943182}
+      pivot: {x: 0.47348484, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18601,12 +16118,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_l1
       rect:
         serializedVersion: 2
-        x: 1233
-        y: 319
-        width: 97
-        height: 58
+        x: 622
+        y: 536
+        width: 96
+        height: 56
       alignment: 9
-      pivot: {x: 0.32474226, y: 0.49137932}
+      pivot: {x: 0.31770834, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18623,12 +16140,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_l2
       rect:
         serializedVersion: 2
-        x: 1660
-        y: 547
-        width: 94
-        height: 23
+        x: 742
+        y: 674
+        width: 92
+        height: 24
       alignment: 9
-      pivot: {x: 0.32446808, y: 1.2391304}
+      pivot: {x: 0.33152175, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18645,12 +16162,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_l3
       rect:
         serializedVersion: 2
-        x: 914
-        y: 258
-        width: 128
+        x: 304
+        y: 364
+        width: 112
         height: 84
       alignment: 9
-      pivot: {x: 0.47265625, y: 0.4940476}
+      pivot: {x: 0.55803573, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18667,12 +16184,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p1
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 756
-        width: 69
-        height: 37
+        x: 598
+        y: 846
+        width: 64
+        height: 36
       alignment: 9
-      pivot: {x: 0.442029, y: 0.44594595}
+      pivot: {x: 0.4765625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18689,12 +16206,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p2
       rect:
         serializedVersion: 2
-        x: 1934
-        y: 643
-        width: 70
-        height: 26
+        x: 876
+        y: 772
+        width: 64
+        height: 24
       alignment: 9
-      pivot: {x: 0.45, y: 0.63461536}
+      pivot: {x: 0.4765625, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18711,12 +16228,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p3
       rect:
         serializedVersion: 2
-        x: 1772
-        y: 643
+        x: 668
+        y: 944
         width: 52
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: 0.43269232, y: 0.44594595}
+      pivot: {x: 0.43269232, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18733,12 +16250,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p4
       rect:
         serializedVersion: 2
-        x: 1676
-        y: 606
-        width: 63
-        height: 35
+        x: 598
+        y: 990
+        width: 60
+        height: 32
       alignment: 9
-      pivot: {x: 0.3888889, y: 0.41428572}
+      pivot: {x: 0.375, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18755,12 +16272,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p5
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 834
-        width: 69
-        height: 37
+        x: 598
+        y: 884
+        width: 68
+        height: 32
       alignment: 9
-      pivot: {x: 0.442029, y: 0.44594595}
+      pivot: {x: 0.44852942, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18777,12 +16294,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p6
       rect:
         serializedVersion: 2
-        x: 1683
-        y: 572
-        width: 70
+        x: 780
+        y: 708
+        width: 60
         height: 32
       alignment: 9
-      pivot: {x: 0.45, y: 0.484375}
+      pivot: {x: 0.44166666, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18799,12 +16316,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_p7
       rect:
         serializedVersion: 2
-        x: 1979
-        y: 146
-        width: 65
-        height: 25
+        x: 716
+        y: 516
+        width: 64
+        height: 16
       alignment: 9
-      pivot: {x: 0.42307693, y: 0.46}
+      pivot: {x: 0.4140625, y: 0.59375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -18818,191 +16335,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_e0
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 282
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -3.5769231, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1b1ea3363afb635f0800000000000000
-      internalID: -777223177209454159
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_e1
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 330
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -3.5769231, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a3c9281892b8cac90800000000000000
-      internalID: -7157192697415820230
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_e2
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 224
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -3.5769231, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6aa58cef97115ce0800000000000000
-      internalID: -1418326432009573777
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_e3
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 314
-        width: 13
-        height: 14
-      alignment: 9
-      pivot: {x: -3.5769231, y: 0.60714287}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a5b02d261ded3f230800000000000000
-      internalID: 3671523112124549978
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_g1
-      rect:
-        serializedVersion: 2
-        x: 1531
-        y: 425
-        width: 111
-        height: 28
-      alignment: 9
-      pivot: {x: 0.545045, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c095572b79c6c9c20800000000000000
-      internalID: 3214563632825587980
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_g2
-      rect:
-        serializedVersion: 2
-        x: 914
-        y: 0
-        width: 128
-        height: 84
-      alignment: 9
-      pivot: {x: 0.47265625, y: 0.4940476}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 92f00520bbd684080800000000000000
-      internalID: -9202985188566495447
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_g3
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 609
-        width: 93
-        height: 52
-      alignment: 9
-      pivot: {x: 0.30645162, y: 0.50961536}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7ee5560651ef454c0800000000000000
-      internalID: -4299532376466956569
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_outline_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 764
-        y: 266
-        width: 132
-        height: 88
-      alignment: 9
-      pivot: {x: 0.47348484, y: 0.4943182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca34866be5c81b9f0800000000000000
-      internalID: -454427748972608596
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 9e33decc07a1c0548990fb09fe3a7ba8_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 764
-        y: 890
-        width: 130
-        height: 86
+        x: 304
+        y: 274
+        width: 132
+        height: 88
       alignment: 9
-      pivot: {x: 0.4730769, y: 0.49418604}
+      pivot: {x: 0.47348484, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19019,12 +16360,12 @@ TextureImporter:
       name: 9e33decc07a1c0548990fb09fe3a7ba8_mark_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 597
-        width: 70
-        height: 38
+        x: 942
+        y: 358
+        width: 68
+        height: 4
       alignment: 9
-      pivot: {x: 0.45, y: 0.43421054}
+      pivot: {x: 0.44852942, y: -1.625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19038,103 +16379,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 717
-        y: 1006
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -5.388889, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: da1ae63537ac30050800000000000000
-      internalID: 5765674544634175917
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 425
-        width: 126
-        height: 39
-      alignment: 9
-      pivot: {x: 0.48809522, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 39c296e3bd10dae70800000000000000
-      internalID: 9127954060906409107
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 572
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -5.388889, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 823c7bf137af93240800000000000000
-      internalID: 4772120652536070952
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 764
-        y: 536
-        width: 132
-        height: 88
-      alignment: 9
-      pivot: {x: 0.47348484, y: 0.4943182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1b7107e32294c94b0800000000000000
-      internalID: -5432386639090411599
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 9e33decc07a1c0548990fb09fe3a7ba8_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 764
-        y: 802
-        width: 130
-        height: 86
+        x: 154
+        y: 790
+        width: 132
+        height: 88
       alignment: 9
-      pivot: {x: 0.4730769, y: 0.49418604}
+      pivot: {x: 0.47348484, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19148,37 +16401,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 898
-        y: 560
-        width: 9
-        height: 10
-      alignment: 9
-      pivot: {x: -5.388889, y: 0.65}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 41d8a0715ef26a480800000000000000
-      internalID: -8888364153588511468
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 9e33decc07a1c0548990fb09fe3a7ba8_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 637
-        width: 70
-        height: 38
+        x: 958
+        y: 636
+        width: 64
+        height: 36
       alignment: 9
-      pivot: {x: 0.45, y: 0.43421054}
+      pivot: {x: 0.4140625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19192,81 +16423,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1894
-        y: 384
-        width: 126
-        height: 39
-      alignment: 9
-      pivot: {x: 0.48809522, y: -0.115384616}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 251a374b5f8725100800000000000000
-      internalID: 95271538817999186
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1468
-        y: 975
-        width: 70
-        height: 34
-      alignment: 9
-      pivot: {x: 0.45, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42522e5a4a5176fe0800000000000000
-      internalID: -1195963379141696220
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9e33decc07a1c0548990fb09fe3a7ba8_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 439
-        width: 95
-        height: 55
-      alignment: 9
-      pivot: {x: 0.33157894, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b9ae1146870cd8ed0800000000000000
-      internalID: -2410058602265843045
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6f268701cbd90544da607c227091227d_l0
       rect:
         serializedVersion: 2
-        x: 914
-        y: 611
-        width: 111
-        height: 87
+        x: 832
+        y: 274
+        width: 108
+        height: 88
       alignment: 9
-      pivot: {x: 0.42792794, y: 0.48850575}
+      pivot: {x: 0.43055555, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19283,12 +16448,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_l1
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 662
-        width: 81
-        height: 55
+        x: 942
+        y: 274
+        width: 80
+        height: 56
       alignment: 9
-      pivot: {x: 0.2654321, y: 0.48181817}
+      pivot: {x: 0.28125, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19305,12 +16470,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_l2
       rect:
         serializedVersion: 2
-        x: 1531
-        y: 455
-        width: 79
-        height: 21
+        x: 722
+        y: 746
+        width: 76
+        height: 24
       alignment: 9
-      pivot: {x: 0.25949368, y: 1.2619047}
+      pivot: {x: 0.24342105, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19327,12 +16492,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_l3
       rect:
         serializedVersion: 2
-        x: 1707
-        y: 0
-        width: 107
-        height: 83
+        x: 304
+        y: 622
+        width: 108
+        height: 80
       alignment: 9
-      pivot: {x: 0.42523363, y: 0.48795182}
+      pivot: {x: 0.43055555, y: 0.46875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19349,12 +16514,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p1
       rect:
         serializedVersion: 2
-        x: 1988
-        y: 478
-        width: 55
-        height: 37
+        x: 668
+        y: 792
+        width: 52
+        height: 36
       alignment: 9
-      pivot: {x: 0.3181818, y: 0.44594595}
+      pivot: {x: 0.27884614, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19371,12 +16536,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p2
       rect:
         serializedVersion: 2
-        x: 1880
-        y: 710
-        width: 57
-        height: 27
+        x: 868
+        y: 836
+        width: 56
+        height: 24
       alignment: 9
-      pivot: {x: 0.34210527, y: 0.6111111}
+      pivot: {x: 0.33035713, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19393,12 +16558,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p3
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 788
-        width: 45
-        height: 37
+        x: 722
+        y: 840
+        width: 44
+        height: 36
       alignment: 9
-      pivot: {x: 0.16666667, y: 0.44594595}
+      pivot: {x: 0.14772727, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19415,12 +16580,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p4
       rect:
         serializedVersion: 2
-        x: 1424
-        y: 993
-        width: 41
-        height: 29
+        x: 868
+        y: 862
+        width: 40
+        height: 32
       alignment: 9
-      pivot: {x: 0.23170732, y: 0.46551725}
+      pivot: {x: 0.1625, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19437,12 +16602,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p5
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 922
-        width: 53
-        height: 37
+        x: 822
+        y: 976
+        width: 40
+        height: 32
       alignment: 9
-      pivot: {x: 0.29245284, y: 0.44594595}
+      pivot: {x: 0.3625, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19459,12 +16624,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p6
       rect:
         serializedVersion: 2
-        x: 1952
-        y: 606
-        width: 59
+        x: 722
+        y: 772
+        width: 56
         height: 32
       alignment: 9
-      pivot: {x: 0.3644068, y: 0.453125}
+      pivot: {x: 0.4017857, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19481,12 +16646,12 @@ TextureImporter:
       name: 6f268701cbd90544da607c227091227d_p7
       rect:
         serializedVersion: 2
-        x: 2000
-        y: 572
+        x: 826
+        y: 772
         width: 48
-        height: 31
+        height: 32
       alignment: 9
-      pivot: {x: 0.32291666, y: 0.33870968}
+      pivot: {x: 0.30208334, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19500,191 +16665,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_e0
-      rect:
-        serializedVersion: 2
-        x: 2027
-        y: 233
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -2.1842105, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3c631fa61746856c0800000000000000
-      internalID: -4154460217961007421
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_e1
-      rect:
-        serializedVersion: 2
-        x: 1302
-        y: 719
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -2.1842105, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: acd233734267defc0800000000000000
-      internalID: -3463982640461042230
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_e2
-      rect:
-        serializedVersion: 2
-        x: 1304
-        y: 697
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -2.1842105, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9ddbc4bf86eb89a20800000000000000
-      internalID: 3069412504154979801
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_e3
-      rect:
-        serializedVersion: 2
-        x: 1304
-        y: 680
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -2.1842105, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3032d8166ee29a820800000000000000
-      internalID: 2929924599595213571
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_g1
-      rect:
-        serializedVersion: 2
-        x: 1647
-        y: 517
-        width: 92
-        height: 28
-      alignment: 9
-      pivot: {x: 0.49456522, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff34ad810c0f64390800000000000000
-      internalID: -7834309793923054593
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_g2
-      rect:
-        serializedVersion: 2
-        x: 1598
-        y: 0
-        width: 107
-        height: 83
-      alignment: 9
-      pivot: {x: 0.42523363, y: 0.48795182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d6bfd2092c63ba70800000000000000
-      internalID: 8841529416856090320
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_g3
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 776
-        width: 69
-        height: 52
-      alignment: 9
-      pivot: {x: 0.21014492, y: 0.50961536}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fede41421a3bf87d0800000000000000
-      internalID: -2913912929208963601
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_outline_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 914
-        y: 700
-        width: 111
-        height: 87
-      alignment: 9
-      pivot: {x: 0.42792794, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 55c6b807c7e5624e0800000000000000
-      internalID: -2006812695389836203
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6f268701cbd90544da607c227091227d_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1156
-        y: 0
-        width: 109
-        height: 85
+        x: 304
+        y: 450
+        width: 108
+        height: 84
       alignment: 9
-      pivot: {x: 0.4266055, y: 0.4882353}
+      pivot: {x: 0.43055555, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19698,125 +16687,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_mark_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 612
-        width: 59
-        height: 38
-      alignment: 9
-      pivot: {x: 0.3644068, y: 0.43421054}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fe8fd729f26113300800000000000000
-      internalID: 229989449549609199
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 896
-        y: 762
-        width: 15
-        height: 11
-      alignment: 9
-      pivot: {x: -2.9, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: db185c9fd94a3d780800000000000000
-      internalID: -8659396660096040515
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1932
-        y: 343
-        width: 106
-        height: 38
-      alignment: 9
-      pivot: {x: 0.43867925, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 357405426f6ade270800000000000000
-      internalID: 8281458865905616723
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 413
-        y: 1013
-        width: 15
-        height: 11
-      alignment: 9
-      pivot: {x: -2.9, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8668e9b76d9699cd0800000000000000
-      internalID: -2550891344010770840
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 914
-        y: 789
-        width: 111
-        height: 87
-      alignment: 9
-      pivot: {x: 0.42792794, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 917ab73621a629c60800000000000000
-      internalID: 7823432129906976537
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6f268701cbd90544da607c227091227d_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 1267
-        y: 0
-        width: 109
-        height: 85
+        x: 304
+        y: 536
+        width: 108
+        height: 84
       alignment: 9
-      pivot: {x: 0.4266055, y: 0.4882353}
+      pivot: {x: 0.43055555, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19830,37 +16709,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 430
-        y: 1013
-        width: 15
-        height: 11
-      alignment: 9
-      pivot: {x: -2.9, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb00a64522b7a78b0800000000000000
-      internalID: -5153671436196773700
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 6f268701cbd90544da607c227091227d_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1549
-        y: 692
-        width: 59
-        height: 38
+        x: 974
+        y: 536
+        width: 44
+        height: 36
       alignment: 9
-      pivot: {x: 0.3644068, y: 0.43421054}
+      pivot: {x: 0.23863636, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19874,81 +16731,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 466
-        width: 106
-        height: 38
-      alignment: 9
-      pivot: {x: 0.43867925, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 437fe5db4dc150cb0800000000000000
-      internalID: -4898477319659784396
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 886
-        width: 58
-        height: 34
-      alignment: 9
-      pivot: {x: 0.35344827, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aef9205c6b3149060800000000000000
-      internalID: 6959208999904518122
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 6f268701cbd90544da607c227091227d_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 719
-        width: 80
-        height: 54
-      alignment: 9
-      pivot: {x: 0.25625, y: 0.49074075}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 95fd677c8ffe08310800000000000000
-      internalID: 1405386935516979033
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 60ab4286b4369b8419c734a3404e4d6b_l0
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 443
-        width: 95
-        height: 87
+        x: 304
+        y: 794
+        width: 92
+        height: 88
       alignment: 9
-      pivot: {x: 0.3736842, y: 0.48850575}
+      pivot: {x: 0.375, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19965,12 +16756,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_l1
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 945
-        width: 70
-        height: 55
+        x: 904
+        y: 536
+        width: 68
+        height: 56
       alignment: 9
-      pivot: {x: 0.19285715, y: 0.48181817}
+      pivot: {x: 0.21323529, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -19987,12 +16778,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_l2
       rect:
         serializedVersion: 2
-        x: 1961
-        y: 547
-        width: 68
-        height: 21
+        x: 942
+        y: 772
+        width: 64
+        height: 24
       alignment: 9
-      pivot: {x: 0.18382353, y: 1.2619047}
+      pivot: {x: 0.1640625, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20009,12 +16800,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_l3
       rect:
         serializedVersion: 2
-        x: 1233
-        y: 176
-        width: 91
-        height: 83
+        x: 508
+        y: 454
+        width: 92
+        height: 80
       alignment: 9
-      pivot: {x: 0.36813188, y: 0.48795182}
+      pivot: {x: 0.375, y: 0.46875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20031,12 +16822,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p1
       rect:
         serializedVersion: 2
-        x: 1424
-        y: 954
-        width: 42
-        height: 37
+        x: 780
+        y: 772
+        width: 44
+        height: 36
       alignment: 9
-      pivot: {x: 0.13095239, y: 0.44594595}
+      pivot: {x: 0.14772727, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20053,12 +16844,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p2
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 949
-        width: 45
-        height: 27
+        x: 972
+        y: 836
+        width: 44
+        height: 24
       alignment: 9
-      pivot: {x: 0.16666667, y: 0.6111111}
+      pivot: {x: 0.14772727, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20075,12 +16866,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p3
       rect:
         serializedVersion: 2
-        x: 742
-        y: 979
+        x: 402
+        y: 704
         width: 12
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: -0.375, y: 0.44594595}
+      pivot: {x: -0.45833334, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20097,12 +16888,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p4
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 902
-        width: 46
-        height: 32
+        x: 992
+        y: 674
+        width: 32
+        height: 28
       alignment: 9
-      pivot: {x: 0.18478261, y: 0.515625}
+      pivot: {x: -0.171875, y: 0.48214287}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20119,12 +16910,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p5
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 843
-        width: 50
-        height: 37
+        x: 974
+        y: 402
+        width: 48
+        height: 36
       alignment: 9
-      pivot: {x: 0.27, y: 0.44594595}
+      pivot: {x: 0.21875, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20141,12 +16932,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p6
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 818
-        width: 51
+        x: 722
+        y: 806
+        width: 52
         height: 32
       alignment: 9
-      pivot: {x: 0.2647059, y: 0.453125}
+      pivot: {x: 0.27884614, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20163,12 +16954,12 @@ TextureImporter:
       name: 60ab4286b4369b8419c734a3404e4d6b_p7
       rect:
         serializedVersion: 2
-        x: 728
-        y: 946
+        x: 386
+        y: 970
         width: 28
-        height: 31
+        height: 32
       alignment: 9
-      pivot: {x: 0.125, y: 0.33870968}
+      pivot: {x: 0.08928572, y: 0.296875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20182,191 +16973,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_e0
-      rect:
-        serializedVersion: 2
-        x: 1302
-        y: 736
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -1.9736842, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fdfd2afe53d639bb0800000000000000
-      internalID: -4930477088619438113
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_e1
-      rect:
-        serializedVersion: 2
-        x: 1302
-        y: 753
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -1.9736842, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6df4826d9fe613380800000000000000
-      internalID: -8993284961563291690
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_e2
-      rect:
-        serializedVersion: 2
-        x: 2006
-        y: 233
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -1.9736842, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7609b07c34cbe24f0800000000000000
-      internalID: -851536280238190489
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_e3
-      rect:
-        serializedVersion: 2
-        x: 1304
-        y: 663
-        width: 19
-        height: 15
-      alignment: 9
-      pivot: {x: -1.9736842, y: 0.6333333}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 58ca5ddcace7e3ed0800000000000000
-      internalID: -2432367339231662971
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_g1
-      rect:
-        serializedVersion: 2
-        x: 1923
-        y: 572
-        width: 75
-        height: 28
-      alignment: 9
-      pivot: {x: 0.44666666, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff929002a78ff37c0800000000000000
-      internalID: -4089276733221950977
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_g2
-      rect:
-        serializedVersion: 2
-        x: 1326
-        y: 176
-        width: 91
-        height: 83
-      alignment: 9
-      pivot: {x: 0.36813188, y: 0.48795182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 70210e8b9af16b660800000000000000
-      internalID: 7401137851441615367
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_g3
-      rect:
-        serializedVersion: 2
-        x: 1404
-        y: 900
-        width: 61
-        height: 52
-      alignment: 9
-      pivot: {x: 0.17213115, y: 0.50961536}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 078e712f0666ea830800000000000000
-      internalID: 4084314478636165232
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_outline_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 532
-        width: 95
-        height: 87
-      alignment: 9
-      pivot: {x: 0.3736842, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e8d013bec9539f4d0800000000000000
-      internalID: -3100387920390845042
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 60ab4286b4369b8419c734a3404e4d6b_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1423
-        y: 87
-        width: 93
-        height: 85
+        x: 598
+        y: 364
+        width: 92
+        height: 84
       alignment: 9
-      pivot: {x: 0.37096775, y: 0.4882353}
+      pivot: {x: 0.375, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20380,125 +16995,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_mark_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 961
-        width: 51
-        height: 38
-      alignment: 9
-      pivot: {x: 0.2647059, y: 0.43421054}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 37a1854839eee9f30800000000000000
-      internalID: 4584363788057713267
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_eye_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 379
-        y: 1013
-        width: 15
-        height: 11
-      alignment: 9
-      pivot: {x: -2.6333334, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 09c6d5b1db7a03e40800000000000000
-      internalID: 5634187564490255504
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 910
-        width: 90
-        height: 38
-      alignment: 9
-      pivot: {x: 0.38333333, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: feab960f65c1926b0800000000000000
-      internalID: -5320690325035304209
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 396
-        y: 1013
-        width: 15
-        height: 11
-      alignment: 9
-      pivot: {x: -2.6333334, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 61a4a8d6d732ea550800000000000000
-      internalID: 6173911160787192342
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 354
-        width: 95
-        height: 87
-      alignment: 9
-      pivot: {x: 0.3736842, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 680917aa7e3dfa3e0800000000000000
-      internalID: -2040179114225069946
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 60ab4286b4369b8419c734a3404e4d6b_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 1328
-        y: 87
-        width: 93
-        height: 85
+        x: 692
+        y: 364
+        width: 92
+        height: 84
       alignment: 9
-      pivot: {x: 0.37096775, y: 0.4882353}
+      pivot: {x: 0.375, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20512,37 +17017,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 362
-        y: 1013
-        width: 15
-        height: 11
-      alignment: 9
-      pivot: {x: -2.6333334, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19b3eb24115a554f0800000000000000
-      internalID: -840584261881939055
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 60ab4286b4369b8419c734a3404e4d6b_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 683
-        width: 51
-        height: 38
+        x: 722
+        y: 954
+        width: 44
+        height: 36
       alignment: 9
-      pivot: {x: 0.2647059, y: 0.43421054}
+      pivot: {x: 0.23863636, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20556,81 +17039,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1233
-        y: 870
-        width: 90
-        height: 38
-      alignment: 9
-      pivot: {x: 0.38333333, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a692d8629ee831d00800000000000000
-      internalID: 942253879075875178
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1714
-        y: 710
-        width: 51
-        height: 34
-      alignment: 9
-      pivot: {x: 0.2647059, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee22e646cfde18a80800000000000000
-      internalID: -8466224156207340818
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 60ab4286b4369b8419c734a3404e4d6b_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 686
-        width: 64
-        height: 52
-      alignment: 9
-      pivot: {x: 0.1640625, y: 0.52884614}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ea9a3a55d678cdf0800000000000000
-      internalID: -159747128057750813
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ff374f5a99f38da4a9dcea5a354390fa_l0
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 888
-        width: 91
-        height: 87
+        x: 508
+        y: 364
+        width: 88
+        height: 88
       alignment: 9
-      pivot: {x: 0.3901099, y: 0.48850575}
+      pivot: {x: 0.39204547, y: 0.4715909}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20647,12 +17064,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_l1
       rect:
         serializedVersion: 2
-        x: 1233
-        y: 719
-        width: 67
-        height: 55
+        x: 508
+        y: 912
+        width: 64
+        height: 56
       alignment: 9
-      pivot: {x: 0.21641791, y: 0.48181817}
+      pivot: {x: 0.2265625, y: 0.45535713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20669,12 +17086,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_l2
       rect:
         serializedVersion: 2
-        x: 1736
-        y: 682
-        width: 65
-        height: 21
+        x: 822
+        y: 810
+        width: 60
+        height: 24
       alignment: 9
-      pivot: {x: 0.20769231, y: 1.2619047}
+      pivot: {x: 0.175, y: 1.0625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20691,12 +17108,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_l3
       rect:
         serializedVersion: 2
-        x: 1142
-        y: 518
-        width: 87
-        height: 83
+        x: 418
+        y: 712
+        width: 88
+        height: 80
       alignment: 9
-      pivot: {x: 0.38505748, y: 0.48795182}
+      pivot: {x: 0.39204547, y: 0.46875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20713,12 +17130,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_p1
       rect:
         serializedVersion: 2
-        x: 2008
-        y: 0
+        x: 780
+        y: 886
         width: 40
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: 0.1375, y: 0.44594595}
+      pivot: {x: 0.1625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20735,12 +17152,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_p2
       rect:
         serializedVersion: 2
-        x: 1939
-        y: 710
-        width: 42
-        height: 27
+        x: 110
+        y: 994
+        width: 40
+        height: 24
       alignment: 9
-      pivot: {x: 0.17857143, y: 0.6111111}
+      pivot: {x: 0.1625, y: 0.5625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20757,12 +17174,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_p3
       rect:
         serializedVersion: 2
-        x: 898
-        y: 86
+        x: 398
+        y: 794
         width: 12
-        height: 37
+        height: 36
       alignment: 9
-      pivot: {x: -0.375, y: 0.44594595}
+      pivot: {x: -0.45833334, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20779,12 +17196,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_p4
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 936
-        width: 44
-        height: 32
+        x: 868
+        y: 896
+        width: 28
+        height: 28
       alignment: 9
-      pivot: {x: 0.2159091, y: 0.515625}
+      pivot: {x: -0.19642857, y: 0.48214287}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20801,12 +17218,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_p5
       rect:
         serializedVersion: 2
-        x: 1664
-        y: 710
-        width: 48
-        height: 37
+        x: 722
+        y: 878
+        width: 44
+        height: 36
       alignment: 9
-      pivot: {x: 0.28125, y: 0.44594595}
+      pivot: {x: 0.32954547, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20823,12 +17240,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_p6
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 886
-        width: 49
+        x: 822
+        y: 870
+        width: 44
         height: 32
       alignment: 9
-      pivot: {x: 0.29591838, y: 0.453125}
+      pivot: {x: 0.32954547, y: 0.421875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20845,12 +17262,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_e0
       rect:
         serializedVersion: 2
-        x: 695
-        y: 1006
-        width: 20
-        height: 15
+        x: 282
+        y: 1012
+        width: 12
+        height: 12
       alignment: 9
-      pivot: {x: -1.625, y: 0.6333333}
+      pivot: {x: -3.4583333, y: 0.45833334}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20867,12 +17284,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_e1
       rect:
         serializedVersion: 2
-        x: 2008
-        y: 56
-        width: 20
-        height: 15
+        x: 288
+        y: 852
+        width: 12
+        height: 12
       alignment: 9
-      pivot: {x: -1.625, y: 0.6333333}
+      pivot: {x: -3.4583333, y: 0.45833334}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20889,12 +17306,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_e2
       rect:
         serializedVersion: 2
-        x: 2008
-        y: 39
-        width: 20
-        height: 15
+        x: 288
+        y: 866
+        width: 12
+        height: 12
       alignment: 9
-      pivot: {x: -1.625, y: 0.6333333}
+      pivot: {x: -3.4583333, y: 0.45833334}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20911,12 +17328,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_e3
       rect:
         serializedVersion: 2
-        x: 1984
-        y: 233
-        width: 20
-        height: 15
+        x: 212
+        y: 1012
+        width: 12
+        height: 12
       alignment: 9
-      pivot: {x: -1.625, y: 0.6333333}
+      pivot: {x: -3.4583333, y: 0.45833334}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -20930,81 +17347,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_g1
-      rect:
-        serializedVersion: 2
-        x: 1817
-        y: 606
-        width: 71
-        height: 28
-      alignment: 9
-      pivot: {x: 0.471831, y: -0.51785713}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3adfdd0f571b40330800000000000000
-      internalID: 3676258315951537571
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_g2
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 433
-        width: 87
-        height: 83
-      alignment: 9
-      pivot: {x: 0.38505748, y: 0.48795182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e41038d9eb446a10800000000000000
-      internalID: 1901728410383684834
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_g3
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 900
-        width: 62
-        height: 52
-      alignment: 9
-      pivot: {x: 0.16935484, y: 0.50961536}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f4c51d18c4ab21c20800000000000000
-      internalID: 3175805525007883343
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ff374f5a99f38da4a9dcea5a354390fa_outline_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 710
-        width: 91
-        height: 87
+        x: 598
+        y: 716
+        width: 52
+        height: 48
       alignment: 9
-      pivot: {x: 0.3901099, y: 0.48850575}
+      pivot: {x: 0.048076924, y: 0.03125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -21021,12 +17372,12 @@ TextureImporter:
       name: ff374f5a99f38da4a9dcea5a354390fa_fin_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 1797
-        y: 87
-        width: 89
-        height: 85
+        x: 884
+        y: 364
+        width: 88
+        height: 84
       alignment: 9
-      pivot: {x: 0.38764045, y: 0.4882353}
+      pivot: {x: 0.39204547, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -21040,37 +17391,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_mark_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1611
-        y: 882
-        width: 48
-        height: 38
-      alignment: 9
-      pivot: {x: 0.28125, y: 0.43421054}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0de39ab4a67a309b0800000000000000
-      internalID: -5115060676784996656
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ff374f5a99f38da4a9dcea5a354390fa_eye_Pearl Filigree
       rect:
         serializedVersion: 2
-        x: 308
-        y: 1013
-        width: 16
-        height: 11
+        x: 1018
+        y: 202
+        width: 4
+        height: 4
       alignment: 9
-      pivot: {x: -2.15625, y: 0.6818182}
+      pivot: {x: -11.375, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -21084,81 +17413,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_glow_Pearl Filigree
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 780
-        width: 86
-        height: 38
-      alignment: 9
-      pivot: {x: 0.4011628, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 266e92b8ed3980bd0800000000000000
-      internalID: -2663716595562846622
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_eye_Coral Rosette
-      rect:
-        serializedVersion: 2
-        x: 326
-        y: 1013
-        width: 16
-        height: 11
-      alignment: 9
-      pivot: {x: -2.15625, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d44e40e323d3e3980800000000000000
-      internalID: -8557334955959196595
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_outline_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 1044
-        y: 621
-        width: 91
-        height: 87
-      alignment: 9
-      pivot: {x: 0.3901099, y: 0.48850575}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ed24285861f56bb0800000000000000
-      internalID: -4943279585511592478
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ff374f5a99f38da4a9dcea5a354390fa_fin_Violet Chevron
       rect:
         serializedVersion: 2
-        x: 1706
-        y: 87
-        width: 89
-        height: 85
+        x: 418
+        y: 454
+        width: 88
+        height: 84
       alignment: 9
-      pivot: {x: 0.38764045, y: 0.4882353}
+      pivot: {x: 0.39204547, y: 0.4940476}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -21172,37 +17435,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_eye_Violet Chevron
-      rect:
-        serializedVersion: 2
-        x: 344
-        y: 1013
-        width: 16
-        height: 11
-      alignment: 9
-      pivot: {x: -2.15625, y: 0.6818182}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ba85133dce4f10730800000000000000
-      internalID: 3963718445055432875
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ff374f5a99f38da4a9dcea5a354390fa_mark_Aurora Ribbon
       rect:
         serializedVersion: 2
-        x: 1611
-        y: 803
-        width: 49
-        height: 38
+        x: 780
+        y: 924
+        width: 40
+        height: 36
       alignment: 9
-      pivot: {x: 0.29591838, y: 0.43421054}
+      pivot: {x: 0.2625, y: 0.375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -21211,72 +17452,6 @@ TextureImporter:
       bones: []
       spriteID: e50f69c8538efba30800000000000000
       internalID: 4233357491441168478
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_glow_Aurora Ribbon
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 820
-        width: 86
-        height: 38
-      alignment: 9
-      pivot: {x: 0.4011628, y: -0.14473684}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9a0092fa7a41707c0800000000000000
-      internalID: -4105289824894123863
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_mark_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1714
-        y: 782
-        width: 49
-        height: 34
-      alignment: 9
-      pivot: {x: 0.29591838, y: 0.42647058}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2d891f37404a63880800000000000000
-      internalID: -8631531296776939310
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ff374f5a99f38da4a9dcea5a354390fa_glow_Midnight Comet
-      rect:
-        serializedVersion: 2
-        x: 1468
-        y: 425
-        width: 61
-        height: 51
-      alignment: 9
-      pivot: {x: 0.20491803, y: 0.51960784}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7ba1b46c72297f070800000000000000
-      internalID: 8140135551023651511
       vertices: []
       indices: 
       edges: []
@@ -22372,6 +18547,7 @@ TextureImporter:
       594bc31cb0db2a347ba72c70c2c72e33_l1: 3158360073121829512
       594bc31cb0db2a347ba72c70c2c72e33_l2: -2206397491516669665
       594bc31cb0db2a347ba72c70c2c72e33_l3: -3189798959433289701
+      594bc31cb0db2a347ba72c70c2c72e33_mark_Aurora Ribbon: 3392930134199938300
       594bc31cb0db2a347ba72c70c2c72e33_outline_Pearl Filigree: -659152331112247361
       594bc31cb0db2a347ba72c70c2c72e33_outline_Violet Chevron: -7946240887587079815
       594bc31cb0db2a347ba72c70c2c72e33_p1: -5608318097089926488
