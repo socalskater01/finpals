@@ -56,20 +56,11 @@ class Sunveil(Species):
     flow = 1.6
     pect_flap = 2
 
-    # a bigger eye for the finer grid: round 4x4 pupil, cream ring, one shine pixel
-    def eye_pixels(self):
-        ex, ey = self.eye
-        corners = ((0, 0), (3, 0), (0, 3), (3, 3))
-        pupil = [(ex + i, ey + j) for i in range(4) for j in range(4) if (i, j) not in corners]
-        ring = [(ex + i, ey - 1) for i in (1, 2)] + [(ex + i, ey + 4) for i in (1, 2)] + \
-               [(ex - 1, ey + j) for j in (1, 2)] + [(ex + 4, ey + j) for j in (1, 2)] + \
-               [(ex + i, ey + j) for (i, j) in corners]
-        return pupil, ring
-
-    def stamp_eye(self, rgb, a, ox, oy):
-        super().stamp_eye(rgb, a, ox, oy)
-        ex, ey = self.eye
-        rgb[ey + 1 + oy, ex + 1 + ox] = (255, 255, 255)          # catch-light
+    # HD (128 PPU): the art box is in 64-PPU pixels, painted at detail 2; fish_kit draws the round
+    # eye (4 art-px pupil, cream ring, catch-light). Lit already, and veil alpha keys exact colours.
+    detail = 2
+    pupil_r, ring_w = 2.0, 0.9
+    volume, scales, shine, fin_light = 0.0, 0.0, 0.0, 0.0
 
     def draw(self):
         xs, ys = self.xs, self.ys
@@ -81,7 +72,7 @@ class Sunveil(Species):
         # 2.5D light from the upper front
         nz = np.sqrt(np.clip(1 - u * u * 0.6 - v * v, 0, 1))
         light = np.clip(-0.55 * v + 0.25 * u + 0.75 * nz, 0, 1)
-        dith = BAYER[ys % 2, xs % 2]
+        dith = BAYER[self.iy % 2, self.ix % 2]
         idx = np.clip(((light * 0.9) * (len(RAMP) - 1) + (dith - 0.5) * 0.5).round().astype(int), 0, len(RAMP) - 1)
         col = np.array(RAMP)[idx]
         belly = v > 0.56 - 0.10 * u
@@ -89,29 +80,39 @@ class Sunveil(Species):
         self.body.paint(body, col)
 
         # staggered scales on the flank: a darker arc under each, a glint on top of some
+        # (laid out in art pixels; at detail S each art pixel is an S x S block of the fine grid)
+        S = self.S
+        c_ = lambda m, y, x: m[y * S + S // 2, x * S + S // 2]
+
+        def put(y, x, col):
+            blk = (slice(y * S, (y + 1) * S), slice(x * S, (x + 1) * S))
+            self.body.rgb[blk][body[blk]] = col
+
         pitch = 5
         rng = np.random.RandomState(7)
         for row, sy in enumerate(range(14, 36, 4)):
             for sx in range(36 + (row % 2) * 2, 66, pitch):
-                if not body[sy, sx] or belly[sy, sx] or (sx - 55) ** 2 + (sy - 18) ** 2 < 49:
+                if not c_(body, sy, sx) or c_(belly, sy, sx) or (sx - 55) ** 2 + (sy - 18) ** 2 < 49:
                     continue
                 for dx in (-2, -1, 0, 1, 2):
                     yy = sy + (1 if abs(dx) < 2 else 0) + 1
                     xx = sx + dx
-                    if 0 <= yy < self.H and body[yy, xx] and not belly[yy, xx] and (xx - 55) ** 2 + (yy - 18) ** 2 >= 49:
-                        k = max(idx[yy, xx] - 1, 0)
-                        self.body.rgb[yy, xx] = RAMP[k]
-                if rng.rand() < 0.4 and light[sy, sx] > 0.35:
-                    self.body.rgb[sy, sx] = GLINT
+                    if 0 <= yy < self.H and c_(body, yy, xx) and not c_(belly, yy, xx) and (xx - 55) ** 2 + (yy - 18) ** 2 >= 49:
+                        k = max(c_(idx, yy, xx) - 1, 0)
+                        put(yy, xx, RAMP[k])
+                if rng.rand() < 0.4 and c_(light, sy, sx) > 0.35:
+                    put(sy, sx, GLINT)
 
         # gill arc behind the head
-        for t in np.linspace(-0.9, 0.9, 40):
-            gx, gy = int(round(66 - 3 * t * t)), int(round(25 + 9 * t))
-            if body[gy, gx]:
-                self.body.rgb[gy, gx] = GILL
+        for t in np.linspace(-0.9, 0.9, 40 * S):
+            gx, gy = 66 - 3 * t * t, 25 + 9 * t
+            Y, X = int(gy * S + S / 2), int(gx * S + S / 2)
+            if body[Y, X]:
+                self.body.rgb[Y, X] = GILL
+                if S > 1 and body[Y, X + 1]: self.body.rgb[Y, X + 1] = GILL
         # mouth
-        self.body.rgb[27, 77] = GILL
-        self.body.rgb[27, 76] = GILL
+        put(27, 77, GILL)
+        put(27, 76, GILL)
 
         # SUN CROWN: a little sunburst on the forehead
         sx0, sy0 = 55.0, 18.0
@@ -129,7 +130,7 @@ class Sunveil(Species):
         def veil(part, mask, base_x, base_y, length):
             """fill a fin with the root->tip ramp (by distance from its base) and darker rays."""
             d = np.hypot(xs + 0.5 - base_x, ys + 0.5 - base_y) / length
-            k = np.clip((d * len(FIN) + BAYER[ys % 2, xs % 2] * 0.8 - 0.4).astype(int), 0, len(FIN) - 1)
+            k = np.clip((d * len(FIN) + BAYER[self.iy % 2, self.ix % 2] * 0.8 - 0.4).astype(int), 0, len(FIN) - 1)
             part.paint(mask, np.array(FIN)[k])
             ang = np.arctan2(ys + 0.5 - base_y, xs + 0.5 - base_x)
             ray = (np.abs(np.sin(ang * 9)) < 0.12) & (d > 0.18) & (d < 0.9)
@@ -169,9 +170,14 @@ def main():
     shop = crop(frames["swim_2"])
     Image.fromarray(shop).save(OUT + "/shop.png"); veil_alpha(OUT + "/shop.png")
     os.makedirs(UI, exist_ok=True)
-    Image.fromarray(icon(frames["swim_2"], sp.outline)).save(UI + "fish_sunveil.png")
-    Image.fromarray(icon(frames["swim_0"], sp.outline, 43, 27)).save(UI + "fish_sunveil_card.png")
-    Image.fromarray(icon(frames["swim_0"], sp.outline, 15, 9)).save(UI + "fish_sunveil_mini.png")
+    Image.fromarray(icon(frames["swim_2"], sp.outline, 26 * 4, 18 * 4, sp.line)).save(UI + "fish_sunveil.png")
+    Image.fromarray(icon(frames["swim_0"], sp.outline, 43 * 4, 27 * 4, sp.line)).save(UI + "fish_sunveil_card.png")
+    Image.fromarray(icon(frames["swim_0"], sp.outline, 15 * 4, 9 * 4, sp.line)).save(UI + "fish_sunveil_mini.png")
+    import fish_turn_frames as turn
+    turn.clear_old(OUT + "/Swim")
+    turn.make(OUT + "/Swim/swim_0.png", OUT + "/Swim", sp.line)
+    for p in glob.glob(OUT + "/Swim/turn_*.png"):
+        veil_alpha(p)
     print("sunveil canvas", sp.canvas())
 
 

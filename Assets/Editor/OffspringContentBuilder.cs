@@ -24,6 +24,9 @@ public static class OffspringContentBuilder
     public static string Build(string onlySpecies=null)
     {
         if(EditorApplication.isPlayingOrWillChangePlaymode)throw new Exception("Build content in Edit mode");
+        // the atlases are rewritten in place: release loaded copies first, or Windows refuses the
+        // write (IO error 1224, file is memory-mapped) and metas can come out half-written
+        EditorUtility.UnloadUnusedAssetsImmediate();System.GC.Collect();
         Directory.CreateDirectory(Root);Directory.CreateDirectory("TrainingRuns/Phase12C");
         var content=Content??ScriptableObject.CreateInstance<OffspringVisualContent>();
         string[] names={"Amber","Coral","Rose","Orchid","Violet","Indigo","Ocean","Azure","Ice","Teal","Jade","Lime","Gold","Pearl","Midnight","Opal"};
@@ -45,6 +48,8 @@ public static class OffspringContentBuilder
             foreach(var sprite in Frames(speciesAsset.GetComponent<SwimAnimation>()))
             {
                 string key=AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(sprite));
+                // HD: K = fine pixels per art pixel (128 PPU art = 4); the outline is EW px deep
+                K=Mathf.Max(1,Mathf.RoundToInt(sprite.pixelsPerUnit/32f));EW=K>=4?2:1;
                 var source=Read(sprite);int w=source.width,h=source.height;var pixels=source.GetPixels32();
                 var bounds=Bounds(pixels,w,h);var body=new bool[pixels.Length];var eye=new bool[pixels.Length];
                 bool upright=species=="seahorse"||species=="pygmy"||species=="seadragon";
@@ -98,15 +103,16 @@ public static class OffspringContentBuilder
                         if(!body[j]||eye[j]||Edge(pixels,w,h,x,y))return Color.clear;
                         float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1),v=(y-bounds.yMin)/Mathf.Max(1f,bounds.height-1);
                         if(u>.77f||v<.30f||v>.73f)return Color.clear;
-                        int a=x-bounds.xMin,b=y-bounds.yMin;bool hit=false;
+                        // art units: fa/fb are continuous (smooth edges on the fine grid), ia/ib whole art pixels
+                        float fa=(x-bounds.xMin)/(float)K,fb=(y-bounds.yMin)/(float)K;int a=(x-bounds.xMin)/K,b=(y-bounds.yMin)/K;bool hit=false;
                         // Bold, clean pixel shapes (no thin hatching); each mark takes the body's own
                         // light so it wraps around the fish instead of sitting flat on top.
                         switch(k)
                         {
-                            case 1:hit=(a+b/3)%6<2;break;                                                         // stripes: slanted 2px
-                            case 2:{int cx=(a+((b/5)%2)*3)%6,cy=b%5;hit=cx>=1&&cx<=2&&cy>=1&&cy<=2;break;}       // spots: staggered 2x2
-                            case 3:hit=a%10<3;break;                                                              // bands: bold 3px
-                            case 4:hit=Mathf.Sin(a*.55f+Mathf.Sin(b*.8f)*1.6f)+Mathf.Sin(b*.45f-a*.2f)>1.05f;break; // marble: flowing blobs
+                            case 1:hit=Mathf.Repeat(fa+fb/3f,6f)<2f;break;                                         // stripes: slanted 2px
+                            case 2:{float cx=Mathf.Repeat(fa+(Mathf.Floor(fb/5f)%2)*3f,6f)-2f,cy=Mathf.Repeat(fb,5f)-2f;hit=K>1?cx*cx+cy*cy<=1.15f:cx>=-1&&cx<1&&cy>=-1&&cy<1;break;} // spots: staggered round
+                            case 3:hit=Mathf.Repeat(fa,10f)<3f;break;                                              // bands: bold 3px
+                            case 4:hit=Mathf.Sin(fa*.55f+Mathf.Sin(fb*.8f)*1.6f)+Mathf.Sin(fb*.45f-fa*.2f)>1.05f;break; // marble: flowing blobs
                             case 5:hit=(a*7+b*13)%19==0||(a*5+b*11)%23==0;break;                                  // speckle
                             case 6:hit=((a/4+b/3)%2==0)&&a%4!=0&&b%3!=0;break;                                    // mosaic tiles
                             case 7:hit=(a*11+b*7)%31==0;break;                                                    // constellation
@@ -124,10 +130,10 @@ public static class OffspringContentBuilder
                         if(eye[j])
                         {
                             // Keep tiny pupils dark; only larger clusters receive a single upper-left glint.
-                            bool glint=x>0&&y>0&&y<h-1&&!eye[j+w]&&!eye[j-1]&&eye[j+1]&&eye[j-w];
+                            bool glint=K>1?pixels[j].r>235&&pixels[j].g>235:x>0&&y>0&&y<h-1&&!eye[j+w]&&!eye[j-1]&&eye[j+1]&&eye[j-w];
                             return glint?new Color(.98f,.97f,.91f):new Color(.065f,.055f,.085f);
                         }
-                        bool near=false;for(int dy=-1;dy<=1;dy++)for(int dx=-1;dx<=1;dx++){int xx=x+dx,yy=y+dy;if(xx>=0&&xx<w&&yy>=0&&yy<h&&eye[yy*w+xx])near=true;}
+                        int rr=K>1?K/2+1:1;bool near=false;for(int dy=-rr;dy<=rr;dy++)for(int dx=-rr;dx<=rr;dx++){int xx=x+dx,yy=y+dy;if(dx*dx+dy*dy<=rr*rr+1&&xx>=0&&xx<w&&yy>=0&&yy<h&&eye[yy*w+xx])near=true;}
                         if(!near||pixels[j].a==0)return Color.clear;
                         return variant==0?new Color(.92f,.89f,.78f):variant==1?new Color(.96f,.92f,.80f):variant==2?new Color(.75f,1,1):new Color(1,.87f,.54f);
                     }));
@@ -140,8 +146,9 @@ public static class OffspringContentBuilder
                         if(pixels[j].a==0||eye[j])return Color.clear;
                         bool edge=Edge(pixels,w,h,x,y);float v=(y-bounds.yMin)/Mathf.Max(1f,bounds.height-1);
                         // glow sits just inside the outline so the outline itself stays crisp and dark
-                        bool inner=!edge&&(x>0&&Edge(pixels,w,h,x-1,y)||x<w-1&&Edge(pixels,w,h,x+1,y)||y>0&&Edge(pixels,w,h,x,y-1)||y<h-1&&Edge(pixels,w,h,x,y+1));
-                        bool hit=variant==1?inner&&v>.66f:variant==2?inner&&(x+y)%3!=0:body[j]&&(x*13+y*19)%53==0;
+                        bool inner=!edge&&Near(pixels,w,h,x,y,K>1?2:1);
+                        int gx=K>1?x/2:x,gy=K>1?y/2:y;   // sparkles: 2px dots at HD
+                        bool hit=variant==1?inner&&v>.66f:variant==2?inner&&(gx+gy)%3!=0:body[j]&&(gx*13+gy*19)%53==0;
                         return hit?new Color(1,1,1,variant==1?.32f:variant==2?.55f:.95f):Color.clear;
                     }));
                 }
@@ -223,7 +230,22 @@ public static class OffspringContentBuilder
     }
     static Texture2D Read(Sprite sprite){var t=new Texture2D(2,2,TextureFormat.RGBA32,false);t.LoadImage(File.ReadAllBytes(AssetDatabase.GetAssetPath(sprite)));return t;}
     static RectInt Bounds(Color32[] p,int w,int h){int x0=w,y0=h,x1=0,y1=0;for(int y=0;y<h;y++)for(int x=0;x<w;x++)if(p[y*w+x].a>0){x0=Math.Min(x0,x);y0=Math.Min(y0,y);x1=Math.Max(x1,x);y1=Math.Max(y1,y);}return new RectInt(x0,y0,x1-x0+1,y1-y0+1);}
-    static bool Edge(Color32[] p,int w,int h,int x,int y)=>p[y*w+x].a>0&&(x==0||y==0||x==w-1||y==h-1||p[y*w+x-1].a==0||p[y*w+x+1].a==0||p[(y-1)*w+x].a==0||p[(y+1)*w+x].a==0);
+    // HD scale of the frame being built (see Build): K fine pixels per art pixel, outline EW px deep
+    public static int K=1,EW=1;
+    static bool Edge(Color32[] p,int w,int h,int x,int y)
+    {
+        if(p[y*w+x].a==0)return false;
+        for(int d=1;d<=EW;d++)
+            if(x-d<0||y-d<0||x+d>=w||y+d>=h||p[y*w+x-d].a==0||p[y*w+x+d].a==0||p[(y-d)*w+x].a==0||p[(y+d)*w+x].a==0)return true;
+        return false;
+    }
+    // within n px (4-neighbour steps) of an outline pixel
+    static bool Near(Color32[] p,int w,int h,int x,int y,int n)
+    {
+        for(int d=1;d<=n;d++)
+            if(x-d>=0&&Edge(p,w,h,x-d,y)||x+d<w&&Edge(p,w,h,x+d,y)||y-d>=0&&Edge(p,w,h,x,y-d)||y+d<h&&Edge(p,w,h,x,y+d))return true;
+        return false;
+    }
     // Tone levels read by ModularFish.Ramp: outline .06 (.14 on the lit top edge), then
     // deep .30, shadow .45, base .60, light .75, highlight .88, glint 1.
     static readonly float[] Levels={.30f,.45f,.60f,.75f,.88f};
@@ -275,7 +297,8 @@ public static class OffspringContentBuilder
                 if(!body[j]&&(x>0&&p[j-1].a==0||x<w-1&&p[j+1].a==0||up||down))tone[j]=Step(tone[j],1); // fin edges glow
                 // glints: a few sparkles where the shine band catches the light
                 float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1);
-                if(body[j]&&tone[j]>=.88f&&u>.30f&&u<.85f&&(x*3+y*5)%7==0)tone[j]=1f;
+                int gx=K>1?x/2:x,gy=K>1?y/2:y;
+                if(body[j]&&tone[j]>=.88f&&u>.30f&&u<.85f&&(gx*3+gy*5)%(K>1?11:7)==0)tone[j]=1f;
                 // ...and every scale the artist painted in the GLINT key colour (255,216,160)
                 if(body[j]&&p[j].r==255&&p[j].g==216&&p[j].b==160)tone[j]=1f;
             }

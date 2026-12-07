@@ -124,7 +124,7 @@ public class BabyTurtle : MonoBehaviour, ICritter
         if (set[frame] != null) sr.sprite = set[frame];
         sr.flipX = !facingRight;
         float bob = Mathf.Sin(bobT * 1.3f) * 0.05f + (hopT >= 0f ? Mathf.Sin(Mathf.Clamp01(hopT / 0.6f) * Mathf.PI) * 0.3f : 0f);
-        transform.position = new Vector3(Mathf.Round(pos.x * 32f) / 32f, Mathf.Round((pos.y + bob) * 32f) / 32f, 0f);
+        transform.position = new Vector3(Px.Snap(pos.x), Px.Snap(pos.y + bob), 0f);
     }
 
     void Bubble()

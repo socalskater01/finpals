@@ -288,7 +288,7 @@ public class OliveShopUI : MonoBehaviour
         if (w == null) return;
         foreach (Transform ch in c.t) if (ch.name.StartsWith("$")) Destroy(ch.gameObject);
         var icon = w.icon != null ? PixelUI.UISprite(w.icon) : w.item != null ? w.item.ShopIcon : null;
-        float iw = icon != null ? icon.rect.width : 16, ih = icon != null ? icon.rect.height : 16;
+        float iw = icon != null ? Px.ArtW(icon) : 16, ih = icon != null ? Px.ArtH(icon) : 16;
         float k = iw * 2 <= CW - 8 && ih * 2 <= 36 ? 2f : 1f;
         c.icon.sprite = icon;
         c.icon.rectTransform.sizeDelta = new Vector2(iw * k, ih * k);

@@ -11,7 +11,7 @@ import os
 import numpy as np
 from PIL import Image
 
-from fish_kit import Species, crop, ellipse, finish, grid, icon, line, noise, poly, strip
+from fish_kit import Species, crop, ellipse, erode, finish, grid, icon, line, noise, poly, strip
 
 UI = "Assets/Resources/UI/"
 
@@ -48,8 +48,7 @@ class Clownfish(Species):
 
         def fin(part, mask):
             rim = mask & ~(ellipse(xs, ys, 0, 0, 1, 1))
-            inner = mask.copy()
-            inner[1:-1, 1:-1] = mask[1:-1, 1:-1] & mask[:-2, 1:-1] & mask[2:, 1:-1] & mask[1:-1, :-2] & mask[1:-1, 2:]
+            inner = erode(mask, max(1, self.S // 2))     # black margin: 1 art px at 32 PPU, 2px at HD
             part.paint(mask, BLACK).paint(inner, fin_o)
 
         tail = poly(xs, ys, [(8.5, 9), (2, 3.5), (0.5, 6), (2.5, 11), (0.5, 16), (2, 18.5), (8.5, 13)])
@@ -131,7 +130,7 @@ class Angelfish(Species):
             self.lower.paint(line(xs, ys, x0, 27, x0 - 5, 40, 1) & ~body & ~anal, (230, 234, 240))
         tail = poly(xs, ys, [(10.5, 17), (3, 12), (1.5, 14), (3.5, 20), (1.5, 26), (3, 28), (10.5, 23)])
         self.tail.paint(tail & ~body, FIN)
-        self.tail.paint(tail & ~body & ((xs + ys) % 3 == 0), (180, 186, 200))
+        self.tail.paint(tail & ~body & (((xs + ys) % 3) < 1), (180, 186, 200))
 
 
 # =============================================================================== DISCUS
@@ -157,8 +156,8 @@ class Discus(Species):
         skirt = ellipse(xs, ys, 18.5, 17, 14.5, 14.5) & ~ellipse(xs, ys, 18.5, 17, 12.5, 12.5)
         top = skirt & (ys < 13) & (xs > 7) & (xs < 27)
         bot = skirt & (ys > 21) & (xs > 7) & (xs < 27)
-        self.upper.paint(top, FIN).paint(top & ((xs % 3) == 0), (80, 210, 220))
-        self.lower.paint(bot, FIN).paint(bot & ((xs % 3) == 1), (80, 210, 220))
+        self.upper.paint(top, FIN).paint(top & ((xs % 3) < 1), (80, 210, 220))
+        self.lower.paint(bot, FIN).paint(bot & ((xs % 3 >= 1) & (xs % 3 < 2)), (80, 210, 220))
         tail = poly(xs, ys, [(6.5, 14.5), (1.5, 10.5), (0.5, 12.5), (2, 17), (0.5, 21.5), (1.5, 23.5), (6.5, 19.5)])
         self.tail.paint(tail & ~body, (80, 200, 214))
         self.pect.paint(ellipse(xs, ys, 23, 19, 1.6, 2.2), (150, 240, 240))
@@ -236,7 +235,16 @@ class Pufferfish(Species):
         self.body.paint(body, col)
         belly = body & (rel > 0.62)
         self.body.paint(belly, BELLY)
-        self.body.paint(body & ~belly & (noise(xs // 2, ys // 2, 3) > 0.7), SPOT)       # speckles
+        # round leopard spots of varied size on a jittered grid (anchored to the body, so they stay
+        # put while it swims); at HD they are real round blotches, not square noise cells
+        rng = np.random.RandomState(31 + self.level)
+        spots = np.zeros_like(body)
+        for gy in np.arange(cy - ry, cy + ry, 2.6):
+            for gx in np.arange(cx - rx, cx + rx, 2.9):
+                if rng.rand() < 0.5: continue
+                r = 0.55 + rng.rand() * 0.75
+                spots |= ellipse(xs, ys, gx + rng.rand() * 1.6, gy + rng.rand() * 1.4, r * 1.15, r)
+        self.body.paint(body & ~belly & spots, SPOT)
         self.body.paint(body & ~belly & (noise(xs, ys, 8) > 0.93), SPOT)
         # spikes all round (relaxed: short ones lying back along the body)
         for i, deg in enumerate(np.arange(0, 360, step)):
@@ -253,7 +261,7 @@ class Pufferfish(Species):
         tail = poly(xs, ys, [(tail_x, cy - 2), (tail_x - 5.5, cy - 6), (tail_x - 7, cy - 4), (tail_x - 5.5, cy),
                              (tail_x - 7, cy + 4), (tail_x - 5.5, cy + 6), (tail_x, cy + 2)])
         self.tail.paint(tail & ~body & ~self.tail.m, (210, 158, 70))
-        self.tail.paint(tail & ~body & ((xs + ys) % 3 == 0), (176, 122, 48))
+        self.tail.paint(tail & ~body & (((xs + ys) % 3) < 1), (176, 122, 48))
         if self.level == 0:
             self.upper.paint(ellipse(xs, ys, 13.5, cy - 7.2, 3, 2.2) & (ys < cy - 6) & ~body & ~self.upper.m, (200, 146, 62))
             self.lower.paint(ellipse(xs, ys, 13.5, cy + 7.2, 3, 2.2) & (ys > cy + 6) & ~body & ~self.lower.m, (236, 214, 164))
@@ -278,19 +286,22 @@ def main(only=None):
         folder = sp.name.capitalize()
         out = f"Assets/Art/Fish/{folder}/Swim"
         frames = sp.export(out)
+        S, L = sp.S, sp.line
         Image.fromarray(crop(frames["swim_2"])).save(f"Assets/Art/Fish/{folder}/shop.png")
-        Image.fromarray(icon(frames["swim_2"], sp.outline)).save(UI + f"fish_{sp.name}.png")
-        Image.fromarray(icon(frames["swim_0"], sp.outline, 43, 27)).save(UI + f"fish_{sp.name}_card.png")   # fish card / roster
-        Image.fromarray(icon(frames["swim_0"], sp.outline, 15, 9)).save(UI + f"fish_{sp.name}_mini.png")    # slider knob
+        Image.fromarray(icon(frames["swim_2"], sp.outline, 26 * S, 18 * S, L)).save(UI + f"fish_{sp.name}.png")
+        Image.fromarray(icon(frames["swim_0"], sp.outline, 43 * S, 27 * S, L)).save(UI + f"fish_{sp.name}_card.png")   # fish card / roster
+        Image.fromarray(icon(frames["swim_0"], sp.outline, 15 * S, 9 * S, L)).save(UI + f"fish_{sp.name}_mini.png")    # slider knob
         print(sp.name, "canvas", sp.canvas(), "->", out)
         if cls is Pufferfish:
             puffer_level(1).export(out + "/Half")          # halfway inflated
             puffer_level(2).export(out + "/Puffed")        # the full spiky ball
             print("  half + puffed sets ->", out)
     # goldfish icon for the shop list too, and the FISH tab logo
+    import fish_kit
+    S, L = fish_kit.DETAIL, fish_kit.LINE_HD if fish_kit.DETAIL > 1 else 1
     gold = np.array(Image.open("Assets/Art/Fish/Goldfish/Swim/swim_2.png").convert("RGBA"))
-    Image.fromarray(icon(gold, (78, 40, 27))).save(UI + "fish_goldfish.png")
-    tab = icon(gold, (78, 40, 27), 12, 8)
+    Image.fromarray(icon(gold, (78, 40, 27), 26 * S, 18 * S, L)).save(UI + "fish_goldfish.png")
+    tab = icon(gold, (78, 40, 27), 12 * S, 8 * S, L)
     Image.fromarray(tab).save(UI + "fish_tab.png")
 
 

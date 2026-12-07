@@ -77,7 +77,7 @@ def tidy(rgb, a):
         for y, x in zip(*np.where(holes)):
             nb = [rgb[y + dy, x + dx] for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1))
                   if 0 <= y + dy < H and 0 <= x + dx < W and a[y + dy, x + dx]]
-            rgb[y, x] = nb[0]; a[y, x] = True
+            if nb: rgb[y, x] = nb[0]; a[y, x] = True
     return rgb, a
 
 

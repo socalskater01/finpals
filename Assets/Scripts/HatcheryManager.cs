@@ -309,7 +309,7 @@ public class HatcheryManager : MonoBehaviour
         var set = (w > 50 || h > 40) ? ringLarge : (w > 38 || h > 28) ? ringMedium : ringSmall;
         if (set != null && set.Length > 0) ring.sprite = set[(int)(Time.time * 10f) % set.Length];
         var c = b.center;
-        ring.transform.position = new Vector3(Mathf.Round(c.x * 32f) / 32f, Mathf.Round(c.y * 32f) / 32f, 0f);
+        ring.transform.position = new Vector3(Px.Snap(c.x), Px.Snap(c.y), 0f);
     }
 
     // ================================================================ UI
@@ -421,7 +421,7 @@ public class HatcheryManager : MonoBehaviour
             if (g.sr == null) continue;
             if (g.f == null) { g.sr.enabled = false; continue; }
             var p = g.f.transform.position;
-            g.sr.transform.position = new Vector3(Mathf.Round(p.x * 32f) / 32f, Mathf.Round(p.y * 32f) / 32f, 0f);
+            g.sr.transform.position = new Vector3(Px.Snap(p.x), Px.Snap(p.y), 0f);
         }
     }
 

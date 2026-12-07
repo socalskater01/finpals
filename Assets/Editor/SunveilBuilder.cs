@@ -42,11 +42,11 @@ public static class SunveilBuilder
 
             var sw = root.GetComponent<SwimAnimation>();
             sw.swimFrames = Set("Swim", "swim");
-            sw.tiltUpSmall = Set("Swim", "tilt_u10"); sw.tiltUpBig = Set("Swim", "tilt_u20");
-            sw.tiltDownSmall = Set("Swim", "tilt_d10"); sw.tiltDownBig = Set("Swim", "tilt_d20");
-            sw.turnFrames = Seq("Swim", "turn_in", 3); sw.turnOutFrames = Seq("Swim", "turn_out", 3);
+            // HD (128 PPU): no pre-drawn tilt or far sizes, SwimAnimation rotates and scales at runtime
+            sw.tiltUpSmall = sw.tiltUpBig = sw.tiltDownSmall = sw.tiltDownBig = new Sprite[0];
+            sw.turnFrames = Seq("Swim", "turn_in", 4); sw.turnOutFrames = Seq("Swim", "turn_out", 4);
             sw.turnFor = S("Swim/swim_0");
-            sw.depthSizes = new[] { Frames("Swim/Depth85"), Frames("Swim/Depth70") };
+            sw.depthSizes = new SwimAnimation.FrameSet[0];
 
             var sp = root.GetComponent<FishSpecies>();
             sp.id = "sunveil";
@@ -103,12 +103,4 @@ public static class SunveilBuilder
     static Sprite UI(string n) => AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/UI/" + n + ".png");
     static Sprite[] Seq(string dir, string prefix, int n) => Enumerable.Range(0, n).Select(k => S(dir + "/" + prefix + "_" + k)).ToArray();
     static Sprite[] Set(string dir, string prefix) => Seq(dir, prefix, 8);
-
-    static SwimAnimation.FrameSet Frames(string dir) => new SwimAnimation.FrameSet
-    {
-        swim = Set(dir, "swim"),
-        tiltUpSmall = Set(dir, "tilt_u10"), tiltUpBig = Set(dir, "tilt_u20"),
-        tiltDownSmall = Set(dir, "tilt_d10"), tiltDownBig = Set(dir, "tilt_d20"),
-        turn = Seq(dir, "turn_in", 3), turnOut = Seq(dir, "turn_out", 3),
-    };
 }

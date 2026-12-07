@@ -90,12 +90,12 @@ public class TutorialUI : MonoBehaviour
         // icons, centred in a row, at their own pixel size
         var sprites = new List<Sprite>();
         foreach (var n in pg.icons) { var s = PixelUI.UISprite(n); if (s != null) sprites.Add(s); }
-        float w = 0f; foreach (var s in sprites) w += s.rect.width + 10f;
+        float w = 0f; foreach (var s in sprites) w += Px.ArtW(s) + 10f;
         float x = Mathf.Round((PW - (w - 10f)) * 0.5f);
         foreach (var s in sprites)
         {
-            PixelUI.Icon("i", iconRow, x, Mathf.Round((30 - s.rect.height) * 0.5f), s, Color.white);
-            x += s.rect.width + 10f;
+            PixelUI.Icon("i", iconRow, x, Mathf.Round((30 - Px.ArtH(s)) * 0.5f), s, Color.white);
+            x += Px.ArtW(s) + 10f;
         }
         for (int d = 0; d < dots.Count; d++) dots[d].color = d == page ? PixelUI.LINE : PixelUI.LINE_DIM;
         back.gameObject.SetActive(page > 0);

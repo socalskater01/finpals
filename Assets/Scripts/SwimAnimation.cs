@@ -40,7 +40,7 @@ public class SwimAnimation : MonoBehaviour
     public Sprite[] turnOutFrames;      // turn_out: after the flip the tail catches up (played tightest first)
     public Sprite turnFor;              // the swim frame they were made from: when the swim set is
                                         // swapped (a puffed pufferfish) they no longer fit, so turns flip instantly
-    public float turnFrameTime = 0.05f;      // 3 frames each way: ~0.3 s for a whole turn
+    public float turnFrameTime = 0.05f;      // 4 frames each way: ~0.4 s for a whole turn
 
     [System.Serializable]
     public class FrameSet
@@ -51,6 +51,13 @@ public class SwimAnimation : MonoBehaviour
     [Header("Smaller pre-drawn copies for swimming further back (FishDepth picks the size)")]
     public FrameSet[] depthSizes;       // [0] = a bit smaller, [1] = smaller still (clean outlines, no scaling)
     [HideInInspector] public int sizeLevel;   // 0 = full size, 1.. = depthSizes[sizeLevel - 1]
+    // HD art (128 PPU) has no pre-drawn depth copies: the fish is scaled to these steps instead
+    // (stepped, and pixel-snapped, so the sampling never crawls while it swims).
+    public static readonly float[] DepthScales = { 1f, 0.85f, 0.70f };
+    bool RuntimeDepth => depthSizes == null || depthSizes.Length == 0;
+    [HideInInspector] public bool noTilt;   // round fish (puffed puffer): no runtime tilt
+    bool RuntimeTilt => tiltUpSmall == null || tiltUpSmall.Length == 0;
+    float writtenY = float.NaN, baseY = 1f;
 
     [Header("Moving parts (rig mode — only used if parts are assigned)")]
     public Part tail;
@@ -69,9 +76,24 @@ public class SwimAnimation : MonoBehaviour
     public float minScale = 0.45f;
     public float maxScale = 1.5f;
 
+    // Fluid motion, modelled on real fish:
+    //  * tail-beat RATE follows speed (Strouhal scaling: faster = quicker beats, not bigger ones)
+    //  * BURST-AND-COAST: speeding up = brisk beats, slowing down = a glide with the tail nearly still
+    //  * the nose eases into climbs/dives with a damped spring (no constant-rate tilt)
+    //  * quick fish whip round in a turn, slow fish turn lazily
+    //  * depth size changes ease over a moment instead of popping between steps
+    [Header("Fluid motion")]
+    public float burstGain = 0.7f;      // extra beat rate while accelerating
+    public float coastRate = 0.6f;      // beat rate while finishing a stroke before a glide
+    public float accelRef = 0.35f;      // units/s^2 that counts as a full burst (the brain eases speed gently)
+    public float tiltSmoothTime = 0.22f;
+    public float depthEaseTime = 0.45f;
+    public float turnNear = 0.05f;      // mid-turn swell (the head comes toward the viewer)
+
     SpriteRenderer body;
     Vector3 lastPos;
     float vel, vxSmoothed, vySmoothed, phaseOffset, faceHoldT, animT;
+    float accel, lastVel, beat = 1f, tiltVel, depthShown = 1f, depthVel;
     int frameOffset;
     float facingHint; bool hasHint;
     bool facingRight = true;   // the facing we WANT
@@ -110,9 +132,11 @@ public class SwimAnimation : MonoBehaviour
         float dt = Mathf.Max(1e-4f, Time.deltaTime);
         Vector3 pos = transform.position;
         Vector3 d = pos - lastPos; lastPos = pos;
-        vel = Mathf.Lerp(vel, d.magnitude / dt, 0.25f);
-        vxSmoothed = Mathf.Lerp(vxSmoothed, d.x / dt, 0.2f);
-        vySmoothed = Mathf.Lerp(vySmoothed, d.y / dt, 0.12f);
+        // frame-rate independent smoothing (same feel at 30, 60 or 120 fps)
+        vel = Mathf.Lerp(vel, d.magnitude / dt, Ease(0.06f, dt));
+        vxSmoothed = Mathf.Lerp(vxSmoothed, d.x / dt, Ease(0.08f, dt));
+        vySmoothed = Mathf.Lerp(vySmoothed, d.y / dt, Ease(0.14f, dt));
+        accel = Mathf.Lerp(accel, (vel - lastVel) / dt, Ease(0.12f, dt)); lastVel = vel;
 
         // Facing with a deadzone AND a minimum hold time: the fish only turns on a real
         // sustained horizontal move, and never more than once per minFlipInterval — so two
@@ -139,7 +163,9 @@ public class SwimAnimation : MonoBehaviour
             if (turnStep >= 0)
             {
                 turnClock += dt;
-                while (turnClock >= turnFrameTime) { turnClock -= turnFrameTime; turnStep++; }
+                // a fish already moving briskly whips round; a slow one turns lazily
+                float ft = turnFrameTime / Mathf.Clamp(vel / Mathf.Max(0.01f, cruiseSpeed), 0.75f, 1.35f);
+                while (turnClock >= ft) { turnClock -= ft; turnStep++; }
                 if (turnStep >= turnSet.Length * 2) turnStep = -1;
                 else if (turnStep >= turnSet.Length) shownRight = facingRight;
             }
@@ -155,7 +181,22 @@ public class SwimAnimation : MonoBehaviour
             squash = Mathf.Max(0.08f, Mathf.Abs(Mathf.Cos(turnT * Mathf.PI)));
         }
         var ls = transform.localScale;       // uniform-scaled fish (fry are 0.6): width follows height
-        transform.localScale = new Vector3(Mathf.Abs(ls.y) * squash, ls.y, ls.z);
+        // runtime depth size: someone else setting the scale (fry growing) sets a new base
+        if (float.IsNaN(writtenY) || Mathf.Abs(ls.y - writtenY) > 1e-4f) baseY = ls.y;
+        float target = RuntimeDepth ? DepthScales[Mathf.Clamp(sizeLevel, 0, DepthScales.Length - 1)] : 1f;
+        if (float.IsNaN(writtenY)) depthShown = target;   // first frame: start at the right size
+        depthShown = Mathf.SmoothDamp(depthShown, target, ref depthVel, depthEaseTime, Mathf.Infinity, dt);
+        if (Mathf.Abs(depthShown - target) < 0.002f) { depthShown = target; depthVel = 0f; }   // settle exactly on the step
+        // 3D turn: the head swings toward the glass, so the fish swells a touch mid-turn
+        float near = 1f;
+        if (turnStep >= 0 && turnSet != null)
+        {
+            float prog = (turnStep + Mathf.Clamp01(turnClock / Mathf.Max(1e-3f, turnFrameTime))) / (turnSet.Length * 2f);
+            near = 1f + turnNear * Mathf.Sin(Mathf.Clamp01(prog) * Mathf.PI);
+        }
+        float y = baseY * depthShown * near;
+        transform.localScale = new Vector3(Mathf.Abs(y) * squash, y, ls.z);
+        writtenY = y;
 
         bool flip = !shownRight;
         if (body != null) body.flipX = flip;
@@ -165,7 +206,18 @@ public class SwimAnimation : MonoBehaviour
         // Accumulate the sway phase (never multiply absolute Time.time by the fluctuating
         // speed factor — that makes the sine argument jump many radians when speed wobbles,
         // which snaps the fins around). animT advances by a speed-scaled dt each frame.
-        animT += dt * Mathf.Clamp(sf, 0.4f, 1.5f);
+        // burst-and-coast: brisk beats while accelerating, a near-still glide while slowing
+        float a01 = Mathf.Clamp(accel / Mathf.Max(0.01f, accelRef), -1f, 1f);
+        // (rate floor 0.8: even a resting fish keeps sculling, so the cycle never drops to a
+        //  slideshow; at 8 frames a cycle that is ~5.5 frames/s idle, ~8 cruising, ~12 bursting)
+        float want = Mathf.Lerp(0.8f, 1.35f, Mathf.InverseLerp(0.2f, 1.3f, sf)) * (a01 >= 0f ? 1f + burstGain * a01 : Mathf.Lerp(1f, coastRate, -a01));
+        beat = Mathf.Lerp(beat, want, Ease(0.25f, dt));
+        // GLIDE: slowing down while still moving -> finish the stroke, then hold the straight-tail
+        // frame (0 or n/2 of the cycle) and coast until it speeds up again
+        int nSwim = swimFrames != null ? swimFrames.Length : 0;
+        bool glide = a01 < -0.35f && sf > 0.3f && turnStep < 0 && nSwim >= 4 && nSwim % 2 == 0;
+        int fNow = ((int)(animT * frameFps) + frameOffset) % Mathf.Max(1, nSwim);
+        if (!(glide && fNow % (nSwim / 2) == 0)) animT += dt * beat;
         // No explicit tilt this frame (e.g. nibbling)? Angle the nose along the swim direction:
         // climbing = nose up, diving = nose down, scaled by how fast it's actually moving.
         if (!hasTilt && headingTilt)
@@ -179,8 +231,16 @@ public class SwimAnimation : MonoBehaviour
                 hasTilt = true;
             }
         }
-        tilt = Mathf.MoveTowards(tilt, hasTilt ? tiltTarget : 0f, tiltSpeed * dt);
+        // damped spring toward the wanted pitch: eases in and settles, never a constant-rate swing
+        tilt = Mathf.SmoothDamp(tilt, hasTilt ? tiltTarget : 0f, ref tiltVel, tiltSmoothTime, tiltSpeed * 1.5f, dt);
         hasTilt = false;
+        // HD art has no pre-drawn tilted copies: the whole fish turns its nose instead (smoothly;
+        // at 128 PPU a rotated sprite stays clean). Mirrored so nose-up stays nose-up facing left.
+        if (RuntimeTilt)
+        {
+            float shown = turnStep >= 0 || noTilt ? 0f : Mathf.Clamp(tilt, -2f * tiltStep, 2f * tiltStep);
+            transform.localRotation = Quaternion.Euler(0f, 0f, shownRight ? shown : -shown);
+        }
         // Snap to a pre-drawn level with hysteresis + a minimum hold, so a fish hovering near a
         // boundary doesn't flick between frame sets (reads as twitch).
         levelHoldT += dt;
@@ -205,6 +265,9 @@ public class SwimAnimation : MonoBehaviour
         Drive(dorsal, sf, dir, flip);
         Drive(pectoral, sf, dir, flip);
     }
+
+    // exponential smoothing factor for a time constant tau (seconds)
+    static float Ease(float tau, float dt) => 1f - Mathf.Exp(-dt / Mathf.Max(1e-4f, tau));
 
     // Turnaround frames for the current size, or null (then turns are an instant flip).
     Sprite[] TurnSet(out Sprite[] outFrames)

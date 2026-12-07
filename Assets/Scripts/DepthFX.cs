@@ -272,7 +272,7 @@ public class DepthFX : MonoBehaviour
         for (int i = 0; i < shadowSprites.Length; i++)
         {
             if (shadowSprites[i] == null) continue;
-            float d = Mathf.Abs(shadowSprites[i].rect.width - widthPx);
+            float d = Mathf.Abs(Px.ArtW(shadowSprites[i]) - widthPx);
             if (d < bestD) { bestD = d; best = i; }
         }
         return best;

@@ -74,7 +74,7 @@ public class TaskToast : MonoBehaviour
         const float PAD = 10, H1 = 17, LINE = 12;
         float screenW = ((RectTransform)ownedCanvas.transform).rect.width;
         float maxW = Mathf.Max(160f, Mathf.Min(360f, screenW - 16f));
-        float iconW = reward && icon.sprite != null ? icon.sprite.rect.width : 0f;
+        float iconW = reward && icon.sprite != null ? Px.ArtW(icon.sprite) : 0f;
         amountText.horizontalOverflow = HorizontalWrapMode.Overflow;
         float rewardW = reward ? 4f + iconW + 2f + Mathf.Ceil(amountText.preferredWidth) : 0f;
 

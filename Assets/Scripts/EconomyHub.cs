@@ -85,7 +85,7 @@ public class EconomyHub : MonoBehaviour
     public const float FloorY = -4.06f;                 // where props stand on the sand
     public const string Layer = "Plants";              // same sorting layer as the props
 
-    public static float Snap(float v) => Mathf.Round(v * 32f) / 32f;      // whole art pixels
+    public static float Snap(float v) => Px.Snap(v);      // whole world pixels (128 PPU)
 
     public static Sprite Art(string name) => Resources.Load<Sprite>("Economy/" + name);
 

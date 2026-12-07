@@ -298,8 +298,8 @@ public class FishCosmeticFX : MonoBehaviour
         var sprites = new List<Sprite>();
         foreach (var n in art) { var s = Art("p_", n); if (s != null) sprites.Add(s); }
         float px = 7f;
-        if (sprites.Count > 0) px = Mathf.Max(sprites[0].rect.width, sprites[0].rect.height);
-        if (randomFrame) { px = 1f; foreach (var s in sprites) px = Mathf.Max(px, Mathf.Max(s.rect.width, s.rect.height)); }
+        if (sprites.Count > 0) px = Mathf.Max(Px.ArtW(sprites[0]), Px.ArtH(sprites[0]));
+        if (randomFrame) { px = 1f; foreach (var s in sprites) px = Mathf.Max(px, Mathf.Max(Px.ArtW(s), Px.ArtH(s))); }
 
         var main = ps.main;
         main.loop = true; main.playOnAwake = false;
@@ -623,7 +623,7 @@ public class FishCosmeticFX : MonoBehaviour
         if (topperGo.activeSelf != show) topperGo.SetActive(show);
         if (!show) return;
         if (topperGo.transform.parent != parent) { topperGo.transform.SetParent(parent, false); topperPlaced = false; }
-        var head = HeadTop() + new Vector3(0f, (topperSr.sprite != null ? topperSr.sprite.rect.height * 0.5f : 3f) * PX + 1f * PX, 0f);
+        var head = HeadTop() + new Vector3(0f, (topperSr.sprite != null ? Px.ArtH(topperSr.sprite) * 0.5f : 3f) * PX + 1f * PX, 0f);
         // ease toward the head so swim frames (fins up / down) don't make it jitter
         topperLocal = topperPlaced ? Vector3.Lerp(topperLocal, head, Mathf.Clamp01(dt * 5f)) : head;
         topperPlaced = true;
@@ -684,7 +684,7 @@ public class FishCosmeticFX : MonoBehaviour
         if (!show) return;
         if (bubbleGo.transform.parent != parent) bubbleGo.transform.SetParent(parent, false);
         // beside the topper (if any), just above the head; pops up a few pixels, then drifts up slowly
-        float h = bubbleSr.sprite != null ? bubbleSr.sprite.rect.height : 9f;
+        float h = bubbleSr.sprite != null ? Px.ArtH(bubbleSr.sprite) : 9f;
         float rise = Mathf.Round(Mathf.Min(bubbleAge / 0.2f, 1f) * 2f + bubbleAge * 1.5f);
         bool topped = topperGo != null && topperGo.activeSelf;
         bubbleGo.transform.localPosition = HeadTop() + new Vector3((topped ? 0.34f : 0.2f) * facing, (h * 0.5f + 1f + rise) * PX, 0f);

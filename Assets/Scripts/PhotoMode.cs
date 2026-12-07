@@ -378,7 +378,7 @@ public class PhotoMode : MonoBehaviour
     void Sticker(Sprite s, float ax, float ay, float x, float y)
     {
         if (s == null) return;
-        var rt = Anchored("Sticker", ax, ay, x, y, s.rect.width * 2, s.rect.height * 2, Color.white);
+        var rt = Anchored("Sticker", ax, ay, x, y, Px.ArtW(s) * 2, Px.ArtH(s) * 2, Color.white);
         rt.pivot = new Vector2(0.5f, 0.5f);
         rt.GetComponent<Image>().sprite = s;
     }

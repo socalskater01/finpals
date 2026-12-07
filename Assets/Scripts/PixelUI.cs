@@ -107,7 +107,7 @@ public static class PixelUI
 
     public static Image Icon(string name, Transform parent, float x, float y, Sprite s, Color tint)
     {
-        float w = s != null ? s.rect.width : 9, h = s != null ? s.rect.height : 9;
+        float w = s != null ? Px.ArtW(s) : 9, h = s != null ? Px.ArtH(s) : 9;
         var im = Fill(name, parent, x, y, w, h, tint);
         im.sprite = s;
         if (s != null && (s == UISprite("shell") || s == UISprite("pearl")))
@@ -205,7 +205,7 @@ public static class PixelUI
         }
         var tex = new Texture2D((int)r.width, (int)r.height, TextureFormat.RGBA32, false) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
         tex.SetPixels(src); tex.Apply();
-        var spr = Sprite.Create(tex, new UnityEngine.Rect(0, 0, r.width, r.height), new Vector2(0.5f, 0.5f), 32f);
+        var spr = Sprite.Create(tex, new UnityEngine.Rect(0, 0, r.width, r.height), new Vector2(0.5f, 0.5f), baseSprite.pixelsPerUnit);
         fishIcons[key] = spr;
         return spr;
     }

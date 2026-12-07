@@ -16,6 +16,8 @@ from PIL import Image
 
 PUPIL = np.array([22, 12, 10])
 SS = 8
+DETAIL = 4          # HD: species are painted on a DETAIL x finer grid (32 PPU art box -> 128 PPU sprites)
+LINE_HD = 2         # outline thickness (px) for HD sprites
 TILTS = {"u10": 10, "u20": 20, "d10": -10, "d20": -20}
 
 
@@ -53,6 +55,10 @@ def line(xs, ys, x0, y0, x1, y1, width=1.0):
 
 
 def noise(xs, ys, seed=0.0):
+    # HD grids pass fractional art coords: speckle is quantised to half an art pixel (2px dots at
+    # 4x) so a spot is still a spot, not single-pixel static
+    if np.asarray(xs).dtype.kind == "f":
+        xs, ys = np.floor(np.asarray(xs) * 2 + 1e-6) / 2, np.floor(np.asarray(ys) * 2 + 1e-6) / 2
     return (np.sin(xs * 12.9898 + ys * 78.233 + seed) * 43758.5453) % 1.0
 
 
@@ -73,9 +79,16 @@ class Part:
 
 
 # ------------------------------------------------------------------ pixel ops
-def outline_of(a):
+def outline_of(a, n=1):
     dil = a.copy()
-    dil[1:, :] |= a[:-1, :]; dil[:-1, :] |= a[1:, :]; dil[:, 1:] |= a[:, :-1]; dil[:, :-1] |= a[:, 1:]
+    for i in range(n):
+        d = dil.copy()
+        d[1:, :] |= dil[:-1, :]; d[:-1, :] |= dil[1:, :]; d[:, 1:] |= dil[:, :-1]; d[:, :-1] |= dil[:, 1:]
+        if i == n - 1 and n > 1:                     # round the outer corners of a thick line
+            d2 = dil.copy()
+            d2[1:, 1:] |= dil[:-1, :-1]; d2[:-1, :-1] |= dil[1:, 1:]; d2[1:, :-1] |= dil[:-1, 1:]; d2[:-1, 1:] |= dil[1:, :-1]
+            d = d & (d2 | dil)
+        dil = d
     return dil & ~a
 
 
@@ -102,8 +115,8 @@ def tidy(rgb, a):
     return rgb, a
 
 
-def finish(rgb, a, outline_col):
-    ol = outline_of(a)
+def finish(rgb, a, outline_col, line=1):
+    ol = outline_of(a, line)
     out = np.zeros(a.shape + (4,), np.uint8)
     out[a, :3] = rgb[a]
     out[ol, :3] = outline_col
@@ -116,6 +129,15 @@ def strip(img, outline_col):
     a = img[..., 3] > 0
     a &= ~(np.abs(rgb - np.array(outline_col)).sum(-1) == 0)
     return rgb, a
+
+
+def erode(m, n=1):
+    for _ in range(n):
+        e = m.copy()
+        e[1:-1, 1:-1] = m[1:-1, 1:-1] & m[:-2, 1:-1] & m[2:, 1:-1] & m[1:-1, :-2] & m[1:-1, 2:]
+        e[0, :] = e[-1, :] = False; e[:, 0] = e[:, -1] = False
+        m = e
+    return m
 
 
 def resample(rgb, a, OW, OH, deg=0.0, scale=1.0):
@@ -150,7 +172,13 @@ def odd(n):
 
 # ------------------------------------------------------------------ the species pipeline
 class Species:
-    """Subclass and fill in draw(). Coordinates: art box (W x H), x right, y down, facing right."""
+    """Subclass and fill in draw(). Coordinates: art box (W x H), x right, y down, facing right.
+
+    HD: the art box is sampled on a DETAIL x finer grid. self.xs / self.ys hold ART coordinates
+    (floats at HD, so every ellipse/poly/line in draw() is simply evaluated more finely), and all
+    motion (tail swing, fin lean, flap) is worked out in art units and placed on the fine grid, so
+    animation moves in 1/DETAIL art-pixel steps. Legacy detail=1 reproduces the old 32 PPU art.
+    """
     name = "fish"
     W, H = 36, 24
     PAD = 3
@@ -161,69 +189,158 @@ class Species:
     tail_amp, fin_amp, low_amp = 1.6, 1.2, 1.2
     flow = 0.0                      # >0: fins ripple along their length (long flowing fins)
     pect_flap = 1                   # pectoral fin flap (pixels)
+    detail = None                   # grid factor; None = module DETAIL
+    pupil_r = 1.05                  # HD pupil radius / ring width (art px)
+    ring_w = 0.8
 
     def __init__(self):
-        self.xs, self.ys = grid(self.H, self.W)
-        self.body, self.tail, self.upper, self.lower, self.pect = (Part(self.H, self.W) for _ in range(5))
+        self.S = S = int(self.detail if self.detail is not None else DETAIL)
+        iy, ix = np.mgrid[0:self.H * S, 0:self.W * S]
+        self.ix, self.iy = ix, iy                    # integer pixel indices (for dithers / checkers)
+        if S == 1:
+            self.xs, self.ys = ix, iy
+        else:
+            self.xs, self.ys = (ix + 0.5) / S - 0.5, (iy + 0.5) / S - 0.5
+        self.body, self.tail, self.upper, self.lower, self.pect = (Part(self.H * S, self.W * S) for _ in range(5))
         self.draw()
+
+    @property
+    def line(self):
+        return 1 if self.S == 1 else LINE_HD
 
     def draw(self):
         raise NotImplementedError
 
     # ---- frames
     def canvas(self):
-        return odd(self.W + 2 * self.PAD), odd(self.H + 2 * self.PAD)
+        S = self.S
+        return odd(self.W * S + 2 * self.PAD * S), odd(self.H * S + 2 * self.PAD * S)
 
     def frame(self, k, n=8):
         CW, CH = self.canvas()
-        P = self.PAD
+        S = self.S
+        P = self.PAD * S
         p = 2 * math.pi * k / n
         tt = self.tail_amp * math.sin(p)
         ft = self.fin_amp * math.sin(p - 1.0)
         lt = self.low_amp * math.sin(p - 2.0)
-        flap = int(round(self.pect_flap * math.sin(2 * p)))
+        flap = self.pect_flap * math.sin(2 * p)
         rgb = np.zeros((CH, CW, 3), int)
         a = np.zeros((CH, CW), bool)
+        kind = np.zeros((CH, CW), np.int8)          # 1 body, 2 fins (HD finishing)
         J = self.tail_joint
         tl = max(J, 1)
         up_base = self.upper_base()
         lo_base = self.lower_base()
-
-        def put(part, fdx, fdy, under):
-            for y, x in zip(*np.where(part.m)):
-                nx, ny = x + fdx(x, y) + P, y + fdy(x, y) + P
-                if not (0 <= nx < CW and 0 <= ny < CH):
-                    continue
-                if under and a[ny, nx]:
-                    continue
-                rgb[ny, nx] = part.rgb[y, x]
-                a[ny, nx] = True
-
+        pivot = self.pect_pivot()
+        xs, ys = self.xs, self.ys
         fl = self.flow
-        put(self.body, lambda x, y: 0, lambda x, y: 0, False)
-        put(self.tail, lambda x, y: 0,
-            lambda x, y: -int(round(tt * ((J - x) / tl) ** 1.15 + fl * math.sin(p * 1.0 - (J - x) * 0.35) * (J - x) / tl)), True)
-        put(self.upper, lambda x, y: -int(round(ft * max(up_base - y, 0) / max(up_base, 1) + fl * math.sin(p - x * 0.3) * max(up_base - y, 0) / max(up_base, 1))),
-            lambda x, y: 0, True)
-        put(self.lower, lambda x, y: -int(round(lt * max(y - lo_base, 0) / max(self.H - 1 - lo_base, 1) + fl * math.sin(p - x * 0.3 - 1) * max(y - lo_base, 0) / max(self.H - 1 - lo_base, 1))),
-            lambda x, y: 0, True)
-        put(self.pect, lambda x, y: 0, lambda x, y: flap if y > self.pect_pivot() else 0, False)
+
+        def put(part, fdx, fdy, under, kid=2):
+            yy, xx = np.where(part.m)
+            if not len(yy): return
+            X, Y = xs[yy, xx].astype(float), ys[yy, xx].astype(float)        # art coords
+            nx = xx + np.round(fdx(X, Y) * S).astype(int) + P
+            ny = yy + np.round(fdy(X, Y) * S).astype(int) + P
+            ok = (nx >= 0) & (nx < CW) & (ny >= 0) & (ny < CH)
+            nx, ny, col = nx[ok], ny[ok], part.rgb[yy[ok], xx[ok]]
+            if under:
+                free = ~a[ny, nx]
+                nx, ny, col = nx[free], ny[free], col[free]
+            rgb[ny, nx] = col
+            a[ny, nx] = True
+            kind[ny, nx] = kid
+
+        def q(v):                                   # legacy art moved in whole pixels
+            return np.round(v) if S == 1 else v
+
+        Z = lambda X, Y: np.zeros_like(X)
+        put(self.body, Z, Z, False, 1)
+        put(self.tail, Z, lambda X, Y: -q(tt * np.clip((J - X) / tl, 0, None) ** 1.15
+                                           + fl * np.sin(p * 1.0 - (J - X) * 0.35) * np.clip(J - X, 0, None) / tl), True)
+        put(self.upper, lambda X, Y: -q(ft * np.maximum(up_base - Y, 0) / max(up_base, 1)
+                                         + fl * np.sin(p - X * 0.3) * np.maximum(up_base - Y, 0) / max(up_base, 1)), Z, True)
+        put(self.lower, lambda X, Y: -q(lt * np.maximum(Y - lo_base, 0) / max(self.H - 1 - lo_base, 1)
+                                         + fl * np.sin(p - X * 0.3 - 1) * np.maximum(Y - lo_base, 0) / max(self.H - 1 - lo_base, 1)), Z, True)
+        put(self.pect, Z, lambda X, Y: np.where(Y > pivot, q(flap), 0.0), False)
+        if S > 1:
+            rgb = self.hd_finish(rgb, a, kind)
         self.stamp_eye(rgb, a, P, P)
         rgb, a = tidy(rgb, a)
         self.stamp_eye(rgb, a, P, P)
-        return finish(rgb, a, self.outline)
+        return finish(rgb, a, self.outline, self.line)
+
+    # ---- HD finishing: the extra detail 4x buys (same look, more light and texture)
+    volume = 1.0                    # body roundness shading strength (0 = keep the flat paint)
+    scales = 0.55                   # scale-arc texture strength
+    shine = 1.0                     # bright band along the upper flank
+    fin_light = 1.0                 # lit fin edges (0 for species that key fin alpha off exact colours)
+
+    def hd_finish(self, rgb, a, kind):
+        S = self.S
+        h, w = a.shape
+        rgb = rgb.astype(float)
+        bay = np.tile((np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) + 0.5) / 16, (h // 4 + 1, w // 4 + 1))[:h, :w]
+        body = (kind == 1) & a
+        f = np.ones((h, w))
+        if body.any():
+            # per column: where am I between the body's top and bottom edge (0 top .. 1 belly)
+            Y = np.arange(h)[:, None].repeat(w, 1).astype(float)
+            top = np.where(body, Y, np.inf).min(0); bot = np.where(body, Y, -np.inf).max(0)
+            span = np.maximum(bot - top, 1)
+            d = np.clip((Y - top) / span, 0, 1)
+            cols = np.where(body.any(0))[0]
+            x0, x1 = cols.min(), cols.max()
+            u = np.clip((np.arange(w)[None, :] - x0) / max(1, x1 - x0), 0, 1).repeat(h, 0)
+            vol = np.where(d < 0.08, 1.06, np.where(d < 0.42, 1.0 + 0.16 * self.shine * np.exp(-((d - 0.24) / 0.11) ** 2),
+                           1.0 - 0.30 * np.clip((d - 0.42) / 0.58, 0, 1) ** 1.4))
+            vol = 1 + (vol - 1) * self.volume
+            vol -= np.clip(0.18 - u, 0, None) * 0.6 * self.volume            # tail end turns away
+            # scale arcs: rows of little "u" arcs, offset every row (pitch ~1 art px)
+            Yp, Xp = np.mgrid[0:h, 0:w]
+            pit = max(3, S)
+            row = Yp // pit
+            sx = (Xp + (row % 2) * (pit // 2)) % pit
+            sy = Yp % pit
+            arc = (sy == pit - 1) & (sx > 0) & (sx < pit - 1) | ((sx == 0) & (sy >= pit // 2))
+            sc = np.where(arc & (d > 0.12) & (d < 0.9) & (u > 0.18) & (u < 0.82), -0.07 * self.scales, 0.0)
+            f = np.where(body, vol + sc, f)
+            # rim light just under the top outline, reflected light on the belly edge
+            up = np.zeros_like(body); up[S:, :] = ~a[:-S, :]
+            dn = np.zeros_like(body); dn[:-S, :] = ~a[S:, :]
+            f = np.where(body & up, f * 1.08, f)
+            f = np.where(body & dn & (d > 0.85), f * 1.10, f)
+        fins = (kind == 2) & a
+        if fins.any() and self.fin_light > 0:
+            # fins: a soft light at the outer edge, slightly deeper toward the body
+            edge = np.zeros_like(fins)
+            for dy, dx in ((-S, 0), (S, 0), (0, -S), (0, S)):
+                sh = np.zeros_like(a); 
+                ys0, ys1 = max(0, dy), h + min(0, dy); xs0, xs1 = max(0, dx), w + min(0, dx)
+                sh[ys0:ys1, xs0:xs1] = ~a[ys0 - dy:ys1 - dy, xs0 - dx:xs1 - dx]
+                edge |= sh
+            f = np.where(fins & edge, f * (1 + 0.07 * self.fin_light), f)
+        # quantise the light into 5% steps with an ordered dither: smooth, but still pixel art
+        step = 0.05
+        fq = 1 + np.floor((f - 1) / step + bay) * step
+        out = np.clip(rgb * fq[..., None], 0, 255)
+        return np.where(a[..., None], out, rgb).astype(int)
+
+    def _rows(self, m):
+        return self.ys[:, 0][np.where(m.any(1))[0]]
 
     def upper_base(self):
-        ys = np.where(self.body.m.any(1))[0]
-        return int(ys.min()) + 1
+        r = self._rows(self.body.m)
+        return int(r.min()) + 1 if self.S == 1 else float(r.min()) + 1
 
     def lower_base(self):
-        ys = np.where(self.body.m.any(1))[0]
-        return int(ys.max()) - 1
+        r = self._rows(self.body.m)
+        return int(r.max()) - 1 if self.S == 1 else float(r.max()) - 1
 
     def pect_pivot(self):
-        ys = np.where(self.pect.m.any(1))[0]
-        return int(ys.min()) if len(ys) else 0
+        r = self._rows(self.pect.m)
+        if not len(r): return 0
+        return int(r.min()) if self.S == 1 else float(r.min())
 
     def eye_pixels(self):
         ex, ey = self.eye
@@ -233,22 +350,47 @@ class Species:
         return pupil, ring
 
     def stamp_eye(self, rgb, a, ox, oy):
-        pupil, ring = self.eye_pixels()
-        for (x, y) in ring:
-            if a[y + oy, x + ox]: rgb[y + oy, x + ox] = self.eye_ring
-        for (x, y) in pupil:
-            rgb[y + oy, x + ox] = PUPIL; a[y + oy, x + ox] = True
+        if self.S == 1:
+            pupil, ring = self.eye_pixels()
+            for (x, y) in ring:
+                if a[y + oy, x + ox]: rgb[y + oy, x + ox] = self.eye_ring
+            for (x, y) in pupil:
+                rgb[y + oy, x + ox] = PUPIL; a[y + oy, x + ox] = True
+            return
+        # HD: a round pupil in a soft ring, with a catch-light toward the front
+        S = self.S
+        cx, cy = (self.eye[0] + 1) * S + ox, (self.eye[1] + 1) * S + oy     # pupil centre (pixel corners)
+        h, w = a.shape
+        Y, X = np.mgrid[0:h, 0:w]
+        d = np.hypot(X + 0.5 - cx, Y + 0.5 - cy)
+        rp, rr = self.pupil_r * S, (self.pupil_r + self.ring_w) * S
+        ring = (d <= rr) & (d > rp) & a
+        rgb[ring] = self.eye_ring
+        pup = d <= rp
+        rgb[pup] = PUPIL; a[pup] = True
+        hx, hy = cx + 0.35 * S, cy - 0.35 * S                                  # catch-light (front, up)
+        hl = (np.hypot(X + 0.5 - hx, Y + 0.5 - hy) <= max(1.0, 0.32 * S)) & pup
+        rgb[hl] = (255, 252, 240)
 
     # ---- all the sets
     def export(self, out_dir):
         os.makedirs(out_dir, exist_ok=True)
+        frames = {}
+        for k in range(8):
+            frames[f"swim_{k}"] = self.frame(k)
+        if self.S > 1:
+            # HD: tilt and depth sizes are done at runtime (SwimAnimation rotates / scales), so only
+            # the swim cycle is drawn; old tilt/depth files are removed so nothing stale lingers
+            for n, img in frames.items():
+                Image.fromarray(img).save(os.path.join(out_dir, n + ".png"))
+            for old in os.listdir(out_dir):
+                if old.startswith("tilt_") and old.endswith(".png"):
+                    os.remove(os.path.join(out_dir, old))
+            return frames
         CW, CH = self.canvas()
         t = math.radians(20)
         TW = odd(int(math.ceil(CW * math.cos(t) + CH * math.sin(t))) + 2)
         TH = odd(int(math.ceil(CW * math.sin(t) + CH * math.cos(t))) + 2)
-        frames = {}
-        for k in range(8):
-            frames[f"swim_{k}"] = self.frame(k)
         # tilts: rotate the eyeless fill, then stamp the eye back unrotated at its rotated spot
         pupil, ring = self.eye_pixels()
         ecx, ecy = self.eye[0] + 1 + self.PAD, self.eye[1] + 1 + self.PAD      # pupil centre (pixel corners)
@@ -305,7 +447,7 @@ def shrink(img, s, outline_col):
     return finish(r_rgb, r_a, outline_col)
 
 
-def icon(img, outline_col, W=26, H=18):
+def icon(img, outline_col, W=26, H=18, line=1):
     """Small shop icon from a swim frame."""
     rgb, a = strip(img, outline_col)
     ys, xs = np.where(a)
@@ -313,7 +455,7 @@ def icon(img, outline_col, W=26, H=18):
     s = min(1.0, (W - 2) / a.shape[1], (H - 2) / a.shape[0])     # never enlarge (stays pixel-exact)
     r_rgb, r_a = resample(rgb, a, W, H, 0.0, s)
     r_rgb, r_a = tidy(r_rgb, r_a)
-    return finish(r_rgb, r_a, outline_col)
+    return finish(r_rgb, r_a, outline_col, line)
 
 
 def crop(img):

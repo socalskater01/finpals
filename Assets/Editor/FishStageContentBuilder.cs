@@ -17,6 +17,9 @@ public static class FishStageContentBuilder
     public static void Build()
     {
         if(EditorApplication.isPlayingOrWillChangePlaymode)throw new Exception("Use Edit mode");
+        // the atlases are rewritten in place: release loaded copies first, or Windows refuses the
+        // write (IO error 1224, file is memory-mapped) and metas can come out half-written
+        EditorUtility.UnloadUnusedAssetsImmediate();System.GC.Collect();
         Directory.CreateDirectory(Root);Directory.CreateDirectory("TrainingRuns/Phase12D");
         try
         {

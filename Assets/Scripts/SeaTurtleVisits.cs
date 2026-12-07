@@ -92,7 +92,7 @@ public class SeaTurtleVisits : MonoBehaviour
         var p = turtle.transform.position;
         float x = p.x + dir * speed * (1f + surge) * dt;
         float y = y0 + Mathf.Sin(t * 0.5f) * 0.25f;
-        turtle.transform.position = new Vector3(x, Mathf.Round(y * 32f) / 32f, 0f);
+        turtle.transform.position = new Vector3(x, Px.Snap(y), 0f);
 
         var cam = Camera.main;
         Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);

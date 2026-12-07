@@ -20,7 +20,7 @@ public static class Rewards
         RectTransformUtility.ScreenPointToLocalPointInRectangle(crt, screen, null, out var local);
         var sprite = PixelUI.UISprite(icon);
         string txt = "+" + amount;
-        float iw = sprite != null ? sprite.rect.width : 9, ih = sprite != null ? sprite.rect.height : 9;
+        float iw = sprite != null ? Px.ArtW(sprite) : 9, ih = sprite != null ? Px.ArtH(sprite) : 9;
         float w = iw + 2 + txt.Length * 6;
         var go = new GameObject("Popup", typeof(RectTransform), typeof(CanvasGroup));
         go.transform.SetParent(crt, false);

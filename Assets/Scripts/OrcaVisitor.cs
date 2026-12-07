@@ -128,7 +128,7 @@ public class OrcaVisitor : MonoBehaviour, ICritter
         tiltShown = Mathf.Lerp(tiltShown, want, 1f - Mathf.Exp(-dt * 6f));
         int level = Mathf.Clamp(Mathf.RoundToInt(tiltShown / TILT_STEP), -2, 2);
         sr.sprite = frames[level + 2, frame] != null ? frames[level + 2, frame] : frames[2, frame];
-        transform.position = new Vector3(x, Mathf.Round(y * 32f) / 32f, 0f);
+        transform.position = new Vector3(x, Px.Snap(y), 0f);
 
         Vector2 lo, hi; View(out lo, out hi);
         // a wake of bubbles streaming off his tail
@@ -254,7 +254,7 @@ public class OrcaBubble : MonoBehaviour
     {
         if (sprite == null || alive >= MAX) return;
         var go = new GameObject("OrcaBubble");
-        go.transform.position = new Vector3(Mathf.Round(at.x * 32f) / 32f, Mathf.Round(at.y * 32f) / 32f, 0f);
+        go.transform.position = new Vector3(Px.Snap(at.x), Px.Snap(at.y), 0f);
         var b = go.AddComponent<OrcaBubble>();
         b.r = go.AddComponent<SpriteRenderer>();
         b.r.sprite = sprite; b.r.sortingLayerName = "Default"; b.r.sortingOrder = order;

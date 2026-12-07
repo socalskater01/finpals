@@ -70,7 +70,7 @@ public class GiftChest : MonoBehaviour
     }
 
     void Draw() => transform.position = new Vector3(Snap(pos.x), Snap(pos.y), 0f);
-    static float Snap(float v) => Mathf.Round(v * 32f) / 32f;
+    static float Snap(float v) => Px.Snap(v);
 
     public static bool TryTap(Vector2 world)
     {

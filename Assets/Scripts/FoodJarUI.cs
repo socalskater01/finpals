@@ -94,7 +94,7 @@ public class FoodJarUI : MonoBehaviour
                 on ? FinpalsUITheme.Current.Gold : PixelUI.LINE_DIM);
             var ic = PixelUI.Icon("Icon", slot.transform, 3, 3, FishFood.Icon(k), Color.white);
             ic.rectTransform.sizeDelta = new Vector2(28, 28); ic.raycastTarget = false;
-            if (ic.sprite != null && ic.sprite.rect.width < 14) { ic.rectTransform.sizeDelta = new Vector2(24, 24); ic.rectTransform.anchoredPosition = new Vector2(5, -5); }
+            if (ic.sprite != null && Px.ArtW(ic.sprite) < 14) { ic.rectTransform.sizeDelta = new Vector2(24, 24); ic.rectTransform.anchoredPosition = new Vector2(5, -5); }
             var n = PixelUI.Label("N", slot.transform, 0, 31, SLOT_W, 9, k == FishFood.Kind.Flakes ? "FREE" : "x" + FishFood.Count(k),
                 on ? FinpalsUITheme.Current.Gold : PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
             n.raycastTarget = false;

@@ -19,7 +19,7 @@ public class HoldMeter : MonoBehaviour
     {
         if (inst == null) Build();
         inst.gameObject.SetActive(true);
-        inst.transform.position = new Vector3(Mathf.Round(world.x * 32f) / 32f, Mathf.Round(world.y * 32f) / 32f, 0f);
+        inst.transform.position = new Vector3(Px.Snap(world.x), Px.Snap(world.y), 0f);
         int w = Mathf.Clamp(Mathf.RoundToInt(progress * (W - 2)), 0, W - 2);
         inst.fill.transform.localScale = new Vector3(w, H - 2, 1f);
     }

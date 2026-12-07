@@ -41,6 +41,7 @@ class Seahorse(Species):
     leafy = False
     bumpy = False
     hold = False
+    volume, shine, scales = 0.35, 0.4, 0.0     # upright: gentle HD light, no scale arcs (it has rings)
     pal = dict(body=(255, 166, 56), light=(255, 214, 120), dark=(214, 112, 30), ring=(186, 88, 24),
                fin=(255, 222, 150), finline=(236, 170, 90))
 
@@ -50,11 +51,13 @@ class Seahorse(Species):
     def frame(self, k, n=8):
         s = self.s
         CW, CH = self.canvas()
-        P = self.PAD
+        S = self.S
+        P = self.PAD * S
         p = 2 * math.pi * k / n
-        xs, ys = np.mgrid[0:self.H, 0:self.W][1], np.mgrid[0:self.H, 0:self.W][0]
-        rgb = np.zeros((self.H, self.W, 3), int)
-        a = np.zeros((self.H, self.W), bool)
+        iy, ix = np.mgrid[0:self.H * S, 0:self.W * S]
+        xs, ys = (ix, iy) if S == 1 else ((ix + 0.5) / S - 0.5, (iy + 0.5) / S - 0.5)   # art coords (HD: fine grid)
+        rgb = np.zeros((self.H * S, self.W * S, 3), int)
+        a = np.zeros((self.H * S, self.W * S), bool)
         c = self.pal
 
         def paint(mask, col):
@@ -89,12 +92,12 @@ class Seahorse(Species):
         # ---- back fin (flutters fast: the rays shift every frame)
         fin = poly(xs, ys, [(10 * s, 16.5 * s), (5.6 * s, 17.5 * s), (5.0 * s, 21 * s), (5.6 * s, 24 * s), (10 * s, 25 * s)]) & ~body
         paint(fin, c["fin"])
-        paint(fin & (((xs + k) % 2) == 0), c["finline"])
+        paint(fin & (((xs + k) % 2) < 1), c["finline"])
         # ---- body colour: lit front belly, darker back, ringed segments down the body and tail
         paint(body, c["body"])
         paint(body & (xs + 0.5 > 14.5 * s) & (ys > 12 * s) & (ys < 26 * s), c["light"])
         paint(body & (xs + 0.5 < 11.5 * s) & (ys > 10 * s) & (ys < 28 * s), c["dark"])
-        rings = body & ((ys % max(2, int(round(3 * s)))) == 0) & (ys > 11 * s) & (xs + 0.5 < 13.5 * s)   # ridges on the back half
+        rings = body & ((ys % max(2, int(round(3 * s)))) < 1) & (ys > 11 * s) & (xs + 0.5 < 13.5 * s)   # ridges on the back half
         paint(rings, c["ring"])
         paint(snout, c["body"])
         paint(snout & (ys + 0.5 > 8.8 * s), c["dark"])
@@ -122,11 +125,15 @@ class Seahorse(Species):
         paint(pf & ~snout, c["fin"])
         # ---- onto the canvas, eye, outline
         crgb = np.zeros((CH, CW, 3), int); ca = np.zeros((CH, CW), bool)
-        crgb[P:P + self.H, P:P + self.W] = rgb; ca[P:P + self.H, P:P + self.W] = a
+        crgb[P:P + self.H * S, P:P + self.W * S] = rgb; ca[P:P + self.H * S, P:P + self.W * S] = a
+        if S > 1:
+            kind = np.zeros((CH, CW), np.int8)
+            kind[P:P + self.H * S, P:P + self.W * S] = np.where(body & ~snout, 1, np.where(a, 2, 0))
+            crgb = self.hd_finish(crgb, ca, kind)
         self.stamp_eye(crgb, ca, P, P)
         crgb, ca = tidy(crgb, ca)
         self.stamp_eye(crgb, ca, P, P)
-        return finish(crgb, ca, self.outline)
+        return finish(crgb, ca, self.outline, self.line)
 
 
 class RainbowSeahorse(Seahorse):
@@ -165,10 +172,11 @@ def export(cls, folder):
     frames = sp.export(out)
     held = cls(); held.hold = True
     held.export(out + "/Hold")
+    S, L = sp.S, sp.line
     Image.fromarray(crop(frames["swim_2"])).save(f"Assets/Art/Fish/{folder}/shop.png")
-    Image.fromarray(icon(frames["swim_2"], sp.outline)).save(UI + f"fish_{sp.name}.png")
-    Image.fromarray(icon(frames["swim_0"], sp.outline, 43, 27)).save(UI + f"fish_{sp.name}_card.png")
-    Image.fromarray(icon(frames["swim_0"], sp.outline, 15, 9)).save(UI + f"fish_{sp.name}_mini.png")
+    Image.fromarray(icon(frames["swim_2"], sp.outline, 26 * S, 18 * S, L)).save(UI + f"fish_{sp.name}.png")
+    Image.fromarray(icon(frames["swim_0"], sp.outline, 43 * S, 27 * S, L)).save(UI + f"fish_{sp.name}_card.png")
+    Image.fromarray(icon(frames["swim_0"], sp.outline, 15 * S, 9 * S, L)).save(UI + f"fish_{sp.name}_mini.png")
     print(sp.name, "canvas", sp.canvas())
 
 

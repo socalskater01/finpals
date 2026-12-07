@@ -101,7 +101,7 @@ public class CurrencyManager : MonoBehaviour
 
         var sprite = PixelUI.UISprite(icon);
         string txt = "+" + amount;
-        float w = (sprite != null ? sprite.rect.width : 9) + 2 + txt.Length * 6;
+        float w = (sprite != null ? Px.ArtW(sprite) : 9) + 2 + txt.Length * 6;
         var go = new GameObject("Popup", typeof(RectTransform), typeof(CanvasGroup));
         go.transform.SetParent(crt, false);
         var rt = (RectTransform)go.transform;

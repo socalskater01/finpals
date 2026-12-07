@@ -97,7 +97,7 @@ public class Backdrop : MonoBehaviour
         drift.sprite = drifter[(int)(driftT * drifterFps) % drifter.Length];
         var p = drift.transform.position;
         p.x += driftDir * drifterSpeed * dt;
-        p.y = Mathf.Round((driftY0 + Mathf.Sin(driftT * 0.4f) * 0.12f) * 32f) / 32f;   // the gentlest rise and fall
+        p.y = Px.Snap(driftY0 + Mathf.Sin(driftT * 0.4f) * 0.12f);   // the gentlest rise and fall
         drift.transform.position = p;
 
         // it only shows through the back glass: fade it out toward (and past) the side panes

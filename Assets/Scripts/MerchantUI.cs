@@ -352,7 +352,7 @@ public class MerchantUI : MonoBehaviour
             foreach (Transform ch in t) if (ch.name.StartsWith("$")) Destroy(ch.gameObject);
 
             var icon = d.item.ShopIcon;
-            float iw = icon != null ? icon.rect.width : 24, ih = icon != null ? icon.rect.height : 16;
+            float iw = icon != null ? Px.ArtW(icon) : 24, ih = icon != null ? Px.ArtH(icon) : 16;
             float k = iw * 2 <= 64 && ih * 2 <= 34 ? 2f : 1f;                   // 2x when it fits: still pixel-exact
             c.icon.sprite = icon;
             c.icon.rectTransform.sizeDelta = new Vector2(iw * k, ih * k);

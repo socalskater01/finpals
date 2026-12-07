@@ -334,7 +334,7 @@ public class Decoration : ShopItem
         return Mathf.Clamp(x, l, r);
     }
 
-    static float Snap(float v) => Mathf.Round(v * 32f) / 32f;
+    static float Snap(float v) => Px.Snap(v);
     void Draw() => transform.position = new Vector3(Snap(pos.x), Snap(pos.y), 0f);
 
     // where this row's patch of sand is: the floor rises toward the back glass (DepthFX)

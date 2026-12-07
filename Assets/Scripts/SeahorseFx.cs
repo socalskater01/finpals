@@ -23,7 +23,9 @@ public class SeahorseFx : MonoBehaviour
         fc = GetComponent<FishController>();
         normalSwim = anim.swimFrames;
         normalDepth = anim.depthSizes;
-        holdDepth = new[] { new SwimAnimation.FrameSet { swim = holdFar85 }, new SwimAnimation.FrameSet { swim = holdFar70 } };
+        holdDepth = holdFar85 != null && holdFar85.Length > 0 && holdFar85[0] != null
+            ? new[] { new SwimAnimation.FrameSet { swim = holdFar85 }, new SwimAnimation.FrameSet { swim = holdFar70 } }
+            : new SwimAnimation.FrameSet[0];                     // HD: runtime depth scaling
         seed = Random.Range(0f, 10f);
     }
 

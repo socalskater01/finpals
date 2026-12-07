@@ -169,7 +169,7 @@ public class OctopusDenFx : MonoBehaviour
         float s01 = Scale;
         Vector2 lift = art.StartsWith("eyes") ? new Vector2(0.03f, 0.15f) : art.StartsWith("peek") ? new Vector2(0.06f, -0.1f) : Vector2.zero;
         Vector2 p = m + off + lift * s01;
-        sr.transform.position = new Vector3(Mathf.Round(p.x * 32f) / 32f, Mathf.Round(p.y * 32f) / 32f, 0f);
+        sr.transform.position = new Vector3(Px.Snap(p.x), Px.Snap(p.y), 0f);
     }
 
     void UpdateInk(float dt)
@@ -182,7 +182,7 @@ public class OctopusDenFx : MonoBehaviour
         ink.enabled = true;
         ink.sprite = Resources.Load<Sprite>("Critters/ink_" + f);
         ink.sortingLayerName = "Plants"; ink.sortingOrder = deco.SortBase + 4;
-        ink.transform.position = new Vector3(Mathf.Round(inkAt.x * 32f) / 32f, Mathf.Round((inkAt.y + inkT * 0.15f) * 32f) / 32f, 0f);
+        ink.transform.position = new Vector3(Px.Snap(inkAt.x), Px.Snap(inkAt.y + inkT * 0.15f), 0f);
     }
 
     public static bool TryTap(Vector2 world)

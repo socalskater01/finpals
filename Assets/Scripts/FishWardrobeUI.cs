@@ -102,9 +102,9 @@ public class FishWardrobeUI : MonoBehaviour
             icons[r].enabled = icon != null;
             if (icon != null)
             {
-                float k = Mathf.Min(1f, 20f / Mathf.Max(icon.rect.width, icon.rect.height));
+                float k = Mathf.Min(1f, 20f / Mathf.Max(Px.ArtW(icon), Px.ArtH(icon)));
                 k = k >= 1f ? 1f : 0.5f;
-                icons[r].rectTransform.sizeDelta = new Vector2(icon.rect.width * k, icon.rect.height * k);
+                icons[r].rectTransform.sizeDelta = new Vector2(Px.ArtW(icon) * k, Px.ArtH(icon) * k);
             }
             names[r].text = on != null ? on.displayName.ToUpperInvariant() : owned.Count == 0 ? "NONE OWNED" : "NONE";
             names[r].color = on != null ? PixelUI.TEXT : PixelUI.MUTED;

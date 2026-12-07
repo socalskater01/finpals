@@ -153,7 +153,7 @@ public class Starfish : MonoBehaviour, ICritter
     {
         if (crawl == null) return;
         sr.sprite = curlT > 0f ? curl[rot] : crawl[rot * FRAMES + Mathf.Clamp(frame, 0, FRAMES - 1)];
-        transform.position = new Vector3(Mathf.Round(pos.x * 32f) / 32f, Mathf.Round(pos.y * 32f) / 32f, 0f);
+        transform.position = new Vector3(Px.Snap(pos.x), Px.Snap(pos.y), 0f);
     }
 
     public static bool TryTap(Vector2 world)

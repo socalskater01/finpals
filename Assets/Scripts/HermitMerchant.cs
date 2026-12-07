@@ -139,7 +139,7 @@ public class HermitMerchant : MonoBehaviour
         }
     }
 
-    static float Snap(float v) => Mathf.Round(v * 32f) / 32f;
+    static float Snap(float v) => Px.Snap(v);
 
     void Open()
     {

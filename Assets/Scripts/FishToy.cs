@@ -220,7 +220,7 @@ public class FishToy : MonoBehaviour
         float t = bopT, len = kind == Kind.Comet ? 1.3f : 1f, up = 0.7f * len;
         float h = t < up ? Mathf.Sin(t / up * Mathf.PI) * bopHeight : t < len ? Mathf.Sin((t - up) / (len - up) * Mathf.PI) * 0.15f : 0f;
         if (t >= len) bopT = -1f;
-        body.transform.localPosition = bodyBase + new Vector3(0f, Mathf.Round(h * 32f) / 32f, 0f);
+        body.transform.localPosition = bodyBase + new Vector3(0f, Px.Snap(h), 0f);
         if (kind == Kind.Comet && t < up)
         {
             frameT += dt;

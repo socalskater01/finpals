@@ -44,13 +44,16 @@ public class PufferFx : MonoBehaviour
     {
         anim = GetComponent<SwimAnimation>();
         fc = GetComponent<FishController>();
-        normalDepth = new[] { Set(normalFar85, true), Set(normalFar70, false) };
-        halfDepth = new[] { new SwimAnimation.FrameSet { swim = halfFar85 }, new SwimAnimation.FrameSet { swim = halfFar70 } };
-        puffedDepth = new[] { new SwimAnimation.FrameSet { swim = puffedFar85 }, new SwimAnimation.FrameSet { swim = puffedFar70 } };
+        // HD art has no pre-drawn far sizes (SwimAnimation scales at runtime): empty sets keep it that way
+        normalDepth = Has(normalFar85) ? new[] { Set(normalFar85, true), Set(normalFar70, false) } : new SwimAnimation.FrameSet[0];
+        halfDepth = Has(halfFar85) ? new[] { new SwimAnimation.FrameSet { swim = halfFar85 }, new SwimAnimation.FrameSet { swim = halfFar70 } } : new SwimAnimation.FrameSet[0];
+        puffedDepth = Has(puffedFar85) ? new[] { new SwimAnimation.FrameSet { swim = puffedFar85 }, new SwimAnimation.FrameSet { swim = puffedFar70 } } : new SwimAnimation.FrameSet[0];
         baseSpeed = fc != null ? fc.speed : 1f;
         checkT = Random.Range(0f, checkEvery);
         Apply(0);                                   // a fry cloned mid-puff starts relaxed
     }
+
+    static bool Has(Sprite[] s) => s != null && s.Length > 0 && s[0] != null;
 
     // the relaxed far-back sets keep their tilted frames (they live on SwimAnimation's own depthSizes)
     SwimAnimation.FrameSet Set(Sprite[] swim, bool first)
@@ -99,13 +102,13 @@ public class PufferFx : MonoBehaviour
             if (normalSwim != null && normalSwim.Length > 0) anim.swimFrames = normalSwim;
             anim.tiltUpSmall = normalUpSmall; anim.tiltUpBig = normalUpBig;
             anim.tiltDownSmall = normalDownSmall; anim.tiltDownBig = normalDownBig;
-            anim.depthSizes = normalDepth;
+            anim.depthSizes = normalDepth; anim.noTilt = false;
         }
         else
         {
             anim.swimFrames = lv == 1 ? halfSwim : puffedSwim;
             anim.tiltUpSmall = anim.tiltUpBig = anim.tiltDownSmall = anim.tiltDownBig = null;   // round: no tilting
-            anim.depthSizes = lv == 1 ? halfDepth : puffedDepth;
+            anim.depthSizes = lv == 1 ? halfDepth : puffedDepth; anim.noTilt = true;
         }
         if (fc != null) fc.speed = baseSpeed * (lv == 2 ? puffedSpeed : lv == 1 ? Mathf.Lerp(1f, puffedSpeed, 0.5f) : 1f);
     }

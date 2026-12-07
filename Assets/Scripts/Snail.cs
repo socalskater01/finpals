@@ -107,7 +107,7 @@ public class Snail : MonoBehaviour, ICritter
         int dir = Mathf.RoundToInt(Mathf.Repeat(heading, 360f) / 45f) % 8;
         if (frame < 0) { if (hide != null && hide.Length == 8) sr.sprite = hide[dir]; }
         else if (crawl != null && crawl.Length == 32) sr.sprite = crawl[dir * 4 + frame];
-        transform.position = new Vector3(Mathf.Round(pos.x * 32f) / 32f, Mathf.Round(pos.y * 32f) / 32f, 0f);
+        transform.position = new Vector3(Px.Snap(pos.x), Px.Snap(pos.y), 0f);
     }
 
     public static bool TryTap(Vector2 world)
@@ -132,7 +132,7 @@ public class Snail : MonoBehaviour, ICritter
         public static void Drop(Sprite s, Vector2 at)
         {
             var go = new GameObject("Slime");
-            go.transform.position = new Vector3(Mathf.Round(at.x * 32f) / 32f, Mathf.Round(at.y * 32f) / 32f, 0f);
+            go.transform.position = new Vector3(Px.Snap(at.x), Px.Snap(at.y), 0f);
             var sr = go.AddComponent<SpriteRenderer>(); sr.sprite = s; sr.sortingLayerName = "Default"; sr.sortingOrder = 54;
             go.AddComponent<Slime>().r = sr;
         }
