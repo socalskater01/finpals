@@ -43,7 +43,7 @@ public sealed class SeaGlassDialog : MonoBehaviour
         FishDetailsTypography.Place(closeText.rectTransform, 4, 0, 120, 34);
         close.GetComponent<SeaGlassPanel>().SetTheme(theme);
         close.transform.Find("label").GetComponent<TMP_Text>().color = theme.TextPrimary;
-        PixelUI.SetBoxColors(close.GetComponent<Image>(), theme.BackgroundPanel, theme.Lilac);
+        PixelUI.SetBoxColors(close.GetComponent<Image>(), theme.ButtonSecondary, theme.Seafoam);
         dialog.Close(); return dialog;
     }
     public void Open() { gameObject.SetActive(true); transform.SetAsLastSibling(); }

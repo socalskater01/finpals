@@ -13,9 +13,23 @@ EMPTY = 0
 BAYER = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16.0
 
 
+DETAIL = 1      # HD: set to 4 before drawing -> grid() is 4x finer (same art-pixel units) and
+                # render() draws a 2px outline; integer pixel tricks in a script need fine shapes
+
+
 def grid(h, w):
-    ys, xs = np.mgrid[0:h, 0:w]
-    return xs, ys
+    if DETAIL == 1:
+        ys, xs = np.mgrid[0:h, 0:w]
+        return xs, ys
+    iy, ix = np.mgrid[0:h * DETAIL, 0:w * DETAIL]
+    return (ix + 0.5) / DETAIL - 0.5, (iy + 0.5) / DETAIL - 0.5
+
+
+def dot(xs, ys, x, y, r):
+    """A round dot centred on art pixel (x, y) - at 1x exactly that pixel."""
+    if DETAIL == 1:
+        return (np.round(xs) == round(x)) & (np.round(ys) == round(y))
+    return ((xs - x) ** 2 + (ys - y) ** 2) <= r * r
 
 
 def ellipse(xs, ys, cx, cy, rx, ry):
@@ -23,6 +37,8 @@ def ellipse(xs, ys, cx, cy, rx, ry):
 
 
 def noise(xs, ys, seed=0.0):
+    if np.asarray(xs).dtype.kind == "f" and DETAIL > 1:     # speckle on half-art-pixel cells (2px dots at 4x)
+        xs, ys = np.floor(np.asarray(xs) * 2 + 1e-6) / 2, np.floor(np.asarray(ys) * 2 + 1e-6) / 2
     return (np.sin(xs * 12.9898 + ys * 78.233 + seed) * 43758.5453) % 1.0
 
 
@@ -62,10 +78,11 @@ def tidy(ids):
     return ids
 
 
-def render(ids, pal, outline, overlay=None, dim=None, line=1):
+def render(ids, pal, outline, overlay=None, dim=None, line=None):
     """-> (body RGBA, overlay RGBA). `overlay` ids get their own layer (lights, lava, crystals...);
     in the body they're drawn with `dim` colours (or their normal palette colour).
     line: outline thickness (HD art drawn at 4x detail uses 2, with rounded corners)."""
+    if line is None: line = 2 if DETAIL > 1 else 1
     ids = tidy(ids.copy())
     a = ids != EMPTY
     if line > 1:

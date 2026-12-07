@@ -91,12 +91,12 @@ public class FoodJarUI : MonoBehaviour
             bool on = k == sel;
             var slot = PixelUI.Button("Food" + (int)k, tray, x0 + i * (SLOT_W + GAP), GAP, SLOT_W, SLOT_H, "", () => Pick(k));
             PixelUI.SetBoxColors(slot.GetComponent<Image>(), on ? FinpalsUITheme.Current.BackgroundRaised : PixelUI.BG_BTN,
-                on ? FinpalsUITheme.Current.Gold : PixelUI.LINE_DIM);
+                on ? FinpalsUITheme.Current.Seafoam : PixelUI.LINE_DIM);
             var ic = PixelUI.Icon("Icon", slot.transform, 3, 3, FishFood.Icon(k), Color.white);
             ic.rectTransform.sizeDelta = new Vector2(28, 28); ic.raycastTarget = false;
             if (ic.sprite != null && Px.ArtW(ic.sprite) < 14) { ic.rectTransform.sizeDelta = new Vector2(24, 24); ic.rectTransform.anchoredPosition = new Vector2(5, -5); }
             var n = PixelUI.Label("N", slot.transform, 0, 31, SLOT_W, 9, k == FishFood.Kind.Flakes ? "FREE" : "x" + FishFood.Count(k),
-                on ? FinpalsUITheme.Current.Gold : PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
+                on ? FinpalsUITheme.Current.Seafoam : PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
             n.raycastTarget = false;
         }
         PixelUI.Place(trayName.rectTransform, 0, SLOT_H + GAP + 3, w, 9);

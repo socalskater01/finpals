@@ -40,7 +40,7 @@ def poly(im, pts, c):
                 im[y, x] = tuple(c) + (255,)
 
 
-def orca(s=1.0, k=0):
+def orca(s=1.0, k=0, edge=True):
     """s = scale (1 = the tank size, ~104 px long); k = swim frame 0..3."""
     W, H = int(round(106 * s)), int(round(48 * s))
     im = canvas(W, H)
@@ -66,8 +66,8 @@ def orca(s=1.0, k=0):
             if abs(d) > 1:
                 continue
             col = BLACK
-            belly_from = 0.15 + 0.45 * max(0.0, (0.62 - u)) / 0.62 if u > 0.30 else 2
-            if u > 0.30 and d > belly_from and u < 0.985:
+            belly_from = 0.15 + 0.45 * max(0.0, (0.62 - u)) / 0.62 + 0.85 * max(0.0, 0.36 - u) / 0.14 if u > 0.22 else 2
+            if u > 0.22 and d > belly_from and u < 0.985:
                 col = WHITE if d < 0.85 or u > 0.6 else WHITE2
             if d < -0.55 and col == BLACK:
                 col = SHEEN2 if d < -0.82 and 0.35 < u < 0.92 else SHEEN    # a blue sheen along the back
@@ -80,7 +80,7 @@ def orca(s=1.0, k=0):
             h, cy = prof(u)
             for yi in range(H):
                 d = (yi + 0.5 - cy) / h
-                if -0.98 < d < -0.55 + 0.25 * math.sin((u - 0.30) / 0.16 * math.pi):
+                if -0.98 < d < -0.98 + 0.62 * math.sin((u - 0.30) / 0.16 * math.pi) ** 0.6:
                     im[yi, xi] = tuple(SADDLE) + (255,)
 
     # the famous white eye patch (an oval just above and behind the eye)
@@ -92,13 +92,26 @@ def orca(s=1.0, k=0):
                 im[yi, xi] = tuple(WHITE) + (255,)
     # a friendly eye at the front of the patch, and a little smile
     eyx, eyy = ex + 2.6 * s, ey + 0.7 * s
-    put(im, eyx, eyy, (10, 10, 16)); put(im, eyx + 1, eyy, (10, 10, 16))
-    if s >= 0.8:
-        put(im, eyx, eyy - 1, (10, 10, 16)); put(im, eyx + 1, eyy - 1, (230, 240, 255))
-    for i in range(int(9 * s)):
-        u = 0.885 + i / (9 * s) * 0.10
-        h, cy = prof(u)
-        put(im, x0 + u * (x1 - x0), cy + h * (0.18 + 0.12 * (i / (9 * s))), (120, 130, 150))
+    if s >= 2:                                    # HD: a round eye with a catch-light, a smooth smile
+        R = 1.15 * s
+        yy, xx = np.mgrid[0:H, 0:W]
+        ecx, ecy = eyx + 0.5 * s + 0.5, eyy - 0.3 * s + 0.5
+        im[np.hypot(xx + 0.5 - ecx, yy + 0.5 - ecy) <= R] = (10, 10, 16, 255)
+        im[np.hypot(xx + 0.5 - (ecx + R * 0.35), yy + 0.5 - (ecy - R * 0.35)) <= R * 0.34] = (236, 244, 255, 255)
+        for i in range(int(30 * s)):
+            u = 0.885 + i / (30 * s) * 0.10
+            h, cy = prof(u)
+            yv = cy + h * (0.18 + 0.12 * (i / (30 * s)))
+            for t in range(max(2, int(s * 0.5))):
+                put(im, x0 + u * (x1 - x0), yv + t, (120, 130, 150))
+    else:
+        put(im, eyx, eyy, (10, 10, 16)); put(im, eyx + 1, eyy, (10, 10, 16))
+        if s >= 0.8:
+            put(im, eyx, eyy - 1, (10, 10, 16)); put(im, eyx + 1, eyy - 1, (230, 240, 255))
+        for i in range(int(9 * s)):
+            u = 0.885 + i / (9 * s) * 0.10
+            h, cy = prof(u)
+            put(im, x0 + u * (x1 - x0), cy + h * (0.18 + 0.12 * (i / (9 * s))), (120, 130, 150))
 
     # tall dorsal fin, leaning back
     top = prof(0.5)
@@ -121,14 +134,14 @@ def orca(s=1.0, k=0):
     for i in range(int(6 * s) + 1):                        # the stock bends toward the flukes
         t = i / max(1, int(6 * s))
         cx, cyy = sx - t * 6 * s, sy + dy * t
-        for j in range(-3, 4):
+        for j in (range(-3, 4) if s < 2 else np.arange(-3 * s, 3 * s + 1) / s):
             put(im, cx, cyy + j * s * (1 - t * 0.4), BLACK)
     fx, fyy = sx - 6 * s, sy + dy
     poly(im, [(fx + 1 * s, fyy - 1.6 * s), (fx - 8 * s, fyy - 8.5 * s + dy * 0.3), (fx - 11 * s, fyy - 7.5 * s + dy * 0.3), (fx - 5 * s, fyy), (fx - 11 * s, fyy + 7.5 * s + dy * 0.3),
               (fx - 8 * s, fyy + 8.5 * s + dy * 0.3), (fx + 1 * s, fyy + 1.6 * s)], BLACK)
     poly(im, [(fx - 1 * s, fyy - 1.5 * s), (fx - 6.5 * s, fyy - 5.3 * s + dy * 0.3), (fx - 5 * s, fyy - 1 * s)], SHEEN)
 
-    return outline(im, OUT)
+    return outline(im, OUT) if edge else im
 
 
 def shop_art(spr):
@@ -212,5 +225,86 @@ def main():
     print("orca art written")
 
 
+# ------------------------------------------------------------------ native 4x (128 PPU)
+HD = 4
+
+
+def hd_edge(im, n=2):
+    from fish_kit import outline_of
+    a = im[..., 3] > 0
+    ol = outline_of(a, n)
+    im = im.copy(); im[ol] = OUT + (255,)
+    return im
+
+
+def tilted_hd(k, level):
+    from PIL import Image
+    body = orca(HD, k, edge=False)
+    im = Image.fromarray(body).rotate(level * 9, resample=Image.NEAREST, expand=True)
+    out = np.zeros((CH * HD, CW * HD, 4), np.uint8)
+    a = np.array(im)
+    oy, ox = (CH * HD - a.shape[0]) // 2, (CW * HD - a.shape[1]) // 2
+    out[oy:oy + a.shape[0], ox:ox + a.shape[1]] = a
+    out[out[:, :, 3] < 128] = 0
+    out[out[:, :, 3] >= 128, 3] = 255
+    return hd_edge(out)
+
+
+def bubble_hd(r):
+    n = int(r * 2 + 4)
+    yy, xx = np.mgrid[0:n, 0:n]
+    c = n / 2
+    d = np.hypot(xx + 0.5 - c, yy + 0.5 - c)
+    im = canvas(n, n)
+    im[d <= r] = (150, 220, 245, 55)
+    rim = (d <= r) & (d > r - max(1.6, r * 0.09))
+    im[rim] = (200, 245, 255, 235)
+    im[rim & (yy + 0.5 > c + r * 0.35)] = (160, 220, 245, 210)
+    hx, hy = c - r * 0.42, c - r * 0.42
+    im[np.hypot(xx + 0.5 - hx, yy + 0.5 - hy) <= max(1.0, r * 0.17)] = (255, 255, 255, 255)
+    im[np.hypot(xx + 0.5 - (c + r * 0.3), yy + 0.5 - (c + r * 0.45)) <= max(0.8, r * 0.07)] = (235, 250, 255, 220)
+    return im
+
+
+def pop_hd(r):
+    n = int(r * 2 + 5 * HD)
+    yy, xx = np.mgrid[0:n, 0:n]
+    c = n / 2
+    im = canvas(n, n)
+    for a in range(0, 360, 30):
+        rr = math.radians(a + 15)
+        dx, dy = c + math.cos(rr) * (r + HD), c + math.sin(rr) * (r + HD)
+        im[np.hypot(xx + 0.5 - dx, yy + 0.5 - dy) <= HD * 0.55] = (215, 250, 255, 220)
+    return im
+
+
+def main_hd():
+    import hd_pipeline
+    from PIL import Image
+    out = []
+
+    def sv(im, p):
+        save(im, p); out.append(p)
+
+    for k in range(4):
+        for lv in TILTS:
+            sv(tilted_hd(k, lv), "Assets/Resources/Tidal/orca_t%d_f%d.png" % (lv + 2, k))
+    for i, r in enumerate((2.5, 4, 6, 9)):
+        sv(bubble_hd(r * HD), "Assets/Resources/Tidal/obub_%d.png" % i)
+        sv(pop_hd(r * HD), "Assets/Resources/Tidal/obub_pop_%d.png" % i)
+    sv(hd_edge(orca(0.4 * HD, 0, edge=False), 2), "Assets/Resources/UI/tidal_orca.png")
+    water = np.array(Image.fromarray(shop_art(np.zeros((1, 1, 4), np.uint8))).resize((62 * HD, 38 * HD), Image.NEAREST))
+    spr = hd_edge(orca(0.55 * HD, 0, edge=False), 2)
+    sh, sw = spr.shape[:2]
+    oy, ox = (38 * HD - sh) // 2, (62 * HD - sw) // 2
+    m = spr[..., 3] > 0
+    water[oy:oy + sh, ox:ox + sw][m] = spr[m]
+    sv(water, "Assets/Art/Tidal/orca_art.png")
+    hd_pipeline.register_native(out)
+    print("orca drawn at 4x:", len(out))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--hd" in sys.argv: main_hd()
+    else: main()

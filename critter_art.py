@@ -18,7 +18,8 @@ import os
 
 import numpy as np
 
-from prop_kit import EMPTY, crop, ellipse, grid, noise, render, rotate_ids, save, trim_ids
+import prop_kit
+from prop_kit import EMPTY, crop, dot, ellipse, grid, noise, render, rotate_ids, save, trim_ids
 
 RES = "Assets/Resources/Critters/"
 ART = "Assets/Art/Critters/"
@@ -48,8 +49,8 @@ def star(rot, k, curl=False):
     xs, ys = grid(SC, SC)
     cx = cy = SC / 2
     dx, dy = xs + 0.5 - cx, ys + 0.5 - cy
-    ids = np.zeros((SC, SC), int)
-    height = np.full((SC, SC), -1.0)
+    ids = np.zeros(xs.shape, int)
+    height = np.full(xs.shape, -1.0)
     r = np.hypot(dx, dy)
     disc = r < 3.6
     height[disc] = np.maximum(height[disc], 1 - r[disc] / 5)
@@ -71,7 +72,7 @@ def star(rot, k, curl=False):
     # little bumps along the arms (a dotted ridge) and a darker centre
     ang = np.degrees(np.arctan2(dy, dx))
     near_ridge = body & (height > 0.55) & (r > 3)
-    dots = near_ridge & (np.round(r).astype(int) % 3 == 0)
+    dots = near_ridge & (np.abs(r - np.round(r / 3) * 3) < (0.5 if prop_kit.DETAIL == 1 else 0.32))
     ids[dots] = 5
     ids[body & (r < 1.8)] = 6
     ids[body & (r < 0.9)] = 5
@@ -91,9 +92,10 @@ def starfish_all():
             save(b, RES + f"star_c{c}_r{ri}_curl.png")
     pal = {1: STAR_PALS[0][0], 2: STAR_PALS[0][1], 3: STAR_PALS[0][2], 4: STAR_PALS[0][3], 5: STAR_PALS[0][4], 6: STAR_PALS[0][5]}
     t = trim_ids(star(0, 0))
-    ib, _ = render(rotate_ids(t, 0, 26, 18, scale=min(24 / t.shape[1], 16 / t.shape[0])), pal, STAR_OUTLINE[0])
+    D = prop_kit.DETAIL
+    ib, _ = render(rotate_ids(t, 0, 26 * D, 18 * D, scale=min(24 * D / t.shape[1], 16 * D / t.shape[0])), pal, STAR_OUTLINE[0], line=3 if D > 1 else 1)
     save(ib, UI + "critter_starfish.png")
-    art, _ = render(rotate_ids(t, 0, 40, 40, scale=1.45), pal, STAR_OUTLINE[0])
+    art, _ = render(rotate_ids(t, 0, 40 * D, 40 * D, scale=1.45), pal, STAR_OUTLINE[0])
     os.makedirs(ART, exist_ok=True)
     save(crop(art), ART + "starfish_shop.png")
 
@@ -107,7 +109,7 @@ def turtle(L, k, nframes, adult=False):
     W = int(math.ceil(L * 1.75)) + 4
     H = int(math.ceil(L * 1.05)) + 4
     xs, ys = grid(H, W)
-    ids = np.zeros((H, W), int)
+    ids = np.zeros(xs.shape, int)
     cx, cy = W * 0.46, H * 0.5
     rx, ry = L * 0.5, L * 0.3
     ph = 2 * math.pi * k / nframes
@@ -145,9 +147,14 @@ def turtle(L, k, nframes, adult=False):
     ids[(head | neck) & (noise(xs, ys, 3.1) > 0.86)] = SPOT
     # eye
     ex, ey = int(hx + L * 0.06), int(hy - L * 0.025)
-    ids[ey, ex] = EYE
-    if L >= 30:
-        ids[ey, ex - 1] = EYE
+    if prop_kit.DETAIL == 1:
+        ids[ey, ex] = EYE
+        if L >= 30:
+            ids[ey, ex - 1] = EYE
+    else:                                                  # HD: a round eye with a catch-light
+        er = 0.75 if L < 30 else 1.0
+        ids[dot(xs, ys, ex - (0.5 if L >= 30 else 0), ey, er)] = EYE
+        ids[dot(xs, ys, ex - (0.5 if L >= 30 else 0) + er * 0.35, ey - er * 0.35, er * 0.32)] = SPOT
     ids[plast] = PL1
     ids[plast & (ys + 0.5 < cy + ry * 0.45)] = PL0
     # shell shading (lit from the top-left) + scutes
@@ -193,9 +200,10 @@ def turtles():
         b, _ = render(turtle(60, k, 6, adult=True), ADULT_PAL, (46, 34, 24))
         save(crop_keep(b), RES + f"seaturtle_f{k}.png")
     t = trim_ids(turtle(30, 1, 4))
-    ib, _ = render(rotate_ids(t, 0, 26, 18, scale=min(24 / t.shape[1], 16 / t.shape[0])), BABY_PAL, (30, 52, 36))
+    D = prop_kit.DETAIL
+    ib, _ = render(rotate_ids(t, 0, 26 * D, 18 * D, scale=min(24 * D / t.shape[1], 16 * D / t.shape[0])), BABY_PAL, (30, 52, 36), line=3 if D > 1 else 1)
     save(ib, UI + "critter_turtle.png")
-    art, _ = render(rotate_ids(t, 0, 64, 40, scale=1.4), BABY_PAL, (30, 52, 36))
+    art, _ = render(rotate_ids(t, 0, 64 * D, 40 * D, scale=1.4), BABY_PAL, (30, 52, 36))
     save(crop(art), ART + "turtle_shop.png")
 
 
@@ -218,7 +226,7 @@ OW, OH = 30, 32
 
 def octo(state, k):
     xs, ys = grid(OH, OW)
-    ids = np.zeros((OH, OW), int)
+    ids = np.zeros(xs.shape, int)
     cx = OW / 2
     head_cy = 9.5 if state != "eyes" else 20.5
     # arms
@@ -251,7 +259,9 @@ def octo(state, k):
                 ids[m & (ids == EMPTY)] = M1
                 if step % 6 == 3 and t < 0.75:
                     sy, sx = int(round(y + rr * 0.7)), int(round(x))
-                    if 0 <= sy < OH and 0 <= sx < OW:
+                    if prop_kit.DETAIL > 1:
+                        ids[dot(xs, ys, x, y + rr * 0.7, 0.5) & (ids != EMPTY)] = SUC
+                    elif 0 <= sy < OH and 0 <= sx < OW:
                         ids[sy, sx] = SUC
     # the head (mantle)
     breathe = 0.4 if (state.startswith("peek") and k) else 0
@@ -264,7 +274,16 @@ def octo(state, k):
     # eyes (blink on eyes1)
     ey = int(head_cy + (1 if state != "eyes" else -0.5))
     for ex in (int(cx - 3.5), int(cx + 2.5)):
-        if state == "eyes" and k == 1:
+        if prop_kit.DETAIL > 1:                            # HD: oval eyes, pupil to the outside, a catch-light
+            ecx, ecy = ex + 0.5, ey - 0.5
+            if state == "eyes" and k == 1:
+                ids[(np.abs(ys - ecy - 0.35) < 0.28) & (np.abs(xs - ecx) < 1.1)] = M3
+            else:
+                side = 0.35 if ex > cx else -0.35
+                ids[(((xs - ecx) / 1.15) ** 2 + ((ys - ecy) / 1.25) ** 2) <= 1] = EW
+                ids[(((xs - ecx - side) / 0.7) ** 2 + ((ys - ecy - 0.1) / 0.85) ** 2) <= 1] = EP
+                ids[dot(xs, ys, ecx + side + 0.25, ecy - 0.35, 0.28)] = EW
+        elif state == "eyes" and k == 1:
             ids[ey, ex:ex + 2] = M3
         else:
             ids[ey - 1:ey + 1, ex:ex + 2] = EW
@@ -273,16 +292,17 @@ def octo(state, k):
     return ids
 
 
-def octopus_all():
+def octopus_all(ink=True):
     states = [("eyes", 0), ("eyes", 1), ("peek", 0), ("peek", 1), ("swim", 0), ("swim", 1), ("swim", 2), ("swim", 3)]
     for c, pal in enumerate(OCTO_PALS):
         for st, k in states:
             ids = octo(st, k)
             name = f"{st}{k}"
             for size, sc in (("100", 1.0), ("85", 0.85), ("70", 0.7)):
-                s_ids = ids if sc == 1.0 else rotate_ids(ids, 0, OW, OH, scale=sc)
+                s_ids = ids if sc == 1.0 else rotate_ids(ids, 0, OW * prop_kit.DETAIL, OH * prop_kit.DETAIL, scale=sc)
                 b, _ = render(s_ids, pal, OCTO_OUT[c])
                 save(b, RES + f"octo_{size}_c{c}_{name}.png")
+    if not ink: return
     # ink cloud: dithered, expanding, fading
     bayer = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16.0
     for k in range(4):
@@ -353,7 +373,24 @@ def octopus_den():
     return props_art.META
 
 
+def main_hd():
+    """Native 4x (128 PPU) starfish, turtles and octopus. The ink cloud (a dithered effect) and the
+    den prop go through the generic HD pipeline / hd_rotations.py instead."""
+    import glob, time
+    import hd_pipeline
+    start = time.time() - 1
+    prop_kit.DETAIL = 4
+    starfish_all(); octopus_all(ink=False)          # turtles: turtle3d_art.py (3D model, roll/turn frames)
+    out = [p.replace("\\", "/") for p in glob.glob(RES + "*.png") + glob.glob(ART + "*.png") + glob.glob(UI + "critter_*.png")
+           if os.path.getmtime(p) > start]
+    hd_pipeline.register_native(out)
+    print("critters drawn at 4x:", len(out), "files")
+
+
 if __name__ == "__main__":
+    import sys
+    if "--hd" in sys.argv:
+        main_hd(); raise SystemExit
     os.makedirs(RES, exist_ok=True)
     os.makedirs(ART, exist_ok=True)
     starfish_all()

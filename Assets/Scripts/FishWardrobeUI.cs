@@ -131,7 +131,7 @@ public class FishWardrobeUI : MonoBehaviour
         root.AddComponent<Image>().color = FinpalsUITheme.Current.Scrim;
         var dim = root.AddComponent<Button>(); dim.transition = Selectable.Transition.None; dim.onClick.AddListener(Close);
 
-        var box = PixelUI.Box("Panel", root.transform, 0, 0, PW, PH, PixelUI.BG, FinpalsUITheme.Current.Gold);
+        var box = PixelUI.Box("Panel", root.transform, 0, 0, PW, PH, PixelUI.BG, PixelUI.LINE);
         box.gameObject.AddComponent<Button>().transition = Selectable.Transition.None;
         panel = box.rectTransform;
         panel.anchorMin = panel.anchorMax = panel.pivot = new Vector2(0.5f, 0.5f);

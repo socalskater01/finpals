@@ -129,7 +129,7 @@ public sealed class FishDetailsUI : MonoBehaviour
                 () => OpenStat(stat), palette: theme);
         }
         memoriesButton = FishDetailsTypography.Button("Memories", p, 368, 240, 174, 28, "", OpenMemories);
-        PixelUI.SetBoxColors(memoriesButton.GetComponent<Image>(), Color.Lerp(theme.BackgroundDeep, theme.Lilac, .10f), theme.Lilac);
+        PixelUI.SetBoxColors(memoriesButton.GetComponent<Image>(), theme.ButtonSecondary, theme.Seafoam);   // standard secondary button
 
         SeaGlassUI.Fill("PearlGlow", memoriesButton.transform, 8, 8, 15, 15, FinpalsUITheme.Alpha(theme.Lilac, .035f), 7.5f);
         PixelUI.Icon("MemoryPearl", memoriesButton.transform, 11, 11, PixelUI.UISprite("pearl"), Color.white);
@@ -142,7 +142,7 @@ public sealed class FishDetailsUI : MonoBehaviour
         careText.alignment = TextAlignmentOptions.TopLeft; careText.overflowMode = TextOverflowModes.Overflow;
         // WARDROBE: change what this fish wears (fish cosmetics)
         wardrobeButton = FishDetailsTypography.Button("Wardrobe", p, 0, 0, 174, 32, "WARDROBE", () => { if (controller != null) FishWardrobeUI.Open(controller); });
-        PixelUI.SetBoxColors(wardrobeButton.GetComponent<Image>(), Color.Lerp(theme.BackgroundDeep, theme.Gold, .10f), theme.Gold);
+        PixelUI.SetBoxColors(wardrobeButton.GetComponent<Image>(), theme.ButtonSecondary, theme.Seafoam);   // a standard secondary button
         var wardrobeLabel = wardrobeButton.transform.Find("label").GetComponent<TMP_Text>();
         wardrobeLabel.color = theme.TextPrimary; wardrobeLabel.fontSize = 20;
 

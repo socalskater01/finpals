@@ -50,7 +50,14 @@ Started 2026-12-06. Checkpoint before the upgrade: commit e86b47d.
       render(line=) + hd_light volume); Olive redrawn natively (olive_hd_art.py)
 - [x] seagrass: Seagrass.cs paints at 4x (K=4, blade maths still in art texels); Grass clips +
       AlgaeFX sprites through the HD pipeline
-- [ ] critters / orca / jelly / snail natively (generic 4x now); AlgaeLayer full-screen texture (32 PPU);
-      prop glows; non-rotated care items (plants, toys, seasonal); delete unused decor Row85/Row70 files
-- [ ] UI pass
+- [x] critters natively: starfish + octopus (critter_art.py --hd, prop_kit DETAIL=4), snail
+      (snail_art.py --hd), jellyfish (jelly_art.py --hd: translucent bell, scalloped rim, oral arms),
+      orca + his bubbles (orca_art.py --hd, s=4 body, round eye, 2px edge)
+- [x] turtles: turtle3d_art.py - an analytic ellipsoid model ray-cast at 4x: stroke, 16-step
+      barrel roll (top shell -> belly), 7-step yaw turn; BabyTurtle.cs real turns, rolls, bubble wake
+- [x] AlgaeLayer renders at K=2 (64 PPU)
+- [ ] prop glows; non-rotated care items (plants, toys, seasonal); ink cloud; delete unused decor
+      Row85/Row70 files
+- [x] UI consistency: buttons are either the gold primary (GoldPrimaryButton) or the standard
+      secondary (dark fill, seafoam rim) - no more dark-with-gold/lilac rims
 - [ ] review pass (screens: tank, shop, Sheldon, Olive, title, hatchery, photo)

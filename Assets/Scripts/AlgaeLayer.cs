@@ -5,8 +5,9 @@ using UnityEngine;
 // clears only where the finger passes (soft brush: thick patches may need a second pass,
 // and any residue left behind regrows).
 //
-// Drawn as ONE screen-sized pixel-art texture (1 texel = 1 game pixel at 32 PPU) in front of
-// the fish. Density lives on a coarser grid (2x2 px cells), sampled bilinearly + per-pixel
+// Drawn as ONE screen-sized pixel-art texture in front of the fish: the maths runs in art pixels
+// (32 per unit), the texture has K x K texels per art pixel (HD: 64 PPU - finer specks and smoother
+// blotch edges; 128 would be 2M texels re-shaded every growth tick, too heavy for phones). Density lives on a coarser grid (2x2 px cells), sampled bilinearly + per-pixel
 // noise so blotch edges come out organic and speckled. Coverage (0..1, the mean density) is
 // what TankUpkeep feeds into fish stress and the breeding check.
 public class AlgaeLayer : MonoBehaviour
@@ -30,8 +31,9 @@ public class AlgaeLayer : MonoBehaviour
 
     public float Coverage { get; private set; }
 
-    const float PPU = 32f;
-    const int CELL = 2;
+    const float PPU = 32f;      // art pixels per unit
+    const int CELL = 2;         // density cell size (art pixels)
+    const int K = 2;            // texels per art pixel
 
     // olive greens — opaque enough to read as algae over the blue water, not teal
     static readonly Color32 CLEAR = new Color32(0, 0, 0, 0);
@@ -69,7 +71,6 @@ public class AlgaeLayer : MonoBehaviour
         cw = pw / CELL; ch = ph / CELL;
 
         d = new float[cw * ch]; tmp = new float[cw * ch];
-        px = new Color32[pw * ph];
         var creep = SmoothNoise(cw, ch, 7f);
         var thick = SmoothNoise(cw, ch, 5f);
         cellBias = new float[cw * ch]; cellMax = new float[cw * ch];
@@ -79,15 +80,17 @@ public class AlgaeLayer : MonoBehaviour
             cellBias[i] = (0.06f + 0.94f * Mathf.Pow(creep[i], 1.6f) * Random.Range(0.6f, 1f)) * Mathf.Lerp(0.35f, 1f, edge);
             cellMax[i] = (0.5f + 0.4f * thick[i]) * Mathf.Lerp(0.75f, 1f, edge);
         }
-        noise = new float[pw * ph];
+        int tw = pw * K, th = ph * K;
+        noise = new float[tw * th];
         for (int i = 0; i < noise.Length; i++) noise[i] = Random.value;
-        noiseBlob = SmoothNoise(pw, ph, 7f);
-        clump = SmoothNoise(pw, ph, 5f);
+        noiseBlob = SmoothNoise(tw, th, 7f * K);
+        clump = SmoothNoise(tw, th, 5f * K);
 
-        tex = new Texture2D(pw, ph, TextureFormat.RGBA32, false) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
+        px = new Color32[tw * th];
+        tex = new Texture2D(tw, th, TextureFormat.RGBA32, false) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
         tex.SetPixels32(px); tex.Apply(false);
         var sr = gameObject.AddComponent<SpriteRenderer>();
-        sr.sprite = Sprite.Create(tex, new Rect(0, 0, pw, ph), Vector2.zero, PPU, 0, SpriteMeshType.FullRect);
+        sr.sprite = Sprite.Create(tex, new Rect(0, 0, tw, th), Vector2.zero, PPU * K, 0, SpriteMeshType.FullRect);
         sr.sortingOrder = 50;                                   // on the glass, in front of the fish
         transform.position = new Vector3(origin.x, origin.y, 0f);
 
@@ -311,20 +314,22 @@ public class AlgaeLayer : MonoBehaviour
 
     // ---- rendering ---------------------------------------------------------------------
 
+    // x0..y1: art-pixel rect (inclusive); shaded at K x K texels per art pixel
     void Render(int x0, int y0, int x1, int y1)
     {
-        for (int y = y0; y <= y1; y++)
+        int tw = pw * K, span = CELL * K;
+        for (int y = y0 * K; y <= y1 * K + K - 1; y++)
         {
-            float fy = (y + 0.5f) / CELL - 0.5f;
+            float fy = (y + 0.5f) / span - 0.5f;
             int iy = Mathf.FloorToInt(fy); float ty = fy - iy;
             int ya = Mathf.Clamp(iy, 0, ch - 1) * cw, yb = Mathf.Clamp(iy + 1, 0, ch - 1) * cw;
-            for (int x = x0; x <= x1; x++)
+            for (int x = x0 * K; x <= x1 * K + K - 1; x++)
             {
-                float fx = (x + 0.5f) / CELL - 0.5f;
+                float fx = (x + 0.5f) / span - 0.5f;
                 int ix = Mathf.FloorToInt(fx); float tx = fx - ix;
                 int xa = Mathf.Clamp(ix, 0, cw - 1), xb = Mathf.Clamp(ix + 1, 0, cw - 1);
                 float a = d[ya + xa], b = d[ya + xb], c = d[yb + xa], e = d[yb + xb];
-                int pi = y * pw + x;
+                int pi = y * tw + x;
                 if (a <= 0f && b <= 0f && c <= 0f && e <= 0f) { px[pi] = CLEAR; continue; }
                 float v = Mathf.Lerp(Mathf.Lerp(a, b, tx), Mathf.Lerp(c, e, tx), ty);
                 px[pi] = Shade(v + (noise[pi] - 0.5f) * 0.16f + (noiseBlob[pi] - 0.5f) * 0.3f, noise[pi], clump[pi]);

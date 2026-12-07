@@ -580,17 +580,15 @@
    "path": "Assets/Art/Critters/starfish_shop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8c8266a1f9bd4736f1b069514150bdebbc077be4",
-   "w1x": 32,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "397dd8136074943eaee5816953c4905b56729e87"
   },
   {
    "path": "Assets/Art/Critters/turtle_shop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "68b8b7e79d325ee820a68bc567fc84181289d661",
-   "w1x": 59,
-   "h1x": 38
+   "mode": "native",
+   "out_hash": "c6b16a27dae3196bacfe7cd4c7a768850e7598f0"
   },
   {
    "path": "Assets/Art/Decor/Castle/castle.png",
@@ -3976,33 +3974,29 @@
    "path": "Assets/Art/Jelly/jelly_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8725e69860cd07b976c44657f7d4a16f5445dcb5",
-   "w1x": 19,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "f08579afd25c423a7e837fed26d81fcf0e91c0f5"
   },
   {
    "path": "Assets/Art/Jelly/jelly_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2c86f09dcf798548507f2c7e3546e37baeca817c",
-   "w1x": 19,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "1cb26870860b16b5e020167315924411973c4c1a"
   },
   {
    "path": "Assets/Art/Jelly/jelly_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a5e6a39b1b505f7926b5922cb93781a96c726980",
-   "w1x": 19,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "a2a831f5ce6738b0ff0ba81bec3d92cff2adc222"
   },
   {
    "path": "Assets/Art/Jelly/jelly_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "56ca89248ab358bab160fec7658c08b878f215d9",
-   "w1x": 19,
-   "h1x": 28
+   "mode": "native",
+   "out_hash": "cf45e0d00e84ec5cf18498636de6cb94acba8f4e"
   },
   {
    "path": "Assets/Art/Jelly/jelly_glow.png",
@@ -4016,345 +4010,302 @@
    "path": "Assets/Art/Snail/slime.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b14703307988d2a4900b9275faf5b636ddd8d589",
-   "w1x": 2,
-   "h1x": 2
+   "mode": "native",
+   "out_hash": "68181e063e72eecb1db5c5b1132391d4c6e3e0a8"
   },
   {
    "path": "Assets/Art/Snail/snail_d0_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7ece4095916ad35903336c915d7ec04a089416e4",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "7609b523ef76bb50547fdc630970577217a7286b"
   },
   {
    "path": "Assets/Art/Snail/snail_d0_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2b5ed775a2bafeed0a482d876c7babff02f8b99f",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "6b3751f50211a43ad20057a74f2c4d1396b91061"
   },
   {
    "path": "Assets/Art/Snail/snail_d0_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7e998635500cca0356c1e29053dcab654495e6cc",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "712fe70a905121bac188ea01425e8446ad186e2c"
   },
   {
    "path": "Assets/Art/Snail/snail_d0_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "930bc0a81cd39ab24e4f4129ce3594d48a23d71e",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "4deba67021eda202bef000649042cc61ea4e682a"
   },
   {
    "path": "Assets/Art/Snail/snail_d0_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a2a45b855973a707f02ef07b45eed555b1ed85d7",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "6edc206a3f59f4cfd16a65413894c0f99eb226c4"
   },
   {
    "path": "Assets/Art/Snail/snail_d1_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "11776c2bdefc5475b38689fc64555ef6d66dba09",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "6b20865cb8ca9d20b04039baf0744b104dcf9ff9"
   },
   {
    "path": "Assets/Art/Snail/snail_d1_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ac2b2b52a2e1d370f312a18a2466527e8c365495",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "a40c10efee57a285fb04b987f9a0e4da20d78287"
   },
   {
    "path": "Assets/Art/Snail/snail_d1_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "21dde1f091d4ce46943184588cbe0eda77f0e572",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "c909b52070974f47c452eab2866e2f81381bc655"
   },
   {
    "path": "Assets/Art/Snail/snail_d1_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "275e7aefd7d51e2c8994e53163022c5bae367521",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "d91175ceafeac2a11d951a7488b561e9b432cbf3"
   },
   {
    "path": "Assets/Art/Snail/snail_d1_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "dcef87627feaaf66d405311810fa9217b188ca4c",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "80fa67d117b0d2e7c17cca4f039695b0c40adbb2"
   },
   {
    "path": "Assets/Art/Snail/snail_d2_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "acda521702693af4ca85326a2983bc581be30ce0",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "479cafdbd5e298c8e3078bf1012606ebe2b840cf"
   },
   {
    "path": "Assets/Art/Snail/snail_d2_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "27804bb163ed3f4760a11725e4bc387289870dd1",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "e1fa25eadc622d4d5cab561616b670f4aa151738"
   },
   {
    "path": "Assets/Art/Snail/snail_d2_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "85ea2e836ce8ecb8da255ab3f901021c0e40d751",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "60ab6c574d43cee57c22d56b9bffa8d0bdcd0ec3"
   },
   {
    "path": "Assets/Art/Snail/snail_d2_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5e963b26a7cb0ed550f72af823270dd9e37a8df1",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "db8197730ddb554dc2a51b4569caad257f22fecd"
   },
   {
    "path": "Assets/Art/Snail/snail_d2_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "653919a5ba2baa289368de983674fdd32075c839",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "0431dac992123d36fd20808bf86b7da336f4d113"
   },
   {
    "path": "Assets/Art/Snail/snail_d3_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e6d3b38f66737653f040c8780059b095fda6e786",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "5382fc0e27b86c1d6c58ebec241efde3edfabb94"
   },
   {
    "path": "Assets/Art/Snail/snail_d3_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "92e032884e8d68a23e5e6e03018101db8464dd63",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "1c0868491726457089a77fa3795676dcf7686ff0"
   },
   {
    "path": "Assets/Art/Snail/snail_d3_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "47f0b20b1dd6d8245b9aeccf7adb0baf61a06d21",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "1b97ab646333ac3723a3b3d805b176e449440630"
   },
   {
    "path": "Assets/Art/Snail/snail_d3_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "93ab6503a102307fbea920acecae522b7fcfd341",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "01c8e01951e416f0a8b1b9063580f3802bdadd10"
   },
   {
    "path": "Assets/Art/Snail/snail_d3_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9cee23c503f403b4787e5621575e694d481441aa",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "5669453c46ab7e5ed52e1e14ae924d88a3cc178c"
   },
   {
    "path": "Assets/Art/Snail/snail_d4_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7ce7ca013d6686846579146686723ca305859c00",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "60b549c531a2f082188ec0838094b21466dcc5e3"
   },
   {
    "path": "Assets/Art/Snail/snail_d4_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "39e61be17e68d3a1d66d6113ae2c08a82f9bfc7e",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "82e12ee5833e4da3de43d6f2b3c6eb0fc2c75a8b"
   },
   {
    "path": "Assets/Art/Snail/snail_d4_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fd1138b2d9c2a52aec5fbee35a1d5f415b9be6e2",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "b55f19e95ad4990ec7594fe631901323924248da"
   },
   {
    "path": "Assets/Art/Snail/snail_d4_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ecb45e34604f0aa4dde2a2735008ff35511eb4ca",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "fe11326266b588730c7410e1043d548e59b8194a"
   },
   {
    "path": "Assets/Art/Snail/snail_d4_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b90bfad0ea3ec3940866504e8b111f8f1ef1075f",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "8e9b5fe68a0968cbaf3e99ddf664384f65a9f07b"
   },
   {
    "path": "Assets/Art/Snail/snail_d5_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d776e423491c9cc3b7b1c68176443a49e5d10e91",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "a62045b4e5ae3da26ca77688f7cc1103d71a55fc"
   },
   {
    "path": "Assets/Art/Snail/snail_d5_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cb68d8e8e92504c6f8832fe78aa379f4922d8490",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "7e91fbab698e22ebb4a2daf4ca047bb6dc858f68"
   },
   {
    "path": "Assets/Art/Snail/snail_d5_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f87d500cd66797501d5f1bfa713d0debaf29a539",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "2db61f86a5fdbc1864e6ab96fce3961905218088"
   },
   {
    "path": "Assets/Art/Snail/snail_d5_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "993f518446a0e0930875e4c6ef73c16ae1b231d0",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "fd552c99e6f0b8e092adb92a62c881fd5c8872d7"
   },
   {
    "path": "Assets/Art/Snail/snail_d5_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "65b5c9ddc854b07f938f78c31e2f06057ce7ca5e",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "59b0eadae90d4e55170d5e0f3c42f9a234d284f4"
   },
   {
    "path": "Assets/Art/Snail/snail_d6_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "dc552796f2c5930b8138a83ae1455f098c8e2934",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "ce49eebc8a0e6fd695c251e13c341c8b246f9b79"
   },
   {
    "path": "Assets/Art/Snail/snail_d6_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3a2d450c1eb3e2b586c34ffc794bfd866e2afce7",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "b18fd949ddb53db460fb8e96e30743f2bc5ced7a"
   },
   {
    "path": "Assets/Art/Snail/snail_d6_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b577a5aa7d69f194988173ff579b929a6a5365c5",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "bfc179e043959b1f144deff9d29c66465a8f483d"
   },
   {
    "path": "Assets/Art/Snail/snail_d6_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "90a1ac59eb65c16561a22e6f95b6faf8b7855ea7",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "188c75a345713a08cc05cdff8ae0568e05f60726"
   },
   {
    "path": "Assets/Art/Snail/snail_d6_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f8033b3aca33cf243241b001961c0e504a0bbef1",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "42fbe9d6d9cb1dcd26702ba00fdaf061a5549117"
   },
   {
    "path": "Assets/Art/Snail/snail_d7_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9f02e8517518cf642fddabc24c4f27ba89f7f092",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "1b45de69f1f004b4bcf4c36df46e756cc1a28fdd"
   },
   {
    "path": "Assets/Art/Snail/snail_d7_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "86aa1c625f6dede2eb731d659cb1f57c92962c40",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "668c5e11d69eac26278305662acbf1ea6846b1e0"
   },
   {
    "path": "Assets/Art/Snail/snail_d7_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2d921307cef7d654fcf0ca9794e692554c3bc473",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "a28fe7603365d23f995ca319588ae258d68f28b2"
   },
   {
    "path": "Assets/Art/Snail/snail_d7_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ae7acf9007e83b08d64cc0ce694dad58805aad92",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "15bcd646781d6a85220ce058eae4291524ad77c7"
   },
   {
    "path": "Assets/Art/Snail/snail_d7_hide.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8abdbf3269e5625de2a18bf50af308f8fcaac290",
-   "w1x": 34,
-   "h1x": 34
+   "mode": "native",
+   "out_hash": "b6e0c1caf4e6dbd118eb2de5bdfe5f8a95596d9c"
   },
   {
    "path": "Assets/Art/Snail/snail_shop.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7e46631b07098c73af99bcc1c79698581717391f",
-   "w1x": 38,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "a5422f6267298a9e3ca087ef08f0539a137835e9"
   },
   {
    "path": "Assets/Art/Tidal/orca_art.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d09d5cccc1f568e9bc8de042432fb8eeaf79cb23",
-   "w1x": 62,
-   "h1x": 38
+   "mode": "native",
+   "out_hash": "8befd6a6e8c540f471893a523dc173a6b5f8270d"
   },
   {
    "path": "Assets/Art/Title/fish_glow.png",
@@ -5600,1265 +5551,1478 @@
    "path": "Assets/Resources/Critters/octo_100_c0_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "822f430b6671917ca8fb2169f98bfb626f285efb",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b56ab93f537ed8fd52e1eed46f9af0616433b483"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "49f6f923aa0ab177aa053c8d042ab4d956b11bb4",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "070dd288a0f94c1e158458a988c60bc8425d37b4"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1d00ae5ee15358c7409c485843c72be3e0022289",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "bb93e79a417c7ab63345e4691f35e3d130267f36"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9e857a795944da29b3f5f9a6b337530b581b590c",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "f76915b4045de1b9106d857a38163675e1512685"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9902a4059cede61674db0bb0298d0a2a238171b8",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "2f2dba32cb076c53e6132ef761b3b0e9f0aa714c"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ab4a8b0c9ec6242d1ff9f661a4e258abc89ae97e",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "41a2e593850500f1753b4d1db14937fe958c83a9"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1e2bac3ff5d05e9e6bfa3eab3d695187756f2a92",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "259b1b7b3b90a664323443ac565cfc98a681d550"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c0_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f5b81563d5d4b5c2edaeace501764306e2a3e4ca",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "f1452f8477f1cc8c22bf4e5bc0c88bd46f3ccd2c"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0f701fbf257e616088ee0c411108430b19e5cc33",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "45baea33a1c6cd0ad0658fcffd27248a9e3947fd"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0790614bb7f5e4e57fc3df3a9bca55f48979bcdc",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "9501252a21671cdba9a27b3c3f10208787447f72"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "32a45a1682f5e9db813e7b22edc82c0df99e4070",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "cd536977c47f3bcdfa8b912d96df0d1c0fbb96fb"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fd69ba2d5d23a400d5404cd282cdb3b85d0456bc",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "979257cd0aa68e465a67465e29c67fc4b15e7dc1"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "60d27259d340f5970a3f8d5218f2b2e04369efcf",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b3124545013da81ed1dd3c50db0c9429ee5c7b5f"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cfb4c67bd82988e1addfdb3d9e9f9a5aae209064",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "856eeb9b1233a884a4b4c3236f873cc72104f2e5"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "764c1051624f6e0660780eea479dc6a90f32c58c",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "f52e5738f93cc7e4926b5adc6955308220a26200"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c1_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cb7de5400c6f03b849b4c55ed3f58ba30e798812",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "2b22164cb97322c2e227eeb4b68d485cbf051230"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5d0ce106ce8a018375953dade859ca7dd1b1927c",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "6fbe21e82846eaefdf98ac0e6dc2e3d29ae89682"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ef56255e9bb26c09d068409a2d1cc0820045ca74",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b39128f1e144649298a291d0ef870b2efe711d27"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fea8229675610fcc4d8fa41bb72c3d6f30850ae9",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b82bd4e15c62249bfd10767ee35c71205c2621ae"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fe9a12585b0167e00070dd242b034c6ac3871f7b",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b3997aebcb75188448aaa8662d0472264c1de2f9"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "180c6aecdb5518107fa498e66a4ba2c1cbe847cb",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "0aaa596446208e95f680976c352fa5ac842bbfac"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d08bd6bcde6749f604284970a845a06654a741dc",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "298dbe7c35a924dae44f0d47639eb18bf30f80d5"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6c8c70524b6e1b39dfe759955ce8bfc2a99b3efa",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "5db880a9b968688130357217791873b30a032c25"
   },
   {
    "path": "Assets/Resources/Critters/octo_100_c2_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8fa829e8982bf95c1903ff9d4655ae9add8e65b9",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "6927878490ce0e85d08e951a1eb39ba2e06f5b1f"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2625bba73ede34efec709fcae8cb02889818dd5f",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "ff0a30c3cad086f2c5d35e4b4a531c168e67d737"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4c5ddba282423b9ffcb2395bed57ea4da056f88a",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "191e8d0bd497cfc38ec097f9602f45fe60486b74"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ba1e2ca6a31eecbb8c0e55f97e26d6048dd41317",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "aa2456045d18834cff1470cf352065eb250e1eea"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "175dfd5e7129e91d4df26759da63d2d076ef9f6b",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "4078c6459535f65339b6678f5419b5a4655fd904"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "006902d8184b8dd1a9f32172df16adc44d88a8c0",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "88d791667382dc4341c64cbba81246e6731c09a7"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5a3508923f7d687797346cb8f178552a215ecce7",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "16f1cc7b4734bd6d54c7feb89ce1d7769aa6c257"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "52fd8b21e838e2a59f974df869fe85a184de4b2c",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "ab88314b23046be98e1ff462bf414075bb094282"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c0_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e701b6d5eb38e4371992b6133ed01627a6204e1e",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "12405a4f1e73f77ef86e894cab61d77ce1587db4"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9e5927af1ac8bf526f511dc38bc1f493e5d6872e",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b0f4e99427098b7cccb953e5107be8ce76732969"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b066d8a715b7fd1a0078b672d6593bf61ee58776",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "d76bebf9c4e96e75731ae4def7125da3fc3cc9d6"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "032d9241524df8a6b10d66c2b37e19b95b4047e4",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "e2a689a74d861645b85b21bc97e5197ea2884a72"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "561c2c03128ea956b87a21ebc73d7efa689bbc3d",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "507699ca3b02414003c29bfdb9bf711e702897e0"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "49bcc5f1976a91db6db638d7c2d35f7b459819e1",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "1a2cc0dc661371f152ee29a14dc914de5b9a5a10"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0513c6e7cb0289b20c06853c922b7dc39a1e0072",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "2edb3e8e8a0ed913a8b53520609b9930c8696405"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "79f7fc4630d63347bc89c1c8f99a6cd3d5b064df",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "ad8829f1490dedbceebc5f42e9263dfb5b6698e0"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c1_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5efd6719251cb8d59bca4bdb49a1bba6da9415f1",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "82a42a374e744c990a9344967a5f2422513feade"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "745f67a0bc5866fccdedaa68a10829476718ff05",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "667fed24804ddcb71533702799fc0d1ed74178d0"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "61b54cd1c6f94275c0d8b0d0b52147145734ead6",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b03f5a30fd43b2b0bfaccd7a5943ce91bd558bd4"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b08931e288aa6a6d9cd4fb3b5c1f237a2d9cd35f",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "1748697ec955b0a9a21e7291eab72bf6b2800081"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fbd114694f259a3abd5a31895d1c57f16f4bb7d3",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "0e08fbfa1e7090766b32e39889ace88f55c0e71b"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d6b3574bef9c084e6c341aacbc0978e3a92e8780",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "6598b9db77c5794ee04669e3e4368f3cd3cb317c"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cc593dc2c037e64f09727b210340804a2924c13d",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "4108c4802d7ada851301a304df80f07c05b5a218"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "897b419f1c59e42aab1cd2858aa1328d6b6ea16b",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "9d047fadfebe61ce73edffe4b0ac580f96bd45aa"
   },
   {
    "path": "Assets/Resources/Critters/octo_70_c2_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2bfb4e599cfa998c8faab27e913fc7ca76b6e113",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "53a786a42d4054bcd27eddd2156ae10b4d7ae8c1"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f16ba95036e15dcd9ae44ba86f38877a984ffc71",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "53f05e5cc29a71bc8ac7b20a5da2327f2bb4233c"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d4411d2d47a348aad771dc9008db58f364c2d458",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "4216e08f35ab6175886197806ee5aa662f5930b6"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "74b812b253dbb0cc92311c18c23c13d8eb6c1a3e",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "ff3bcab6b5fa1a457378296d7c78bcaacd62f0af"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c4d2dc5590fed474dd8d7a1ff6d8db2cdf6ee659",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "61290289eb0dbfda82883694da8bec8da92ad9b8"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9b05b317e161ccbd968b89e1e9603109bf9da951",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "6b16ac87f71462d68f114d6ac20aca5a6eb6a713"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b98b0984925ea6d05d445dcd94fe62c3dad07118",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "d1b2bdc0a40ed46f76b1a90ffe049dd463d1fd04"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "edf3efd66e84ae0eb6e34a52a3b2c4f35284871a",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "b6c1d06531926226b144490a4514d2e58c5ae970"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c0_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d2037fe7d2101836097b72eae7e23548d669fa0c",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "4a16ca4ffb707d9e0425f8f8eaafb0cfbe9f2679"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0e6e42e1908e72ec697c4c145cc6c4ee7b7492f3",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "bbc89559823d3dc5be6f920d76f89aca330286c6"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "348aa1a7eac95a4afca026eab3f97d67b659e174",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "bb593331b0586d96fbc32f45279d229485714742"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b3fd4a56da1704ecaa64a09a0fcb5543f38ba5f0",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "70a1c4bbdf9c675651309512c30ed94f81ea851c"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "34d4d68b61b9e31479fce62645c59303efc18ad3",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "6d7a1cb09b10263f6d870b45211b1c6a8b566fde"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4db2dd2782e8794b41729247a2624b53fcd1cce4",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "0d273600c371a0590491e12d14ff365b401a0743"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c506d60a799f5ffb8c3645b5c3802f84f86619d5",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "6db94a870e9d08ac5179a8c6250c34f96b5bd94b"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7db235434343a73bdb03ee8532e5d8fd51667d1f",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "39fcc722f7bfb6d150876bdeecdaa6bd9aa8083c"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c1_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "42121638d3a774425c6c67179234164cf504bf34",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "bfcb4e714128659a72334eda824add9645c30fa2"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_eyes0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a5075a60bfaadcb4f3f524f34874025323b6ad3b",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "222376657d16fbea0ceb86adf17d386cb342d9db"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_eyes1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "073ac98f5c427e04a9226814b4aea908ccc2bc0e",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "49f80721baefc4c4dc339e62cb2175eb6b7937ee"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_peek0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4f43c695426a97a18d00ab47fbd0b0319f18a024",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "2d1bed1f8b209646da1ca970eea55390eacb0f74"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_peek1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "69f68b8a57f3ef60a1c137647c5731bbf080a28f",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "4581600d93ab90719900a3d70dd607d72e79a238"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_swim0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "72b924e7d761c5a73199fbb8f5979e97d7ea99ac",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "1978ac4b2028c41d5444e0cba5e9651f80aa5c58"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_swim1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d163114d9f66c0b98204a08798a61754f263aec9",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "a76b73445b9ccb1514160a854dadcf80364147bc"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_swim2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9cdc98000dd3d1d6d6994dec1b42208c91da5657",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "a849f30eeb6fd4b66557f75188f98a41c8a10947"
   },
   {
    "path": "Assets/Resources/Critters/octo_85_c2_swim3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4c5f4838c8805f24fa8414e938dcf0653aec8f78",
-   "w1x": 30,
-   "h1x": 32
+   "mode": "native",
+   "out_hash": "043bcaa8a223bd83a9b37dfde1b839cc1dafe63b"
   },
   {
    "path": "Assets/Resources/Critters/seaturtle_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bd4ba45e62e7d92026bc8671e0d43466e3986118",
-   "w1x": 109,
-   "h1x": 67
+   "mode": "native",
+   "out_hash": "3dbcbbd851f176ed4399c7a1765a23db823826f3"
   },
   {
    "path": "Assets/Resources/Critters/seaturtle_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4a8e3c149030b034997fc5fd98145ccf31bf119d",
-   "w1x": 109,
-   "h1x": 67
+   "mode": "native",
+   "out_hash": "a4d7ff342a906821dbd7985b847d3f4bb63cf1c4"
   },
   {
    "path": "Assets/Resources/Critters/seaturtle_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4a8e3c149030b034997fc5fd98145ccf31bf119d",
-   "w1x": 109,
-   "h1x": 67
+   "mode": "native",
+   "out_hash": "0a5fdc0020c6e5bd7b3f54300b9e71b251f07105"
   },
   {
    "path": "Assets/Resources/Critters/seaturtle_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bd4ba45e62e7d92026bc8671e0d43466e3986118",
-   "w1x": 109,
-   "h1x": 67
+   "mode": "native",
+   "out_hash": "fbf3c981fdba14ddf7a53829aaeb33b4c3f68050"
   },
   {
    "path": "Assets/Resources/Critters/seaturtle_f4.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "20317cb2c757df7ad182d34673d759d8eadb2d46",
-   "w1x": 109,
-   "h1x": 67
+   "mode": "native",
+   "out_hash": "54875e2cc59c9f0703189913f891940281b87f3b"
   },
   {
    "path": "Assets/Resources/Critters/seaturtle_f5.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "20317cb2c757df7ad182d34673d759d8eadb2d46",
-   "w1x": 109,
-   "h1x": 67
+   "mode": "native",
+   "out_hash": "f6dea7af10a5293375c0055065b3dda84eb57b1e"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r0_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "25d095ba181eda3bf0768d817e19b74ed0d65a9c",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "d48d09ed052ddece687ebea27fa159a1ac4df91c"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r0_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6f3a09e2a8b1cd83b6b4c850347cc0116f302fcd",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "cabec67e427ff6f124174300669e82ea12077bad"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r0_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "313094f91c553ada4642a8d6cb71b1602e18d156",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "c93fcda8b322c8101466e3a8c4cbbca64d66250a"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r0_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3f157417c6e0c5875875996b9107976a53a9805a",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "d897ed62393108e6f146cde5ede0b7f5669c0b55"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r1_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "30968c82f4e8a3a52efb2b139b1d0d14b1196e23",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "873c16b15597374509a5eba31b6a116b9882e0e4"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r1_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7ff3d2840a1454271752f5ebae421de93d21da5e",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "3492ce2ce598dab44f1206fa539d13617b4d3215"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r1_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ef0cb58ae4914836ad679c30a41807042e88d84d",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "81ad28510ab1b7e61c55221b477e30c5eb843bb2"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r1_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a62fbfe21748bca242059282466f04060a09dbf8",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "9240d87df9342d7d8a68cad05e4b89c5b5c21863"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r2_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d83e609a712c1cc4a4b4da4db75ac3bafe1e30c2",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "1a14c58cf4e886d9441b9a833ebdaf2ea4490f50"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r2_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7140407e5083bee7146c33656bf958066a98db8d",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "755235d351517809cd78882d5e9e9f365d734a65"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r2_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ad9125cc50ef798059e6bcb339a52d04d76f2a15",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "081499243e44a27f7446f5f0bc9f1600490dc6aa"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r2_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4b843106ab819ec9c42ac4bac4b763d8ab7ea2c9",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "6a9dbe36691fee8c73d25734278d13dfbc2742f4"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r3_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "030512c75eec41c14201980c9d067e3da8326e23",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "192508e547f9c4b668560cab338cb42edaca744f"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r3_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "410abe741e9dad4dd6d85e3a768056647b17f6d1",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "8bc09d09448a9d2a405154c309209b56f9a2aa0c"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r3_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "59b1f66674a25b66782ef6ba20cf66fbd4bd9ace",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "cd44cb096b6f528eb99c4db3a28fd9ee8dc0d13e"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r3_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "51ad1e8aa9e6ee29305261a1377237b4931a7871",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "28fe425e95518dfe1e5d3ce48eb60dfd0ce0d4da"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r4_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "89322d554c8abba874c965c54a7e4fe87f81a42a",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "69e35edb003cb8766147642050c7116517b041c8"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r4_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c04ed5d3f1da039deb83dda6ee2d47a3ddbea458",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "10d522716cdb6d20b73e558671aa8d76fc47254f"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r4_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "425082b142eff978bb5c2e7b22865f7253797cc3",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "29414c5c1eddd46975957492bec5d31034f94e50"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r4_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7177111dc6be2d6e2465ab00ea0c29d23eb04a09",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "24e68bbc7bd2c3edeb9c19d2a16646c7f4e846f1"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r5_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7c4d57e5c4c8fc691594a7c5afad3704b9fd4218",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "caf98d3cd928ce7f6d42dc381025f42cf0eb2b21"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r5_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "839856e71413c007090f848122b03b6293688abd",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "54621757ed1da5a55f45e50e0ca63a8acf56b2b1"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r5_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "eb24692aa3e054c4b5b4556abc673297d4e33ee2",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "712faa06781cde04cdde42b6c162527e588ac42f"
   },
   {
    "path": "Assets/Resources/Critters/star_c0_r5_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "616d875935cffa191ba841f4b817634857e14103",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "ba64bc00efba6c5bc0162d9d18d09df56c63d93e"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r0_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fa26c0da3dd440427697c4474fb373893d9241ad",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "a70591b287ad0d148a65040680aa2f82e0b6d7af"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r0_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "90f54b241d4db890848e3688a612dd43613e0a3c",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "44731100feeba9461bc523d4c7a75038abffeffa"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r0_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a80e6dc18a60a71e04ba32c71f84dacff9e694d9",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "35dcbbcb87a72c56ab798af3449997e4ed81ea97"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r0_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "73a1bb0a4bf353d3b18390cf26ea7c705d4fda95",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "6f762e0f34896f7f52426a01d848a78d3f4f76fb"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r1_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9c48e6aea3241ac00eab7b8768a7a44dc41e57ca",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "57e9ee49d5628adac22a937a13a7a6f549cfeb14"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r1_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f9de260a580bbb28e33e2fbebaacee9b5e6db9a8",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "2698f67f5d4a0fcd8efe84a580dba4a3144a592a"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r1_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "74f85c16efbad68f2a23072d4c11cbe5ab0e9a17",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "526498b98e1c684672e00a6146730bf408690ea1"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r1_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "a7cab8a8537e56d304d5b42a754ec3786418bae9",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "ae34cd1793dc1c20854515447b640a67b4698d25"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r2_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "484672dbffe06947591121a0bf9886bd42185245",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "cf2431c2d42d185750147c311d6c81c7bd1218f3"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r2_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5705723e920f97bdc45e3775dda79fa3b6b7aec4",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "03398cced190ba2c1ad2687c42eced2f9832a274"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r2_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "578e66f5c8bf8501b6aba85899165eacccadc4ce",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "c451e96bb403c06b111b1ff1e0331577c000df48"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r2_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "c31e83c976006b9e3e0864816aa13e00b22bc2bb",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "8555ec1a878817b6ef18d3296d5a51154bc2b69f"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r3_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d802b95bcdf5d2f114cfa7e60c1e4fd414934b5c",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "b7e398f43cbad0000ea6e20e3270c2370076d76f"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r3_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "008e7a77b469906dd07a90849b33d613e92025ef",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "082ef3cb9426303a8f99b2cab0cac5ee17edcedb"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r3_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2b4581bbeeacb25e4aed0db325d8bbb822aa89f5",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "b19261bef3b3468b8fe71fc64daa391dfa2d764f"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r3_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "87175c9a9476a26d98614ca580528a261e378dbb",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "8dcada6a12c74c5f0cd6cc2c4e403aa9f5f46be0"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r4_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6aba308165eece1b562cfae1b8ebdd855fb7940b",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "9506f55ec1b94bcc6721573d52dc3ad900e25116"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r4_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e0640e20077ca7b86bb32bd349a4e7bc814f1f55",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "fe2283720408066c057dbb81296c95d21cfa738d"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r4_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2cce276fb64b25fd272e8ea44ec3222cad55a2ef",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "14aa459d8a93c9a1ce6df21515815c97bd3332d3"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r4_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b1dc4b7c1d609c4e411ddf57057c65dd13d7ecc1",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "bd849a94d665b3e0088b72903d4c3fcfca965bea"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r5_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1374dcdb44dd1309adc46825375e79afade17c7b",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "0ddd252b3b7c24b42d845d9f25ec7e52e9c211d2"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r5_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "783c1fc76e8bcfbd7484d4402f03ad8572bd2d87",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "65a9626ec6372436c4336c7be4a782e49644b401"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r5_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "814dc1a2ce843d59d1c9809e936c62c5219662a3",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "def51effcbc0c1ce2ace79c3f903f5b8bcebb193"
   },
   {
    "path": "Assets/Resources/Critters/star_c1_r5_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e76a8e3a43131b7ba5f4641d205f3389e89121fd",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "a9dd957b222572d242a9c783f3a0cab887399223"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r0_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e63f8ed2bcd9948f8f7b8c6109a279f92efec0ce",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "5c1d954d0179b2d9126c3a32a7b4e5d569d86159"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r0_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "300e5247885b0391185c7eaddb7ee71c390d7b95",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "542318f85495936f4a09e8b2c8786d4ef07a941a"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r0_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cc0e431f3810c4411949c0819a284e898d323d26",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "e9a44b2469a57506f8efe9d759c3014448523cb2"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r0_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2939d7dd6cd5f9aa609d3a8fe933ade78016e665",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "f5a374320c999c8a6d5f8117a5d582f15ad6ec26"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r1_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e050fa8c337606dacd8a4c5e05a5d282a01d0483",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "2ce01d31553bdde444d049b628902aa07800cf67"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r1_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5bbda7d518d619039e4dea7cc68198f37f72a611",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "a1c9bc658903714be104a563c2c19c455f96a13f"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r1_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "936a0b0f79b5de4903236357cb9dbe4fe812ca13",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "dabf961840934729d920c9311207d693fea2a19c"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r1_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0c194034d6aaaaede931b65d629341c43223ae53",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "35c0873e59393e711ca41f19374a61b443f27121"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r2_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5a234c296caf0cbbbd94006097f9a584e345af62",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "6770a5a85a5b693fdb555438e06734b24079be98"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r2_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "41915a3008efeb7304615de52327b039a9b8042c",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "3d0c80fa850ed98bea97f2e13cb31628c56eba61"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r2_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "e5dd606eb7c504081b896d5ea8855e379c1002db",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "e1833cfdd3d3c580083997dbb96a20b836809159"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r2_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "287b5dc5f64170d869c73d1d62f4c82066627491",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "96041c9a8d300abe809b65f318185ee43366be52"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r3_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "ec4fab7a9a87695eecb3fe06910041c423e43b72",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "39b956f42f028f9362fa52c8a2017446b70e6158"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r3_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8361eb3688cfee0f4c9c90752bf6deb61017e006",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "9e6bddc900bfba1ade445fd9db39a41f7d0cf415"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r3_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5f79372f3dbb4a5697b7f5afa02ba1719cf9b2e8",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "32c36fc0b0b797ae2f2c9637e0a18b287e8c8267"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r3_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5cf80f7a47c7f069591674cd44a1a6a5ef08f83a",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "8e07f4e18a7d475d9238ed4b94aaf837325e4bd9"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r4_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "79c58741467f0231a91e9a9229d91950ce64bfd6",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "7bedb9ac2816071fd3562244252faa9cfeee74f3"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r4_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3d5d7703ab17e57227f7dd043a9f49b2d188b50b",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "c73313308ccf046dd5ff1233f54f6e62a346659b"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r4_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cd6a5065786a8d18ba2a2a637f554394bd6f6aeb",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "4a4ac9ee9b98d2a208767416376d6b1381bffe22"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r4_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bf5c2139c2791d5d645337f419dd3690b146d543",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "ca75483222d4f793d31320f8647dd7237450a911"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r5_curl.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7a368f0ad445ca85dfe53f96b6c607cf292181d1",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "881ebc7980289bf85839ce479604446a8946df33"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r5_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f146786d942ce3f666883d9406a401e98fa082f4",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "2c51fdac9b53d11f4454054f8069525d0f11ad97"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r5_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d2ebad9347991d694fa22297a45d14bf604d9e74",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "4d01e6365589dcc132b6fd90475f097c537b373a"
   },
   {
    "path": "Assets/Resources/Critters/star_c2_r5_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "25bcec73a265fe17657337129bb03a1e11f53ce5",
-   "w1x": 26,
-   "h1x": 26
+   "mode": "native",
+   "out_hash": "c41e2d94164aa45b41af785ed88cf66cd1a88370"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "71efd03f448d19d1cf256ba9c133a00f5c5865b7",
-   "w1x": 39,
-   "h1x": 25
+   "mode": "native",
+   "out_hash": "3e90ed5cf55632b91a5b61c770f29850478ef7ac"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "3d0e56129d350397e230bc7a155576add9ba4279",
-   "w1x": 39,
-   "h1x": 25
+   "mode": "native",
+   "out_hash": "b761a4fdeca8a42b930e042ea09a318acb7d25eb"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "71efd03f448d19d1cf256ba9c133a00f5c5865b7",
-   "w1x": 39,
-   "h1x": 25
+   "mode": "native",
+   "out_hash": "2751cd8cd4759e70de2f9c6294dcc85a6de93dd3"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fe0c90abd831d8620a0a703f7a3f3b915c2d6152",
-   "w1x": 39,
-   "h1x": 25
+   "mode": "native",
+   "out_hash": "bb6ff441d1495dd6ccb47b306a0a2643e7fa7844"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_f4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c5ac14e926a246da9b02b8912a910782754c9577"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_f5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "043b2e935a7ed843a4864124559a1c4a3eb143d0"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "29cf7ee5084e3130debbcf2477684dcffc47c74f"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ed25ba2095d1bd1384100ebb30643b19cdd55bc7"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll10.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "753be2ac4e771162c38e984abb06a0a025b17e6f"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll11.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "179dea97968d9a8c76a4cdfdd5d5bb8541d19e7c"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll12.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4babcf4446eb9b1a5a2c815bad9cdc5dfb839f0d"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll13.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ecf023aa721361be6cf5428e3a94fb4a80522b2b"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll14.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5aacad8482d1b18e165a856113993085ee9425a1"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll15.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "684c6055a2c6e07f92295b99aa39940d65cc5c78"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "7f0072bc29a9e21e46e7fb054f4f819f7074ea33"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "845ea8936690346616bde296a7d0b8169caed3e0"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ae9af3e297a9d7d1d4be7261e21c16b12ae938b8"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2e4e411f9c9a417014a4ce5f81023eba9b4d394d"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "18cfb4e148456d53d815db027f513e009b27063b"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "18da00ba8d75200d8518efcf5356bb8380f84131"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll8.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d41c81b462583c0bb1b3c4aee791fd7d271756f8"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_roll9.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "78b353f945addc9adfa8e3c2a163a06ecc04716b"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "29cf7ee5084e3130debbcf2477684dcffc47c74f"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e87ea17273bff21c4988b38d6d00dec92d7ab034"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9ed4372551d779e6e2e2303e8a67b840aa401b28"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "44a1e365b840d4a0fea7814cc1d404a3accff216"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f3f43e48e474742ed76df3557bff6476da97c81a"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c9d03680a3d75d649f00d46b25a47d36274a6757"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_baby_turn6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e77a386f07afa6dbc001ded50d8ba26bbfa1cd37"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "03ed044a41fd0f68874622eca8ba9483ac0570f1",
-   "w1x": 57,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "9c98a82d21c52dc4a3b0e2a0148f9f2cbdaed37f"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "681d2f5f95327eba802a9687b218909e2aed4743",
-   "w1x": 57,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "3698d090f791e3caeedce23c1a205367d6a42fb6"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "03ed044a41fd0f68874622eca8ba9483ac0570f1",
-   "w1x": 57,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "3636b72c253fc0d41d24d10a5a94fefa4203fb57"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "40a0da0416da241c371f72ede6707291a16df023",
-   "w1x": 57,
-   "h1x": 36
+   "mode": "native",
+   "out_hash": "4f9ccef197242d71f2ddf3074b52dc0fb1883ba3"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_f4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3f07372538cb1c00cffd0322b266f48061209ff1"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_f5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "13fe56c124f1a4b77cd65b79ab2e6adf43e7f87d"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "867ebbc3d9d95ceb194fc6e8af9d417066400c61"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "14e3f556ce6d726e6cab26058c1b9cacc0a4cc89"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll10.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ffed1871b0d8c7ff2900af43c0ce5d28e7170c8d"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll11.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "72923b405ef4c3e0722c5372e9c2a56f76494015"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll12.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "74102302e565696a235e170ac5ce6be9fce37c36"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll13.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "adfad7ddb0479c508c2bda4a995e03f57d4957e9"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll14.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e3a56d09ae2a1eb82739f1da8cd4bad48bb3c8bd"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll15.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d86feadb138392ff2f254abe5b9ba364de3c187e"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "63a05a6b782bdf4f09f77bbaffbaca841f9601e9"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b9a63d939a44dbd3ae263f35ce41f84b78393382"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4cc353028a2b37b8610328a6d4274166c210d9d4"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2f7f05e4fdfbb2dc622e8584dbb02c70493c52c2"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f64cea198edd5cc2567fd313eefa1f302baca34f"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3fbb0d8fd1b89f5976737303fd963157ae211a9f"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll8.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0701786e8e2698ca6bb8d3bd5b70cba55a9b0e4a"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_roll9.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "86dc110f86f49d0db4e8d1e5f4b2a8d6e1b62685"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "867ebbc3d9d95ceb194fc6e8af9d417066400c61"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "59bf494bbde6cbd0f2d9997455c6c82725afc4fa"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9e309c70a033abb0d0ecac3722e5895ea4eb1eb1"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "adb44f92e75fefe2003aee648c11505a4ac8351c"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "af8208917c8948986fd85be27c36afb4b8041df7"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ec569ac8a446d8176d670f39762943cac393f791"
+  },
+  {
+   "path": "Assets/Resources/Critters/turtle_young_turn6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f5340d753c390dc7a12313ee0b45b16d34ecfe66"
+  },
+  {
+   "path": "Assets/Resources/Critters/wake_bubble_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9f05407dc8b8556b3a101b61238b871f6691aca2"
+  },
+  {
+   "path": "Assets/Resources/Critters/wake_bubble_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "10678c989cdae33f545c8ed3fc7f13b6c88a580f"
+  },
+  {
+   "path": "Assets/Resources/Critters/wake_bubble_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "04ebff0e4070850218fbfb1932597c15f91d9cd6"
   },
   {
    "path": "Assets/Resources/Economy/bottle_0.png",
@@ -7648,225 +7812,197 @@
    "path": "Assets/Resources/Tidal/obub_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "fcea5b7f7a390ac2479c9415f818f4cb6e1b254d",
-   "w1x": 8,
-   "h1x": 8
+   "mode": "native",
+   "out_hash": "bd8cbcada7408cc8c4f32126f176232ceba20b15"
   },
   {
    "path": "Assets/Resources/Tidal/obub_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "7ffbffdd0fe4ecaa2d7afa116c7115614c1af2c5",
-   "w1x": 11,
-   "h1x": 11
+   "mode": "native",
+   "out_hash": "df776d664c5b89eb1cc683d0cb876bd44080fcd6"
   },
   {
    "path": "Assets/Resources/Tidal/obub_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "94f37e4cfd558f0d781e6f0d83ffbb2fd59ad370",
-   "w1x": 15,
-   "h1x": 15
+   "mode": "native",
+   "out_hash": "2fc5f0640f2c5e9988c99dd4b07d1ab6315f5faf"
   },
   {
    "path": "Assets/Resources/Tidal/obub_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "f946f62c5fa9aba48aed75aaab58bae6bd7aa3da",
-   "w1x": 21,
-   "h1x": 21
+   "mode": "native",
+   "out_hash": "fefa4181133cbd89752c2ea31e70dd2dae786f54"
   },
   {
    "path": "Assets/Resources/Tidal/obub_pop_0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "11386c2bbd47e45348b48cdeed426800e570acda",
-   "w1x": 10,
-   "h1x": 10
+   "mode": "native",
+   "out_hash": "08a2f01985ec5667b9c638dcf13ca6b2e01ced15"
   },
   {
    "path": "Assets/Resources/Tidal/obub_pop_1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "8ca58093c401863e13f1cc3699fc0e66a8a48ff3",
-   "w1x": 13,
-   "h1x": 13
+   "mode": "native",
+   "out_hash": "db5f34f9777fe3f6beb23ca8d357ea6394d32c7b"
   },
   {
    "path": "Assets/Resources/Tidal/obub_pop_2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "d234275d45aa2f82736d17f4300e3b592678dc94",
-   "w1x": 17,
-   "h1x": 17
+   "mode": "native",
+   "out_hash": "4e3abccf712bf6d0e4a5382c78ee4dd245239c9d"
   },
   {
    "path": "Assets/Resources/Tidal/obub_pop_3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6493134d1da5528803b92703c2afa8df078adfb9",
-   "w1x": 23,
-   "h1x": 23
+   "mode": "native",
+   "out_hash": "74f1b93a1a8abf3446d771e0987022dfc2cf2c41"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t0_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b073203d336af9e193da6b97c918b431c943c8d5",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "8bdcd6fe88131af300ad93a2bdffd8b628240670"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t0_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "cfa24120e730cf22ad444f69e457c1e162db4542",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "cc033e35edc6ed7c2af040117a624a789551836f"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t0_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b073203d336af9e193da6b97c918b431c943c8d5",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "8bdcd6fe88131af300ad93a2bdffd8b628240670"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t0_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "58671790c247cbc94b1711114dd2ef50bb921d41",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "a569e6f1dca2dfe5ef1b916bf7b85947a347c40b"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t1_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "93c103c9239e656caeb4d4dd39ca1bcadd245708",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "1461617b0b91f8bed459368a4ec9efac6ea2ddab"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t1_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "0368ec181641704b32ecac24f26daea3a87a0415",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "48957d6b75b8afe05eeb68b1679bb6039b88d5f1"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t1_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "93c103c9239e656caeb4d4dd39ca1bcadd245708",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "1461617b0b91f8bed459368a4ec9efac6ea2ddab"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t1_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "193387eaafb98eab71ae7099d5826f3350850881",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "cf43dc6fb7d26109a258a9908ca9b20354a8e04a"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t2_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5043961ce3036369ef33ea7253a4c61d0d674fb2",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "f72478cdf58ed3e05e23afef33bb7355f878ce27"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t2_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "2ff6df31d90373123011583436e98756f21c534b",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "d2f7ad3c044cb26e5a008584e66c8fcc8d85ff62"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t2_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "5043961ce3036369ef33ea7253a4c61d0d674fb2",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "f72478cdf58ed3e05e23afef33bb7355f878ce27"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t2_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bb9f30774a431844a97e0faa2d876b837fc70049",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "34490c921889ea9c7c99ec23fe75128a9932c361"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t3_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1677adcc2d91e5d58b3883624d6da62cb90d93a9",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "b04989944d2e80a2744b991b102b59f578cf5440"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t3_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4acb6ffa482f4854b472218d448bc5a7e175352e",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "5ffca5572f6169c1642d28ae6270c972ac4a614e"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t3_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "1677adcc2d91e5d58b3883624d6da62cb90d93a9",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "b04989944d2e80a2744b991b102b59f578cf5440"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t3_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "4fe3b0f147b5ba2c0fa05d2b7a2fc0d0d2c0089d",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "780bfb5c3cad094dca082a309c9cf1c652b7209e"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t4_f0.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b2ca6e97bdbddb4e92ad056eab8eebf41cec7fbe",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "2af9562161cecde69c0ef77d4ca74df78f3c48a5"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t4_f1.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "6a548a8a831b3db1eac0e2cf1c6b8c05e7e84712",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "41a91fb70ff1fd714e01abbc89616db6be28952e"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t4_f2.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "b2ca6e97bdbddb4e92ad056eab8eebf41cec7fbe",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "2af9562161cecde69c0ef77d4ca74df78f3c48a5"
   },
   {
    "path": "Assets/Resources/Tidal/orca_t4_f3.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "03b529caa3db73d36e02125908551724ee61e91d",
-   "w1x": 116,
-   "h1x": 80
+   "mode": "native",
+   "out_hash": "746057752ad521011e6f3723d0b9caf423d971a4"
   },
   {
    "path": "Assets/Resources/UI/Logo/logo_0_0.png",
@@ -8512,25 +8648,22 @@
    "path": "Assets/Resources/UI/critter_snail.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "76764d554bb48208ae4b26abe2b1a91d24a44c27",
-   "w1x": 26,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "e087f1fa88aaf1a62afaa00b6ec3bd2885126e52"
   },
   {
    "path": "Assets/Resources/UI/critter_starfish.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "60b932b5bf84f88af58941772b292f6b5937c17d",
-   "w1x": 26,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "620f5fc95f4ff1f10a5b400cfc32bcc90d15e5c8"
   },
   {
    "path": "Assets/Resources/UI/critter_turtle.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "bb77f6fb3ff60e70c116348332a43cced2845101",
-   "w1x": 26,
-   "h1x": 18
+   "mode": "native",
+   "out_hash": "d88647b36fd03c124f40637416c3a1b208555e77"
   },
   {
    "path": "Assets/Resources/UI/deco_castle.png",
@@ -9392,9 +9525,8 @@
    "path": "Assets/Resources/UI/tidal_orca.png",
    "ppu1x": 32,
    "scale": 4,
-   "out_hash": "9e28250697e74452308645b71bfd625b8e492445",
-   "w1x": 42,
-   "h1x": 19
+   "mode": "native",
+   "out_hash": "60ddd6146b612bc5498315ed13a00f8a24d018df"
   },
   {
    "path": "Assets/Resources/UI/trait_bold.png",

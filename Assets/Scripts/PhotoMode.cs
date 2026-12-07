@@ -421,8 +421,7 @@ public class PhotoMode : MonoBehaviour
         Corner((RectTransform)album.transform, 1, 1, -6, -6);
         var snap = PixelUI.Button("Snap", toolSafe, 0, 0, 54, 40, "SNAP", Snap);
         Corner((RectTransform)snap.transform, 1, 0.5f, -6, 0);
-        PixelUI.SetBoxColors(snap.GetComponent<Image>(), FinpalsUITheme.Current.BackgroundRaised, FinpalsUITheme.Current.Gold);
-        snap.GetComponentInChildren<Text>().color = FinpalsUITheme.Current.Gold;
+        GoldPrimaryButton.Apply(snap, true, PixelUI.BG_BTN, PixelUI.LINE, PixelUI.TEXT);   // the main action: the standard gold button
         var cheese = PixelUI.Button("Cheese", toolSafe, 0, 0, 78, 22, "SAY CHEESE", SayCheese);
         Corner((RectTransform)cheese.transform, 1, 0, -6, 34);
         var fz = PixelUI.Button("Freeze", toolSafe, 0, 0, 78, 22, "FREEZE", () => SetFrozen(!frozen));
@@ -463,7 +462,7 @@ public class PhotoMode : MonoBehaviour
         if (freezeBtn != null)
         {
             freezeBtn.text = on ? "UNFREEZE" : "FREEZE";
-            freezeBtn.color = on ? FinpalsUITheme.Current.Gold : PixelUI.LINE;
+            freezeBtn.color = on ? FinpalsUITheme.Current.Seafoam : PixelUI.TEXT;
         }
         Hint(on ? "TIME STOPPED - LINE UP YOUR SHOT" : "SWIMMING AGAIN");
     }
@@ -769,8 +768,7 @@ public class PhotoMode : MonoBehaviour
         float by = H - 28;
         PixelUI.Button("Back", p, 8, by, 64, 20, "BACK", ShowGrid);
         var share = PixelUI.Button("Share", p, W * 0.5f - 40, by, 80, 20, "SHARE", () => Share(path));
-        PixelUI.SetBoxColors(share.GetComponent<Image>(), FinpalsUITheme.Current.BackgroundRaised, FinpalsUITheme.Current.Gold);
-        share.GetComponentInChildren<Text>().color = FinpalsUITheme.Current.Gold;
+        GoldPrimaryButton.Apply(share, true, PixelUI.BG_BTN, PixelUI.LINE, PixelUI.TEXT);
         PixelUI.Button("Delete", p, W - 72, by, 64, 20, "DELETE", () => ConfirmDelete(path));
     }
 

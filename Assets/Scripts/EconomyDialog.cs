@@ -97,9 +97,9 @@ public class EconomyDialog : MonoBehaviour
         bool two = !string.IsNullOrEmpty(secondaryLabel);
         Label(primary, primaryLabel);
         secondary.gameObject.SetActive(two);
-        PixelUI.SetBoxColors(primary.GetComponent<Image>(), primaryGold ? TankMenuStyle.Gold : FinpalsUITheme.Current.ButtonSecondary,
-            primaryGold ? TankMenuStyle.Gold : TankMenuStyle.Aqua);
-        primary.transform.Find("label").GetComponent<Text>().color = primaryGold ? TankMenuStyle.Navy : TankMenuStyle.Text;
+        PixelUI.SetBoxColors(primary.GetComponent<Image>(), FinpalsUITheme.Current.ButtonSecondary, TankMenuStyle.Aqua);
+        primary.transform.Find("label").GetComponent<Text>().color = TankMenuStyle.Text;
+        GoldPrimaryButton.Apply(primary, primaryGold, FinpalsUITheme.Current.ButtonSecondary, TankMenuStyle.Aqua, TankMenuStyle.Text);
         if (two)
         {
             Label(secondary, secondaryLabel);
