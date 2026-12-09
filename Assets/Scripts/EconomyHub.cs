@@ -29,6 +29,8 @@ public class EconomyHub : MonoBehaviour
     void Awake()
     {
         Instance = this;
+        var tankCam = Camera.main;                     // the tank is two screens wide: the camera slides over it
+        if (tankCam != null && tankCam.GetComponent<TankPan>() == null) tankCam.gameObject.AddComponent<TankPan>();
         gameObject.AddComponent<FishLevels>();
         gameObject.AddComponent<TidePot>();
         gameObject.AddComponent<SandTreasure>();
@@ -44,6 +46,8 @@ public class EconomyHub : MonoBehaviour
         gameObject.AddComponent<FishCare>();           // requests, favourite foods, fin-versaries
         gameObject.AddComponent<TankAlive>();          // rain, full-moon jellies, seasonal drift
         gameObject.AddComponent<PhotoMode>();          // photo mode: frames, filters, album, share
+        gameObject.AddComponent<FriendGifts>();        // gifts from FRIENDS (feeds, eggs) + the tank postcard they VISIT
+        gameObject.AddComponent<DiveManager>();        // DEEP DIVES: fish come home with hauls, deep-sea eggs land
         gameObject.AddComponent<TankBubbleMenu>();     // the corner bubble (food jar + camera) and the food chip
         CareRewards.Sync();
     }
@@ -66,7 +70,7 @@ public class EconomyHub : MonoBehaviour
         get
         {
             var cards = FishCardController.Instance;
-            return (cards != null && cards.MenuOpen) || (MerchantUI.Instance != null && MerchantUI.Instance.IsOpen) || EconomyDialog.IsOpen || OliveShopUI.IsOpenNow || PhotoMode.IsActive
+            return (cards != null && cards.MenuOpen) || (MerchantUI.Instance != null && MerchantUI.Instance.IsOpen) || EconomyDialog.IsOpen || OliveShopUI.IsOpenNow || PhotoMode.IsActive || OnlineScreen.AnyOpen || DiveScreen.AnyOpen
                    || (DecorationManager.Instance != null && DecorationManager.Instance.Placing);
         }
     }

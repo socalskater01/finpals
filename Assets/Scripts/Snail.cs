@@ -90,15 +90,13 @@ public class Snail : MonoBehaviour, ICritter
 
     Vector2 Wander()
     {
-        var cam = Camera.main;
-        Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
+        Vector2 lo = TankSpace.Lo, hi = TankSpace.Hi;           // the whole glass, both halves
         return new Vector2(Random.Range(lo.x + 0.8f, hi.x - 0.8f), Random.Range(lo.y + 0.8f, hi.y - 0.8f));
     }
 
     static Vector2 Clamp(Vector2 p)
     {
-        var cam = Camera.main;
-        Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
+        Vector2 lo = TankSpace.Lo, hi = TankSpace.Hi;
         return new Vector2(Mathf.Clamp(p.x, lo.x + 0.4f, hi.x - 0.4f), Mathf.Clamp(p.y, lo.y + 0.4f, hi.y - 0.4f));
     }
 

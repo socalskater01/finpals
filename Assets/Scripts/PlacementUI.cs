@@ -75,9 +75,9 @@ public class PlacementUI : MonoBehaviour
         }
         // rotate: < angle >
         PixelUI.Label("rot", p, 22, 67, 60, 9, "ROTATE", PixelUI.MUTED);
-        ArrowButton(p, "RotLeft", 104, 64, false, () => Rotate(-1));
+        PixelUI.Arrow("RotLeft", p, 112, 71, false, () => Rotate(-1));
         angleText = PixelUI.Label("angle", p, 122, 67, 38, 9, "", PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
-        ArrowButton(p, "RotRight", 162, 64, true, () => Rotate(1));
+        PixelUI.Arrow("RotRight", p, 170, 71, true, () => Rotate(1));
         status = PixelUI.Label("status", p, 0, 84, 200, 9, "", PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
 
         // DONE: top-right corner
@@ -105,14 +105,6 @@ public class PlacementUI : MonoBehaviour
     {
         DecorationManager.Instance?.RotatePlacing(dir);
         Refresh();
-    }
-
-    // small bordered button with a pixel arrow in it
-    static void ArrowButton(Transform p, string name, float x, float y, bool right, System.Action onClick)
-    {
-        var b = PixelUI.Button(name, p, x, y, 16, 13, "", onClick);
-        var a = PixelUI.Fill("arrow", b.transform, 5, 3, 7, 7, PixelUI.LINE);
-        a.sprite = UIArt.Triangle(right, 7);
     }
 
     void Refresh()

@@ -74,6 +74,7 @@ public class ReefGlowFX : MonoBehaviour, IWaterLook
         Vector2 px = new Vector2(Mathf.Round(w * PPU), Mathf.Round(h * PPU));
         var c = cam.transform.position;
         transform.position = new Vector3(c.x, c.y, 0f);
+        CameraFollowers.Add(transform);
         transform.rotation = Quaternion.identity;
         transform.localScale = Vector3.one;
         if (mpb == null) mpb = new MaterialPropertyBlock();

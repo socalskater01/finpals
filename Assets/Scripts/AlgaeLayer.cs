@@ -62,9 +62,7 @@ public class AlgaeLayer : MonoBehaviour
 
     void Start()
     {
-        var cam = Camera.main;
-        Vector2 bl = cam.ViewportToWorldPoint(new Vector3(0f, 0f, 0f));
-        Vector2 tr = cam.ViewportToWorldPoint(new Vector3(1f, 1f, 0f));
+        Vector2 bl = TankSpace.Lo, tr = TankSpace.Hi;              // the glass of the whole tank
         origin = new Vector2(Mathf.Floor(bl.x * PPU) / PPU, Mathf.Floor(bl.y * PPU) / PPU);   // on the pixel grid
         pw = Mathf.CeilToInt((tr.x - origin.x) * PPU / CELL) * CELL;
         ph = Mathf.CeilToInt((tr.y - origin.y) * PPU / CELL) * CELL;

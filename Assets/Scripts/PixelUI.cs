@@ -136,6 +136,31 @@ public static class PixelUI
         return b;
     }
 
+    // The game's one arrow: a rounded sea-glass chevron (UI/page_arrow), no box, centred on (cx, cy)
+    // with a roomy invisible touch area round it. Dims a little while pressed; greys out when the
+    // button isn't interactable. Callers that only show it when there's somewhere to go hide it instead.
+    public static Button Arrow(string name, Transform parent, float cx, float cy, bool right, System.Action onClick)
+    {
+        const float AW = 10, AH = 13, TW = 24, TH = 23;
+        var hit = Rect(name, parent, Mathf.Round(cx - TW * 0.5f), Mathf.Round(cy - TH * 0.5f), TW, TH);
+        hit.gameObject.AddComponent<Image>().color = Color.clear;
+        var art = Fill("Arrow", hit, (TW - AW) * 0.5f, (TH - AH) * 0.5f, AW, AH, Color.white);
+        art.sprite = UISprite("page_arrow");
+        var rt = art.rectTransform;
+        rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition += new Vector2(AW * 0.5f, -AH * 0.5f);
+        if (!right) rt.localScale = new Vector3(-1, 1, 1);
+        var b = hit.gameObject.AddComponent<UnityEngine.UI.Button>();
+        b.targetGraphic = art;
+        var c = b.colors;
+        c.normalColor = c.highlightedColor = c.selectedColor = Color.white;
+        c.pressedColor = new Color(0.7f, 0.8f, 0.9f, 1f);
+        c.disabledColor = new Color(0.45f, 0.5f, 0.6f, 0.5f);
+        b.colors = c;
+        b.onClick.AddListener(() => { AudioManager.Instance?.PlayButton(); onClick?.Invoke(); });
+        return b;
+    }
+
     // ---- sprites ------------------------------------------------------------------------
 
     // Sprite caches. Domain reload is disabled in this project, so statics outlive a Play session

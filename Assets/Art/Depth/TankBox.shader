@@ -119,7 +119,14 @@ Shader "FishTank/TankBox"
                     //      darker (more water between you and it), faint glass edges ----
                     float2 ts = _SceneryTex_TexelSize.zw;
                     float sw = round(sin(p.y * 0.06 + _Time.y * _WaterBreath.y * 0.9) * _WaterBreath.x);
-                    int2 st = int2(p.x + sw - floor(W * 0.5 + _Offset.x + 0.5) + floor(ts.x * 0.5), p.y - B);
+                    // the scenery stands once in the middle of each screen-wide half (mirrored in the
+                    // right half, like the backdrop, so they meet cleanly)
+                    float halves = max(_Pixels.z, 1.0);
+                    float hw = floor(size.x / halves);
+                    float hi = min(floor(p.x / hw), halves - 1.0);
+                    float lx = p.x - hi * hw;
+                    int2 st = int2(lx + sw - floor((hw - 1.0) * 0.5 + _Offset.x + 0.5) + floor(ts.x * 0.5), p.y - B);
+                    if (fmod(hi, 2.0) > 0.5) st.x = int(ts.x) - 1 - st.x;
                     float4 sc = (st.x >= 0 && st.y >= 0 && st.x < ts.x && st.y < ts.y) ? LOAD_TEXTURE2D(_SceneryTex, st) : 0;
                     float sa = sc.a * _SceneryAlpha;
                     o = half4(sc.rgb * sa * (1.0 - _BackDarken), 1.0 - (1.0 - sa) * (1.0 - _BackDarken));

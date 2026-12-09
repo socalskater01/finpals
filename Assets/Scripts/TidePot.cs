@@ -62,7 +62,7 @@ public class TidePot : MonoBehaviour
     // Pick a corner of the sand that no decoration is standing on.
     void Place()
     {
-        var v = EconomyHub.View;
+        var v = TankSpace.HalfRect(0);                    // a corner of the home (left) half, wherever you're looking
         X = v.xMin + edgeInset;
         foreach (var x in new[] { v.xMin + edgeInset, v.xMax - edgeInset, v.xMin + edgeInset + 1.4f, v.xMax - edgeInset - 1.4f, v.xMin + edgeInset + 2.8f, v.xMax - edgeInset - 2.8f })
             if (EconomyHub.FloorFree(x, 0.55f)) { X = x; break; }

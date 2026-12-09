@@ -24,9 +24,10 @@ public static class WaterLook
         var px = new Vector2(Mathf.Round(w * 32f), Mathf.Round(h * 32f));
         var c = cam.transform.position;
         root.position = new Vector3(c.x, c.y, 0f);
+        CameraFollowers.Add(root);                     // so a picture of the other half (TankPan.RenderAt) brings it along
         root.rotation = Quaternion.identity;
         root.localScale = Vector3.one;
-        quad.transform.localPosition = Vector3.zero;
+        if (quad.transform != root) quad.transform.localPosition = Vector3.zero;   // (a quad that is its own root stays on the camera)
         var size = quad.sprite != null ? (Vector2)quad.sprite.bounds.size : Vector2.one;
         quad.transform.localScale = new Vector3(px.x / 32f / size.x, px.y / 32f / size.y, 1f);
         return px;

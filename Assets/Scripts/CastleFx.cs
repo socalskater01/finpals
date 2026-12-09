@@ -124,9 +124,8 @@ public class CastleFx : MonoBehaviour
 
     static bool InTank(Vector2 p)
     {
-        var cam = Camera.main;
-        if (cam == null) return true;
-        Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
+        Vector2 lo = TankSpace.Lo;
+        Vector2 hi = TankSpace.Hi;
         return p.x > lo.x + 0.7f && p.x < hi.x - 0.7f;
     }
 }

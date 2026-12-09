@@ -127,6 +127,75 @@ public class SwimAnimation : MonoBehaviour
 
     static void Cap(Part p) { if (p != null && p.tr != null) p.baseLocalPos = p.tr.localPosition; }
 
+    // ---- the fish's TRUE size -------------------------------------------------------------------
+    // Depth steps and the mid-turn swell are drawn by scaling the fish, but the frozen TankSave stores
+    // transform.localScale as the fish's size. Left alone, each save baked the depth shrink in and each
+    // load shrank the fish again (fish lost ~15-30% a session). So every fish's real size is kept
+    // here by fish id, and the size the save hands back at spawn is replaced by the remembered one.
+    const string K_SIZES = "pf_fish_size_v1";
+    static System.Collections.Generic.Dictionary<string, float> sizes;
+    static bool repairShrunk;            // first run with this fix: grown fish get their full size back
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetSizes() { sizes = null; repairShrunk = false; }   // domain reload is off
+
+    static System.Collections.Generic.Dictionary<string, float> Sizes
+    {
+        get
+        {
+            if (sizes != null) return sizes;
+            sizes = new System.Collections.Generic.Dictionary<string, float>();
+            repairShrunk = !PlayerPrefs.HasKey(K_SIZES);
+            string raw = PlayerPrefs.GetString(K_SIZES, "");
+            if (!string.IsNullOrEmpty(raw))
+                foreach (var e in raw.Split('|'))
+                {
+                    int i = e.LastIndexOf('=');
+                    if (i > 0 && float.TryParse(e.Substring(i + 1), System.Globalization.NumberStyles.Float,
+                            System.Globalization.CultureInfo.InvariantCulture, out var v) && v > 0f)
+                        sizes[e.Substring(0, i)] = v;
+                }
+            return sizes;
+        }
+    }
+
+    void Rebase(float y, bool fresh)
+    {
+        baseY = y;
+        var ident = GetComponent<FishIdentity>();
+        string id = ident != null && ident.IsPersistent ? ident.Id : null;
+        if (id == null) return;
+        var known = Sizes;
+        if (fresh)
+        {
+            if (known.TryGetValue(id, out var v)) baseY = v;
+            else if (repairShrunk)
+            {
+                var st = GetComponent<FishState>();
+                if (st != null && st.stage >= 2 && y < 1f) baseY = 1f;   // every grown fish was 1.0 before the bug
+            }
+        }
+        if (known.TryGetValue(id, out var had) && Mathf.Abs(had - baseY) < 1e-4f) return;
+        known[id] = baseY;
+        var sb = new System.Text.StringBuilder();
+        int skip = Mathf.Max(0, known.Count - 300), n = 0;      // keep the newest 300
+        foreach (var kv in known)
+        {
+            if (n++ < skip) continue;
+            if (sb.Length > 0) sb.Append('|');
+            sb.Append(kv.Key).Append('=').Append(kv.Value.ToString("0.####", System.Globalization.CultureInfo.InvariantCulture));
+        }
+        PlayerPrefs.SetString(K_SIZES, sb.ToString());
+    }
+
+    // The fish's real size, without the depth step / turn swell it is being drawn with right now.
+    public static float TrueScale(Component fish)
+    {
+        var sa = fish != null ? fish.GetComponent<SwimAnimation>() : null;
+        if (sa != null && !float.IsNaN(sa.writtenY)) return sa.baseY;
+        return fish != null ? Mathf.Abs(fish.transform.localScale.y) : 1f;
+    }
+
     void LateUpdate()   // after FishController has moved us
     {
         float dt = Mathf.Max(1e-4f, Time.deltaTime);
@@ -182,7 +251,8 @@ public class SwimAnimation : MonoBehaviour
         }
         var ls = transform.localScale;       // uniform-scaled fish (fry are 0.6): width follows height
         // runtime depth size: someone else setting the scale (fry growing) sets a new base
-        if (float.IsNaN(writtenY) || Mathf.Abs(ls.y - writtenY) > 1e-4f) baseY = ls.y;
+        bool fresh = float.IsNaN(writtenY);
+        if (fresh || Mathf.Abs(ls.y - writtenY) > 1e-4f) Rebase(ls.y, fresh);
         float target = RuntimeDepth ? DepthScales[Mathf.Clamp(sizeLevel, 0, DepthScales.Length - 1)] : 1f;
         if (float.IsNaN(writtenY)) depthShown = target;   // first frame: start at the right size
         depthShown = Mathf.SmoothDamp(depthShown, target, ref depthVel, depthEaseTime, Mathf.Infinity, dt);

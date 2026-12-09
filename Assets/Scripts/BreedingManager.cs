@@ -210,6 +210,7 @@ public class BreedingManager : MonoBehaviour
         Vector2 bl = cam.ViewportToWorldPoint(new Vector3(0f, 0f, 0f));
         Vector2 tr = cam.ViewportToWorldPoint(new Vector3(1f, 1f, 0f));
         float padX = danceRadius + 0.7f, padBottom = danceRadius + 0.9f, padTop = danceRadius + 1.1f;
+        bl.x = TankSpace.Left; tr.x = TankSpace.Right;           // anywhere along the (two-screen) tank
         return new Vector2(Mathf.Clamp(p.x, bl.x + padX, tr.x - padX),
                            Mathf.Clamp(p.y, bl.y + padBottom, tr.y - padTop));
     }
@@ -261,7 +262,8 @@ public class BreedingManager : MonoBehaviour
             babyRc.Apply();
         }
 
-        baby.transform.localScale = mum.transform.localScale * fryScaleMul;
+        float babyScale = SwimAnimation.TrueScale(mum) * fryScaleMul;   // from mum's real size, not her depth-shrunk look
+        baby.transform.localScale = new Vector3(babyScale, babyScale, 1f);
 
         float boldV   = Mathf.Clamp((mum.State.bold   + dad.State.bold)   * 0.5f + Random.Range(-1f, 1f), 0f, 10f);
         float socialV = Mathf.Clamp((mum.State.social + dad.State.social) * 0.5f + Random.Range(-1f, 1f), 0f, 10f);

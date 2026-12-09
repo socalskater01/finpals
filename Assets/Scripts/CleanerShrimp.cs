@@ -99,7 +99,7 @@ public class CleanerShrimp : MonoBehaviour, ICritter
             waitT -= dt;
             if (waitT <= 0f)
             {
-                var v = EconomyHub.View;
+                var v = TankSpace.Rect;                       // it potters along the whole floor
                 goal = Mathf.Clamp(x + Random.Range(-2.5f, 2.5f), v.xMin + 0.6f, v.xMax - 0.6f);
                 waitT = Random.Range(1f, 4f);
             }

@@ -81,8 +81,7 @@ public class OctopusDenFx : MonoBehaviour
 
     void NextSwimTarget()
     {
-        var cam = Camera.main;
-        Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
+        Vector2 lo = TankSpace.Lo, hi = TankSpace.Hi;
         Vector2 m = mouth != null ? (Vector2)mouth.position : (Vector2)transform.position;
         float s = Scale;
         var p = m + new Vector2(Random.Range(-3.2f, 3.2f), Random.Range(1.2f, 3.2f)) * s;

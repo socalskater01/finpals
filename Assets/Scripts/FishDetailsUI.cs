@@ -21,7 +21,8 @@ public sealed class FishDetailsUI : MonoBehaviour
     readonly TMP_Text[] traitLabels = new TMP_Text[3];
     string[] traits = new string[0];
     TMP_InputField nameInput;
-    Button renameButton, memoriesButton, releaseButton, wardrobeButton;
+    Button renameButton, memoriesButton, releaseButton, wardrobeButton, diveButton;
+    TMP_Text diveLabel, diveBadge;
     Image careCard;
     TMP_Text careText;
     string lastCare;
@@ -146,6 +147,15 @@ public sealed class FishDetailsUI : MonoBehaviour
         var wardrobeLabel = wardrobeButton.transform.Find("label").GetComponent<TMP_Text>();
         wardrobeLabel.color = theme.TextPrimary; wardrobeLabel.fontSize = 20;
 
+        // GO DIVING: send a grown fish on a deep dive (Dives); its DIVE LV badge sits on the right
+        diveButton = FishDetailsTypography.Button("Dive", p, 0, 0, 174, 32, "GO DIVING", () => { if (controller != null) DivePicker.Open(controller); });
+        PixelUI.SetBoxColors(diveButton.GetComponent<Image>(), theme.ButtonSecondary, theme.Seafoam);
+        PixelUI.Icon("Helmet", diveButton.transform, 9, 9, PixelUI.UISprite("dive_helmet"), Color.white).raycastTarget = false;
+        diveLabel = diveButton.transform.Find("label").GetComponent<TMP_Text>();
+        diveLabel.color = theme.TextPrimary; diveLabel.fontSize = 20;
+        diveBadge = FishDetailsTypography.Label("DiveBadge", diveButton.transform, 0, 0, 140, 20, "", theme.Gold);
+        diveBadge.fontSize = 17; diveBadge.raycastTarget = false;
+
         releaseButton = FishDetailsTypography.Button("Release", p, 0, 0, 174, 28, "RELEASE TO THE SEA", AskRelease);
         PixelUI.SetBoxColors(releaseButton.GetComponent<Image>(), theme.BackgroundDeep, theme.BorderMuted);
         var releaseLabel = releaseButton.transform.Find("label").GetComponent<TMP_Text>();
@@ -227,7 +237,13 @@ public sealed class FishDetailsUI : MonoBehaviour
         var wardrobeText = wardrobeButton.transform.Find("label").GetComponent<TMP_Text>();
         Place(wardrobeText.rectTransform, 8, 6, w - 16, 20);
         wardrobeText.alignment = TextAlignmentOptions.Midline;
-        float memoriesY = careY + 160;
+        PlaceButton(diveButton, 0, careY + 160, w, 32);
+        Place(diveLabel.rectTransform, 8, 6, w - 16, 20);
+        diveLabel.alignment = TextAlignmentOptions.Midline;
+        Place(diveBadge.rectTransform, w - 152, 7, 142, 20);
+        diveBadge.alignment = TextAlignmentOptions.MidlineRight;
+        RefreshDive();
+        float memoriesY = careY + 202;
         PlaceButton(memoriesButton, 0, memoriesY, w, 32);
         Place(memoryLabel.rectTransform, 8, 6, w - 16, 20);
         memoryLabel.alignment = TextAlignmentOptions.Midline;
@@ -237,6 +253,15 @@ public sealed class FishDetailsUI : MonoBehaviour
         releaseText.alignment = TextAlignmentOptions.Midline;
         list.Content.sizeDelta = new Vector2(w, memoriesY + 80) * LayoutUnit;
         list.SetHeight((memoriesY + 80) * LayoutUnit); CloseInfo();
+    }
+    void RefreshDive()
+    {
+        if (diveLabel == null || Target == null) return;
+        bool grown = Target.stage >= 2;
+        diveLabel.text = grown ? "GO DIVING" : "TOO YOUNG TO DIVE";
+        diveLabel.color = grown ? FinpalsUITheme.Current.TextPrimary : FinpalsUITheme.Current.TextMuted;
+        int lv = Dives.Level(Target);
+        diveBadge.text = Dives.Xp(Dives.IdOf(Target)) > 0 || grown ? "DIVE LV " + lv : "";
     }
     void RefreshCare()
     {
@@ -434,7 +459,7 @@ public sealed class FishDetailsUI : MonoBehaviour
         for (int i = 0; i < rows.Length; i++) rows[i].Present(FishDetailsPresentation.Value(Target, (FishDetailStat)i), snap);
         if (HasInfoOpen) RefreshInfo();
         RefreshLevel();
-        RefreshCare();
+        RefreshCare(); RefreshDive();
         int count = MemoryCount;
         if (count != lastCount || identityChanged)
         {

@@ -55,7 +55,7 @@ public static class FishCollection
     public static List<FishCollectionEntry> Catalog()
     {
         var list=new List<FishCollectionEntry>();var reg=SpeciesRegistry.Get();if(reg==null)return list;
-        foreach(var species in reg.common.Concat(reg.rare).Where(s=>s!=null))
+        foreach(var species in reg.common.Concat(reg.rare).Concat(reg.dive).Where(s=>s!=null))
         {
             list.Add(new FishCollectionEntry{key="species/"+species.id,name=species.displayName,species=species.id,kind=FishCollectionKind.Species,preview=FishGenetics.Founder(species.id,0)});
             var content=species.GetComponent<ModularFishVisual>()?.catalog?.content;if(content?.recipes==null)continue;

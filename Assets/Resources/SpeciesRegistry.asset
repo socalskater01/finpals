@@ -26,3 +26,7 @@ MonoBehaviour:
   - {fileID: 4086831866423875326, guid: ce27db700dccd854faba60cd738f8df3, type: 3}
   rare:
   - {fileID: 4086831866423875326, guid: 7b8ed2be5100cbc4f803b4e78457ecb9, type: 3}
+  dive:
+  - {fileID: 4086831866423875326, guid: ebec2f0a33a11814c9f97bea6467c569, type: 3}
+  - {fileID: 4086831866423875326, guid: fc8e18414b0b7b04db0ad34ce771846a, type: 3}
+  - {fileID: 4086831866423875326, guid: fcc12e2c3b58b854db5ee58d0efe7711, type: 3}

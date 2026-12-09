@@ -179,12 +179,17 @@ public class DepthFX : MonoBehaviour
         if (box != null)
         {
             box.enabled = showBox;
-            box.transform.position = new Vector3(c.x, c.y, 0f);
+            // the box is the WHOLE tank (two screens wide in the tank scene): side glass only at its
+            // two far ends, one back glass running right across, the far scenery once per half
+            int halves = TankSpace.Halves;
+            Vector2 boxPx = new Vector2(px.x * halves, px.y);
+            float boxX = halves > 1 ? TankSpace.CenterX : c.x;
+            box.transform.position = new Vector3(boxX, c.y, 0f);
             var size = box.sprite != null ? (Vector2)box.sprite.bounds.size : Vector2.one;
-            box.transform.localScale = new Vector3(px.x / PPU / size.x, px.y / PPU / size.y, 1f);
+            box.transform.localScale = new Vector3(boxPx.x / PPU / size.x, boxPx.y / PPU / size.y, 1f);
             if (mpb == null) mpb = new MaterialPropertyBlock();
             box.GetPropertyBlock(mpb);
-            mpb.SetVector(PIXELS, new Vector4(px.x, px.y, 0f, 0f));
+            mpb.SetVector(PIXELS, new Vector4(boxPx.x, boxPx.y, halves, 0f));
             mpb.SetVector(INSET, new Vector4(sideInset, topInset, floorDepth, 0f));
             mpb.SetVector(OFFSET, new Vector4(off.x, off.y, 0f, 0f));
             mpb.SetColor(LINEC, glassEdgeColor); mpb.SetFloat(LINEA, glassEdges);

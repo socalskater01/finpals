@@ -149,8 +149,8 @@ public class FishWardrobeUI : MonoBehaviour
             icons[r].raycastTarget = false;
             names[r] = PixelUI.Label("Name", p, 104, y + 5, 130, 9, "", PixelUI.TEXT);
             notes[r] = PixelUI.Label("Note", p, 104, y + 15, 130, 9, "", PixelUI.MUTED);
-            PixelUI.Button("Prev", p, PW - 64, y + 3, 24, 20, "<", () => Step(row, -1));
-            PixelUI.Button("Next", p, PW - 36, y + 3, 24, 20, ">", () => Step(row, 1));
+            PixelUI.Arrow("Prev", p, PW - 50, y + 13, false, () => Step(row, -1));
+            PixelUI.Arrow("Next", p, PW - 24, y + 13, true, () => Step(row, 1));
         }
         PixelUI.Label("Hint", p, 12, PH - 28, 200, 9, "MORE IN SHOP > EFFECTS", PixelUI.MUTED);
         PixelUI.Button("Done", p, PW - 86, PH - 34, 74, 26, "DONE", Close);

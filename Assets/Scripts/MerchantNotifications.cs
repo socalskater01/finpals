@@ -40,6 +40,13 @@ public class MerchantNotifications : MonoBehaviour
         if (ov != null && ov.Loaded)
             Schedule(ID_OLIVE, ov.NextUtc - now, "OLIVE IS VISITING!",
                 "Olive the octopus crawled in with fish food, plants and toys. Come say hi before she leaves!");
+        for (int i = 0; i < Dives.Active.Count && i < Dives.MAX_SLOTS; i++)
+        {
+            var d = Dives.Active[i];
+            string n = FishDetailsUI.DisplayName(d.fish != null ? d.fish.name : "Your fish");
+            Schedule("dive_" + i, System.DateTimeOffset.FromUnixTimeSeconds(d.end).UtcDateTime - now, n + " is home from the dive!",
+                n + " swam back from " + Dives.The(d.zone).ToLowerInvariant() + ". Come see what it found!");
+        }
     }
 
 #if UNITY_IOS && !UNITY_EDITOR
@@ -56,7 +63,11 @@ public class MerchantNotifications : MonoBehaviour
         _FinpalsNotifSchedule(id, title, body, wait.TotalSeconds);
     }
 
-    static void ClearAll() { _FinpalsNotifClear(ID_SHELDON); _FinpalsNotifClear(ID_OLIVE); }
+    static void ClearAll()
+    {
+        _FinpalsNotifClear(ID_SHELDON); _FinpalsNotifClear(ID_OLIVE);
+        for (int i = 0; i < Dives.MAX_SLOTS; i++) _FinpalsNotifClear("dive_" + i);
+    }
 #else
     void Ask() { }
     static void Schedule(string id, System.TimeSpan wait, string title, string body) { }

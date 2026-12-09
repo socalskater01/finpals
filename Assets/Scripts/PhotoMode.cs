@@ -19,6 +19,7 @@ using UnityEngine.UI;
 public class PhotoMode : MonoBehaviour
 {
     public static PhotoMode Instance { get; private set; }
+    public byte[] ReefPng { get; private set; }      // the last snap, without typed words, on the 480-wide pixel grid
     public static bool IsActive => Instance != null && Instance.active;
     public static event Action<string> Snapped;            // full path of the new photo
 
@@ -69,6 +70,7 @@ public class PhotoMode : MonoBehaviour
     Image tintCopy, stormCopy, flash, tintSrc, stormSrc;
     Text frameBtn, filterBtn, freezeBtn, zoomLabel, hint;
     float hintFor, flashA, polaroidFor;
+    const float POLAROID_TIME = 5f;                          // long enough to tap SHARE or REEF
     InputField captionInput;
 
     int FrameIx { get => Mathf.Clamp(PlayerPrefs.GetInt(K_FRAME, 0), 0, Frames.Length - 1); set => PlayerPrefs.SetInt(K_FRAME, value); }
@@ -143,7 +145,7 @@ public class PhotoMode : MonoBehaviour
         if (polaroid != null)
         {
             polaroidFor -= dt;
-            float y = Mathf.Clamp01(Mathf.Min(1f - (polaroidFor - 3.2f) / 0.3f, polaroidFor / 0.3f));
+            float y = Mathf.Clamp01(Mathf.Min(1f - (polaroidFor - (POLAROID_TIME - 0.3f)) / 0.3f, polaroidFor / 0.3f));
             polaroid.anchoredPosition = new Vector2(0, Mathf.Lerp(-80f, 8f, Mathf.SmoothStep(0, 1, y)));
             if (polaroidFor <= 0f) { DestroyPolaroid(); }
         }
@@ -519,11 +521,29 @@ public class PhotoMode : MonoBehaviour
             viewCanvas.renderMode = RenderMode.ScreenSpaceCamera; viewCanvas.worldCamera = cc; viewCanvas.planeDistance = 5f;
             Canvas.ForceUpdateCanvases();
             cc.Render();
-            viewCanvas.renderMode = RenderMode.ScreenSpaceOverlay; viewCanvas.worldCamera = null;
-
             RenderTexture.active = outRT;
             tex = new Texture2D(w, h, TextureFormat.RGB24, false);
             tex.ReadPixels(new Rect(0, 0, w, h), 0, 0); tex.Apply(false);
+
+            // THE REEF only takes preset captions: keep a second copy without the typed words/date,
+            // shrunk to the tank's own pixel grid (small to upload, every art pixel one pixel).
+            // Rendered in the same camera pass (switching the canvas mode twice in a frame hides the toolbar).
+            var words = new List<GameObject>();
+            foreach (Transform c in frameRoot) if (c.gameObject.activeSelf && (c.name == "Caption" || c.name == "Plank")) words.Add(c.gameObject);
+            if (words.Count > 0)
+            {
+                foreach (var g in words) g.SetActive(false);
+                Canvas.ForceUpdateCanvases();
+                cc.Render();
+                foreach (var g in words) g.SetActive(true);
+                var clean = new Texture2D(w, h, TextureFormat.RGB24, false);
+                RenderTexture.active = outRT;
+                clean.ReadPixels(new Rect(0, 0, w, h), 0, 0); clean.Apply(false);
+                ReefPng = FinpalsOnline.ToPixelGrid(clean);
+                Destroy(clean);
+            }
+            else ReefPng = FinpalsOnline.ToPixelGrid(tex);
+            viewCanvas.renderMode = RenderMode.ScreenSpaceOverlay; viewCanvas.worldCamera = null;
             int tw = Mathf.Max(1, w / 4), th = Mathf.Max(1, h / 4);
             small = RenderTexture.GetTemporary(tw, th, 0, RenderTextureFormat.ARGB32, RenderTextureReadWrite.Default);
             small.filterMode = FilterMode.Bilinear;
@@ -547,6 +567,9 @@ public class PhotoMode : MonoBehaviour
         {
             RenderTexture.active = prev;
             if (viewCanvas != null && viewCanvas.renderMode != RenderMode.ScreenSpaceOverlay) { viewCanvas.renderMode = RenderMode.ScreenSpaceOverlay; viewCanvas.worldCamera = null; }
+            // switching the picture canvas to camera mode and back drops the toolbar canvas out of
+            // the overlay draw list until it's re-enabled (the buttons vanished after every snap)
+            if (toolCanvas != null) { toolCanvas.enabled = false; toolCanvas.enabled = true; }
             if (outRT != null) RenderTexture.ReleaseTemporary(outRT);
             if (small != null) RenderTexture.ReleaseTemporary(small);
             if (camGo != null) Destroy(camGo);
@@ -594,9 +617,14 @@ public class PhotoMode : MonoBehaviour
         var ri = PixelUI.Rect("Pic", polaroid, 4, 4, w, h).gameObject.AddComponent<RawImage>();
         ri.texture = tex; ri.raycastTarget = false;
         PixelUI.Label("Saved", polaroid, 0, h + 7, w + 8, 9, "SAVED TO ALBUM", FinpalsUITheme.Current.Gold, PixelUI.FONT, TextAnchor.UpperCenter);
-        PixelUI.Button("Share", polaroid, 4, h + 18, w, 13, "SHARE", () => Share(path));
+        PixelUI.Button("Share", polaroid, 4, h + 18, (w - 4) * 0.5f, 13, "SHARE", () => Share(path));
+        var reefPng = ReefPng;
+        var reef = PixelUI.Button("Reef", polaroid, 4 + (w + 4) * 0.5f, h + 18, (w - 4) * 0.5f, 13, "REEF", () => { polaroidFor = 0.01f; ReefShare.Open(reefPng); });
+        PixelUI.SetBoxColors(reef.GetComponent<Image>(), TankMenuStyle.Gold, TankMenuStyle.Gold);
+        reef.transform.Find("label").GetComponent<Text>().color = TankMenuStyle.Navy;
+        GoldPrimaryButton.Apply(reef, true, TankMenuStyle.Row, TankMenuStyle.Aqua, TankMenuStyle.Text);
         polaroid.gameObject.AddComponent<OwnedTexture>().tex = tex;
-        polaroidFor = 3.5f;
+        polaroidFor = POLAROID_TIME;
         if (hint != null) { hint.text = ""; hintFor = 0f; }
     }
 
@@ -741,9 +769,9 @@ public class PhotoMode : MonoBehaviour
 
         if (pages > 1)
         {
-            PixelUI.Button("Prev", p, 10, H - 26, 40, 20, "<", () => { albumPage = (albumPage + pages - 1) % pages; ShowGrid(); });
+            PixelUI.Arrow("Prev", p, W * 0.5f - 50, H - 15.5f, false, () => { albumPage = (albumPage + pages - 1) % pages; ShowGrid(); });
             PixelUI.Label("Page", p, 0, H - 20, W, 9, "PAGE " + (albumPage + 1) + " / " + pages, PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
-            PixelUI.Button("Next", p, W - 50, H - 26, 40, 20, ">", () => { albumPage = (albumPage + 1) % pages; ShowGrid(); });
+            PixelUI.Arrow("Next", p, W * 0.5f + 50, H - 15.5f, true, () => { albumPage = (albumPage + 1) % pages; ShowGrid(); });
         }
         else if (files.Count > 0)
             PixelUI.Label("Tip", p, 0, H - 20, W, 9, "TAP A PHOTO TO SHARE IT", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperCenter);

@@ -83,8 +83,7 @@ public class BabyTurtle : MonoBehaviour, ICritter
 
     static void Bounds(out Vector2 lo, out Vector2 hi)
     {
-        var cam = Camera.main;
-        lo = cam.ViewportToWorldPoint(Vector3.zero); hi = cam.ViewportToWorldPoint(Vector3.one);
+        lo = TankSpace.Lo; hi = TankSpace.Hi;                 // the whole (two-screen) tank
     }
 
     Vector2 Wander()

@@ -53,36 +53,31 @@ public class SeagrassGarden : MonoBehaviour
     // rows across the open water in the middle. Runs once as the tank opens (before anything draws).
     void Thin()
     {
-        var cam = Camera.main;
-        if (cam == null) return;
         var beds = new List<Seagrass>();
         foreach (var b in FindObjectsByType<Seagrass>(FindObjectsSortMode.None)) if (b != null && b.gameObject.activeInHierarchy) beds.Add(b);
-        float mid = cam.transform.position.x;
-        beds.Sort((a, b) => Rank(a, mid).CompareTo(Rank(b, mid)));
+        beds.Sort((a, b) => Rank(a).CompareTo(Rank(b)));
         int kept = 0;
         foreach (var b in beds)
         {
-            if (kept < maxBeds && !InOpenWater(b.HomeX, b.Width, (int)b.row)) { kept++; continue; }
+            if (kept < MaxBeds && !InOpenWater(b.HomeX, b.Width, (int)b.row)) { kept++; continue; }
             b.gameObject.SetActive(false);                // leaves Seagrass.All now, before the next save
             Destroy(b.gameObject);
         }
     }
 
-    float Rank(Seagrass b, float mid) => (b.row == Decoration.Row.Back ? 0f : 10f) - Mathf.Abs(b.HomeX - mid) * 0.1f;
+    // The tank is two screens wide (TankSpace): each half keeps its own open water in the middle,
+    // and the garden can hold a few beds per half.
+    int MaxBeds => maxBeds * TankSpace.Halves;
+    static float MidOf(float x) => TankSpace.HalfCenter(TankSpace.HalfAt(x));
 
-    float HalfOpen
-    {
-        get
-        {
-            var cam = Camera.main;
-            return cam == null ? 0f : cam.orthographicSize * cam.aspect * openMiddle;
-        }
-    }
+    float Rank(Seagrass b) => (b.row == Decoration.Row.Back ? 0f : 10f) - Mathf.Abs(b.HomeX - MidOf(b.HomeX)) * 0.1f;
+
+    float HalfOpen => TankSpace.ScreenWidth * 0.5f * openMiddle;
 
     bool InOpenWater(float x, float worldWidth, int row)
     {
-        if (row == 2 || Camera.main == null) return false;
-        return Mathf.Abs(x - Camera.main.transform.position.x) < HalfOpen + worldWidth * 0.5f;
+        if (row == 2) return false;
+        return Mathf.Abs(x - MidOf(x)) < HalfOpen + worldWidth * 0.5f;
     }
 
     void Update()
@@ -92,7 +87,7 @@ public class SeagrassGarden : MonoBehaviour
         {
             int alive = 0;
             foreach (var b in Seagrass.All) if (b != null && !b.Withering) alive++;
-            if (alive < minBeds) sproutT = Mathf.Min(sproutT, Random.Range(refillEvery.x, refillEvery.y));   // never stays bare
+            if (alive < minBeds * TankSpace.Halves) sproutT = Mathf.Min(sproutT, Random.Range(refillEvery.x, refillEvery.y));   // never stays bare
             sproutT -= dt;
             if (sproutT <= 0f) { sproutT = Random.Range(sproutEvery.x, sproutEvery.y); Sprout(); }
         }
@@ -110,10 +105,14 @@ public class SeagrassGarden : MonoBehaviour
     // A new bed sprouts on a free patch of sand (false if the tank's full or there's no room).
     public bool Sprout()
     {
-        if (Seagrass.All.Count >= maxBeds) return false;
-        var cam = Camera.main;
-        if (cam == null) return false;
-        Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
+        if (Seagrass.All.Count >= MaxBeds) return false;
+        // grow in the half with fewer beds (either, when level)
+        int[] perHalf = new int[TankSpace.Halves];
+        foreach (var b in Seagrass.All) if (b != null) perHalf[TankSpace.HalfAt(b.HomeX)]++;
+        int half = Random.Range(0, perHalf.Length);
+        for (int i = 0; i < perHalf.Length; i++) if (perHalf[i] < perHalf[half]) half = i;
+        var hr = TankSpace.HalfRect(half);
+        Vector2 lo = hr.min, hi = hr.max;
         int row = PickRow();
         float scale = row == 0 ? 1f : row == 1 ? 0.85f : 0.7f;
         float w = Random.Range(widthRange.x, widthRange.y);
@@ -122,7 +121,7 @@ public class SeagrassGarden : MonoBehaviour
             float x = Random.Range(lo.x + 1f + w * scale * 0.5f, hi.x - 1f - w * scale * 0.5f);
             if (row < 2)                                      // front / middle rows: one side or the other
             {
-                float mid = cam.transform.position.x, inner = HalfOpen + w * scale * 0.5f;
+                float mid = hr.center.x, inner = HalfOpen + w * scale * 0.5f;
                 float a = lo.x + 1f + w * scale * 0.5f, z = mid - inner;
                 if (z <= a) { row = 2; scale = 0.7f; continue; }   // no room at the sides: grow it at the back
                 x = Random.Range(a, z);

@@ -62,8 +62,7 @@ public class Starfish : MonoBehaviour, ICritter
 
     static void Bounds(out Vector2 lo, out Vector2 hi)
     {
-        var cam = Camera.main;
-        lo = cam.ViewportToWorldPoint(Vector3.zero); hi = cam.ViewportToWorldPoint(Vector3.one);
+        lo = TankSpace.Lo; hi = TankSpace.Hi;                 // the whole (two-screen) tank
     }
 
     float SandY { get { Bounds(out var lo, out _); return lo.y + 0.42f; } }    // the bottom edge of the glass, on the sand

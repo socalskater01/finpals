@@ -27,10 +27,8 @@ public class TankEnvironment : MonoBehaviour
     void Awake()
     {
         Instance = this;
-        var cam = Camera.main;
-        Vector2 bl = cam.ViewportToWorldPoint(new Vector3(0, 0, 0));
-        Vector2 tr = cam.ViewportToWorldPoint(new Vector3(1, 1, 0));
-        minX = bl.x; maxX = tr.x; minY = bl.y; maxY = tr.y;
+        // the whole tank (two screens wide in the tank scene, see TankSpace), not just what's on screen
+        minX = TankSpace.Left; maxX = TankSpace.Right; minY = TankSpace.Bottom; maxY = TankSpace.Top;
     }
 
     public void MarkPlayerActive() { lastInputTime = Time.time; }

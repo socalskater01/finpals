@@ -3,13 +3,16 @@ using UnityEngine.UI;
 
 // The one button on the tank: a little BUBBLE in the top-right corner that bobs and drifts. Leave the
 // tank alone for a few seconds and it fades almost away (any tap brings it back). Tap it and it
-// pops - out spill the tools: FOOD (the food jar: pick which food you drop) and TANKSHOT (photo mode).
+// pops - out spill the tools in one column: FOOD (the food jar: pick which food you drop), TANKSHOT
+// (photo mode), FRIENDS, REEF (everyone's shared photos) and DIVES (who's out diving).
 // Hidden while a menu, shop or photo mode is open. Added by EconomyHub (tank only).
 public class TankBubbleMenu : MonoBehaviour
 {
     const float HIT = 34, ART = 28;
     const float IDLE = 5f, FADE = 1.2f, MIN_ALPHA = 0.14f;     // fades to almost invisible after 5 s untouched
     const float TRAY_TIME = 6f;
+    // the tool column: 25px buttons (21px icons = the 28px art at 3/4, whole pixels on phones), 4px apart
+    const float TOOL = 25, TOOL_ART = 21, TOOL_GAP = 4, PITCH = TOOL + TOOL_GAP, LABEL_W = 52;
     static readonly Vector2 HOME = new Vector2(-8f, -8f);       // from the safe area's top-right corner
 
     public static TankBubbleMenu Instance { get; private set; }
@@ -61,14 +64,14 @@ public class TankBubbleMenu : MonoBehaviour
             f.gameObject.SetActive(false);
         }
 
-        // the tools that spill out
-        const float GAP = 24;                                   // room for the TANKSHOT label
-        float w = HIT * 2 + GAP;
-        tray = PixelUI.Rect("Tools", safe, 0, 0, w, HIT + 14);
+        // the tools that spill out: one even column down from the corner, each name to its left
+        tray = PixelUI.Rect("Tools", safe, 0, 0, LABEL_W + TOOL, PITCH * 5 - TOOL_GAP);
         Corner(tray, 1, 1, HOME);
-        // TANKSHOT on the open side so its long label stays centred; FOOD by the corner (its tray opens there)
-        Tool(0, "TANKSHOT", "photo_camera", OpenCamera);
-        Tool(HIT + GAP, "FOOD", "food_jar", OpenFood);
+        Tool(0, "FOOD", "food_jar", OpenFood);                  // by the corner: its tray opens there
+        Tool(1, "TANKSHOT", "photo_camera", OpenCamera);
+        Tool(2, "FRIENDS", "friends_fish", OpenFriends);
+        Tool(3, "REEF", "reef_coral", OpenReef);
+        Tool(4, "DIVES", "dive_helmet", OpenDives);            // who's out diving, slots, sea glass, the treasure map
         tray.gameObject.SetActive(false);
 
     }
@@ -79,16 +82,15 @@ public class TankBubbleMenu : MonoBehaviour
         rt.anchoredPosition = pos;
     }
 
-    void Tool(float x, string label, string icon, System.Action onClick)
+    void Tool(int row, string label, string icon, System.Action onClick)
     {
-        var t = PixelUI.Button("Tool_" + label, tray, x, 0, HIT, HIT, "", onClick);
-        var ic = PixelUI.Icon("Icon", t.transform, 3, 3, PixelUI.UISprite(icon), Color.white);
-        ic.rectTransform.sizeDelta = new Vector2(ART, ART); ic.raycastTarget = false;
-        var l = PixelUI.Label("Label", tray, x - 12, HIT + 3, HIT + 24, 9, label, PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
-        // centred under its button, but never pushed past the screen edge (the tray sits 8px from the corner)
-        float lw = Mathf.Ceil(l.preferredWidth) + 4;
-        float lx = Mathf.Min(x + HIT * 0.5f - lw * 0.5f, tray.sizeDelta.x + 6f - lw);
-        PixelUI.Place(l.rectTransform, Mathf.Round(lx), HIT + 3, lw, 9);
+        float x = LABEL_W, y = row * PITCH;
+        var t = PixelUI.Button("Tool_" + label, tray, x, y, TOOL, TOOL, "", onClick);
+        float pad = (TOOL - TOOL_ART) * 0.5f;
+        var ic = PixelUI.Icon("Icon", t.transform, pad, pad, PixelUI.UISprite(icon), Color.white);
+        ic.rectTransform.sizeDelta = new Vector2(TOOL_ART, TOOL_ART); ic.raycastTarget = false;
+        var l = PixelUI.Label("Label", tray, 0, y, LABEL_W - 4, TOOL, label, PixelUI.TEXT, PixelUI.FONT, TextAnchor.MiddleRight);
+        l.raycastTarget = false;
         var o = l.gameObject.AddComponent<Outline>(); o.effectColor = new Color(0, 0, 0, 0.85f); o.effectDistance = new Vector2(1, -1);
     }
 
@@ -191,6 +193,12 @@ public class TankBubbleMenu : MonoBehaviour
         CloseTray(false);
         FoodJarUI.Instance?.OpenTray(new Vector2(1f, 1f), HOME);
     }
+
+    void OpenReef() { CloseTray(true); ReefUI.Open(); }
+
+    void OpenFriends() { CloseTray(true); FriendsUI.Open(); }
+
+    void OpenDives() { CloseTray(true); DivesUI.Open(); }
 
     void OpenCamera()
     {

@@ -229,8 +229,7 @@ public class FishTricks : MonoBehaviour
     // a toy near a wall: line up on the side the fish can actually reach
     static void FacingIn(Play p, Vector2 centre, float off)
     {
-        var cam = Camera.main; if (cam == null) return;
-        float minX = cam.ViewportToWorldPoint(Vector3.zero).x + 0.6f, maxX = cam.ViewportToWorldPoint(Vector3.one).x - 0.6f;   // fish swim bounds
+        float minX = TankSpace.Left + 0.6f, maxX = TankSpace.Right - 0.6f;   // fish swim bounds (the whole tank)
         float x = centre.x + p.side * off, back = centre.x - p.side * off;
         if ((x < minX || x > maxX) && back >= minX && back <= maxX) p.side = -p.side;
     }

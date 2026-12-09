@@ -67,6 +67,7 @@ public class Backdrop : MonoBehaviour
         if (nextDrift < 0f) nextDrift = Random.Range(drifterFirst.x, drifterFirst.y);
 
         Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
+        lo.x = TankSpace.Left; hi.x = TankSpace.Right;           // the back glass runs the whole tank
         // the back glass, in world units (DepthFX insets are game pixels, 32 per unit)
         var d = DepthFX.Instance;
         float side = d != null ? d.sideInset / 32f : 1.25f;

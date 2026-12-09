@@ -81,6 +81,9 @@ public class TankManager : MonoBehaviour
             return;
         }
 
+        // two fingers down: the view is sliding (TankPan) — no feeding / wiping / trimming / calling
+        if (TankPan.TwoFinger && g != G.Carry) { isDown = false; g = G.None; HoldMeter.Hide(); return; }   // a carried prop stays in hand
+
         // Light toggle — suppressed while renaming so typing an "L" doesn't flip it.
         bool renaming = FishCardController.Instance != null && FishCardController.Instance.IsEditingName();
         if (Input.GetKeyDown(KeyCode.L) && env != null && !renaming) env.ToggleLight();
@@ -183,7 +186,7 @@ public class TankManager : MonoBehaviour
             if (isDown && g == G.None && !cancelledHold)
             {
                 // gifts, the golden visitor and Sheldon the merchant come first: they're the rare, exciting things
-                bool consumed = GiftChest.TryTap(mouseWorld) || GoldenVisitor.TryTap(mouseWorld) || SeaTurtleVisits.TryTap(mouseWorld)
+                bool consumed = GiftChest.TryTap(mouseWorld) || GiftEgg.TryTap(mouseWorld) || DiveEgg.TryTap(mouseWorld) || GoldenVisitor.TryTap(mouseWorld) || SeaTurtleVisits.TryTap(mouseWorld)
                                 || HermitMerchant.TryTap(mouseWorld) || OliveMerchant.TryTap(mouseWorld)
                                 || BottleQuests.TryTap(mouseWorld) || TidePot.TryTap(mouseWorld) || SandTreasure.TryTap(mouseWorld)
                                 || Starfish.TryTap(mouseWorld) || OctopusDenFx.TryTap(mouseWorld)

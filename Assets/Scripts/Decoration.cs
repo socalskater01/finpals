@@ -330,10 +330,8 @@ public class Decoration : ShopItem
 
     float ClampX(float x)
     {
-        var cam = Camera.main;
-        if (cam == null) return x;
-        float l = cam.ViewportToWorldPoint(Vector3.zero).x + halfWidth * RowScale * 0.6f;
-        float r = cam.ViewportToWorldPoint(Vector3.one).x - halfWidth * RowScale * 0.6f;
+        float l = TankSpace.Left + halfWidth * RowScale * 0.6f;      // anywhere in the whole tank
+        float r = TankSpace.Right - halfWidth * RowScale * 0.6f;
         return Mathf.Clamp(x, l, r);
     }
 
