@@ -186,7 +186,7 @@ public class TankManager : MonoBehaviour
             if (isDown && g == G.None && !cancelledHold)
             {
                 // gifts, the golden visitor and Sheldon the merchant come first: they're the rare, exciting things
-                bool consumed = GiftChest.TryTap(mouseWorld) || GiftEgg.TryTap(mouseWorld) || DiveEgg.TryTap(mouseWorld) || GoldenVisitor.TryTap(mouseWorld) || SeaTurtleVisits.TryTap(mouseWorld)
+                bool consumed = GiftChest.TryTap(mouseWorld) || GiftEgg.TryTap(mouseWorld) || DiveEgg.TryTap(mouseWorld) || GoldenVisitor.TryTap(mouseWorld) || SeaTurtleVisits.TryTap(mouseWorld) || WildGuests.TryTap(mouseWorld)
                                 || HermitMerchant.TryTap(mouseWorld) || OliveMerchant.TryTap(mouseWorld)
                                 || BottleQuests.TryTap(mouseWorld) || TidePot.TryTap(mouseWorld) || SandTreasure.TryTap(mouseWorld)
                                 || Starfish.TryTap(mouseWorld) || OctopusDenFx.TryTap(mouseWorld)

@@ -7734,6 +7734,356 @@
    "h1x": 3
   },
   {
+   "path": "Assets/Resources/Guests/dragonet_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f6cf1e74435e76238a6120d9d66e622973595493"
+  },
+  {
+   "path": "Assets/Resources/Guests/dragonet_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "550d3b7b06012197185a539844117865fa0193d3"
+  },
+  {
+   "path": "Assets/Resources/Guests/dragonet_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3a66f07348305a2db22ecc9c428fdc923c6b1b0a"
+  },
+  {
+   "path": "Assets/Resources/Guests/dragonet_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1684c0d6f5bb3b66b7446bc9070d51daabdd03bd"
+  },
+  {
+   "path": "Assets/Resources/Guests/fx_ember.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "aefda0d3c5f1fe763900ca207e89f9b736da2d5d"
+  },
+  {
+   "path": "Assets/Resources/Guests/fx_feather.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3279b2faf8cc7ff18794700d456229e0b4cd701b"
+  },
+  {
+   "path": "Assets/Resources/Guests/fx_ring.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "744b092c53e2b02826c60b68c297e10f04e8842b"
+  },
+  {
+   "path": "Assets/Resources/Guests/fx_star.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f2c26feeee668f89e64fb4595572a1dc6b2c22c5"
+  },
+  {
+   "path": "Assets/Resources/Guests/fx_streak.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b6a07c3cdd552f20d1f219a231aa22463bf6ff22"
+  },
+  {
+   "path": "Assets/Resources/Guests/fx_white.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a60e4a6c59f2631e880c971111855db2eda04086"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "24bf269dca2d090b08c0d1c73f6fbe13dd1bdaaa"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "dfed251c7c7f7814572b01b0c8f6fa861faea7e1"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f85e52ff5bd0f8f862be36b1e0a1de95503408b9"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5db5703badd5fb2345f299c550ce7781f28b00d2"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_flames_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a3b6d8af8adebf414d1196db575c9a5b33c3d54e"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_flames_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "70c94c3b5e34d40c83201e7ad18c6b3a6a00af73"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_flames_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "48fedfbae526f44b69023dfc067040c79d6b9bf3"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_flames_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "43dc9f5cdd11f637e957b62c8406811ff5b61250"
+  },
+  {
+   "path": "Assets/Resources/Guests/koi_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "26c1bb8009bbf353b3f42421b1fc3103d52dc5da"
+  },
+  {
+   "path": "Assets/Resources/Guests/manta_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2654854e5b9e3fffbcbb24cd8211380b7de7bd39"
+  },
+  {
+   "path": "Assets/Resources/Guests/manta_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9bad0c1cc13b41bb284d10a5470a05dab9e191c9"
+  },
+  {
+   "path": "Assets/Resources/Guests/manta_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9bad0c1cc13b41bb284d10a5470a05dab9e191c9"
+  },
+  {
+   "path": "Assets/Resources/Guests/manta_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "bf8edd013e807bb96b7aa6069b7ad47a3a51aba3"
+  },
+  {
+   "path": "Assets/Resources/Guests/manta_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b8a649ea7b94cd37d72f8f4f2e7cacb795df95a5"
+  },
+  {
+   "path": "Assets/Resources/Guests/manta_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b8a649ea7b94cd37d72f8f4f2e7cacb795df95a5"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2799372bad7763bdce9a14de4c1908046159f10f"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "fc3d5eb06b6008977ff1fc6dbe7dd27aa977f6f2"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2799372bad7763bdce9a14de4c1908046159f10f"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4da8006b5932ef8d253a085514141b5a05a186ab"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_portrait.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "bf37c288875a34e052fb6b5f6a8a1cee80ca9bf8"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_seg_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2fbf2f0a05cd14cc49f4d2a2604f04324ee37c4c"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_seg_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "eb255dc6ef00beb9dc045f0b199ee86610e2b170"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_tail_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "cf7e387a01814d2ee3a97ce1fa7abe34f0678b8b"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_tail_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4d588d1830624fc4156d337e1c9c3516044534f5"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_tail_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "cf7e387a01814d2ee3a97ce1fa7abe34f0678b8b"
+  },
+  {
+   "path": "Assets/Resources/Guests/serpent_tail_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e49f657e194758b819f43c3b4c42ca6f88e533c2"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f1e2bab233ec1e044735be2a314c53a2e23a73b0"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "14bc84a253ac3e433ee2a8092f6f79522c4af8cd"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9326a3acf8fd3a6615743d937b9bb0f4cc707e83"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "14bc84a253ac3e433ee2a8092f6f79522c4af8cd"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "093b306d17b5f25a8fa42e16a5660c8b97d699b7"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_lights_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "56b3e3781c5e1b63934697879f0b4c1173c06214"
+  },
+  {
+   "path": "Assets/Resources/Guests/squid_lights_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a92436741e46c0abfc7e6aa8e42847674e8e6ab4"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "62e3964f81f58ed99a24a11d57aa3f3176f580a7"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b8579a4ed06cf7f816295f560f5582505f082ad0"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "62e3964f81f58ed99a24a11d57aa3f3176f580a7"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "25b082c53ad1eb290871867a73a59fa8b3291386"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "056b5e507c53c4f15f2dbf7926d6e0656f4d5b1f"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_stars_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5a0b06d875949eb93251a605de8c58b8e8fde947"
+  },
+  {
+   "path": "Assets/Resources/Guests/starwhale_stars_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "556de4a389e045ab6e0cf49dfe55a83e363d12a5"
+  },
+  {
    "path": "Assets/Resources/Merchant/bubble.png",
    "ppu1x": 32,
    "scale": 4,
@@ -10401,6 +10751,13 @@
    "out_hash": "88aaf28c12951e4b688cc72f6e304b3944fb011b",
    "w1x": 15,
    "h1x": 13
+  },
+  {
+   "path": "Assets/Resources/UI/guestbook.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "078180ae26f3f502d6b95c1a4f0c9b7f18e5b954"
   },
   {
    "path": "Assets/Resources/UI/hud_bubble.png",

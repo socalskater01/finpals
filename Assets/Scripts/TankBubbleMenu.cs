@@ -65,13 +65,14 @@ public class TankBubbleMenu : MonoBehaviour
         }
 
         // the tools that spill out: one even column down from the corner, each name to its left
-        tray = PixelUI.Rect("Tools", safe, 0, 0, LABEL_W + TOOL, PITCH * 5 - TOOL_GAP);
+        tray = PixelUI.Rect("Tools", safe, 0, 0, LABEL_W + TOOL, PITCH * 6 - TOOL_GAP);
         Corner(tray, 1, 1, HOME);
         Tool(0, "FOOD", "food_jar", OpenFood);                  // by the corner: its tray opens there
         Tool(1, "TANKSHOT", "photo_camera", OpenCamera);
         Tool(2, "FRIENDS", "friends_fish", OpenFriends);
         Tool(3, "REEF", "reef_coral", OpenReef);
         Tool(4, "EXPEDITIONS", "dive_helmet", OpenDives);            // who's out diving, slots, sea glass, the treasure map
+        Tool(5, "GUESTS", "guestbook", OpenGuests);                  // the TIDE GUESTBOOK: wild guests you've met + what they like
         tray.gameObject.SetActive(false);
 
     }
@@ -199,6 +200,8 @@ public class TankBubbleMenu : MonoBehaviour
     void OpenFriends() { CloseTray(true); FriendsUI.Open(); }
 
     void OpenDives() { CloseTray(true); DivesUI.Open(); }
+
+    void OpenGuests() { CloseTray(true); GuestbookUI.Open(); }
 
     void OpenCamera()
     {

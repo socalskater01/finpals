@@ -38,6 +38,7 @@ public class EconomyHub : MonoBehaviour
         gameObject.AddComponent<BottleQuests>();
         gameObject.AddComponent<TankRating>();
         gameObject.AddComponent<SeaTurtleVisits>();
+        gameObject.AddComponent<WildGuests>();
         gameObject.AddComponent<FishCosmetics>();
         gameObject.AddComponent<FoodJarUI>();          // pick which food a feeding tap drops
         gameObject.AddComponent<OliveVisits>();        // OLIVE the octopus shopkeeper, the second merchant
