@@ -70,7 +70,7 @@ public class RosterUI : MonoBehaviour
         ratingText = PixelUI.Label("Score", strip.transform, 142, 9, 40, 9, "", TankMenuStyle.Text);
         PixelUI.Icon("Shell", strip.transform, 190, 8, PixelUI.UISprite("shell"), Color.white);
         potText = PixelUI.Label("Pot", strip.transform, 204, 9, 150, 9, "", TankMenuStyle.Muted);
-        TankMenuStyle.Button("RatingDetails", strip.transform, 370, 3, 68, 20, "DETAILS", TankRating.ShowDetails, hitPadding: 0);
+        TankMenuStyle.Button("RatingDetails", strip.transform, 370, 4, 68, PixelUI.BTN_SMALL_H, "DETAILS", TankRating.ShowDetails, hitPadding: 0);
     }
 
     void RefreshRating()

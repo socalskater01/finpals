@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// A live plant from OLIVE the octopus gardener (Sea Fern, Coral Bloom, Glow Kelp). It sits on the
+// A live plant from OLIVE the octopus shopkeeper (Sea Fern, Coral Bloom, Glow Kelp). It sits on the
 // sand like any decoration (on the same object as its Decoration) but GROWS by the real clock:
 //   sprout -> small -> bushy -> full grown   (about 1.5 days in all; 4x faster with PLANT FOOD)
 // It sways gently (two frames). Once it's full grown a little sparkle shows it's ready to TRIM:

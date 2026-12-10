@@ -343,9 +343,9 @@ public class UpgradesUI : MonoBehaviour
         cShell = PixelUI.Label("shellAmt", p, 0, 122, 40, 9, "", PixelUI.TEXT);
         cPearlIcon = PixelUI.Icon("pearl", p, 0, 121, PixelUI.UISprite("pearl"), Color.white);
         cPearl = PixelUI.Label("pearlAmt", p, 0, 122, 40, 9, "", PixelUI.TEXT);
-        cBtn = TankMenuStyle.Button("Unlock", p, (230 - 80) / 2, 148, 80, 19, "UNLOCK", DoUnlock);
+        cBtn = TankMenuStyle.Button("Unlock", p, (230 - 80) / 2, 146, 80, PixelUI.BTN_H, "UNLOCK", DoUnlock);
         cBtnLabel = cBtn.transform.Find("label").GetComponent<Text>();
-        TankMenuStyle.Button("X", p, 230 - 23, 4, 19, 19, "X", () => confirm.SetActive(false));
+        TankMenuStyle.Button("X", p, 230 - PixelUI.CLOSE - PixelUI.CLOSE_INSET, PixelUI.CLOSE_INSET, PixelUI.CLOSE, PixelUI.CLOSE, "X", () => confirm.SetActive(false));
     }
 
     void ShowConfirm(ShopItem item)
@@ -441,7 +441,7 @@ public class UpgradesUI : MonoBehaviour
         PixelUI.Label("peHead", p, 24, y + 1, 220, 9, "PEARLS - RARE REWARDS", PixelUI.TEXT);
         y += 14;
         for (int i = 0; i < 3; i++) { earnLines.Add(PixelUI.Label("p" + i, p, 16, y, 250, 9, "", PixelUI.MUTED)); y += 11; }
-        TankMenuStyle.Button("Back", p, (270 - 56) / 2, 196 - 22, 56, 15, "BACK", () => earn.SetActive(false));
+        TankMenuStyle.Button("Back", p, (270 - 56) / 2, 196 - 24, 56, PixelUI.BTN_SMALL_H, "BACK", () => earn.SetActive(false));
     }
 
     void RefreshEarn()
@@ -473,9 +473,9 @@ public class UpgradesUI : MonoBehaviour
         pickTitle = PixelUI.Label("title", p, 0, 7, 300, 14, "WHO GETS IT?", PixelUI.LINE, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
         pickSub = PixelUI.Label("sub", p, 0, 24, 300, 9, "", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
         pickList = TankMenuScroll.Create(p, 8, 38, 284, 146);
-        pickOff = TankMenuStyle.Button("TakeOff", p, 8, 190, 90, 17, "TAKE IT OFF", () =>
+        pickOff = TankMenuStyle.Button("TakeOff", p, 8, 189, 90, PixelUI.BTN_SMALL_H, "TAKE IT OFF", () =>
         { if (pickItem != null) FishCosmetics.Instance?.TakeOff(pickItem); picker.SetActive(false); RefreshRows(); });
-        TankMenuStyle.Button("X", p, 300 - 23, 4, 19, 19, "X", () => picker.SetActive(false));
+        TankMenuStyle.Button("X", p, 300 - PixelUI.CLOSE - PixelUI.CLOSE_INSET, PixelUI.CLOSE_INSET, PixelUI.CLOSE, PixelUI.CLOSE, "X", () => picker.SetActive(false));
     }
 
     void ShowPicker(FishCosmetic item, bool pays)

@@ -30,14 +30,14 @@ public class FriendsUI : OnlineScreen
         // you
         PixelUI.Label("YouH", panel, 14, 28, 60, 9, "YOUR NAME", TankMenuStyle.Muted);
         nameLabel = PixelUI.Label("You", panel, 14, 39, 180, 9, FinpalsOnline.MyName, TankMenuStyle.Text);
-        PixelUI.Button("Rename", panel, 14, 51, 80, 15, "NEW NAME", Rename);
+        PixelUI.Button("Rename", panel, 14, 50, 80, PixelUI.BTN_SMALL_H, "NEW NAME", Rename);
         PixelUI.Label("CodeH", panel, 120, 28, 100, 9, "YOUR FRIEND CODE", TankMenuStyle.Muted);
         codeLabel = PixelUI.Label("Code", panel, 120, 39, 100, 14, "......", TankMenuStyle.Gold, PixelUI.FONT_BIG);
 
         // add a friend
         PixelUI.Label("AddH", panel, 246, 28, 140, 9, "ADD A FRIEND'S CODE", TankMenuStyle.Muted);
-        codeField = Field(panel, 246, 39, 84, 16);
-        addButton = TankMenuStyle.Button("Add", panel, 336, 39, 50, 16, "ADD", Add, positive: true);
+        codeField = Field(panel, 246, 38, 84, PixelUI.BTN_SMALL_H);
+        addButton = TankMenuStyle.Button("Add", panel, 336, 38, 50, PixelUI.BTN_SMALL_H, "ADD", Add, positive: true);
 
         PixelUI.Fill("Rule", panel, 14, 72, W - 28, 1, TankMenuStyle.Muted * new Color(1, 1, 1, 0.5f));
         list = PixelUI.Rect("List", panel, 0, 78, W, ROWS * 26);
@@ -130,14 +130,14 @@ public class FriendsUI : OnlineScreen
             int k = page * ROWS + i;
             if (k >= friends.Count) break;
             var f = friends[k];
-            var row = PixelUI.Box("Row", list, 14, i * 26, W - 28, 22, TankMenuStyle.Row, FinpalsUITheme.Current.BorderMuted);
+            var row = PixelUI.Box("Row", list, 14, i * 26, W - 28, 24, TankMenuStyle.Row, FinpalsUITheme.Current.BorderMuted);
             var rt = row.transform;
-            PixelUI.Label("Name", rt, 8, 6, 130, 9, f.name, TankMenuStyle.Text, PixelUI.FONT, TextAnchor.MiddleLeft);
+            PixelUI.Label("Name", rt, 8, 7, 130, 9, f.name, TankMenuStyle.Text, PixelUI.FONT, TextAnchor.MiddleLeft);
             float x = W - 28 - 4;
-            x -= 20; Confirm("Remove", rt, x, 3, 18, 16, "X", () => Remove(f));
-            x -= 58; var egg = PixelUI.Button("Egg", rt, x, 3, 54, 16, f.egg ? "SENT" : "EGG", () => Gift(f, "egg"));
-            x -= 58; var feed = PixelUI.Button("Feed", rt, x, 3, 54, 16, f.fed ? "FED" : "FEED", () => Gift(f, "feed"));
-            x -= 58; PixelUI.Button("Visit", rt, x, 3, 54, 16, "VISIT", () => Visit(f));
+            x -= 20; Confirm("Remove", rt, x, 3, 18, PixelUI.BTN_SMALL_H, "X", () => Remove(f));
+            x -= 58; var egg = PixelUI.Button("Egg", rt, x, 3, 54, PixelUI.BTN_SMALL_H, f.egg ? "SENT" : "EGG", () => Gift(f, "egg"));
+            x -= 58; var feed = PixelUI.Button("Feed", rt, x, 3, 54, PixelUI.BTN_SMALL_H, f.fed ? "FED" : "FEED", () => Gift(f, "feed"));
+            x -= 58; PixelUI.Button("Visit", rt, x, 3, 54, PixelUI.BTN_SMALL_H, "VISIT", () => Visit(f));
             Enable(egg, !f.egg); Enable(feed, !f.fed);
         }
     }
@@ -251,7 +251,7 @@ public class FriendsUI : OnlineScreen
         var row = PixelUI.Rect("Views", safe, 0, 0, 1, 1);
         row.anchorMin = row.anchorMax = row.pivot = new Vector2(1, 1);
         row.anchoredPosition = new Vector2(-8, -8);
-        float bw = 44, bh = 16, gap = 4;
+        float bw = 44, bh = PixelUI.BTN_SMALL_H, gap = 4;
         row.sizeDelta = new Vector2(3 * bw + 2 * gap, bh);
         var buttons = new Button[3];
         string[] names = { "ALL", "LEFT", "REEF" };

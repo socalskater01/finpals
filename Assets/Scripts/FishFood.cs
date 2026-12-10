@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // FISH FOOD you own. Everyday FLAKES are free and never run out; the special foods come in PACKS
-// from OLIVE the octopus gardener (buy a pack of 10, each tap of feeding uses one):
+// from OLIVE the octopus shopkeeper (buy a pack of 10, each tap of feeding uses one):
 //   BLOODWORMS  - a favourite treat: extra care XP for the fish that eats one
 //   BRINE SHRIMP- a little cloud of tiny bits the fish chase around
 //   ALGAE WAFERS- sink fast and lie on the sand for a long time (for the bottom-feeders)

@@ -1,4 +1,4 @@
-"""OLIVE the octopus gardener, drawn natively at 4x detail (128 PPU).
+"""OLIVE the shopkeeper (octopus), drawn natively at 4x detail (128 PPU).
 
     python olive_hd_art.py
 
@@ -51,28 +51,58 @@ class Canvas:
         return np.hypot(px - (x0 + t * dx), py - (y0 + t * dy)) <= r
 
 
-def olive(state, k, S=4):
+# Octopus arm motion (references: arm-swimming / "medusoid" jetting studies - the arm crown opens
+# slowly like an umbrella, then snaps shut in a fast power stroke with the tips trailing; at rest a
+# gentle wave travels from each arm's base to its tip and the tips curl and uncurl).
+SWIM_SPREAD = [0.15, 0.35, 0.6, 0.85, 1.0, 0.55, 0.12, 0.0]     # 8-frame swim cycle: open slowly, snap shut
+SWIM_LAG = [0.0, 0.05, 0.1, 0.1, 0.0, 0.7, 0.9, 0.35]           # tips lag behind while the crown closes
+IDLE_FRAMES, SWIM_FRAMES = 8, 8
+
+
+def arm_path(state, k, i, s, x0, y0):
+    """centre-line points (x, y, radius, t) of crawling arm i (s = -1..1 across the body)."""
+    pts = []
+    if state == "swim":
+        sp, lag = SWIM_SPREAD[k], SWIM_LAG[k]
+        base_ang = s * (0.12 + 0.9 * sp) - 0.05                    # barely swept back (she faces right)
+        x, y, L, n = x0, y0, 17.0, 51
+        for step in range(n + 1):
+            t = step / n
+            ang = base_ang * (1 + lag * t * 1.4) + 0.12 * s * math.sin(t * 3.2 - k * 0.8) * t
+            pts.append((x + 0.5, y + 0.5, 2.3 * (1 - t) + 0.55, t))
+            x += math.sin(ang) * L / n; y += math.cos(ang) * L / n
+        return pts
+    phase = 2 * math.pi * k / (IDLE_FRAMES if state == "idle" else 2)
+    reach = 0.0
+    if state == "walk":
+        reach = [0.0, 0.6, 1.0, 0.4][(k + i) % 4]
+    else:
+        reach = 0.32 + 0.12 * math.sin(phase + i)
+    length = 13
+    curl = 0.65 + 0.55 * math.sin(phase + i * 1.3)                # tips curl and uncurl
+    for step in range(length * 3 + 1):
+        t = step / (length * 3)
+        x = x0 + s * (4 + reach * 5) * math.sin(t * 1.5) + (1.2 * reach * t if s > 0 else -1.2 * reach * t)
+        y = y0 + t * (OH - 1 - y0) - (2.5 * reach * math.sin(t * math.pi) if state == "walk" else 0)
+        if state != "walk":                                        # base-to-tip travelling wave
+            x += 1.5 * t ** 1.3 * math.sin(2 * math.pi * 1.1 * t - phase - i * 0.8)
+        if t > 0.8:
+            x += s * (t - 0.8) * 10 * (curl if state != "walk" else 1)
+            y -= (t - 0.8) * 6 * (curl if state != "walk" else 1)
+        pts.append((x + 0.5, y + 0.5, 2.3 * (1 - t) + 0.6, t))
+    return pts
+
+
+def olive(state, k, S=4, blink=None):
     c = Canvas(S)
     cx, head_cy = 20.0, 18.0
-    # ---- six crawling arms (same paths as the 1x art), suckers on their undersides
+    if blink is None: blink = state == "idle" and k == 1
+    # ---- six arms, suckers on their undersides
     for i in range(6):
         s = (i - 2.5) / 2.5
         x0, y0 = cx + s * 5.5, 25.0
-        if state == "walk":
-            reach = [0.0, 0.6, 1.0, 0.4][(k + i) % 4]
-        else:
-            reach = 0.3 + 0.2 * math.sin(k * math.pi + i)
-        length = 13
         col = P["m2"] if abs(s) > 0.7 else P["m1"]
-        pts = []
-        for step in range(length * 3 + 1):
-            t = step / (length * 3)
-            x = x0 + s * (4 + reach * 5) * math.sin(t * 1.5) + (1.2 * reach * t if s > 0 else -1.2 * reach * t)
-            y = y0 + t * (OH - 1 - y0) - (2.5 * reach * math.sin(t * math.pi) if state == "walk" else 0)
-            if t > 0.8:
-                x += s * (t - 0.8) * 10
-                y -= (t - 0.8) * 6
-            pts.append((x + 0.5, y + 0.5, 2.3 * (1 - t) + 0.6, t))
+        pts = arm_path(state, k, i, s, x0, y0)
         arm = np.zeros_like(c.a)
         for (xa, ya, ra, _), (xb, yb, rb, _) in zip(pts, pts[1:]):
             arm |= c.seg(xa, ya, xb, yb, (ra + rb) / 2)
@@ -117,7 +147,7 @@ def olive(state, k, S=4):
         c.paint(c.ell(px + math.cos(a) * 0.7, py - 5.0 + math.sin(a) * 0.7, 0.55, 0.55), P["flower"])
     c.paint(c.ell(px, py - 5.0, 0.4, 0.4), P["hat"])
     # ---- head (mantle), four soft shading bands like the 1x art
-    breathe = 0.4 if (state == "idle" and k) else 0.0
+    breathe = (0.2 + 0.2 * math.sin(2 * math.pi * k / IDLE_FRAMES)) if state == "idle" else         (0.3 * SWIM_SPREAD[k] if state == "swim" else 0.0)
     head = c.ell(cx, head_cy, 8.6 + breathe, 9.0 + breathe)
     sh = (xs - cx) / 9 * 0.45 + (ys - head_cy) / 9
     hcol = np.where((sh < -0.5)[..., None], P["m0"], np.where((sh < 0.15)[..., None], P["m1"],
@@ -129,7 +159,7 @@ def olive(state, k, S=4):
     # ---- face: oval eyes with a catch-light, rosy cheeks, a curved smile
     ey = int(head_cy + 2) + 0.5
     for ex in (int(cx - 5) + 1.5, int(cx + 2) + 1.5):
-        if state == "idle" and k == 1:
+        if blink:
             lid = (np.abs(ys - (ey + 0.25) - 0.18 * ((xs - ex) / 1.4) ** 2 * -1) < 0.28) & (np.abs(xs - ex) < 1.45)
             c.paint(lid, P["m3"])
         else:
@@ -178,8 +208,11 @@ def main():
 
     for k in range(4):
         save(olive("walk", k), "walk_%d.png" % k)
+    for k in range(IDLE_FRAMES):
+        save(olive("idle", k, blink=(k == IDLE_FRAMES - 1)), "idle_%d.png" % k)   # one blink per cycle
+    for k in range(SWIM_FRAMES):
+        save(olive("swim", k), "swim_%d.png" % k)
     for k in range(2):
-        save(olive("idle", k), "idle_%d.png" % k)
         save(olive("wave", k), "wave_%d.png" % k)
         save(olive("idle", k, 8), "portrait_idle_%d.png" % k)
         save(olive("wave", k, 8), "portrait_wave_%d.png" % k)

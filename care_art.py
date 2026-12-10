@@ -1,6 +1,6 @@
 """Art for the CARE / ALIVE / EVENTS update (pixel art, 32 PPU).
 
-  Assets/Resources/Olive/        OLIVE the octopus gardener (travelling merchant): walk/idle/wave + 2x portrait
+  Assets/Resources/Olive/        OLIVE the octopus shopkeeper (travelling merchant): walk/idle/wave + 2x portrait
   Assets/Resources/Food/         special foods in the water: worm_*, brine_*, wafer_0, gold_0..3
   Assets/Resources/UI/           food_<kind>.png tray icons, food_jar.png, olive_* shop icons
   Assets/Resources/Care/         request bubbles (req_*), party hat, shrimp frames, plants, toys
@@ -68,7 +68,7 @@ def scale2(im):
     return np.repeat(np.repeat(im, 2, axis=0), 2, axis=1)
 
 
-# =========================================================================== OLIVE the octopus gardener
+# =========================================================================== OLIVE the octopus shopkeeper
 OW, OH = 44, 44
 O_PAL = {"m0": (130, 222, 180), "m1": (84, 190, 150), "m2": (52, 146, 120), "m3": (32, 100, 88),
          "ew": (255, 250, 236), "ep": (22, 26, 30), "suc": (196, 246, 220), "cheek": (255, 160, 170),

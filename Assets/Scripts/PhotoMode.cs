@@ -404,7 +404,7 @@ public class PhotoMode : MonoBehaviour
         toolCanvas.gameObject.AddComponent<MenuSafeArea>().Bind(toolSafe);
 
         // left: close, frame, filter, words
-        PixelUI.Button("Close", toolSafe, 6, 6, 24, 22, "X", Exit);
+        PixelUI.Button("Close", toolSafe, PixelUI.CLOSE_INSET, PixelUI.CLOSE_INSET, PixelUI.CLOSE, PixelUI.CLOSE, "X", Exit);
         frameBtn = SideButton("Frame", 6, 46, 92, "FRAME", () => { FrameIx = (FrameIx + 1) % Frames.Length; BuildFrame(); Hint("FRAME: " + Frames[FrameIx]); });
         filterBtn = SideButton("Filter", 6, 82, 92, "FILTER", () => { FilterIx = (FilterIx + 1) % Filters.Length; ApplyFilter(); Hint("FILTER: " + Filters[FilterIx].name); });
         SideButton("Words", 6, 118, 92, "WORDS", OpenCaption);
@@ -441,7 +441,7 @@ public class PhotoMode : MonoBehaviour
 
     Text SideButton(string name, float x, float y, float w, string label, Action onClick)
     {
-        var b = PixelUI.Button(name, toolSafe, x, y, w, 20, label, onClick);
+        var b = PixelUI.Button(name, toolSafe, x, y, w, PixelUI.BTN_H, label, onClick);
         return b.GetComponentInChildren<Text>();
     }
 
@@ -611,15 +611,15 @@ public class PhotoMode : MonoBehaviour
         var tex = LoadTexture(ThumbPath(path));
         if (tex == null) return;
         float w = 96, h = Mathf.Round(w * tex.height / Mathf.Max(1, tex.width));
-        polaroid = PixelUI.Rect("Polaroid", toolSafe, 0, 0, w + 8, h + 34);
+        polaroid = PixelUI.Rect("Polaroid", toolSafe, 0, 0, w + 8, h + 40);
         polaroid.anchorMin = polaroid.anchorMax = polaroid.pivot = new Vector2(0.5f, 0f);
-        PixelUI.Box("Back", polaroid, 0, 0, w + 8, h + 34, PixelUI.BG, FinpalsUITheme.Current.Gold);
+        PixelUI.Box("Back", polaroid, 0, 0, w + 8, h + 40, PixelUI.BG, FinpalsUITheme.Current.Gold);
         var ri = PixelUI.Rect("Pic", polaroid, 4, 4, w, h).gameObject.AddComponent<RawImage>();
         ri.texture = tex; ri.raycastTarget = false;
         PixelUI.Label("Saved", polaroid, 0, h + 7, w + 8, 9, "SAVED TO ALBUM", FinpalsUITheme.Current.Gold, PixelUI.FONT, TextAnchor.UpperCenter);
-        PixelUI.Button("Share", polaroid, 4, h + 18, (w - 4) * 0.5f, 13, "SHARE", () => Share(path));
+        PixelUI.Button("Share", polaroid, 4, h + 18, (w - 4) * 0.5f, PixelUI.BTN_SMALL_H, "SHARE", () => Share(path));
         var reefPng = ReefPng;
-        var reef = PixelUI.Button("Reef", polaroid, 4 + (w + 4) * 0.5f, h + 18, (w - 4) * 0.5f, 13, "REEF", () => { polaroidFor = 0.01f; ReefShare.Open(reefPng); });
+        var reef = PixelUI.Button("Reef", polaroid, 4 + (w + 4) * 0.5f, h + 18, (w - 4) * 0.5f, PixelUI.BTN_SMALL_H, "REEF", () => { polaroidFor = 0.01f; ReefShare.Open(reefPng); });
         PixelUI.SetBoxColors(reef.GetComponent<Image>(), TankMenuStyle.Gold, TankMenuStyle.Gold);
         reef.transform.Find("label").GetComponent<Text>().color = TankMenuStyle.Navy;
         GoldPrimaryButton.Apply(reef, true, TankMenuStyle.Row, TankMenuStyle.Aqua, TankMenuStyle.Text);
@@ -660,12 +660,12 @@ public class PhotoMode : MonoBehaviour
         captionInput.onValueChanged.AddListener(v => { CaptionText = v; BuildFrame(); });
 
         Text dateLabel = null;
-        var date = PixelUI.Button("Date", panel, 10, 52, 100, 20, ShowDate ? "DATE: ON" : "DATE: OFF", () =>
+        var date = PixelUI.Button("Date", panel, 10, 50, 100, PixelUI.BTN_H, ShowDate ? "DATE: ON" : "DATE: OFF", () =>
         {
             ShowDate = !ShowDate; dateLabel.text = ShowDate ? "DATE: ON" : "DATE: OFF"; BuildFrame();
         });
         dateLabel = date.GetComponentInChildren<Text>();
-        PixelUI.Button("Done", panel, W - 90, 52, 80, 20, "DONE", CloseCaption);
+        PixelUI.Button("Done", panel, W - 90, 50, 80, PixelUI.BTN_H, "DONE", CloseCaption);
     }
 
     void CloseCaption()
@@ -743,7 +743,7 @@ public class PhotoMode : MonoBehaviour
         var p = NewPanel(out W, out H);
         var files = PhotoFiles();
         PixelUI.Label("Title", p, 0, 7, W, 9, "PHOTO ALBUM  (" + files.Count + ")", PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
-        PixelUI.Button("Close", p, W - 30, 4, 24, 18, "X", CloseAlbum);
+        PixelUI.CloseButton(p, W, CloseAlbum);
 
         const int COLS = 3, ROWS = 2;
         int per = COLS * ROWS, pages = Mathf.Max(1, (files.Count + per - 1) / per);
@@ -793,11 +793,11 @@ public class PhotoMode : MonoBehaviour
         var p = NewPanel(out W, out H);
         var tex = LoadTexture(path);
         if (tex != null) { albumTex.Add(tex); Fit(p, tex, 8, 8, W - 16, H - 16 - 30); }
-        float by = H - 28;
-        PixelUI.Button("Back", p, 8, by, 64, 20, "BACK", ShowGrid);
-        var share = PixelUI.Button("Share", p, W * 0.5f - 40, by, 80, 20, "SHARE", () => Share(path));
+        float by = H - 30;
+        PixelUI.Button("Back", p, 8, by, 64, PixelUI.BTN_H, "BACK", ShowGrid);
+        var share = PixelUI.Button("Share", p, W * 0.5f - 40, by, 80, PixelUI.BTN_H, "SHARE", () => Share(path));
         GoldPrimaryButton.Apply(share, true, PixelUI.BG_BTN, PixelUI.LINE, PixelUI.TEXT);
-        PixelUI.Button("Delete", p, W - 72, by, 64, 20, "DELETE", () => ConfirmDelete(path));
+        PixelUI.Button("Delete", p, W - 72, by, 64, PixelUI.BTN_H, "DELETE", () => ConfirmDelete(path));
     }
 
     void ConfirmDelete(string path)
@@ -811,8 +811,8 @@ public class PhotoMode : MonoBehaviour
         PixelUI.Box("Panel", q, 0, 0, W, H, PixelUI.BG, PixelUI.LINE);
         PixelUI.Label("Ask", q, 0, 9, W, 9, "DELETE THIS PHOTO?", PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
         PixelUI.Label("Warn", q, 0, 22, W, 9, "IT CAN'T BE UNDONE", PixelUI.MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
-        PixelUI.Button("No", q, 12, 42, 80, 20, "KEEP", () => Destroy(box.gameObject));
-        PixelUI.Button("Yes", q, W - 92, 42, 80, 20, "DELETE", () => { DeletePhoto(path); ShowGrid(); });
+        PixelUI.Button("No", q, 12, 40, 80, PixelUI.BTN_H, "KEEP", () => Destroy(box.gameObject));
+        PixelUI.Button("Yes", q, W - 92, 40, 80, PixelUI.BTN_H, "DELETE", () => { DeletePhoto(path); ShowGrid(); });
     }
 
     public static void DeletePhoto(string path)

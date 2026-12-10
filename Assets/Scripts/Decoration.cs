@@ -24,6 +24,8 @@ public class Decoration : ShopItem
     public int seasonOnly = -1;
     [Tooltip("Stays wherever you let go of it (anywhere in the water) instead of floating down to the sand.")]
     public bool floats;
+    [Tooltip("Everyone gets one free: set down on a clear spot on the reef side the first time the tank loads (the satchel's treasure chest).")]
+    public bool freeGift;
 
     [Header("Rarity (toys)")]
     public FishRarity rarity = FishRarity.Normal;

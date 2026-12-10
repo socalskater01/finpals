@@ -134,7 +134,7 @@ public sealed class TankMenuShell : MonoBehaviour
         closeRect.anchoredPosition = new Vector2(width - 21, -19);
         shopBackButton.gameObject.SetActive(CurrentPage != Page.Fish);
         detailsBackButton.gameObject.SetActive(details);
-        closeButton.transform.Find("label").GetComponent<Text>().fontSize = details ? 14 : 10;
+        closeButton.transform.Find("label").GetComponent<Text>().fontSize = PixelUI.FONT;
         var closeLabel = closeButton.transform.Find("label").GetComponent<Text>();
         PixelUI.Place(closeLabel.rectTransform, 0, (22 - closeLabel.fontSize) / 2f, 22, closeLabel.fontSize);
         shellCounter.gameObject.SetActive(false);
@@ -159,7 +159,7 @@ public sealed class TankMenuShell : MonoBehaviour
             if (child.GetComponent<SeaGlassGraphic>() != null || child.name == "CornerMark")
                 FishDetailsTypography.ResizeGeometry(child, ratio);
         FishDetailsTypography.ResizeGeometry(detailsBackButton.transform, ratio);
-        FishDetailsTypography.ResizeGeometry(closeButton.transform, ratio);
+        // the X stays the game's one close button size (22x22) on the fish card too
         panel.GetComponent<SeaGlassPanel>().SetLayoutUnit(unit);
         headerUnit = unit;
     }
@@ -170,12 +170,14 @@ public sealed class TankMenuShell : MonoBehaviour
         settingsButton.gameObject.SetActive(false); shopBackButton.gameObject.SetActive(false);
         shellCounter.gameObject.SetActive(false); pearlCounter.gameObject.SetActive(false);
         detailsBackButton.gameObject.SetActive(true); closeButton.gameObject.SetActive(true);
-        closeButton.transform.Find("label").gameObject.SetActive(false);
-        detailsCloseLabel.gameObject.SetActive(true);
-        detailsCloseLabel.color = FinpalsUITheme.Current.TextPrimary;
-        detailsCloseLabel.fontSize = 14 * u;
-        FishDetailsTypography.Place(detailsCloseLabel.rectTransform, 0, 4, 22, 14, u);
-        ((RectTransform)closeButton.transform).anchoredPosition = new Vector2(width - 21 * u, -19 * u);
+        // the standard X: 22x22, 6 in from the card's corner, same label as everywhere else
+        detailsCloseLabel.gameObject.SetActive(false);
+        var xLabel = closeButton.transform.Find("label").GetComponent<Text>();
+        xLabel.gameObject.SetActive(true);
+        xLabel.fontSize = PixelUI.FONT;
+        PixelUI.Place(xLabel.rectTransform, 0, 0, PixelUI.CLOSE, PixelUI.CLOSE);
+        ((RectTransform)closeButton.transform).sizeDelta = new Vector2(PixelUI.CLOSE, PixelUI.CLOSE);
+        ((RectTransform)closeButton.transform).anchoredPosition = new Vector2(width - PixelUI.CLOSE_INSET - PixelUI.CLOSE * 0.5f, -PixelUI.CLOSE_INSET - PixelUI.CLOSE * 0.5f);
         var back = detailsBackButton.transform.Find("label").GetComponent<TMP_Text>();
         back.fontSize = 14 * u;
         FishDetailsTypography.Place(back.rectTransform, 3, 5, 62, 14, u);

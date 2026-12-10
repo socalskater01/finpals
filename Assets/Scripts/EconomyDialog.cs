@@ -60,8 +60,8 @@ public class EconomyDialog : MonoBehaviour
         rewardText = PixelUI.Label("RewardShells", panel, 0, 0, 40, 9, "", TankMenuStyle.Gold);
         rewardIcon2 = PixelUI.Icon("RewardPearl", panel, 0, 0, PixelUI.UISprite("pearl"), Color.white);
         rewardText2 = PixelUI.Label("RewardPearls", panel, 0, 0, 40, 9, "", TankMenuStyle.Gold);
-        primary = TankMenuStyle.Button("Primary", panel, 0, 0, 96, 22, "", () => Choose(onPrimary), positive: true);
-        secondary = TankMenuStyle.Button("Secondary", panel, 0, 0, 96, 22, "", () => Choose(onSecondary));
+        primary = TankMenuStyle.Button("Primary", panel, 0, 0, 96, PixelUI.BTN_H, "", () => Choose(onPrimary), positive: true);
+        secondary = TankMenuStyle.Button("Secondary", panel, 0, 0, 96, PixelUI.BTN_H, "", () => Choose(onSecondary));
         root.gameObject.SetActive(false);
     }
 
@@ -107,7 +107,7 @@ public class EconomyDialog : MonoBehaviour
             PlaceButton(primary, W / 2 + 6, y);
         }
         else PlaceButton(primary, (W - 96) / 2, y);
-        panel.sizeDelta = new Vector2(W, y + 22 + 12);
+        panel.sizeDelta = new Vector2(W, y + PixelUI.BTN_H + 12);
         root.gameObject.SetActive(true);
         root.SetAsLastSibling();
     }
@@ -125,9 +125,9 @@ public class EconomyDialog : MonoBehaviour
     static void PlaceButton(Button b, float x, float y)
     {
         var rt = (RectTransform)b.transform;
-        PixelUI.Place(rt, x, y, 96, 22);
+        PixelUI.Place(rt, x, y, 96, PixelUI.BTN_H);
         rt.pivot = new Vector2(.5f, .5f);
-        rt.anchoredPosition += new Vector2(48, -11);
+        rt.anchoredPosition += new Vector2(48, -PixelUI.BTN_H * 0.5f);
     }
 
     void Choose(Action a)

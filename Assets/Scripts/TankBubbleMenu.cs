@@ -12,7 +12,7 @@ public class TankBubbleMenu : MonoBehaviour
     const float IDLE = 5f, FADE = 1.2f, MIN_ALPHA = 0.14f;     // fades to almost invisible after 5 s untouched
     const float TRAY_TIME = 6f;
     // the tool column: 25px buttons (21px icons = the 28px art at 3/4, whole pixels on phones), 4px apart
-    const float TOOL = 25, TOOL_ART = 21, TOOL_GAP = 4, PITCH = TOOL + TOOL_GAP, LABEL_W = 52;
+    const float TOOL = 25, TOOL_ART = 21, TOOL_GAP = 4, PITCH = TOOL + TOOL_GAP, LABEL_W = 72;
     static readonly Vector2 HOME = new Vector2(-8f, -8f);       // from the safe area's top-right corner
 
     public static TankBubbleMenu Instance { get; private set; }
@@ -71,7 +71,7 @@ public class TankBubbleMenu : MonoBehaviour
         Tool(1, "TANKSHOT", "photo_camera", OpenCamera);
         Tool(2, "FRIENDS", "friends_fish", OpenFriends);
         Tool(3, "REEF", "reef_coral", OpenReef);
-        Tool(4, "DIVES", "dive_helmet", OpenDives);            // who's out diving, slots, sea glass, the treasure map
+        Tool(4, "EXPEDITIONS", "dive_helmet", OpenDives);            // who's out diving, slots, sea glass, the treasure map
         tray.gameObject.SetActive(false);
 
     }

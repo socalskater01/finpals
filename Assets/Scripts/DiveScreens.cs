@@ -55,8 +55,8 @@ public abstract class DiveScreen : MonoBehaviour
         panel = box.rectTransform;
         panel.anchorMin = panel.anchorMax = panel.pivot = new Vector2(.5f, .5f);
         panel.anchoredPosition = Vector2.zero;
-        PixelUI.Label("Title", panel, 10, 8, w - 20, 14, title, TankMenuStyle.Text, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
-        PixelUI.Button("Close", panel, w - 26, 6, 20, 16, "X", Close);
+        PixelUI.Label("Title", panel, 24, 8, w - 48, 14, title, TankMenuStyle.Text, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
+        PixelUI.CloseButton(panel, w, Close);
         status = PixelUI.Label("Status", panel, 10, h - 14, w - 20, 9, "", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleCenter);
     }
 
@@ -100,7 +100,7 @@ public class DivePicker : DiveScreen
         if (fish == null) return;
         if (!Dives.CanDive(fish, out var why))
         {
-            EconomyDialog.Show("GO DIVING", why, null, "OK", null, primaryGold: false);
+            EconomyDialog.Show("GO EXPLORING", why, null, "OK", null, primaryGold: false);
             return;
         }
         FishCardController.Instance?.Menu?.CloseImmediately();        // the card sits on a higher canvas
@@ -109,7 +109,7 @@ public class DivePicker : DiveScreen
         s.Build();
     }
 
-    const float PW = 300, TOP = 44, PITCH = 25, ROW = 22;
+    const float PW = 300, TOP = 48, PITCH = 27, ROW = 24;
 
     // what each spot can give, as icons (no words): shells, sea glass, pearls, map pieces, eggs
     static readonly string[][] Loot =
@@ -125,7 +125,7 @@ public class DivePicker : DiveScreen
     {
         string name = FishDetailsUI.DisplayName(fish.State.fishName).ToUpperInvariant();
         int rows = Dives.MapComplete ? 5 : 4;
-        BuildShell("SEND " + name + " DIVING", PW, TOP + rows * PITCH + 16);
+        BuildShell("NEW EXPEDITION", PW, TOP + rows * PITCH + 16);
         body = PixelUI.Rect("Body", panel, 0, 0, W, H);
         body.SetSiblingIndex(status.transform.GetSiblingIndex());
         Rebuild();
@@ -148,10 +148,10 @@ public class DivePicker : DiveScreen
         float rw = W - 20;
 
         // one line about the diver: level + progress, and its personality
-        var lv = PixelUI.Label("Lv", body, 12, 27, 70, 10, "DIVE LV " + Dives.Level(id), theme.Gold, PixelUI.FONT, TextAnchor.MiddleLeft);
+        var lv = PixelUI.Label("Lv", body, 12, 30, 180, 10, FishDetailsUI.DisplayName(fish.State.fishName).ToUpperInvariant() + "  -  EXPLORER LV " + Dives.Level(id), theme.Gold, PixelUI.FONT, TextAnchor.MiddleLeft);
         lv.raycastTarget = false;
-        Bar(body, 72, 31, 70, 3, Dives.LevelProgress(id), theme.Gold);
-        PixelUI.Label("Traits", body, 150, 27, W - 162, 10, Dives.Traits(fish.State), TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleRight).raycastTarget = false;
+        Bar(body, 12, 41, 120, 2, Dives.LevelProgress(id), theme.Gold);
+        PixelUI.Label("Traits", body, 196, 30, W - 208, 10, Dives.Traits(fish.State), TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleRight).raycastTarget = false;
 
         int n = Dives.MapComplete ? 5 : 4;
         for (int i = 0; i < n; i++)
@@ -164,11 +164,11 @@ public class DivePicker : DiveScreen
                       : deep ? Color.Lerp(TankMenuStyle.Row, new Color(1f, 0.45f, 0.4f), 0.35f)
                       : Color.Lerp(TankMenuStyle.Row, TankMenuStyle.Aqua, 0.25f);
             var row = PixelUI.Box("Zone" + z, body, 10, y, rw, ROW, TankMenuStyle.Row, rim);
-            Ico("Icon", row.transform, 4, 4, Zone(z));
+            Ico("Icon", row.transform, 4, 5, Zone(z));
             int mins = Dives.Minutes(z, fit);
             string time = mins >= 60 ? (mins / 60) + "H" + (mins % 60 > 0 ? " " + (mins % 60) + "M" : "") : mins + "M";
-            PixelUI.Label("Name", row.transform, 22, 2, 100, 9, Dives.ZoneNames[z], TankMenuStyle.Text, PixelUI.FONT, TextAnchor.MiddleLeft).raycastTarget = false;
-            PixelUI.Label("Time", row.transform, 22, 11, 100, 9, time, TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleLeft).raycastTarget = false;
+            PixelUI.Label("Name", row.transform, 22, 3, 100, 9, Dives.ZoneNames[z], TankMenuStyle.Text, PixelUI.FONT, TextAnchor.MiddleLeft).raycastTarget = false;
+            PixelUI.Label("Time", row.transform, 22, 12, 100, 9, time, TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleLeft).raycastTarget = false;
             // the loot, as icons (faded when it's too deep: it comes back with less)
             float lx = 112;
             foreach (var path in Loot[z])
@@ -183,7 +183,7 @@ public class DivePicker : DiveScreen
             string tag = wreck ? "TREASURE!" : home ? "HOME" : deep ? "TOO DEEP" : "";
             Color tc = deep ? new Color(1f, 0.55f, 0.5f) : theme.Gold;
             if (tag.Length > 0) PixelUI.Label("Fit", row.transform, rw - 46 - 66, 0, 62, ROW, tag, tc, PixelUI.FONT, TextAnchor.MiddleRight).raycastTarget = false;
-            PixelUI.Button("Go", row.transform, rw - 42, 3, 38, 16, "GO", () => Go(z));
+            PixelUI.Button("Go", row.transform, rw - 42, (ROW - PixelUI.BTN_SMALL_H) / 2, 38, PixelUI.BTN_SMALL_H, "GO", () => Go(z));
         }
         Status("");
     }
@@ -211,16 +211,25 @@ public class DivesUI : DiveScreen
     Dives.Dive asking;          // the diver whose pearl button is waiting for a second tap
     float askT, tick;
 
-    const float PW = 300, ROW = 25, PITCH = 28, TOP = 30;
+    const float PW = 300, ROW = 26, PITCH = 29, TOP = 32;
 
     public static void Open()
     {
         var s = Create<DivesUI>("DivesUI");
-        s.BuildShell("DIVES", PW, TOP + PITCH * Dives.MAX_SLOTS + 4 + 40 + 20);
+        s.BuildShell("EXPEDITIONS", PW, TOP + PITCH * Dives.MAX_SLOTS + 4 + 40 + 20);
         s.body = PixelUI.Rect("Body", s.panel, 0, 0, s.W, s.H);
         s.body.SetSiblingIndex(s.status.transform.GetSiblingIndex());
+        // the EXPLORER'S SATCHEL: top-left, the twin of the X (same size, same row), with a dot for new finds
+        var bag = PixelUI.Button("Satchel", s.panel, PixelUI.CLOSE_INSET, PixelUI.CLOSE_INSET, PixelUI.CLOSE, PixelUI.CLOSE, "", SatchelUI.Open);
+        var icon = PixelUI.Icon("Bag", bag.transform, 3.5f, 4f, PixelUI.UISprite("satchel"), Color.white);
+        icon.raycastTarget = false;
+        s.newDot = PixelUI.Fill("New", bag.transform, 17, 1, 4, 4, Color.clear).gameObject;
+        PixelUI.Fill("A", s.newDot.transform, 1, 0, 2, 4, new Color(1f, 0.42f, 0.55f));
+        PixelUI.Fill("B", s.newDot.transform, 0, 1, 4, 2, new Color(1f, 0.42f, 0.55f));
+        s.newDot.SetActive(Satchel.AnyNew);
         s.Rebuild();
     }
+    GameObject newDot;
 
     static Image Ico(string name, Transform parent, float x, float y, Sprite sp)
     {
@@ -237,9 +246,12 @@ public class DivesUI : DiveScreen
     // a button with a pearl and a number on it
     static Button PearlButton(Transform parent, float x, float y, float w, out Text label, System.Action onClick)
     {
-        var b = PixelUI.Button("Pearls", parent, x, y, w, 17, "", onClick);
-        Ico("Pearl", b.transform, 6, 4, PixelUI.UISprite("pearl"));
-        label = Txt("Cost", b.transform, 17, 0, w - 19, 17, "", PixelUI.TEXT, TextAnchor.MiddleCenter);
+        // same look as the pearl counter: the slot-style button with the big glowing pearl over its left end
+        const float IN = 8;
+        var b = PixelUI.Button("Pearls", parent, x + IN, y, w - IN, PixelUI.BTN_SMALL_H, "", onClick);
+        CurrencyCounterUI.BigIcon(parent, true, x + 6, y + PixelUI.BTN_SMALL_H * 0.5f, .75f);
+        label = PixelUI.Label("Cost", b.transform, 8, 1, w - IN - 11, 16, "", PixelUI.TEXT, 10, TextAnchor.MiddleRight);
+        CurrencyCounterUI.StyleNumber(label, 10);
         return b;
     }
 
@@ -262,13 +274,13 @@ public class DivesUI : DiveScreen
                 // a diver: fish, name + where, time left, pearl button to hurry it home
                 var d = Dives.Active[i];
                 var row = PixelUI.Box("Slot" + i, body, 10, y, rw, ROW, TankMenuStyle.Row, rim);
-                Ico("Fish", row.transform, 5, 4, FishIcon(d.fish.species));
-                Ico("Zone", row.transform, 35, 6, Zone(d.zone));
-                Txt("Name", row.transform, 52, 2, 100, 10, d.Name, TankMenuStyle.Text);
-                Txt("Where", row.transform, 52, 13, 100, 10, Dives.ZoneNames[d.zone], TankMenuStyle.Muted);
-                float bw = 54, bx = rw - 56 - 6 - bw;
-                var time = Txt("Time", row.transform, bx, 3, bw, 10, Dives.TimeLeft(d), theme.Gold, TextAnchor.MiddleRight);
-                var bar = Bar(row.transform, bx, 16, bw, 3, Dives.Progress(d), TankMenuStyle.Aqua);
+                Ico("Fish", row.transform, 5, 5, FishIcon(d.fish.species));
+                Ico("Zone", row.transform, 35, 7, Zone(d.zone));
+                Txt("Name", row.transform, 52, 3, 100, 10, d.Name, TankMenuStyle.Text);
+                Txt("Where", row.transform, 52, 14, 100, 10, Dives.ZoneNames[d.zone], TankMenuStyle.Muted);
+                float bw = 50, bx = rw - 56 - 12 - bw;
+                var time = Txt("Time", row.transform, bx, 4, bw, 10, Dives.TimeLeft(d), theme.Gold, TextAnchor.MiddleRight);
+                var bar = Bar(row.transform, bx, 17, bw, 3, Dives.Progress(d), TankMenuStyle.Aqua);
                 live.Add((bar, time, d, bw));
                 var dive = d;
                 PearlButton(row.transform, rw - 56, 4, 52, out var cost, () => TapHurry(dive));
@@ -286,10 +298,10 @@ public class DivesUI : DiveScreen
                 // locked: padlock, the level that opens it, or pearls now
                 var row = PixelUI.Box("Slot" + i, body, 10, y, rw, ROW, Color.Lerp(TankMenuStyle.Navy, TankMenuStyle.Row, 0.5f), Color.Lerp(TankMenuStyle.Navy, TankMenuStyle.Aqua, 0.18f));
                 Ico("Lock", row.transform, 10, 8, Resources.Load<Sprite>("Dive/lock"));
-                Txt("Need", row.transform, 28, 0, 150, ROW, "OPENS AT DIVE LV " + Dives.SlotLevel[i], TankMenuStyle.Muted);
+                Txt("Need", row.transform, 28, 0, 150, ROW, "OPENS AT EXPLORER LV " + Dives.SlotLevel[i], TankMenuStyle.Muted);
                 var buy = PearlButton(row.transform, rw - 56, 4, 52, out var price, () =>
                 {
-                    if (Dives.BuySlot(slot)) { AudioManager.Instance?.PlaySparkle(); Status("NEW DIVE SLOT!"); }
+                    if (Dives.BuySlot(slot)) { AudioManager.Instance?.PlaySparkle(); Status("NEW EXPEDITION SLOT!"); }
                     else Status(Dives.SlotOpen(slot - 1) ? "NOT ENOUGH PEARLS" : "OPEN THE SLOT ABOVE FIRST", true);
                 });
                 price.text = Dives.SlotPearls[i].ToString();
@@ -307,21 +319,21 @@ public class DivesUI : DiveScreen
             Ico("Map" + q, map.transform, 7 + (q % 2) * 14, 10 + (q / 2) * 10, Resources.Load<Sprite>("Dive/map_" + q))
                 .color = q < pieces ? Color.white : new Color(0.16f, 0.2f, 0.3f, 0.9f);
         Txt("MapHead", map.transform, 42, 7, tw - 46, 10, "TREASURE MAP", theme.Gold);
-        Txt("MapN", map.transform, 42, 21, tw - 46, 10, Dives.MapComplete ? "WRECK DIVE OPEN!" : pieces + " / " + Dives.MAP_PIECES, TankMenuStyle.Text);
+        Txt("MapN", map.transform, 42, 21, tw - 46, 10, Dives.MapComplete ? "SHIPWRECK OPEN!" : pieces + " / " + Dives.MAP_PIECES, TankMenuStyle.Text);
 
         var glass = PixelUI.Box("Glass", body, 10 + tw + 4, ty, tw, 40, TankMenuStyle.Row, Color.Lerp(TankMenuStyle.Row, TankMenuStyle.Aqua, 0.35f));
         Txt("GlassHead", glass.transform, 8, 4, tw - 16, 10, "SEA GLASS", TankMenuStyle.Aqua);
         Ico("GlassIcon", glass.transform, 8, 22, PixelUI.UISprite("sea_glass"));
         Txt("GlassN", glass.transform, 20, 19, 30, 14, Dives.SeaGlass.ToString(), TankMenuStyle.Text);
         // trade 8 glass -> 1 map piece, drawn as icons: [glass 8 > piece]
-        var trade = PixelUI.Button("Trade", glass.transform, tw - 64, 18, 58, 17, "", () =>
+        var trade = PixelUI.Button("Trade", glass.transform, tw - 64, 18, 58, PixelUI.BTN_SMALL_H, "", () =>
         {
             if (Dives.TradeGlass()) { AudioManager.Instance?.PlaySparkle(); Status("A NEW MAP PIECE!"); }
             else Status(Dives.MapComplete ? "THE MAP IS COMPLETE" : "NEED " + Dives.GLASS_PER_PIECE + " SEA GLASS", true);
         });
         Ico("G", trade.transform, 6, 4, PixelUI.UISprite("sea_glass"));
-        Txt("N", trade.transform, 16, 0, 12, 17, Dives.GLASS_PER_PIECE.ToString(), PixelUI.TEXT, TextAnchor.MiddleCenter);
-        Txt("To", trade.transform, 27, 0, 10, 17, ">", PixelUI.MUTED, TextAnchor.MiddleCenter);
+        Txt("N", trade.transform, 16, 0, 12, 18, Dives.GLASS_PER_PIECE.ToString(), PixelUI.TEXT, TextAnchor.MiddleCenter);
+        Txt("To", trade.transform, 27, 0, 10, 18, ">", PixelUI.MUTED, TextAnchor.MiddleCenter);
         Ico("P", trade.transform, 40, 4, PixelUI.UISprite("map_piece"));
         bool canTrade = !Dives.MapComplete && Dives.SeaGlass >= Dives.GLASS_PER_PIECE;
         foreach (var im in trade.GetComponentsInChildren<Image>()) if (im.name == "G" || im.name == "P") im.color = canTrade ? Color.white : new Color(1, 1, 1, 0.4f);
@@ -354,13 +366,14 @@ public class DivesUI : DiveScreen
             if (c.label == null) continue;
             bool ask = asking == c.dive;
             c.label.text = ask ? "SURE?" : Dives.HurryCost(c.dive).ToString();
-            c.label.color = ask ? FinpalsUITheme.Current.Gold : PixelUI.TEXT;
+            c.label.color = ask ? FinpalsUITheme.Current.Gold : FinpalsUITheme.Current.TextPrimary;
         }
     }
 
     void Update()
     {
         if (asking != null && (askT -= Time.unscaledDeltaTime) <= 0f) { asking = null; RefreshCosts(); IdleStatus(); }
+        if (newDot != null && newDot.activeSelf != Satchel.AnyNew) newDot.SetActive(Satchel.AnyNew);
         tick -= Time.unscaledDeltaTime;
         if (tick > 0f) return;
         tick = 1f;

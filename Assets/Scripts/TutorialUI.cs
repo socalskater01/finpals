@@ -58,7 +58,7 @@ public class TutorialUI : MonoBehaviour
         var prt = box.rectTransform; prt.anchorMin = prt.anchorMax = prt.pivot = new Vector2(0.5f, 0.5f); prt.anchoredPosition = Vector2.zero;
         var p = box.transform;
         PixelUI.Label("how", p, 8, 6, 120, 9, "HOW TO PLAY", PixelUI.MUTED);
-        PixelUI.Button("X", p, PW - 15, 4, 11, 11, "X", Close);
+        PixelUI.CloseButton(p, PW, Close);
         title = PixelUI.Label("title", p, 0, 20, PW, 14, "", PixelUI.LINE, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
         iconRow = PixelUI.Rect("icons", p, 0, 40, PW, 30);
         body = PixelUI.Label("body", p, 14, 78, PW - 28, 50, "", PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
@@ -66,8 +66,8 @@ public class TutorialUI : MonoBehaviour
         body.lineSpacing = 1f;
         float dx0 = Mathf.Round((PW - Pages.Length * 7) * 0.5f);
         for (int i = 0; i < Pages.Length; i++) dots.Add(PixelUI.Fill("dot" + i, p, dx0 + i * 7, PH - 36, 4, 4, PixelUI.LINE_DIM));
-        back = PixelUI.Button("Back", p, 12, PH - 24, 56, 15, "BACK", () => Go(page - 1));
-        next = PixelUI.Button("Next", p, PW - 12 - 56, PH - 24, 56, 15, "NEXT", () => { if (page >= Pages.Length - 1) Close(); else Go(page + 1); });
+        back = PixelUI.Button("Back", p, 12, PH - 26, 56, PixelUI.BTN_SMALL_H, "BACK", () => Go(page - 1));
+        next = PixelUI.Button("Next", p, PW - 12 - 56, PH - 26, 56, PixelUI.BTN_SMALL_H, "NEXT", () => { if (page >= Pages.Length - 1) Close(); else Go(page + 1); });
         nextLabel = next.transform.Find("label").GetComponent<Text>();
         root.SetActive(false);
     }

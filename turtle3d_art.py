@@ -43,11 +43,11 @@ CARA, UNDER, PLAS, SKIN, FLIP, EYE = range(1, 7)
 
 PALS = {
     "baby": dict(
-        cara=[(30, 64, 42), (46, 92, 56), (68, 124, 68), (98, 160, 84), (138, 196, 106), (184, 226, 140)],
-        seam=(24, 46, 32), under=(36, 60, 40),
+        cara=[(40, 78, 36), (64, 116, 46), (98, 156, 58), (140, 194, 74), (186, 224, 102), (230, 246, 156)],
+        seam=(26, 52, 28), under=(40, 70, 38),
         plas=[(150, 128, 78), (194, 170, 106), (226, 206, 142), (248, 236, 182)], pseam=(160, 134, 84),
-        skin=[(46, 78, 56), (72, 110, 78), (104, 148, 100), (146, 188, 130), (192, 224, 164)],
-        eye=(14, 20, 18), catch=(250, 252, 238), glint=(222, 246, 196), outline=(20, 38, 28)),
+        skin=[(54, 92, 62), (86, 132, 88), (124, 176, 116), (170, 214, 150), (216, 242, 186)],
+        eye=(14, 20, 18), catch=(250, 252, 238), glint=(240, 252, 210), outline=(14, 30, 20)),
     "adult": dict(
         cara=[(56, 36, 22), (86, 56, 32), (122, 84, 46), (160, 116, 64), (198, 154, 92), (232, 196, 132)],
         seam=(44, 28, 18), under=(64, 44, 28),
@@ -380,7 +380,7 @@ def main():
     def save(img, path):
         Image.fromarray(img).save(path); written.append(path)
 
-    for name, L in (("baby", 20), ("young", 30)):
+    for name, L in (("baby", 32), ("young", 44)):           # big enough to spot next to the fish
         for k, im in frames(L).items():
             save(im, RES + f"turtle_{name}_{k}.png")
     for k, im in frames(60, adult=True).items():

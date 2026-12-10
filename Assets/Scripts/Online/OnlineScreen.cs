@@ -53,7 +53,7 @@ public abstract class OnlineScreen : MonoBehaviour
         panel.anchorMin = panel.anchorMax = panel.pivot = new Vector2(.5f, .5f);
         panel.anchoredPosition = Vector2.zero;
         PixelUI.Label("Title", panel, 10, 8, w - 20, 14, title, TankMenuStyle.Text, PixelUI.FONT_BIG, TextAnchor.UpperCenter);
-        if (closeButton) PixelUI.Button("Close", panel, w - 26, 6, 20, 16, "X", Close);
+        if (closeButton) PixelUI.CloseButton(panel, w, Close);
         status = PixelUI.Label("Status", panel, 10, h - 14, w - 20, 9, "", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleCenter);
     }
 

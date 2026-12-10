@@ -81,7 +81,7 @@ public class PlacementUI : MonoBehaviour
         status = PixelUI.Label("status", p, 0, 84, 200, 9, "", PixelUI.TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
 
         // DONE: top-right corner
-        var done = PixelUI.Button("Done", root.transform, 0, 0, 44, 15, "DONE", () => DecorationManager.Instance?.FinishPlacement());
+        var done = PixelUI.Button("Done", root.transform, 0, 0, 44, PixelUI.BTN_SMALL_H, "DONE", () => DecorationManager.Instance?.FinishPlacement());
         var drt = (RectTransform)done.transform;
         drt.anchorMin = drt.anchorMax = drt.pivot = new Vector2(1f, 1f);
         drt.anchoredPosition = new Vector2(-6f, -6f);

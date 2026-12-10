@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-// OLIVE'S GARDEN CART - the octopus gardener's shop, opened by tapping her in the tank.
+// OLIVE'S GARDEN CART - the octopus shopkeeper's shop, opened by tapping her in the tank.
 // Same pixel canvas and Sea Glass panels as Sheldon's shack, with leafy green accents.
 //   header : Olive (breathing / waving portrait), her name, a speech bubble she types into
 //   tabs   : FOOD (fish food packs) / GARDEN (plants + plant food) / FRIENDS (toys + cleaner shrimp)
@@ -26,7 +26,7 @@ public class OliveShopUI : MonoBehaviour
     static readonly Color LEAF = new Color32(120, 220, 140, 255);
     static readonly Color SALE = new Color32(255, 150, 120, 255);
 
-    const int PW = 412, PH = 282, CW = 95, CH = 112;     // cards wide enough for the full names in the game font
+    const int PW = 412, PH = 282, CW = 95, CH = 118;     // cards wide enough for the full names in the game font
 
     static readonly string[] HELLO =
     {
@@ -44,15 +44,19 @@ public class OliveShopUI : MonoBehaviour
         "ONE MORE FOR THE GARDEN!",
     };
     static readonly string[] SHORT = { "OH DEAR, NOT QUITE ENOUGH SHELLS.", "A PEARL SHORT, I'M AFRAID. NEXT TIME!" };
-    static readonly string[] TABS = { "FOOD", "GARDEN", "FRIENDS", "TOYS" };
+    static readonly string[] TABS = { "FOOD", "GARDEN", "FRIENDS", "TOYS", "TIDAL" };
 
     class Card { public OliveStock.Ware ware; public Image box, icon; public Text name, sub, btnLabel; public Button btn; public Transform t; }
 
     GameObject root;
     RectTransform panel;
     Image portrait;
-    Text speech, shellText, pearlText, timerText;
-    readonly Button[] tabs = new Button[4];
+    CurrencyCounterUI shellCounter, pearlCounter;
+    Text speech, timerText;
+    readonly Button[] tabs = new Button[5];
+    Button pagePrev, pageNext;
+    Text pageLabel;
+    int page;
     readonly Card[] cards = new Card[4];
     Sprite[] pIdle, pWave;
     string said = "";
@@ -117,8 +121,7 @@ public class OliveShopUI : MonoBehaviour
         portraitT += dt;
         if (waveT > 0f) { waveT -= dt; portrait.sprite = pWave[(int)(waveT * 5f) % 2]; }
         else portrait.sprite = pIdle[(int)(portraitT * 1.6f) % 2];
-        shellText.text = Wallet.Shells.ToString();
-        pearlText.text = Wallet.Pearls.ToString();
+        shellCounter.SetAmount(Wallet.Shells); pearlCounter.SetAmount(Wallet.Pearls);
         int secs = Mathf.CeilToInt(olive.StayLeft);
         timerText.text = "LEAVING IN " + (secs / 60) + ":" + (secs % 60).ToString("00");
         foreach (var c in cards) if (c != null && c.ware != null) Refresh(c);
@@ -188,7 +191,7 @@ public class OliveShopUI : MonoBehaviour
             case OliveStock.What.Critter:
                 if (CritterManager.Instance == null || !CritterManager.Instance.Buy((Critter)w.item, w.shells, w.pearls)) return;
                 AudioManager.Instance?.PlayCoins();
-                Say("SAY HELLO TO YOUR NEW LITTLE CLEANER!");
+                Say(w.item.id == "cleaner_shrimp" ? "SAY HELLO TO YOUR NEW LITTLE CLEANER!" : "SAY HELLO TO YOUR NEW FRIEND! BE GENTLE WITH THEM.");
                 break;
             default:
                 var d = w.item as Decoration;
@@ -207,8 +210,32 @@ public class OliveShopUI : MonoBehaviour
     {
         tab = i;
         for (int k = 0; k < tabs.Length; k++) SeaGlassUI.Tab(tabs[k].GetComponent<Image>(), tabs[k].transform.Find("label").GetComponent<Text>(), k == i);
-        var list = stock.wares.FindAll(w => (int)w.tab == i);
-        for (int k = 0; k < cards.Length; k++) Fill(cards[k], k < list.Count ? list[k] : null);
+        page = 0;
+        ShowPage();
+    }
+
+    // four cards a page; < 1/3 > under the cards when a tab has more
+    void ShowPage()
+    {
+        var list = stock.wares.FindAll(w => (int)w.tab == tab);
+        int pages = Mathf.Max(1, (list.Count + cards.Length - 1) / cards.Length);
+        page = Mathf.Clamp(page, 0, pages - 1);
+        for (int k = 0; k < cards.Length; k++)
+        {
+            int i = page * cards.Length + k;
+            Fill(cards[k], i < list.Count ? list[i] : null);
+        }
+        bool many = pages > 1;
+        pagePrev.gameObject.SetActive(many); pageNext.gameObject.SetActive(many); pageLabel.gameObject.SetActive(many);
+        pageLabel.text = (page + 1) + "/" + pages;
+        pagePrev.interactable = page > 0; pageNext.interactable = page < pages - 1;
+    }
+
+    void Turn(int d)
+    {
+        AudioManager.Instance?.PlayButton();
+        page += d;
+        ShowPage();
     }
 
     void Build()
@@ -238,7 +265,7 @@ public class OliveShopUI : MonoBehaviour
         portrait = PixelUI.Icon("Portrait", p, 10, 10, pIdle[0], Color.white);
         portrait.rectTransform.sizeDelta = new Vector2(88, 88);
         PixelUI.Label("Name", p, 108, 9, 150, 14, OliveMerchant.NAME, LEAF, PixelUI.FONT_BIG);
-        PixelUI.Label("Title", p, 108, 26, 200, 9, "TRAVELLING OCTOPUS GARDENER", MUTED);
+        PixelUI.Label("Title", p, 108, 26, 200, 9, "THE SHOPKEEPER", MUTED);
         PixelUI.Box("Speech", p, 108, 38, PW - 116, 62, PAPER, LEAF);
         speech = PixelUI.Label("Line", p, 114, 44, PW - 128, 52, "", TEXT);
         speech.horizontalOverflow = HorizontalWrapMode.Wrap;
@@ -246,16 +273,19 @@ public class OliveShopUI : MonoBehaviour
         for (int i = 0; i < TABS.Length; i++)
         {
             int k = i;
-            tabs[i] = PixelUI.Button("Tab" + i, p, 8 + i * 66, 106, 62, 16, TABS[i], () => { AudioManager.Instance?.PlayButton(); SelectTab(k); });
+            tabs[i] = PixelUI.Button("Tab" + i, p, 8 + i * 56, 105, 53, PixelUI.BTN_SMALL_H, TABS[i], () => { AudioManager.Instance?.PlayButton(); SelectTab(k); });
         }
+        // the TIDAL tab's label rolls like a wave
+        tabs[4].transform.Find("label").gameObject.AddComponent<TidalLabel>();
         timerText = PixelUI.Label("Timer", p, PW - 122, 110, 114, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperRight);
         for (int i = 0; i < 4; i++) cards[i] = BuildCard(p, 8 + i * (CW + 4), 128);
 
-        PixelUI.Icon("ShellIcon", p, 8, 257, PixelUI.UISprite("shell"), Color.white);
-        shellText = PixelUI.Label("Shells", p, 23, 259, 60, 9, "0", TEXT);
-        PixelUI.Icon("PearlIcon", p, 90, 257, PixelUI.UISprite("pearl"), Color.white);
-        pearlText = PixelUI.Label("Pearls", p, 104, 259, 60, 9, "0", TEXT);
+        shellCounter = CurrencyCounterUI.Create(p, false); shellCounter.Place(8, 250);
+        pearlCounter = CurrencyCounterUI.Create(p, true); pearlCounter.Place(8 + CurrencyCounterUI.Width + 6, 250);
         TankMenuStyle.Button("Bye", p, PW - 82, 250, 74, 24, "BYE!", Close);
+        pagePrev = PixelUI.Arrow("PagePrev", p, 196, 262, false, () => Turn(-1));      // the game's one arrow
+        pageLabel = PixelUI.Label("Page", p, 210, 258, 80, 9, "1/1", MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
+        pageNext = PixelUI.Arrow("PageNext", p, 304, 262, true, () => Turn(1));
         root.SetActive(false);
     }
 
@@ -272,7 +302,7 @@ public class OliveShopUI : MonoBehaviour
         q.raycastTarget = false;
         c.name = PixelUI.Label("Name", c.t, 2, 41, CW - 4, 9, "", TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
         c.sub = PixelUI.Label("Sub", c.t, 2, 53, CW - 4, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
-        c.btn = PixelUI.Button("Buy", c.t, 6, CH - 17, CW - 12, 13, "BUY", () => Buy(c));
+        c.btn = PixelUI.Button("Buy", c.t, 6, CH - 6 - PixelUI.BTN_SMALL_H, CW - 12, PixelUI.BTN_SMALL_H, "BUY", () => Buy(c));
         PixelUI.SetBoxColors(c.btn.GetComponent<Image>(), BTN, FinpalsUITheme.Current.BorderBright);
         c.btnLabel = c.btn.transform.Find("label").GetComponent<Text>();
         return c;
@@ -307,7 +337,14 @@ public class OliveShopUI : MonoBehaviour
         c.name.color = w == stock.special ? SALE : TEXT;
         // rare and up: the card rim and the rarity line in the rarity colour
         bool rare = w.item != null && FishRarityStyle.Coloured(w.item.ShopRarity);
-        PixelUI.SetBoxColors(c.box.GetComponent<Image>(), CARD, rare ? ShopItemCard.Accent(w.item) : DIM);
+        var boxImg = c.box.GetComponent<Image>();
+        PixelUI.SetBoxColors(boxImg, CARD, rare ? ShopItemCard.Accent(w.item) : DIM);
+        // TIDAL: the rolling-wave rim, the foam crest and the rising bubbles (cards are reused: clear the last one's)
+        var oldShimmer = c.box.GetComponent<TidalShimmer>();
+        if (oldShimmer != null) Destroy(oldShimmer);
+        foreach (Transform ch in c.t) if (ch.name == "TidalCrest" || ch.name == "TidalBubble") Destroy(ch.gameObject);
+        if (w.item != null && w.item.ShopRarity == FishRarity.Tidal)
+            TidalShimmer.Attach(c.box.rectTransform, w.item.id, col => PixelUI.SetBoxColors(boxImg, CARD, col), c.sub);
         if (w == stock.special)
         {
             var tag = PixelUI.Box("$Tag", c.t, CW - 38, 4, 34, 13, SALE, SALE);       // fits "-25%" with room on both sides
@@ -339,4 +376,12 @@ public class OliveShopUI : MonoBehaviour
         for (int i = 0; i < 2; i++) a[i] = Resources.Load<Sprite>("Olive/" + n + "_" + i);
         return a;
     }
+}
+
+// a label whose colour rolls between deep blue and aqua like a wave (Olive's TIDAL tab)
+public class TidalLabel : MonoBehaviour
+{
+    Text t;
+    void Awake() { t = GetComponent<Text>(); }
+    void LateUpdate() { if (t != null) t.color = FishRarityStyle.Tidal(Time.unscaledTime, 0.2f); }
 }

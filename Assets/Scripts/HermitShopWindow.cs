@@ -26,7 +26,7 @@ public sealed class HermitShopWindow : MonoBehaviour
         panel.anchoredPosition = Vector2.zero;
         PixelUI.Label("Title", panel, 10, 9, 290, 16, "SHELDON'S SHOP", TankMenuStyle.Gold, PixelUI.FONT_BIG);
         timer = PixelUI.Label("VisitTime", panel, 10, 28, 370, 9, "", TankMenuStyle.Muted);
-        var close = TankMenuStyle.Button("Close", panel, 432, 8, 22, 24, "X", owner.Close);
+        var close = TankMenuStyle.Button("Close", panel, 432, 8, PixelUI.CLOSE, PixelUI.CLOSE, "X", owner.Close);
         var rt = (RectTransform)close.transform;
         rt.anchorMin = rt.anchorMax = new Vector2(1,1); rt.anchoredPosition = new Vector2(-21,-20);
         catalogRoot = PixelUI.Rect("CatalogHost", panel, 10, 44, 444, 244);

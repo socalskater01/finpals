@@ -39,12 +39,12 @@ public class MerchantNotifications : MonoBehaviour
         var ov = OliveVisits.Instance;
         if (ov != null && ov.Loaded)
             Schedule(ID_OLIVE, ov.NextUtc - now, "OLIVE IS VISITING!",
-                "Olive the octopus crawled in with fish food, plants and toys. Come say hi before she leaves!");
+                "Olive the shopkeeper swam in with fish food, plants and toys. Come say hi before she leaves!");
         for (int i = 0; i < Dives.Active.Count && i < Dives.MAX_SLOTS; i++)
         {
             var d = Dives.Active[i];
             string n = FishDetailsUI.DisplayName(d.fish != null ? d.fish.name : "Your fish");
-            Schedule("dive_" + i, System.DateTimeOffset.FromUnixTimeSeconds(d.end).UtcDateTime - now, n + " is home from the dive!",
+            Schedule("dive_" + i, System.DateTimeOffset.FromUnixTimeSeconds(d.end).UtcDateTime - now, n + " is home from an expedition!",
                 n + " swam back from " + Dives.The(d.zone).ToLowerInvariant() + ". Come see what it found!");
         }
     }

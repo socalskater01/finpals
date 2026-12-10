@@ -13,7 +13,7 @@ public abstract class ShopItem : MonoBehaviour
     public Sprite shopArt;                       // big picture in the unlock window (falls back to the icon)
     [Min(0)] public int shellCost = 200;
     [Min(0)] public int pearlCost = 1;
-    [Tooltip("Only OLIVE the octopus gardener sells it (not listed in the Upgrades shop until you own it).")]
+    [Tooltip("Only OLIVE the octopus shopkeeper sells it (not listed in the Upgrades shop until you own it).")]
     public bool soldByOlive;
 
     // Rare and up get a coloured rarity label and card rim in the shop (auras, fish cosmetics...).

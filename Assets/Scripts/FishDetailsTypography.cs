@@ -8,7 +8,7 @@ public static class FishDetailsTypography
     public static void SupportBold(TMP_Text text, float size)
     {
         text.font = Resources.Load<TMP_FontAsset>("Fonts/Details/FinpalsDetailsBold SDF");
-        text.fontStyle = FontStyles.Normal; // Actual 700-weight outlines; no synthetic emboldening.
+        text.fontStyle &= FontStyles.UpperCase; // Actual 700-weight outlines; no synthetic emboldening (all caps stays on)
         text.fontSize = size;
     }
     public static void Apply(TMP_Text text, FinpalsTypography.Role role)
@@ -27,6 +27,7 @@ public static class FishDetailsTypography
         text.fontSize = role == FinpalsTypography.Role.ButtonText || role == FinpalsTypography.Role.DisplayMedium
             ? FinpalsTypography.Size(role) : size;
         text.text = copy; text.color = color; text.raycastTarget = false;
+        if (name != "FishName") text.fontStyle |= FontStyles.UpperCase;      // all caps like the rest of the game (names keep theirs)
         text.textWrappingMode = TextWrappingModes.NoWrap;
         text.overflowMode = TextOverflowModes.Overflow;
         text.alignment = anchor == TextAnchor.UpperRight ? TextAlignmentOptions.MidlineRight

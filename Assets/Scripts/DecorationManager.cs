@@ -45,6 +45,31 @@ public class DecorationManager : MonoBehaviour
             d.SetX(PlayerPrefs.GetFloat(Key(item, "x"), 0f));
             d.SetRotation(PlayerPrefs.GetInt(Key(item, "rot"), item.startStep));
         }
+        StartCoroutine(GiveGifts());
+    }
+
+    // Free gifts (Decoration.freeGift - the satchel's treasure chest): once, a frame in so the plants,
+    // props and critters are all down, onto a clear patch of sand on the reef side (right half).
+    System.Collections.IEnumerator GiveGifts()
+    {
+        yield return null;
+        foreach (var item in catalog)
+        {
+            if (item == null || !item.freeGift || Owned(item) || PlayerPrefs.GetInt(Key(item, "gifted"), 0) == 1) continue;
+            float minX = TankSpace.Wide ? TankSpace.Left + TankSpace.ScreenWidth : float.NegativeInfinity;
+            float x = ClearSand.Pick(item.floorY, item.halfWidth, item.halfHeight * 2f, 0f, null, minX);
+            PlayerPrefs.SetInt(Key(item, "gifted"), 1);
+            PlayerPrefs.SetInt(Key(item, "owned"), 1);
+            PlayerPrefs.SetInt(Key(item, "placed"), 1);
+            PlayerPrefs.SetInt(Key(item, "row"), (int)item.startRow);
+            PlayerPrefs.SetInt(Key(item, "rot"), item.startStep);
+            var d = Instance_(item);
+            d.SetRow(item.startRow);
+            d.SetRotation(item.startStep);
+            d.SetX(x);
+            PlayerPrefs.SetFloat(Key(item, "x"), d.HomeX);
+            PlayerPrefs.Save();
+        }
     }
 
     static string Key(Decoration item, string what) => "pf_deco_" + item.id + "_" + what;
@@ -176,7 +201,7 @@ public class DecorationManager : MonoBehaviour
         foreach (var item in catalog)
         {
             if (item == null) continue;
-            foreach (var w in new[] { "owned", "placed", "x", "front", "row", "rot", "lift" }) PlayerPrefs.DeleteKey(Key(item, w));
+            foreach (var w in new[] { "owned", "placed", "x", "front", "row", "rot", "lift", "gifted" }) PlayerPrefs.DeleteKey(Key(item, w));
         }
         PlayerPrefs.Save();
     }

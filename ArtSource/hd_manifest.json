@@ -4578,6 +4578,272 @@
    "h1x": 1
   },
   {
+   "path": "Assets/Resources/Care/eel_a_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f01512a1a20f54ac229a33933b83ecc10e9db045"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "205fb942c9d7476d83ca2f0b9827b4bbd6461cb6"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f6de28aa10db8471de2761716a6efb7f4fce1cc8"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "829fd7b25e11539face37d7378b55805106639c3"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0bdc712c3a6aecf1dbb13fb04a58c6a4f8da4d62"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2022156cc4657fc8f744c12bf3f49ef5eeee3e09"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_blink_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "20d86ca5aab5528366b7de0593de4b607929fea4"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_blink_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "8cb0a75318272db8981fe1979e68e29bee5b8bf0"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_blink_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "04844e00f35131767da773c8a48de186bbe00f6f"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_blink_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "7ca4e1b39f4d87665f1239cc5a5c8446034d55b7"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_blink_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "df82866be7a6bc727417c3f1a3ff9b5b371a209d"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_a_blink_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4052aee9afa8a7108e25ec82538d8d8994ce4391"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b97f638c099513f4176be12c7f1cd9d064472f64"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b99cad7c6fcce68fc74d49052d3e8f9dbe5809c5"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ab4911fae25926cb4eab93b605986a71d9080ab6"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0f687bd98ed08390a448d370d4d678891aa530df"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "cc573f0c711f203ddd1752c2db3214ac50187bea"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1fbb7a7356110c41632f49cc1f446095ed4b5f01"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_blink_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "88d4ea87d62de847c61c2a72853affafeda9e449"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_blink_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1adfa983352b5a9eb33d8b4f01f8ee4643408604"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_blink_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "78d4878870775d9631750a7cba6bc0abd3d22bcc"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_blink_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e09d2523ca454e21b3423b150f4c4fb59b3bbba5"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_blink_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a25a37ef12d3de499523d15eef7c6238315e025c"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_b_blink_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "8bbc7b10737735e37073411507c49e92976295f2"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "34f4f9a295ba73dc2c940d58b1e6b5400b310a5d"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b3f9a866db93d1dae54a434074b6c60e0839549f"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "19c4ce4eed2dde1c37987a1803f7bb1674c4afc6"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0feed0575a7e1c521895aac236e6af65915b79e2"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e6da158d950341e00db2166331b267e67d46ae25"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "7055d2b6d8665dcbe82e0d35532856968767cf62"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_blink_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5c397ab7fa51dd55015552502e43cdbfe6b6e59b"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_blink_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5eb0d9622a4b3f130108899269991877ad67d500"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_blink_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "bd4d7fe0272418b4abc16f1db27aeee4fac914db"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_blink_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "fface41c1e41eac75e01a68b0a3c81a14dba5fc8"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_blink_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "44521212e5629921f9623d409e47e4a1a1efb105"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_c_blink_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1df18d1cdd148c3627ad688b28432a8947e15c5b"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_mound_back.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f192aef0bcf37fa47505703c538e26bc91058f23"
+  },
+  {
+   "path": "Assets/Resources/Care/eel_mound_front.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0d643a23a84d510923c1102359a5ae6ba1962cc9"
+  },
+  {
    "path": "Assets/Resources/Care/fx_crown.png",
    "ppu1x": 32,
    "scale": 4,
@@ -6502,406 +6768,406 @@
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "7a0eefb68cf9ddb93c7e39ccf53e1e417abf9ea4"
+   "out_hash": "98717f15b713d19657864b7b51983420d9f899df"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "5fb09ac1cdcee800064613560d3a25c5ecd16606"
+   "out_hash": "1fdbe35f9e0c96a885a37d7bc3049d809ac4470e"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f2.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "56417af4ca367b0935671cf32d40e8fa141b2a58"
+   "out_hash": "1461bff1ee81987b776a97f385825cd363fb6b41"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f3.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "5b54dc6face5865bed6c592500bfa3142e2f0f6b"
+   "out_hash": "b5ce0ae90ee47dcf38cf8d252a8b8bad59d6980a"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f4.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "111d0c26814276dcdfd3c997afa09757fa7d5f30"
+   "out_hash": "439cf4785c402aeebeb5a55aed660dba0b0b8972"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_f5.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "f23db26976e03dd4d8dc7acd132eaa1a8ac07d18"
+   "out_hash": "2d440b07b3fbe25b1c805e07ba08d6d04aa19d7e"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "4694413410eac555313e7dba7cd65bfdb233450b"
+   "out_hash": "2ef01685d33d54ce455049140df6e38532fd8692"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "fef6aa721e013cfc14713a9b356a7a03bacbaef6"
+   "out_hash": "9af37aca6fb84d283d9dc65779628f0a244e0f87"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll10.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "39a4d6227823903710765d7281f55539b5f9a735"
+   "out_hash": "1d8a4264868a26722285464ccfd2ab9ce49829e9"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll11.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "9ce370052304735959fcdac4fc750e6607f3100e"
+   "out_hash": "2616c0b1d59d5021f55659384dd90424309394d1"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll12.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "d4ce7f0e13f274f993814a55ee4a1e3c5b6b40d3"
+   "out_hash": "d5b7e9e5050e9458b692c2b02cfd3c5167c57957"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll13.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "dce490967a1757d1105eadc730aed3592a72bc80"
+   "out_hash": "a4e4adb18de2b2f8fb1d1122c0076505d758cb94"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll14.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "bbec2961584397ddafcdbc79e5de3e893d344a7e"
+   "out_hash": "8931febaee7320476c6de7131fc85112e3cf7be2"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll15.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "ba7f8a18287b0792cc99f46ec416eae10c43186d"
+   "out_hash": "be8ab8ce126519cafde54d939fa8ffc8bd1a0156"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll2.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "8eedeb42f2f70ba62ebbd34500af181d47dc228c"
+   "out_hash": "2ada892b258e1e6ab0206355f836b185c16e41a8"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll3.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "371844eb029b7bfbb76896647dd695bf204df8fd"
+   "out_hash": "906d7c49cc59de0f3a98338893765dc1818ed1af"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll4.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "2a5574743138fcc3db3121e0be5e39bbc39a2866"
+   "out_hash": "06888927c6461ae9c74faacc20f1b6931af7385a"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll5.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "48d1c493d4725945a36a3f87afb47074837d7677"
+   "out_hash": "3bc4b00cf7278430dfc03c21de69b9c9c9478850"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll6.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "708ffb18a9106eba8ece64f0059b3b9b119f4902"
+   "out_hash": "678c6ff3a37b2cc172405ce49f8c429fa814bda5"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll7.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "5dfd539913961e2cb0f90fc41c8c215c2b47881a"
+   "out_hash": "0e3cf4e1e7f05c652d9af54a9d26cddc0cf025fa"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll8.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "e2aa539c49c6fe12425e13a067fb0a27d28ec4f0"
+   "out_hash": "00d32a066c96f0cb81674496fb0512beebed1196"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_roll9.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "976c820630fc18b4b033e6c8ffe4d831578df298"
+   "out_hash": "be7cc20134ae8a17d214ab5bc8ca4792a7cf121a"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "4694413410eac555313e7dba7cd65bfdb233450b"
+   "out_hash": "2ef01685d33d54ce455049140df6e38532fd8692"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "e3320d8dbdbcb100c945f103c2732c3b4f72c869"
+   "out_hash": "6426368a0cf9111fd203950ffafb313856828922"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn2.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "032a960ef0d5b3797db76683bd62ee39d183d729"
+   "out_hash": "50c616e91a7eced46376062f1add7a68e3445e72"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn3.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "bd5a1a4036bff716d97f719e2a55eb35af1c6df6"
+   "out_hash": "a2d6be89613544fdb72d282ff486020df1f56d06"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn4.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "8d930dd1bcafe69243d59c9c7449d3c37ff542b8"
+   "out_hash": "e6e6eb46c1c893e4678c8c4e9d659bc355e1bede"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn5.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "75d29ba899eb74c6966cea4b849d95748ab92df8"
+   "out_hash": "b23b93c270063809065da515f727521760a31b9d"
   },
   {
    "path": "Assets/Resources/Critters/turtle_baby_turn6.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "fef1ffe6d4d7794312adb9502d2ff4e862ee18c6"
+   "out_hash": "c6debc7d5b3410defded6be6e78790ba7b17744e"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "cec6c6b9ebd98977bf919e9d564cf386822a44da"
+   "out_hash": "59cac737555ffce0d2cb6ac307bb81360ec8e563"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "23ee2d26a75cb62cb8b745440949099f7afcf0fc"
+   "out_hash": "4801cde22c64b739559a7dcd4e0d56803b1a00e2"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f2.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "2ea80a0a5299c70fd4cc363cc19dd53159f440e6"
+   "out_hash": "f87332f74967d026190557200938effb958d2730"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f3.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "53c092bd6080ba2581762c26b893d69c7ba5f61a"
+   "out_hash": "19b48c8cbf934efe6d0c6a29c45890be50edeff5"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f4.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "a2006355dca21461ce1135acecaabe8bf3c205da"
+   "out_hash": "6c56cda846a79a58d82d0fe040200ffd733ac2f9"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_f5.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "efdeb03bf01172f29f167cc71793a5da79b2a830"
+   "out_hash": "15af6ce4858ef61b7d5cd5a08dcc27b59f2ed92b"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "71f62cdca44aa3237165fa37683635f7e7225a3d"
+   "out_hash": "f2624bca5693231761203499af1f5e2621765ada"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "2162731eebaf6b42001068708b7bb87325d8197f"
+   "out_hash": "bcf5312a810571e34065f9a658526329d98b3436"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll10.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "7175bce1a3f2c66f4a689d35edef9db90399cc5b"
+   "out_hash": "5dfcaae286d6fbfeb3d6c68206130afd516076f1"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll11.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "0b7c482ab354fd0fa10fd6878f6d2f7321c7392f"
+   "out_hash": "0cc8940dbdf04a605af023be85b9d2ada0ed19f6"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll12.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "daab1605962209ef6e95d3e0ca0a8564adf2d565"
+   "out_hash": "8f3a1ff0fc274b59e98d59910bd88cc56e1a93f4"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll13.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "e63f6213e910bc6153e8d75195be9f44d4f51f5e"
+   "out_hash": "7ba0f79cbd76d7e534e84b7e55bfbc766c71edfa"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll14.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "2b02d35bfb5595ef75452ed15ed170e7bd8a34bd"
+   "out_hash": "e4cafdda50259400613f2940a848844c111f180b"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll15.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "e1e298dd607892343d7dde70c5b2e61fad665271"
+   "out_hash": "fe2c9d987606fa28741aa6f9f5c7700951bca1be"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll2.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "d534fd881f06edc32cbeeb0975edcf1dc1790876"
+   "out_hash": "d6bb072a2f47110dab325cbcc0d1d038a09eeba6"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll3.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "15a71db3d809b360d858fd60b5e49561a0470cc5"
+   "out_hash": "d551409944aed80f945bb5374ef3664d27a51e27"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll4.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "1df41c42974cde9b2e6422edfd3080407801908f"
+   "out_hash": "391d49310667ff0d26d4ffad713cd159a46b47e9"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll5.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "192d05cc8e17f1e8968a00e19e30a5ed6953d7e8"
+   "out_hash": "b68f732502d374a6b8a3126f8a3ea5b41ac11d1c"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll6.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "6cc1e56d9a7fa7031f00dffc00e2f0d36699abd4"
+   "out_hash": "449f74ea13eb69a903c3d9ed3467b18959fad017"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll7.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "9856155c47ab012a64f20fc333586397da6b5728"
+   "out_hash": "69d1418cdfad3579b0d8163ceb83b7d83e773363"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll8.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "f331e8d311bbd339d0c156ebc4a1aa5330424616"
+   "out_hash": "0d0ac0ff7645237552e34ced17c43985d73dcec8"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_roll9.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "c0c08fe8a3300b8aea13b8a7b519dae6bc34e522"
+   "out_hash": "52b61919156f190709e19cb565c1895de8a39365"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "71f62cdca44aa3237165fa37683635f7e7225a3d"
+   "out_hash": "f2624bca5693231761203499af1f5e2621765ada"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "0587a7dc01de68cc44abb4b8b979425a409612fc"
+   "out_hash": "d81be28b6c5c5ff03009e4dc18669c20fa1e7a67"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn2.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "be5a30dab8d2339a736577ef27bacd5dc4c5313a"
+   "out_hash": "e703308e6b4ffc9649d39fd87e68d4ee1afcc1df"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn3.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "7b5f24d4d1aa5162a85e925cc2a6b8f74d3e0e7a"
+   "out_hash": "ea2a249987d4b3c3805c85d8f2a75784c2eec5de"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn4.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "ca9d258f6692ec0dd8afacd4816b75fef2e132d3"
+   "out_hash": "0e850c47e41c9f5c5dd84a8e333ff7bc5e8ce7af"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn5.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "f5d28ab936407df6e8a70743091648c525ec3136"
+   "out_hash": "81c8e2467b97aaf565d8cd9ceb28149e8c2a7b9b"
   },
   {
    "path": "Assets/Resources/Critters/turtle_young_turn6.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "41330d4a12e7a581ded83794483cd144372e5469"
+   "out_hash": "45f336e2338a5128cbccf534933e9df6ae08483e"
   },
   {
    "path": "Assets/Resources/Critters/wake_bubble_0.png",
@@ -7628,42 +7894,140 @@
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "373cb254bd6bfe6b9c99fe6f2fadadc040959452"
+   "out_hash": "7a785b2f7bc9d28e85fc4c8d05e81047c9661f65"
   },
   {
    "path": "Assets/Resources/Olive/idle_1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "c3df068f574583a2703e3d66aa805e38b27208a2"
+   "out_hash": "fdd83bb03888691f4d56e7f20202b45a812e31ce"
+  },
+  {
+   "path": "Assets/Resources/Olive/idle_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f12d11e96231ee2b282e72396af31de1fadd4a46"
+  },
+  {
+   "path": "Assets/Resources/Olive/idle_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "15b4bed5ae36c15c050f3a0f4e8e99ce06fd4706"
+  },
+  {
+   "path": "Assets/Resources/Olive/idle_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a80207c059b9105e56fa7364c36fd00d161a7449"
+  },
+  {
+   "path": "Assets/Resources/Olive/idle_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d5cb9e6e4154dc36e21f9547de8013cc1a12102a"
+  },
+  {
+   "path": "Assets/Resources/Olive/idle_6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c178d2425d567df2f0399e6a9df4756e71ee2e18"
+  },
+  {
+   "path": "Assets/Resources/Olive/idle_7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3c0495b58afce759b39cb5f8f437670329a37133"
   },
   {
    "path": "Assets/Resources/Olive/portrait_idle_0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "53ae74309ecc79a48c4244e87b9224c3a09a8579"
+   "out_hash": "7403ec403e88c64c69e409b8bf5162c88dbdbb79"
   },
   {
    "path": "Assets/Resources/Olive/portrait_idle_1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "4b67b082b16e70715ca57b953fd5ea35324b49ce"
+   "out_hash": "7d81624ade63804b71c9655d7bd88698b94f1efc"
   },
   {
    "path": "Assets/Resources/Olive/portrait_wave_0.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "53ae74309ecc79a48c4244e87b9224c3a09a8579"
+   "out_hash": "787d90a3e9297579e68716ccec8b090ec5c1fd9d"
   },
   {
    "path": "Assets/Resources/Olive/portrait_wave_1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "92d03853ed8624fc1778a9d46dd5a16babc833a8"
+   "out_hash": "b162618e811ee003f508e88873dde9706ea300ff"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "550c729cdd5718fde0daf6a653b53216dec591ea"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0ca66a2075af4e66f629d76ad4f602dfa0e0bfcb"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f346751bf1d182524b0991e573d943a163e7d77a"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "63f94dc5313687e3023a04e91a5fa7f09e73f640"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "af8a0889d4c210cbec260d19db45584988a8fabb"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d28dc24bb0b585d57a6e160fd8129ebebf961d56"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "dfb3c73911b7125335868648e5742ad84bd06d0f"
+  },
+  {
+   "path": "Assets/Resources/Olive/swim_7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d17cb25e89f0a88090115464406b88695bff9f8a"
   },
   {
    "path": "Assets/Resources/Olive/walk_0.png",
@@ -7698,14 +8062,952 @@
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "373cb254bd6bfe6b9c99fe6f2fadadc040959452"
+   "out_hash": "48e3bc784309de7bc858c87ccc692e3b23a6d014"
   },
   {
    "path": "Assets/Resources/Olive/wave_1.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
-   "out_hash": "8a50d16c6e94ca73e3f46a9bf0effb1296facce8"
+   "out_hash": "296bd066b428f6cf9980e81299ca419caa8fd716"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_blink.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4c84d951c1a5c6e70f23cc6b139ed5ba0998dda8"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_happy.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "fe4d6632ae3b1f3b34584650b30b3b4fda106a37"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_idle_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "673e63ddc933b7563a4f3f7b7a54029937ec6884"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_idle_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "7c060537353d4baa9bd68a93cfb9834fae577d0e"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_walk_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f724113deac4e883daabef894605a30b6b15d554"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_walk_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f0d5ee9c584a2ff606ed0d496d209303f834386f"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_walk_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f724113deac4e883daabef894605a30b6b15d554"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/axolotl_walk_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a8cbffb6530ae5cc43afa00f6d435364257246da"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/bubble_coral_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "900cfc6d3b244287d34dbd5843c7d5377713b9b7"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/bubble_coral_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b1a0b9cdd836bdf97efc329246858828bbc1a70c"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/bubble_coral_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a047b0fb19523588a72bdc13509597485b44286b"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "6e46bf7a1ff397956e38eede786fcb635e12eabf"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b2402f1fd98a54a9ea69a823ae4b53b6b68327de"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d4ff9ef097f3255f328f53c382c955879f8da70b"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "8557701c29e6ac371e67313e55092d9c5b55df10"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0f2a7d64581d1929929742a80adb429cd1588970"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "6fc9b98cac44b7180d991e6f70d9b9586078f74d"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/crystal_kelp_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b2eb25d0949574ca84088906638526cd6d9c81f0"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/glow_mushrooms_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5f411fab978329b814eb8d22c2b4a82b1adb7a52"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/glow_mushrooms_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "29dd48d13ba6a9b1358491a81cb2faf7465bc9f0"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/glow_mushrooms_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "61612649a80955eca239f2a02bbe86b6a5a25ced"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/lantern_shell_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9fddd3660da3ec79470a3ff180b3fa30e5aeba82"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/lantern_shell_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "da18015528109f056544bc0e3fc0c0e2c18d00f5"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/lantern_shell_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9fddd3660da3ec79470a3ff180b3fa30e5aeba82"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/lantern_shell_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "da18015528109f056544bc0e3fc0c0e2c18d00f5"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/lantern_shell_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2bfb95bc54767927eeecb3ebeaf3edc94aba8c2b"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ef7a40cef8cf38c89f5ee4294867f31dbd952c96"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "bdd74d5a70ddb9ab37f827c85f73ed287f19248f"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "627283a926f6b0453afe70d52df0372afed9ab54"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "66aba5cb23b670bc58d6e6f1180189bd77a999b7"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e00d3798d3239441a1a3df617a24322e520d139c"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "cb103e6df93c940d0b658d1771f464d28ab97cab"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "379609d86e4d960e08667780d167c94415706464"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b3dc387861f1605e8c69f1024aabd9bd663717f8"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_8.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e7e15b38bbf2760e059128f9d91ecee3b6f5f698"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_9.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "bc30151a76af7c037dbdde4206a1172e13a54437"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/mermaid_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9a5944d32a663cf76347545e68b9182e680aa73d"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "abe4e2c986411e2e931d0a7f075e05b7791310c4"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "7e838406b1a2fb4a2587ea7df5dcfe5a80020aaf"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a3fc8eeb5d76b6b96173a202b949119390cf54e9"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4f63aa039b6e8bb5a7fcd6404bde8a14613477d1"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c5a3e5d8df6ed39242421669306d570a22b9af95"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c5a3e5d8df6ed39242421669306d570a22b9af95"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5d06592b61867cdaea76bd504ca1c2a986defb75"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c08d79ef5717048ceb9da0f3db5538cb4b1221f4"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/moonflower_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5d7b85be926860d9fc9fdec37f1fdf75471bd9cc"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_anemone_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "493384ca40c3e90c9d5efc8280adfdbc38b4c5ce"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_anemone_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ccc379030f1b3b45c934a795f783c36e7d4c1ebe"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_anemone_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "fe1c63b291025da1ccc0f46c6d33bbeb0664a3bf"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_anemone_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "513c49dca8f95855c5b369f4e23902d822acb57c"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_bunny_idle_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9df8f595accadcc6cd8fb97fb4307466d2a5359f"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_bunny_idle_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3254c027d6c9ca75d027c3e9a36c0c3b900271b8"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_bunny_walk_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9df8f595accadcc6cd8fb97fb4307466d2a5359f"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/sea_bunny_walk_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0b39675cbdf56e4cb9f5390381c117b6096030f4"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/spark_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5df4936c41ba2ac1b9ff6d7845ad836f3c9588b2"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/spark_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "637ce65df40ea23d9edc871d45a889198f03a40d"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "2fc2c4d4cf6675b8135275298dacf398efd61ccd"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "805a341c34d1f49dbd35280ebdfa42bfa98ac6c2"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "fd89936555730dd1b4660e711cb08e4f0853066f"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ebc33150fc8978167f81696a0d7d4355b49ac426"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9b0f8dd1897c6199bf3118cf4c06ddd9918676d0"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1ce8c1bd5da227531a4962ddcff3454a892446cb"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "20ab82f296dee8312a11971eadc2733b8458eb11"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/storm_clam_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "afb836f8aa34d939c67bd779499fcddc61b7f4f1"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0e58c726b6b96ea796640afafcf7bc10f8053585"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "bb8553fc36346b93fa44c73ece778a56786660c2"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0ab530d36f93fae415184762ad936953827b8881"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_3.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f7b0a86980a22b409bd2647c676ba996a52d1136"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_4.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "acc5b78df133cead14222f33853d3454fd125f1e"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_5.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "659ec46dc20671e304b51dc69957357266d9744d"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_6.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "827b86f1951ebe5277c1e15faf4879c6bcecf5fb"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_7.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "162c75909ae44775417ef2a73494a46ebfae40f4"
+  },
+  {
+   "path": "Assets/Resources/OliveItems/whirlpool_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "729e1bb22afb029804b4fc6437060a5cdf44cd9d"
+  },
+  {
+   "path": "Assets/Resources/Satchel/abyss_crystal.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "11214976bc4f344b64507d99a4b25bea62bdb15b"
+  },
+  {
+   "path": "Assets/Resources/Satchel/ammonite.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4b91eaef849f6428a9d68e4e69bf0dc33c6d1955"
+  },
+  {
+   "path": "Assets/Resources/Satchel/angler_lure.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f58b21c6431705b43cceac314d3aa5e0cdc03d40"
+  },
+  {
+   "path": "Assets/Resources/Satchel/brass_button.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "79bc9276de1c681ecddd30af63241ad8cd883f7e"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_glow.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b36c7f91d45f9f067cf3c5d44f00813919763921"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_key.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a980d0ae72f0a9da54e0bdf7bcad4fef1c746c79"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_mid.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b48b97b4da262d1e58dee3512a29f88b3c35e657"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_open_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0217351abf0de0dfd2fd93d8004a33c3131a14bb"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_open_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c3df6b2b3ccd3786d8dffc5c7cbaa3018acac81b"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_open_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "155da7e38699e4faffc575b9da01e4739488398c"
+  },
+  {
+   "path": "Assets/Resources/Satchel/chest_shut.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "92810d9c3dce9c4ceb7d36bbac20157fad4505c8"
+  },
+  {
+   "path": "Assets/Resources/Satchel/fallen_star.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d7102363f7375a0bfe5cbc7c4d9e6aab001c9eed"
+  },
+  {
+   "path": "Assets/Resources/Satchel/glow_twig.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d6733453ab3f578088208988dd1b8da03a5793f7"
+  },
+  {
+   "path": "Assets/Resources/Satchel/gold_coin.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "51b315aa03350cb25cba1fd216fc6676d4f8da8b"
+  },
+  {
+   "path": "Assets/Resources/Satchel/gold_seahorse.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4f9cce9933740542d7409eda6c4606e1c4cf0b32"
+  },
+  {
+   "path": "Assets/Resources/Satchel/lantern_seed.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e2fc2a8f8c473df284ffa72657f7c163dfd04f85"
+  },
+  {
+   "path": "Assets/Resources/Satchel/lucky_pebble.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "651361968dfb79ca19c534c86905d957766c3237"
+  },
+  {
+   "path": "Assets/Resources/Satchel/mermaid_comb.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "de35dfdc9c062edac348378bef7e568248ce3e31"
+  },
+  {
+   "path": "Assets/Resources/Satchel/mermaid_locket.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d1d9b17fec493845e2b7e626783fff7062770f91"
+  },
+  {
+   "path": "Assets/Resources/Satchel/message_bottle.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "d27a34829dcd1a5a283132bae96644c4cacd7ed6"
+  },
+  {
+   "path": "Assets/Resources/Satchel/moon_shell.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "aab3b1bfee8f7f8be3cb5d64a45a150767141e20"
+  },
+  {
+   "path": "Assets/Resources/Satchel/obsidian.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "fa86a7f050fff5dc78cdaecfef14ca9aeeb296ad"
+  },
+  {
+   "path": "Assets/Resources/Satchel/old_compass.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "8069f6db1597f4243480fc8b7cc90ce99d2e2efb"
+  },
+  {
+   "path": "Assets/Resources/Satchel/pirate_crown.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ea357864f46087093dda24c4e849529b0f3a8044"
+  },
+  {
+   "path": "Assets/Resources/Satchel/pocket_watch.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "91c60dcd338ed10b5fdf67d95fef7f401d349119"
+  },
+  {
+   "path": "Assets/Resources/Satchel/sand_dollar.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "4b02c8a49baddef472771c9290da856d21bf795b"
+  },
+  {
+   "path": "Assets/Resources/Satchel/serpent_scale.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "6062b0154f323f7b6520ed507751a1863cdd6756"
+  },
+  {
+   "path": "Assets/Resources/Satchel/ship_bell.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ede43bc19e882949d2726728d38dffdccc2087f4"
+  },
+  {
+   "path": "Assets/Resources/Satchel/spyglass.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c549e1162ffbef2fb7d4ce32546fde84dd31011a"
+  },
+  {
+   "path": "Assets/Resources/Satchel/swirl_shell.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ec39bfd6f7944e68868307274089e371dbe803f3"
+  },
+  {
+   "path": "Assets/Resources/Satchel/tide_heart.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c91604e0253b68c20a03757446b541e379cd53a4"
+  },
+  {
+   "path": "Assets/Resources/Satchel/vent_stone.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "69957bb620cb6db7e4a6e7957dfa44fb0eb2108f"
+  },
+  {
+   "path": "Assets/Resources/Slot/mermaid_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9c022bfba1cc5929c2bcc84574b868d807389729"
+  },
+  {
+   "path": "Assets/Resources/Slot/mermaid_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "7ba75dda78818442833d8690b078207edf0b6439"
+  },
+  {
+   "path": "Assets/Resources/Slot/mermaid_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "eb385bd201905f3f096eb193a7dca3ec55b7bcca"
+  },
+  {
+   "path": "Assets/Resources/Slot/mermaid_icon.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "e3be497d7d44cf76f90699d0bd816dab87da4858"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_body.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "dd42e26552b8ff6c32ca6c84b8c3b865e9fcbb7a"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_bulbs_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "332b1afcd6324b06bae272db19b9f75c3764323d"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_bulbs_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9bcd09472846c6f2d1cc2ad6cc80dce2453032d0"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_bulbs_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1bcdcb78b5bc7fd79e12b76e840f056726c37f8e"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_full.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "3299bcd2c609ed75a4d79cd01975637a83362432"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_icon.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a579f659cd4f5e6ea3eeb171fb23a202e7e516f3"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_lever_0.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "0a0534b52f996961a4c3c372b37846db635f4974"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_lever_1.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c03f64745fcaa90a174e116a23b92a48faf15df9"
+  },
+  {
+   "path": "Assets/Resources/Slot/slot_lever_2.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "82b94830b84a5763de613fa68f614af20e74a42f"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_bubble.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f90cd49223b08fef40d5b53e949166e997760ad5"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_bubble_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "c10811d6fa1e00d32ef66afe726a9c22bd969796"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_fish.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "a43615de59d0d1885b832006f05050ea72427b2f"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_fish_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ea8d932af2e99619093845a7b6d3fd1989e3f046"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_food.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f2bf4807d92d3f4bca67c8034072e3c2b45c3aae"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_food_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b3fc0b3e10c90f5e7dc45520db41bc06cc26b81b"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_mermaid.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "22d59a82c2263e8a487f442f6410c17244010366"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_mermaid_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f4bd8565197463db340df2397eb2700e65124b03"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_pearl.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "52cfd6667c7c84eba3fad281e32cef588d28f8f0"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_pearl_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "57610c2f973e4f9999b524a4e889a9d27d58755e"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_seven.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ba23ba4449e489c3682cf0ed90e1cc38934df9ac"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_seven_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "b223e9b1013c28992ea852b800d45fbff6018197"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_shell.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "669922245c1be012456ede5e5fa6e971faa5b645"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_shell_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "8d19fab2a70149ce6ee710b421e99faa9bf9d332"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_star.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "25ce9226cce09a55651983d22cf9873ce50bcf68"
+  },
+  {
+   "path": "Assets/Resources/Slot/sym_star_blur.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "30c886ff0c6534f87884168a2501cdfb123ef0cc"
   },
   {
    "path": "Assets/Resources/Tidal/obub_0.png",
@@ -9157,6 +10459,62 @@
    "h1x": 8
   },
   {
+   "path": "Assets/Resources/UI/olive_axolotl.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "673e63ddc933b7563a4f3f7b7a54029937ec6884"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_bubble_coral.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "900cfc6d3b244287d34dbd5843c7d5377713b9b7"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_crystal_kelp.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "335ba525ba2fa1976945a3a6f492fe3a9b9eacf3"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_garden_eels.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "afb44c10a9c7669fdfc5b0bc27472bf3d525474c"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_glow_mushrooms.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "5f411fab978329b814eb8d22c2b4a82b1adb7a52"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_lantern_shell.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9fddd3660da3ec79470a3ff180b3fa30e5aeba82"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_mermaid.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "f3fadc1184817636ee72107eeba54f50307b18ae"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_moonflower.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "1acfb3f9fde6d45491554f7845844afe00786c16"
+  },
+  {
    "path": "Assets/Resources/UI/olive_plant_coral.png",
    "ppu1x": 32,
    "scale": 4,
@@ -9186,11 +10544,32 @@
    "h1x": 9
   },
   {
+   "path": "Assets/Resources/UI/olive_sea_anemone.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "493384ca40c3e90c9d5efc8280adfdbc38b4c5ce"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_sea_bunny.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "9df8f595accadcc6cd8fb97fb4307466d2a5359f"
+  },
+  {
    "path": "Assets/Resources/UI/olive_shrimp.png",
    "ppu1x": 32,
    "scale": 4,
    "mode": "native",
    "out_hash": "781ad1889d753c1d0e1cc7db14b1771e07a2be99"
+  },
+  {
+   "path": "Assets/Resources/UI/olive_storm_clam.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "ebcb75ecdff3ce68a3dab3414b4abe8fe2dc2d9c"
   },
   {
    "path": "Assets/Resources/UI/olive_toy_ball.png",
@@ -9277,6 +10656,13 @@
    "out_hash": "ac8caacff7443b38c786f7dcdfd746c963baa912"
   },
   {
+   "path": "Assets/Resources/UI/olive_whirlpool.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "eb17e6c1c13a64c332292f4c44dd032a626189e6"
+  },
+  {
    "path": "Assets/Resources/UI/pearl.png",
    "ppu1x": 32,
    "scale": 4,
@@ -9299,6 +10685,20 @@
    "out_hash": "666328f751a9e190146e4ebc58ec6577f949086f",
    "w1x": 11,
    "h1x": 7
+  },
+  {
+   "path": "Assets/Resources/UI/satchel.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "eb8624e9dbb686e3526b1b509467f843bd726083"
+  },
+  {
+   "path": "Assets/Resources/UI/satchel_chest.png",
+   "ppu1x": 32,
+   "scale": 4,
+   "mode": "native",
+   "out_hash": "92810d9c3dce9c4ceb7d36bbac20157fad4505c8"
   },
   {
    "path": "Assets/Resources/UI/season_blossom.png",

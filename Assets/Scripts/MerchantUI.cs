@@ -57,7 +57,8 @@ public class MerchantUI : MonoBehaviour
     HermitShopWindow window;
     public UpgradesUI Catalog => window != null ? window.Catalog : null;
     Image portrait;
-    Text speech, shellText, pearlText, timerText, swapLeft, mysteryLeft, swapBtnLabel, mysteryBtnLabel;
+    CurrencyCounterUI shellCounter, pearlCounter;
+    Text speech, timerText, swapLeft, mysteryLeft, swapBtnLabel, mysteryBtnLabel;
     Button swapBtn, mysteryBtn;
     readonly Card[] cards = new Card[3];
     Sprite[] pIdle, pWave;
@@ -143,8 +144,7 @@ public class MerchantUI : MonoBehaviour
             portrait.sprite = pIdle[k == 7 ? 2 : k == 3 ? 1 : (k % 2 == 0 ? 0 : 3)];
         }
 
-        shellText.text = Wallet.Shells.ToString();
-        pearlText.text = Wallet.Pearls.ToString();
+        shellCounter.SetAmount(Wallet.Shells); pearlCounter.SetAmount(Wallet.Pearls);
         int secs = Mathf.CeilToInt(crab.StayLeft);
         timerText.text = "LEAVING IN " + (secs / 60) + ":" + (secs % 60).ToString("00");
 
@@ -278,10 +278,8 @@ public class MerchantUI : MonoBehaviour
         portrait = PixelUI.Icon("Portrait", p, 10, 10, pIdle[0], Color.white);
         PixelUI.Label("Name", p, 112, 9, 150, 14, HermitMerchant.NAME, GOLD, PixelUI.FONT_BIG);
         PixelUI.Label("Title", p, 112, 26, 150, 9, "TRAVELLING SHELL MERCHANT", MUTED);
-        PixelUI.Icon("ShellIcon", p, 8, 257, PixelUI.UISprite("shell"), Color.white);
-        shellText = PixelUI.Label("Shells", p, 23, 259, 60, 9, "0", TEXT);
-        PixelUI.Icon("PearlIcon", p, 90, 257, PixelUI.UISprite("pearl"), Color.white);
-        pearlText = PixelUI.Label("Pearls", p, 104, 259, 60, 9, "0", TEXT);
+        shellCounter = CurrencyCounterUI.Create(p, false); shellCounter.Place(8, 251);
+        pearlCounter = CurrencyCounterUI.Create(p, true); pearlCounter.Place(8 + CurrencyCounterUI.Width + 6, 251);
         PixelUI.Box("Speech", p, 112, 38, 220, 46, PAPER, GOLD);
         PixelUI.Fill("tail0", p, 109, 58, 4, 1, GOLD);                     // the bubble's tail, pointing at him
         PixelUI.Fill("tail1", p, 110, 59, 3, 1, PAPER);
@@ -297,38 +295,38 @@ public class MerchantUI : MonoBehaviour
         for (int i = 0; i < 3; i++) cards[i] = BuildCard(p, 8 + i * 110, 107);
 
         // --- pearl swap / mystery shell
-        PixelUI.Box("SwapBox", p, 8, 205, 159, 32, CARD, GOLD_DIM);
-        var pearl = PixelUI.Icon("SwapPearl", p, 14, 210, PixelUI.UISprite("pearl"), Color.white);
+        PixelUI.Box("SwapBox", p, 8, 207, 159, 36, CARD, GOLD_DIM);
+        var pearl = PixelUI.Icon("SwapPearl", p, 14, 213, PixelUI.UISprite("pearl"), Color.white);
         pearl.rectTransform.sizeDelta *= 2f;
-        PixelUI.Label("SwapName", p, 36, 209, 80, 9, "PEARL SWAP", TEXT);
-        PixelUI.Icon("SwapShell", p, 36, 220, PixelUI.UISprite("shell"), Color.white);
-        PixelUI.Label("SwapCost", p, 49, 222, 70, 9, "", MUTED).name = "SwapCostLabel";
-        swapBtn = MButton(p, 113, 209, 48, 13, "TRADE", Swap);
+        PixelUI.Label("SwapName", p, 36, 212, 80, 9, "PEARL SWAP", TEXT);
+        PixelUI.Icon("SwapShell", p, 36, 223, PixelUI.UISprite("shell"), Color.white);
+        PixelUI.Label("SwapCost", p, 49, 225, 70, 9, "", MUTED).name = "SwapCostLabel";
+        swapBtn = MButton(p, 113, 210, 48, PixelUI.BTN_SMALL_H, "TRADE", Swap);
         swapBtnLabel = swapBtn.transform.Find("label").GetComponent<Text>();
-        swapLeft = PixelUI.Label("SwapLeft", p, 113, 225, 48, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
+        swapLeft = PixelUI.Label("SwapLeft", p, 113, 230, 48, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
 
-        PixelUI.Box("MysteryBox", p, 173, 205, 159, 32, CARD, GOLD_DIM);
-        PixelUI.Icon("Mystery", p, 178, 212, Resources.Load<Sprite>("Merchant/mystery"), Color.white);
-        PixelUI.Label("MysteryName", p, 200, 209, 80, 9, "MYSTERY SHELL", TEXT);
-        PixelUI.Icon("MysteryPearl", p, 200, 221, PixelUI.UISprite("pearl"), Color.white);
-        PixelUI.Label("MysteryCost", p, 211, 222, 60, 9, "", MUTED).name = "MysteryCostLabel";
-        mysteryBtn = MButton(p, 283, 209, 44, 13, "OPEN", OpenMystery);
+        PixelUI.Box("MysteryBox", p, 173, 207, 159, 36, CARD, GOLD_DIM);
+        PixelUI.Icon("Mystery", p, 178, 215, Resources.Load<Sprite>("Merchant/mystery"), Color.white);
+        PixelUI.Label("MysteryName", p, 200, 212, 80, 9, "MYSTERY SHELL", TEXT);
+        PixelUI.Icon("MysteryPearl", p, 200, 224, PixelUI.UISprite("pearl"), Color.white);
+        PixelUI.Label("MysteryCost", p, 211, 225, 60, 9, "", MUTED).name = "MysteryCostLabel";
+        mysteryBtn = MButton(p, 283, 210, 44, PixelUI.BTN_SMALL_H, "OPEN", OpenMystery);
         mysteryBtnLabel = mysteryBtn.transform.Find("label").GetComponent<Text>();
-        mysteryLeft = PixelUI.Label("MysteryLeft", p, 283, 225, 44, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
+        mysteryLeft = PixelUI.Label("MysteryLeft", p, 283, 230, 44, 9, "", MUTED, PixelUI.FONT, TextAnchor.UpperCenter);
 
         // --- footer
-        PixelUI.Label("Hint", p, 8, 243, 220, 9, "NEW WARES EVERY VISIT", GOLD_DIM);
+        PixelUI.Label("Hint", p, 8, 252, 220, 9, "NEW WARES EVERY VISIT", GOLD_DIM);
         TankMenuStyle.Button("Back", p, PW - 82, 250, 74, 24, "BACK", ShowCatalog);
     }
 
     Card BuildCard(Transform p, float x, float y)
     {
         var c = new Card();
-        c.box = PixelUI.Box("Card", p, x, y, 104, 88, CARD, GOLD_DIM);
+        c.box = PixelUI.Box("Card", p, x, y, 104, 96, CARD, GOLD_DIM);
         var t = c.box.transform;
         c.icon = PixelUI.Icon("Icon", t, 0, 0, null, Color.white);
         c.name = PixelUI.Label("Name", t, 2, 40, 100, 9, "", TEXT, PixelUI.FONT, TextAnchor.UpperCenter);
-        c.btn = MButton(t, 8, 72, 88, 12, "BUY", () => BuyDeal(c));
+        c.btn = MButton(t, 8, 72, 88, PixelUI.BTN_SMALL_H, "BUY", () => BuyDeal(c));
         c.btnLabel = c.btn.transform.Find("label").GetComponent<Text>();
         // a SOLD stamp over the art
         var stamp = PixelUI.Box("Sold", t, 26, 14, 52, 15, DEEP, SALE);
@@ -417,3 +415,4 @@ public class MerchantUI : MonoBehaviour
         return a;
     }
 }
+

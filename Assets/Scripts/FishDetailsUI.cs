@@ -98,7 +98,7 @@ public sealed class FishDetailsUI : MonoBehaviour
         moodChip = SeaGlassUI.Fill("StateChip", identityCard.transform, 136, 106, 180, 16, theme.BackgroundPanel, 4);
         moodText = FishDetailsTypography.Label("CurrentState", moodChip.transform, 7, 4, 166, 9, "", theme.WarmAccent);
         rarityText = FishDetailsTypography.Label("FishRarity", identityCard.transform, 0, 72, 140, 20, "", theme.TextSecondary, 20, TextAnchor.UpperRight);
-        moodText.fontSize = 20; moodText.fontStyle = FontStyles.Bold;
+        moodText.fontSize = 20; moodText.fontStyle = FontStyles.Bold | FontStyles.UpperCase;
         renameButton = FishDetailsTypography.Button("Rename", identityCard.transform, 342, 8, 26, 26, "", BeginRename);
         string[] pencil = { "......##", ".....###", "....###.", "...###..", "..###...", ".###....", ".##.....", "#......." };
         for (int y = 0; y < 8; y++) for (int x = 0; x < 8; x++)
@@ -148,7 +148,7 @@ public sealed class FishDetailsUI : MonoBehaviour
         wardrobeLabel.color = theme.TextPrimary; wardrobeLabel.fontSize = 20;
 
         // GO DIVING: send a grown fish on a deep dive (Dives); its DIVE LV badge sits on the right
-        diveButton = FishDetailsTypography.Button("Dive", p, 0, 0, 174, 32, "GO DIVING", () => { if (controller != null) DivePicker.Open(controller); });
+        diveButton = FishDetailsTypography.Button("Dive", p, 0, 0, 174, 32, "EXPLORE", () => { if (controller != null) DivePicker.Open(controller); });
         PixelUI.SetBoxColors(diveButton.GetComponent<Image>(), theme.ButtonSecondary, theme.Seafoam);
         PixelUI.Icon("Helmet", diveButton.transform, 9, 9, PixelUI.UISprite("dive_helmet"), Color.white).raycastTarget = false;
         diveLabel = diveButton.transform.Find("label").GetComponent<TMP_Text>();
@@ -199,12 +199,12 @@ public sealed class FishDetailsUI : MonoBehaviour
         Place((RectTransform)list.transform.Find("Track"), w + 3, 0, 2, height);
         Place(identityCard.rectTransform, 0, 0, w, 92);
         nameText.fontSize = 46 * LayoutUnit;
-        Place(nameText.rectTransform, 4, 1, w - 42, 46);
+        Place(nameText.rectTransform, 4, 1, w - 90, 46);
         Place(identityText.rectTransform, 4, 46, w - 8, 22);
         LayoutMood(); FitName();
-        PlaceButton(renameButton, w - 30, 4, 26, 26);
-        Place(nameInput.GetComponent<RectTransform>(), 4, 0, w - 42, 38);
-        Place(nameInput.textComponent.rectTransform, 4, 8, w - 50, 22);
+        PlaceButton(renameButton, w - 80, 4, 26, 26);          // left of the card's X (the X is the standard 22x22 now)
+        Place(nameInput.GetComponent<RectTransform>(), 4, 0, w - 90, 38);
+        Place(nameInput.textComponent.rectTransform, 4, 8, w - 98, 22);
         Place(bondCard.rectTransform, 0, 102, w, 80);
         Place(bondCard.transform.Find("Heading").GetComponent<RectTransform>(), 25, 6, w - 34, 21);
         rows[6].PlaceReadable(8, 28, w - 16, LayoutUnit);
@@ -258,10 +258,10 @@ public sealed class FishDetailsUI : MonoBehaviour
     {
         if (diveLabel == null || Target == null) return;
         bool grown = Target.stage >= 2;
-        diveLabel.text = grown ? "GO DIVING" : "TOO YOUNG TO DIVE";
+        diveLabel.text = grown ? "EXPLORE" : "TOO YOUNG TO EXPLORE";
         diveLabel.color = grown ? FinpalsUITheme.Current.TextPrimary : FinpalsUITheme.Current.TextMuted;
         int lv = Dives.Level(Target);
-        diveBadge.text = Dives.Xp(Dives.IdOf(Target)) > 0 || grown ? "DIVE LV " + lv : "";
+        diveBadge.text = Dives.Xp(Dives.IdOf(Target)) > 0 || grown ? "EXPLORER LV " + lv : "";
     }
     void RefreshCare()
     {

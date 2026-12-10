@@ -1,13 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// OLIVE, the travelling octopus GARDENER - the tank's second merchant. She comes every 30 minutes
+// OLIVE, the travelling octopus SHOPKEEPER - the tank's second merchant. She comes every 30 minutes
 // of real time (counting while the app is closed), never at the same time as Sheldon or another
 // tank event: her visits keep SPACING minutes clear of his, so the two take turns (she turns up
-// roughly halfway between his visits). She crawls in along the sand and stays open a few minutes. She sells:
+// roughly halfway between his visits). She swims in from the edge of the screen, settles on the sand and stays open a few minutes. She sells:
 //   FOOD  : packs of special fish food (bloodworms, brine shrimp, algae wafers, golden flakes)
 //   GARDEN: live plants that grow (Sea Fern, Coral Bloom, Glow Kelp) and PLANT FOOD
-//   FRIENDS: toys the fish play with (hoop, ball) and the CLEANER SHRIMP
+//   FRIENDS: toys the fish play with (hoop, ball), the CLEANER SHRIMP, garden eels, sea bunny, axolotl
+//   GARDEN also has her garden pieces (bubble coral ... moonflower); TIDAL: mermaid, whirlpool, storm clam
 //   TOYS  : this visit's pick of RARE / ULTRA RARE / MYTHIC toys (a few each visit, only ones you
 //           don't own yet; mythic ones turn up on about a third of her visits)
 // Each visit one thing is on special (25% off). Her plants / toys / shrimp are only sold by her
@@ -144,9 +145,12 @@ public class OliveVisits : MonoBehaviour
 // Everything Olive sells, and this visit's special.
 public class OliveStock
 {
-    public enum Tab { Food, Garden, Friends, Toys }
+    public enum Tab { Food, Garden, Friends, Toys, Tidal }
 
     // Olive's special toys by rarity (Resources/CareItems/Toy_*.prefab)
+    // her garden pieces (common -> mythic) and the three TIDAL showpieces (olive_items_art.py)
+    public static readonly string[] GARDEN_DECOR = { "bubble_coral", "lantern_shell", "glow_mushrooms", "sea_anemone", "crystal_kelp", "moonflower" };
+    public static readonly string[] TIDAL_WARES = { "mermaid", "whirlpool", "storm_clam" };
     public static readonly string[] RARE_TOYS = { "toy_rings", "toy_slide", "toy_pinwheel" };
     public static readonly string[] ULTRA_TOYS = { "toy_drums", "toy_disco", "toy_race" };
     public static readonly string[] MYTHIC_TOYS = { "toy_moonhoop", "toy_comet", "toy_harp", "toy_geyser" };
@@ -177,13 +181,18 @@ public class OliveStock
         st.Item(Tab.Garden, "olive_kelp");
         st.wares.Add(new Ware { tab = Tab.Garden, what = What.PlantFood, name = "PLANT FOOD", icon = "olive_plantfood", shells = 60,
             blurb = "ALL YOUR PLANTS GROW 4X FASTER FOR A WHOLE DAY." });
+        foreach (var id in GARDEN_DECOR) st.Item(Tab.Garden, id);
         st.Item(Tab.Friends, "toy_hoop");
         st.Item(Tab.Friends, "toy_ball");
         st.Item(Tab.Friends, "cleaner_shrimp");
+        st.Item(Tab.Friends, "garden_eels");
+        st.Item(Tab.Friends, "sea_bunny");
+        st.Item(Tab.Friends, "axolotl");
+        foreach (var id in TIDAL_WARES) st.Item(Tab.Tidal, id);
         st.ToyPicks();
 
         // one thing a quarter off this visit (something you can actually buy)
-        var pool = st.wares.FindAll(w => w.what != What.Decor || !ShopGate.Owns(w.item));
+        var pool = st.wares.FindAll(w => (w.what != What.Decor || !ShopGate.Owns(w.item)) && w.tab != Tab.Tidal);   // never the Tidal pieces
         if (pool.Count > 0)
         {
             st.special = pool[Random.Range(0, pool.Count)];

@@ -95,8 +95,8 @@ public class SettingsUI : MonoBehaviour
         calm = MakeToggle(p, CX, CtlY(r4, 22), on => { GameSettings.CalmTank = on; GameSettings.Changed(); });
         PixelUI.Label("ch", p, CX + 30, LabelY(r4), 150, 9, "QUIET, FOR WATCHING", PixelUI.MUTED);
         float by = PH - 34;
-        PixelUI.Button("Title", p, 18, by, 116, 26, "TITLE SCREEN", ToTitle);
-        PixelUI.Button("Back", p, PW - 18 - 116, by, 116, 26, "BACK", Close);
+        PixelUI.Button("Title", p, 18, by + 1, 116, PixelUI.BTN_H, "TITLE SCREEN", ToTitle);
+        PixelUI.Button("Back", p, PW - 18 - 116, by + 1, 116, PixelUI.BTN_H, "BACK", Close);
     }
 
     // The title screen has no "back to title": hide that button and centre BACK on its own.

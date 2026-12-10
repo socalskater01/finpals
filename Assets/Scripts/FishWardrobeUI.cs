@@ -153,7 +153,7 @@ public class FishWardrobeUI : MonoBehaviour
             PixelUI.Arrow("Next", p, PW - 24, y + 13, true, () => Step(row, 1));
         }
         PixelUI.Label("Hint", p, 12, PH - 28, 200, 9, "MORE IN SHOP > EFFECTS", PixelUI.MUTED);
-        PixelUI.Button("Done", p, PW - 86, PH - 34, 74, 26, "DONE", Close);
+        PixelUI.Button("Done", p, PW - 86, PH - 32, 74, PixelUI.BTN_H, "DONE", Close);
         root.SetActive(false);
     }
 }

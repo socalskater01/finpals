@@ -155,7 +155,7 @@ public class TasksPanel : MonoBehaviour
             }
             streakText = PixelUI.Label("care", t, 10, 125, w - 20, 9, "", PixelUI.TEXT);
             timerText = PixelUI.Label("timer", t, 10, 138, w - 20, 7, "", PixelUI.MUTED); timerText.font = UIArt.TinyFont();
-            PixelUI.Button("Back", t, (w - 56) / 2, h - 20, 56, 15, "BACK", () => OnBack?.Invoke());
+            PixelUI.Button("Back", t, (w - 56) / 2, h - 22, 56, PixelUI.BTN_SMALL_H, "BACK", () => OnBack?.Invoke());
         }
         DailyTasks.Changed -= Refresh; DailyTasks.Changed += Refresh;
         Refresh();

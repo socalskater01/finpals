@@ -192,7 +192,7 @@ public class TankManager : MonoBehaviour
                                 || Starfish.TryTap(mouseWorld) || OctopusDenFx.TryTap(mouseWorld)
                                 || OysterBedFx.TryTap(mouseWorld) || Jellyfish.TryTap(mouseWorld) || Snail.TryTap(mouseWorld)
                                 || CleanerShrimp.TryTap(mouseWorld) || GrowingPlant.TryTap(mouseWorld)
-                                || BabyTurtle.TryTap(mouseWorld);
+                                || BabyTurtle.TryTap(mouseWorld) || GardenEels.TryTap(mouseWorld) || SandCritter.TryTap(mouseWorld) || LivingProp.TryTap(mouseWorld) || TreasureChest.TryTap(mouseWorld);
                 if (!consumed)
                     consumed = FishCardController.Instance != null &&
                                FishCardController.Instance.HandleWorldClick(mouseWorld);

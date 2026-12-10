@@ -200,12 +200,12 @@ public static class Dives
         var st = f != null ? f.State : null;
         int home = 0;
         foreach (var o in FishController.All) if (o != null && o != f && o.GetComponent<FishDiveSwim>() == null && o.GetComponent<FishReleaseSwim>() == null) home++;
-        if (f == null || st == null) why = "THIS FISH CAN'T DIVE.";
-        else if (st.stage < 2) why = "TOO YOUNG TO DIVE. IT CAN GO WHEN IT'S GROWN UP.";
+        if (f == null || st == null) why = "THIS FISH CAN'T GO EXPLORING.";
+        else if (st.stage < 2) why = "TOO YOUNG TO EXPLORE. IT CAN GO WHEN IT'S GROWN UP.";
         else if (f.IsCourting) why = "THIS FISH IS BUSY DANCING. TRY AGAIN SOON.";
         else if (f.GetComponent<FishReleaseSwim>() != null || f.GetComponent<FishDiveSwim>() != null) why = "ALREADY ON ITS WAY.";
         else if (home < 1) why = "KEEP AT LEAST ONE FISH HOME IN THE TANK.";
-        else if (S.dives.Count >= Slots) why = "ALL YOUR DIVE SLOTS ARE BUSY. OPEN DIVES IN THE CORNER BUBBLE TO SEE WHO'S OUT.";
+        else if (S.dives.Count >= Slots) why = "ALL YOUR EXPEDITION SLOTS ARE BUSY. OPEN EXPEDITIONS IN THE CORNER BUBBLE TO SEE WHO'S OUT.";
         return why == null;
     }
 
@@ -236,6 +236,8 @@ public static class Dives
     {
         public int shells, pearls, glass, pieces, food, foodCount, xp;
         public string egg;
+        public List<string> finds = new List<string>();   // EXPLORER'S SATCHEL finds (see Satchel)
+        public int newFinds;
         public bool levelUp;
         public int newLevel;
     }
@@ -282,6 +284,7 @@ public static class Dives
                   : (e < 0.5 ? "ghostwing" : e < 0.75 ? "starbelly" : "lanternfin");
         }
         h.xp = d.tooDeep ? ZoneXp[z] / 2 : ZoneXp[z];
+        h.finds = Satchel.Roll(d, r, Level(fs.fishId), curious);
         return h;
     }
 
@@ -298,6 +301,7 @@ public static class Dives
         AddGlass(h.glass);
         if (h.pieces > 0) { if (MapComplete) AddGlass(3); else SetPieces(MapPieces + h.pieces); }   // a spare piece: trade it in
         if (h.food >= 0 && h.foodCount > 0) FishFood.Add((FishFood.Kind)h.food, h.foodCount);
+        foreach (var id in h.finds) if (Satchel.Add(id, d.Name, at + Vector2.up * 0.7f)) h.newFinds++;
         if (h.egg != null) { var l = PendingEggs; l.Add(h.egg); PlayerPrefs.SetString(K_EGGS, string.Join("|", l)); }
         SaveStore();
         return h;
@@ -310,9 +314,15 @@ public static class Dives
         if (h.food >= 0 && h.foodCount > 0) l.Add(h.foodCount + " " + FishFood.Names[h.food]);
         if (h.pieces > 0) l.Add("A TREASURE MAP PIECE");
         if (h.egg != null) l.Add("A DEEP-SEA EGG!");
+        foreach (var id in h.finds)
+        {
+            var f = Satchel.Get(id);
+            if (f != null) l.Add((f.rarity >= FishRarity.Rare ? FishRarityStyle.Label(f.rarity).ToUpperInvariant() + " " : "") + f.name);
+        }
         string s = d.Name + " CAME HOME FROM " + The(d.zone) + (d.tooDeep ? " EARLY (IT WAS TOO DEEP)" : "") + ".";
         if (l.Count > 0) s += " IT FOUND " + string.Join(", ", l) + ".";
-        if (h.levelUp) s += " NOW DIVE LV " + h.newLevel + "!";
+        if (h.newFinds > 0) s += h.newFinds == 1 ? " NEW IN YOUR SATCHEL!" : " " + h.newFinds + " NEW IN YOUR SATCHEL!";
+        if (h.levelUp) s += " NOW EXPLORER LV " + h.newLevel + "!";
         return s;
     }
 

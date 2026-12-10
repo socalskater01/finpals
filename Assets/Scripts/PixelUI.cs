@@ -22,6 +22,23 @@ public static class PixelUI
     public const int FONT = 10;       // 1 font pixel = 1 game pixel
     public const int FONT_BIG = 20;   // 2x
 
+    // ONE set of button sizes for every menu (game pixels):
+    //   BTN_H        24  main buttons: tabs on the big screens, dialog / footer actions (BACK, BYE!, YAY!...)
+    //   BTN_SMALL_H  18  compact buttons inside cards and rows (BUY, GO, pearl prices, small tabs)
+    //   CLOSE        22  the X (and its twin buttons in a title row: the gear, the satchel): 22x22, 6 in from the corner
+    public const int BTN_H = 24, BTN_SMALL_H = 18, CLOSE = 22, CLOSE_INSET = 6;
+
+    // The X in a panel's top-right corner.
+    public static Button CloseButton(Transform panel, float panelW, System.Action onClick) =>
+        Button("Close", panel, panelW - CLOSE - CLOSE_INSET, CLOSE_INSET, CLOSE, CLOSE, "X", onClick);
+
+    // All caps for every TMP text under root (the game's text is all caps; fish names keep their own case).
+    public static void UpperAll(Transform root, params string[] except)
+    {
+        foreach (var t in root.GetComponentsInChildren<TMPro.TMP_Text>(true))
+            if (System.Array.IndexOf(except, t.name) < 0) t.fontStyle |= TMPro.FontStyles.UpperCase;
+    }
+
     // ---- canvas -------------------------------------------------------------------------
 
     public static Canvas CreateCanvas(string name, int sortingOrder)

@@ -2,7 +2,7 @@ using UnityEngine;
 
 // ONE SPECIAL THING AT A TIME. The golden fish, jellyfish blooms, golden bubbles, sand treasure
 // and the message in a bottle all ask here before they start: if one of them (or Sheldon) is
-// already in the tank (or Olive the gardener), or one only just finished, they wait and try again a little later.
+// already in the tank (or Olive the shopkeeper), or one only just finished, they wait and try again a little later.
 // The quiet gap is longer with CALM TANK on (Settings).
 public static class TankEvents
 {

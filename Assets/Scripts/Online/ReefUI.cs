@@ -36,9 +36,9 @@ public class ReefUI : OnlineScreen
         for (int i = 0; i < 3; i++)
         {
             int k = i;
-            tabButtons[i] = PixelUI.Button("Tab" + i, panel, tx + i * 78, 26, 72, 15, Tabs[i], () => { tab = k; page = 0; Load(); });
+            tabButtons[i] = PixelUI.Button("Tab" + i, panel, tx + i * 78, 27, 72, PixelUI.BTN_SMALL_H, Tabs[i], () => { tab = k; page = 0; Load(); });
         }
-        grid = PixelUI.Rect("Grid", panel, 0, 46, W, 180);
+        grid = PixelUI.Rect("Grid", panel, 0, 48, W, 180);
         pageLabel = PixelUI.Label("Page", panel, W * 0.5f - 30, 226, 60, 15, "", TankMenuStyle.Muted, PixelUI.FONT, TextAnchor.MiddleCenter);
         // an arrow either side of "PAGE 2", only there when there's a page that way
         prev = PixelUI.Arrow("Prev", panel, W * 0.5f - 41, 233.5f, false, () => { page--; Load(); }).gameObject;
