@@ -46,6 +46,43 @@ public class DecorationManager : MonoBehaviour
             d.SetRotation(PlayerPrefs.GetInt(Key(item, "rot"), item.startStep));
         }
         StartCoroutine(GiveGifts());
+        StartCoroutine(Unstack());
+    }
+
+    // ONE-TIME FIX: decorations bought before the drop-where-you're-looking change all landed on the
+    // same spot and piled up. Spread any that sit on top of another onto clear sand close by.
+    System.Collections.IEnumerator Unstack()
+    {
+        const string KEY = "pf_deco_unstack_v1";
+        if (PlayerPrefs.GetInt(KEY, 0) == 1) yield break;
+        yield return null; yield return null;                       // everything's down (and the gifts)
+        var placed = new List<Decoration>();
+        foreach (var kv in live)
+        {
+            var item = CatalogEntry(kv.Value);
+            if (kv.Value != null && item != null && Owned(item) && Placed(item)) placed.Add(kv.Value);
+        }
+        placed.Sort((a, b) => b.halfWidth.CompareTo(a.halfWidth));   // big ones stay put, small ones move
+        int moved = 0;
+        for (int i = 1; i < placed.Count; i++)
+        {
+            var d = placed[i];
+            bool piled = false;
+            for (int j = 0; j < i && !piled; j++)
+            {
+                var o = placed[j];
+                float overlap = Mathf.Min(d.HomeX + d.halfWidth, o.HomeX + o.halfWidth) - Mathf.Max(d.HomeX - d.halfWidth, o.HomeX - o.halfWidth);
+                piled = overlap > Mathf.Min(d.halfWidth, o.halfWidth) * 1.2f;     // mostly covering each other
+            }
+            if (!piled) continue;
+            var item = CatalogEntry(d);
+            d.SetX(FreeX(d, d.HomeX - 6f, d.HomeX + 6f, d.HomeX));
+            PlayerPrefs.SetFloat(Key(item, "x"), d.HomeX);
+            moved++;
+        }
+        PlayerPrefs.SetInt(KEY, 1);
+        PlayerPrefs.Save();
+        if (moved > 0) Debug.Log("[Decorations] spread out " + moved + " piled-up decorations");
     }
 
     // Free gifts (Decoration.freeGift - the satchel's treasure chest): once, a frame in so the plants,
@@ -101,7 +138,10 @@ public class DecorationManager : MonoBehaviour
         {
             d.SetRow(item.startRow);
             d.SetRotation(item.startStep);
-            d.SetX(0f);                                 // drops in at the middle of the tank
+            // drops onto clear sand in the part of the tank you're looking at (not always the same spot,
+            // where bought things used to pile up on top of each other)
+            var v = TankSpace.View;
+            d.SetX(FreeX(d, v.xMin + 0.4f + d.halfWidth, v.xMax - 0.4f - d.halfWidth, v.center.x));
         }
         placing = d;
         OnPlacementStarted?.Invoke(d);
@@ -169,14 +209,46 @@ public class DecorationManager : MonoBehaviour
     }
 
     // A placed, owned decoration under this world point (tap it to move it again).
+    // A spot on the sand between lo and hi where d doesn't cover another decoration (judged by where
+    // each one is SETTLING - HomeX - not where it's drawn, since moved ones are still floating over).
+    // Of the free spots, the one nearest 'prefer'; if nothing is free, the least covered.
+    float FreeX(Decoration d, float lo, float hi, float prefer)
+    {
+        lo = Mathf.Max(lo, TankSpace.Left + 0.6f + d.halfWidth);
+        hi = Mathf.Min(hi, TankSpace.Right - 0.6f - d.halfWidth);
+        if (lo > hi) return Mathf.Clamp(prefer, TankSpace.Left + 0.6f + d.halfWidth, TankSpace.Right - 0.6f - d.halfWidth);
+        float best = Mathf.Clamp(prefer, lo, hi), bestScore = float.MaxValue;
+        for (int i = 0; i <= 120; i++)
+        {
+            float x = Mathf.Lerp(lo, hi, i / 120f);
+            float cover = 0f;
+            foreach (var kv in live)
+            {
+                var o = kv.Value;
+                if (o == null || o == d || o.floats || !Placed(CatalogEntry(o) ?? o)) continue;
+                float w = Mathf.Min(x + d.halfWidth, o.HomeX + o.halfWidth) - Mathf.Max(x - d.halfWidth, o.HomeX - o.halfWidth);
+                if (w > 0f) cover += w;
+            }
+            float score = cover * 100f + Mathf.Abs(x - prefer) + Random.value * 0.3f;
+            if (score < bestScore) { bestScore = score; best = x; }
+        }
+        return best;
+    }
+
+    // When several overlap, the one on top wins: front row first, then the smaller one (a little prop
+    // sitting in front of a big one), then whichever centre is closest to your finger.
     public Decoration PlacedAt(Vector2 world)
     {
+        Decoration best = null; float bestScore = float.MaxValue;
         foreach (var kv in live)
         {
-            var item = CatalogEntry(kv.Value);
-            if (kv.Value != null && item != null && Owned(item) && kv.Value.Contains(world)) return kv.Value;
+            var d = kv.Value;
+            var item = CatalogEntry(d);
+            if (d == null || item == null || !Owned(item) || !d.Contains(world)) continue;
+            float score = (int)d.CurrentRow * 100f + d.halfWidth * d.halfHeight * 4f + Vector2.Distance(world, d.transform.position);
+            if (score < bestScore) { bestScore = score; best = d; }
         }
-        return null;
+        return best;
     }
 
     Decoration CatalogEntry(Decoration d)
