@@ -33,7 +33,8 @@ public static class OffspringExpansionContent
         {
             int j=y*w+x;if(source[j].a==0)continue;
             float u=(x-bounds.xMin)/Mathf.Max(1f,bounds.width-1),v=(y-bounds.yMin)/Mathf.Max(1f,bounds.height-1);
-            bool edge=x==0||y==0||x==w-1||y==h-1||source[j-1].a==0||source[j+1].a==0||source[j-w].a==0||source[j+w].a==0;
+            // one full art pixel deep, like the dark outline in the source art
+            bool edge=IsEdge(source,w,h,x,y);
             bool near=false;for(int dy=-1;dy<=1;dy++)for(int dx=-1;dx<=1;dx++)
                 if(x+dx>=0&&x+dx<w&&y+dy>=0&&y+dy<h&&eyes[(y+dy)*w+x+dx])near=true;
             // Tail-tip notch or scalloping stays inside the source silhouette/bounds.
@@ -74,23 +75,32 @@ public static class OffspringExpansionContent
     // C# twin of ModularFish.shader's Ramp (keep them in step): tone -> colour through a gene colour.
     public static Color Ramp(float g,Color tint)
     {
-        Vector3 T=V(tint.linear),warm=new Vector3(1f,.88f,.70f),cool=new Vector3(.05f,.07f,.20f),one=Vector3.one;
-        float lt=Vector3.Dot(T,new Vector3(.3f,.55f,.15f));
-        Vector3 rich=Vector3.Scale(T,T)/Mathf.Max(lt,.02f)*.5f+T*.5f;
+        Vector3 T=V(tint.linear),warm=new Vector3(1f,.92f,.74f),one=Vector3.one,L=new Vector3(.3f,.55f,.15f);
+        float lt=Vector3.Dot(T,L);
+        float mx=Mathf.Max(T.x,Mathf.Max(T.y,T.z)),chroma=(mx-Mathf.Min(T.x,Mathf.Min(T.y,T.z)))/Mathf.Max(mx,.02f);
+        T=Sat(Vector3.LerpUnclamped(new Vector3(lt,lt,lt),T,1.45f+2.6f*Mathf.Clamp01(1f-chroma*2.5f)));
+        T*=1f+1.3f*Mathf.Clamp01(1f-lt/.22f);
+        T=Sat(T*1.12f+one*.02f);
+        Vector3 rich=Sat(Vector3.Scale(T,T)/Mathf.Max(Vector3.Dot(T,L),.02f)*.55f+T*.45f);
         Vector3 c;
-        if(g<.20f){Vector3 c0=cool*.18f+Vector3.Scale(T,T)*.05f;c=Vector3.Lerp(c0*.6f,c0,Mathf.Clamp01((g-.04f)/.12f));}
-        else if(g<.375f)c=Vector3.Lerp(rich*.22f,cool*1.2f,.30f);
-        else if(g<.525f)c=Vector3.Lerp(rich*.50f,cool*2f,.12f);
-        else if(g<.675f)c=Vector3.Lerp(rich,T,.5f)*.80f;
-        else if(g<.815f)c=T;
-        else if(g<.94f)c=Vector3.Lerp(T,warm,.38f);
-        else c=Vector3.Lerp(warm,one,.55f);
+        if(g<.20f)c=new Vector3(.012f,.006f,.022f)+Vector3.Scale(T,T)*.02f;
+        else if(g<.375f)c=rich*.34f+new Vector3(.010f,.008f,.030f);
+        else if(g<.525f)c=rich*.62f+new Vector3(.006f,.006f,.020f);
+        else if(g<.675f)c=Vector3.Lerp(rich,T,.5f)*.92f;
+        else if(g<.815f)c=Sat(T*1.06f);
+        else if(g<.94f)c=Sat(Vector3.Lerp(T,warm,.34f)*1.10f);
+        else c=Vector3.Lerp(warm,one,.65f);
         return new Color(c.x,c.y,c.z,1).gamma;
     }
+    static Vector3 Sat(Vector3 v)=>new Vector3(Mathf.Clamp01(v.x),Mathf.Clamp01(v.y),Mathf.Clamp01(v.z));
     static Vector3 V(Color c)=>new Vector3(c.r,c.g,c.b);
     static bool IsEdge(Color32[] p,int w,int h,int x,int y)
     {
         if(x<0||y<0||x>=w||y>=h||p[y*w+x].a==0)return false;
-        return x==0||y==0||x==w-1||y==h-1||p[y*w+x-1].a==0||p[y*w+x+1].a==0||p[(y-1)*w+x].a==0||p[(y+1)*w+x].a==0;
+        // a whole art pixel deep (K fine px): the 480x270 game camera shows one colour per art pixel,
+        // so a half-pixel outline next to a light fin shade read as no outline at all
+        for(int d=1;d<=Mathf.Max(1,OffspringContentBuilder.K);d++)
+            if(x-d<0||y-d<0||x+d>=w||y+d>=h||p[y*w+x-d].a==0||p[y*w+x+d].a==0||p[(y-d)*w+x].a==0||p[(y+d)*w+x].a==0)return true;
+        return false;
     }
 }

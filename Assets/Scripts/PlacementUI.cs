@@ -133,7 +133,7 @@ public class PlacementUI : MonoBehaviour
         Vector2 w = cam.ScreenToWorldPoint(Input.mousePosition);
         if (Input.GetMouseButtonDown(0))
         {
-            bool overUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+            bool overUI = UIPointer.OverUI();
             dragging = !overUI;
             lastWorld = w;
             if (dragging) dm.PickUp(dm.PlacingItem);

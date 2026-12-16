@@ -28,17 +28,25 @@ Shader "FINPALS/Debug/ModularFish"
    // tone (authored 0..1, gamma) -> colour, through the gene colour T (linear)
    float3 Ramp(float g,float3 T)
    {
-    float3 warm=float3(1.0,0.88,0.70),cool=float3(0.05,0.07,0.20);
+    // Pocket Retro ramp: bright, saturated toy colours (like the PS2 mockup), ink-dark outline,
+    // shadows stay the gene's own hue instead of sinking into blue
+    float3 warm=float3(1.0,0.92,0.74);
     float lt=dot(T,float3(0.3,0.55,0.15));
-    float3 rich=T*T/max(lt,0.02)*0.5+T*0.5;                 // same brightness, more saturated
-    float3 c0=cool*0.18+T*T*0.05;                           // outline: near-black, faintly tinted
-    float3 c1=lerp(rich*0.22,cool*1.2,0.30);                // deep shadow, leaning blue
-    float3 c2=lerp(rich*0.50,cool*2.0,0.12);                // shadow
-    float3 c3=lerp(rich,T,0.5)*0.80;                        // base (a touch under the gene colour)
-    float3 c4=T;                                            // light = the gene colour itself
-    float3 c5=lerp(T,warm,0.38);                            // highlight
-    float3 c6=lerp(warm,float3(1,1,1),0.55);                // glint
-    if(g<0.20)return lerp(c0*0.6,c0,saturate((g-0.04)/0.12));
+    // pale genes (Pearl, Opal, Ice) get extra colour so they don't read as grey-white,
+    // dark genes (Midnight, Indigo) are lifted so they read as rich colour, not near-black
+    float mx=max(T.r,max(T.g,T.b)),chroma=(mx-min(T.r,min(T.g,T.b)))/max(mx,0.02);
+    T=saturate(lerp(lt.xxx,T,1.45+2.6*saturate(1.0-chroma*2.5)));
+    T*=1.0+1.3*saturate(1.0-lt/0.22);
+    T=saturate(T*1.12+0.02);
+    float3 rich=saturate(T*T/max(dot(T,float3(0.3,0.55,0.15)),0.02)*0.55+T*0.45);
+    float3 ink=float3(0.012,0.006,0.022)+T*T*0.02;          // outline: the retro ink, faintly tinted
+    float3 c1=rich*0.34+float3(0.010,0.008,0.030);          // deep shade, same hue
+    float3 c2=rich*0.62+float3(0.006,0.006,0.020);          // shade
+    float3 c3=lerp(rich,T,0.5)*0.92;                        // base
+    float3 c4=saturate(T*1.06);                             // light = the gene colour, a bit lifted
+    float3 c5=saturate(lerp(T,warm,0.34)*1.10);             // highlight
+    float3 c6=lerp(warm,float3(1,1,1),0.65);                // glint / catch-light
+    if(g<0.20)return ink;
     if(g<0.375)return c1;
     if(g<0.525)return c2;
     if(g<0.675)return c3;
@@ -54,7 +62,8 @@ Shader "FINPALS/Debug/ModularFish"
     float shade=lerp(.28,1.0,max(s.r,max(s.g,s.b)));
     float3 rgb=_GeneTint.rgb*shade;float mask=1;
     bool lit=false;
-    if(_GeneAuthored>1.5){rgb=s.rgb;lit=true;}
+    float inkLine=0;                                        // 1 on the outline / pupils: they stay dark through the haze
+    if(_GeneAuthored>1.5){rgb=s.rgb;lit=true;inkLine=step(dot(s.rgb,float3(0.3,0.55,0.15)),0.012);}
     else if(_GeneAuthored>.5)
     {
      if(_GeneLayer<4.5)
@@ -65,6 +74,7 @@ Shader "FINPALS/Debug/ModularFish"
       float g=pow(saturate(s.r),1.0/2.2);                   // linear sample -> tone as authored
       #endif
       rgb=Ramp(g,_GeneTint.rgb);
+      inkLine=step(g,0.20);
      }
      else rgb=s.rgb*_GeneTint.rgb;                          // eyes, glow effects
      lit=_GeneLayer<5.5;
@@ -123,10 +133,14 @@ Shader "FINPALS/Debug/ModularFish"
     {
      // sunlight like every other fish; the colour stands in for the texture so outlines stay dark.
      // No 'above' sample: the layers are separate tiles, and the rim light is baked into the tones.
+     // keep the sun's caustics and shafts but not most of its dimming low in the tank,
+     // so the bright retro colours stay bright everywhere
+     float3 pre=rgb;
      rgb=FishWaterLight(rgb,float4(rgb,s.a),float4(0,0,0,0),i.world,_FogRange.xy);
+     rgb=lerp(rgb,max(rgb,pre),0.75);
     }
     float h=saturate((i.world.y-_FogRange.x)/max(.001,_FogRange.y-_FogRange.x));
-    rgb=lerp(rgb,lerp(_FogBottom.rgb,_FogTop.rgb,h),_Fog);
+    rgb=lerp(rgb,lerp(_FogBottom.rgb,_FogTop.rgb,h),_Fog*0.6*(1.0-0.8*inkLine));   // lighter haze; outlines stay crisp
     return half4(rgb,s.a*mask)*i.color;
    }
    ENDHLSL

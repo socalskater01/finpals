@@ -7,7 +7,7 @@ using UnityEngine;
 // roughly halfway between his visits). She swims in from the edge of the screen, settles on the sand and stays open a few minutes. She sells:
 //   FOOD  : packs of special fish food (bloodworms, brine shrimp, algae wafers, golden flakes)
 //   GARDEN: live plants that grow (Sea Fern, Coral Bloom, Glow Kelp) and PLANT FOOD
-//   FRIENDS: toys the fish play with (hoop, ball), the CLEANER SHRIMP, garden eels, sea bunny, axolotl
+//   FRIENDS: toys the fish play with (hoop, ball), the CLEANER SHRIMP, garden eels, sea bunny, axolotl, the MIDNIGHT RAY (stingray)
 //   GARDEN also has her garden pieces (bubble coral ... moonflower); TIDAL: mermaid, whirlpool, storm clam
 //   TOYS  : this visit's pick of RARE / ULTRA RARE / MYTHIC toys (a few each visit, only ones you
 //           don't own yet; mythic ones turn up on about a third of her visits)
@@ -188,6 +188,7 @@ public class OliveStock
         st.Item(Tab.Friends, "garden_eels");
         st.Item(Tab.Friends, "sea_bunny");
         st.Item(Tab.Friends, "axolotl");
+        st.Item(Tab.Friends, "stingray");
         foreach (var id in TIDAL_WARES) st.Item(Tab.Tidal, id);
         st.ToyPicks();
 

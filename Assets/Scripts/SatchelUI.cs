@@ -17,16 +17,30 @@ public class SatchelUI : DiveScreen
 
     const float PW = 320, TAB_Y = 32, TAB_H = PixelUI.BTN_H, HEAD_Y = 62, GRID_Y = 76, CELL = 40, GAP = 6, INFO_Y = 122, INFO_H = 60;
 
-    public static void Open()
+    // the pages: the five everyday places + every deep-event place that's open or has something in it
+    static List<int> Pages()
+    {
+        var l = new List<int>();
+        foreach (int z in Satchel.ZoneOrder)
+            if (!Dives.IsEvent(z) || Dives.ZoneOpen(z) || Satchel.FoundIn(z) > 0) l.Add(z);
+        return l;
+    }
+    List<int> pages;
+
+    public static void Open() => Open(-1);
+    public static void Open(int page)
     {
         if (FindFirstObjectByType<SatchelUI>() != null) return;
         var s = Create<SatchelUI>("SatchelUI");
-        s.BuildShell("EXPLORER'S SATCHEL", PW, INFO_Y + INFO_H + 22);
+        s.pages = Pages();
+        float pw = Mathf.Max(PW, 20 + s.pages.Count * 44 + (s.pages.Count - 1) * 4);
+        s.BuildShell("EXPLORER'S SATCHEL", pw, INFO_Y + INFO_H + 22);
         s.canvas.sortingOrder = ORDER + 1;
         s.body = PixelUI.Rect("Body", s.panel, 0, 0, s.W, s.H);
         s.body.SetSiblingIndex(s.status.transform.GetSiblingIndex());
         // start on a page with something new on it
-        foreach (int z in Satchel.ZoneOrder) if (Satchel.AnyNewIn(z)) { s.zone = z; break; }
+        foreach (int z in s.pages) if (Satchel.AnyNewIn(z)) { s.zone = z; break; }
+        if (page >= 0) s.zone = page;
         s.PickDefault();
         Open_ = true;
         s.Rebuild();
@@ -76,10 +90,11 @@ public class SatchelUI : DiveScreen
         Color dimRim = Color.Lerp(TankMenuStyle.Navy, TankMenuStyle.Aqua, 0.18f);
 
         // ---- zone tabs: badge + found/total
-        const float TG = 5; float TW = Mathf.Floor((W - 20 - 4 * TG) / 5);
-        for (int i = 0; i < Satchel.ZoneOrder.Length; i++)
+        int np = pages.Count;
+        const float TG = 4; float TW = Mathf.Floor((W - 20 - (np - 1) * TG) / np);
+        for (int i = 0; i < np; i++)
         {
-            int z = Satchel.ZoneOrder[i];
+            int z = pages[i];
             bool on = z == zone, done = Satchel.ZoneDone(z);
             var tab = PixelUI.Button("Tab" + z, body, 10 + i * (TW + TG), TAB_Y, TW, TAB_H, "", () => { zone = z; PickDefault(); AudioManager.Instance?.PlayButton(); Rebuild(); });
             PixelUI.SetBoxColors(tab.GetComponent<Image>(), on ? TankMenuStyle.Selected : TankMenuStyle.Row, on ? TankMenuStyle.Aqua : dimRim);
@@ -91,12 +106,13 @@ public class SatchelUI : DiveScreen
         }
 
         // ---- the zone's name + its page bonus
-        Txt("Name", body, 12, HEAD_Y, 150, 10, Dives.ZoneNames[zone], TankMenuStyle.Aqua);
+        Txt("Name", body, 12, HEAD_Y, 150, 10, Dives.ZoneNames[zone] + (DiveEvent.Current == zone ? "  (EVENT!)" : ""), TankMenuStyle.Aqua);
+        var pageSv = Souvenirs.ForPage(zone);
         if (Satchel.ZoneDone(zone))
             Txt("Bonus", body, W - 160, HEAD_Y, 148, 10, "PAGE COMPLETE!", theme.Gold, TextAnchor.MiddleRight);
         else
         {
-            Txt("Bonus", body, W - 172, HEAD_Y, 146, 10, "FILL THE PAGE: +" + Satchel.ZONE_BONUS, TankMenuStyle.Muted, TextAnchor.MiddleRight);
+            Txt("Bonus", body, W - 172, HEAD_Y, 146, 10, "FILL THE PAGE: " + (pageSv != null ? "SOUVENIR + " : "+") + Satchel.ZONE_BONUS, TankMenuStyle.Muted, TextAnchor.MiddleRight);
             PixelUI.Icon("Pearl", body, W - 23, HEAD_Y - 0.5f, PixelUI.UISprite("pearl"), Color.white).raycastTarget = false;
         }
 
@@ -131,8 +147,8 @@ public class SatchelUI : DiveScreen
             Pic("Big", info.transform, 8, (INFO_H - 32) * 0.5f, 32, 32, pf.Icon, have ? Color.white : SILHOUETTE).raycastTarget = false;
             var rar = Txt("Rarity", info.transform, rw - 90, 5, 82, 10, FishRarityStyle.Label(pf.rarity).ToUpperInvariant(), RarityColour(pf.rarity), TextAnchor.MiddleRight);
             Txt("Name", info.transform, 48, 5, rw - 140, 10, have ? pf.name : "???", have ? TankMenuStyle.Text : TankMenuStyle.Muted);
-            var blurb = PixelUI.Label("Description", info.transform, 48, 16, rw - 56, 20,
-                have ? pf.blurb : "NOT FOUND YET. SEND AN EXPLORER TO " + Dives.The(pf.zone) + "!", have ? TankMenuStyle.Text : TankMenuStyle.Muted,
+            var blurb = PixelUI.Label("Description", info.transform, 48, 16, rw - 56, 29,   // 3 lines fit above the FOUND BY line
+                have ? pf.blurb + (Souvenirs.ForFind(pf.id) != null ? " (A SOUVENIR FOR YOUR TANK!)" : "") : "NOT FOUND YET. SEND AN EXPLORER TO " + Dives.The(pf.zone) + "!", have ? TankMenuStyle.Text : TankMenuStyle.Muted,
                 PixelUI.FONT, TextAnchor.UpperLeft);
             blurb.horizontalOverflow = HorizontalWrapMode.Wrap;
             blurb.raycastTarget = false;

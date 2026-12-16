@@ -55,6 +55,84 @@ public static class UIAudit
         return sb.ToString();
     }
 
+    // EVERY text on screen (not just button labels): does it fit its own box, and does it stay inside
+    // the panel / row / card box it sits in? Covers uGUI Text and TextMeshPro.
+    public static string ScanText()
+    {
+        var sb = new StringBuilder();
+        int n = 0;
+        foreach (var t in Object.FindObjectsByType<Text>(FindObjectsSortMode.None))
+        {
+            if (!t.gameObject.activeInHierarchy || string.IsNullOrEmpty(t.text) || t.color.a < 0.05f) continue;
+            var tr = (RectTransform)t.transform;
+            float s = tr.lossyScale.x; if (s <= 0) continue;
+            var c = new Vector3[4]; tr.GetWorldCorners(c);
+            float pw = t.horizontalOverflow == HorizontalWrapMode.Overflow ? t.preferredWidth : Mathf.Min(t.preferredWidth, tr.rect.width);
+            float ph = t.verticalOverflow == VerticalWrapMode.Overflow ? LayoutUtility.GetPreferredHeight(tr) : tr.rect.height;
+            float l, r;
+            switch (t.alignment)
+            {
+                case TextAnchor.UpperLeft: case TextAnchor.MiddleLeft: case TextAnchor.LowerLeft: l = c[0].x; r = c[0].x + pw * s; break;
+                case TextAnchor.UpperRight: case TextAnchor.MiddleRight: case TextAnchor.LowerRight: r = c[2].x; l = c[2].x - pw * s; break;
+                default: { float m = (c[0].x + c[2].x) * 0.5f; l = m - pw * s * 0.5f; r = m + pw * s * 0.5f; break; }
+            }
+            float top = c[1].y, bot = c[1].y - ph * s;
+            if (t.alignment == TextAnchor.MiddleLeft || t.alignment == TextAnchor.MiddleCenter || t.alignment == TextAnchor.MiddleRight)
+            { float m = (c[0].y + c[1].y) * 0.5f; top = m + ph * s * 0.5f; bot = m - ph * s * 0.5f; }
+            var problems = new List<string>();
+            if (t.resizeTextForBestFit)
+            {
+                // best fit shrinks the text to its box; a problem only if some characters still don't show
+                var gen = t.cachedTextGenerator;
+                if (gen.characterCountVisible < t.text.Replace(" ", "").Length && gen.characterCountVisible < t.text.Length) problems.Add("CUT OFF EVEN AT SMALLEST SIZE");
+                pw = Mathf.Min(pw, tr.rect.width); ph = Mathf.Min(ph, tr.rect.height);
+            }
+            else if (t.horizontalOverflow == HorizontalWrapMode.Overflow && pw > tr.rect.width + 1f) problems.Add("WIDER THAN ITS BOX " + Mathf.Round(pw) + ">" + Mathf.Round(tr.rect.width));
+            if (t.verticalOverflow == VerticalWrapMode.Overflow && ph > tr.rect.height + 2f && t.horizontalOverflow == HorizontalWrapMode.Wrap) problems.Add("TALLER THAN ITS BOX " + Mathf.Round(ph) + ">" + Mathf.Round(tr.rect.height));
+            var box = Container(tr);
+            if (box != null)
+            {
+                var bc = new Vector3[4]; box.GetWorldCorners(bc);
+                float slack = 1f * s;
+                if (l < bc[0].x - slack || r > bc[2].x + slack) problems.Add("STICKS OUT OF " + box.name + " by " + Mathf.Round(Mathf.Max(bc[0].x - l, r - bc[2].x) / s) + "px");
+                if (t.horizontalOverflow == HorizontalWrapMode.Wrap && bot < bc[0].y - slack * 2) problems.Add("RUNS OFF THE BOTTOM OF " + box.name);
+            }
+            if (problems.Count == 0) continue;
+            n++;
+            sb.AppendLine(Path(t.transform) + " '" + Short(t.text) + "'  <<< " + string.Join("; ", problems));
+        }
+        foreach (var t in Object.FindObjectsByType<TMPro.TMP_Text>(FindObjectsSortMode.None))
+        {
+            if (!t.gameObject.activeInHierarchy || string.IsNullOrEmpty(t.text) || t.color.a < 0.05f) continue;
+            if (t.GetComponentInParent<Canvas>() == null) continue;
+            var tr = t.rectTransform;
+            t.ForceMeshUpdate();
+            var b = t.textBounds;
+            if (b.size.x <= 0) continue;
+            var problems = new List<string>();
+            if (b.max.x > tr.rect.xMax + 1f || b.min.x < tr.rect.xMin - 1f) problems.Add("WIDER THAN ITS BOX " + Mathf.Round(b.size.x) + ">" + Mathf.Round(tr.rect.width));
+            if (b.max.y > tr.rect.yMax + 2f || b.min.y < tr.rect.yMin - 2f) problems.Add("TALLER THAN ITS BOX " + Mathf.Round(b.size.y) + ">" + Mathf.Round(tr.rect.height));
+            if (problems.Count == 0) continue;
+            n++;
+            sb.AppendLine("[TMP] " + Path(t.transform) + " '" + Short(t.text) + "'  <<< " + string.Join("; ", problems));
+        }
+        return n + " text problems\n" + sb;
+    }
+
+    static string Short(string s) { s = s.Replace("\n", " "); return s.Length > 40 ? s.Substring(0, 40) + "..." : s; }
+
+    // the box a label sits in: the nearest parent drawn as a PixelUI box (it has a "bg" child) or a panel
+    static RectTransform Container(RectTransform t)
+    {
+        for (var p = t.parent; p != null; p = p.parent)
+        {
+            if (p.GetComponent<Canvas>() != null) return null;
+            if (p.GetComponent<RectMask2D>() != null || p.GetComponent<Mask>() != null) return null;   // scrolling content: clipped by its window
+            if (p.Find("bg") != null || p.name == "Panel") return p as RectTransform;
+        }
+        return null;
+    }
+
     static string Path(Transform t)
     {
         string p = t.name;

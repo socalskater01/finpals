@@ -54,6 +54,7 @@ Shader "FishTank/TankBox"
                 float _SceneryAlpha;
             CBUFFER_END
             float4 _WaterBreath;     // global (WaterLens.cs): x sway (px), y speed — the far scenery wavers
+            float4 _Sunny;           // global (SunnyLook.cs): x amount — pale sunlit sand + caustic net
 
             static const float BAYER[16] = { 0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5 };
             float Bayer(float2 p) { int2 i = int2(fmod(p, 4.0)); return (BAYER[i.y * 4 + i.x] + 0.5) / 16.0; }
@@ -108,6 +109,19 @@ Shader "FishTank/TankBox"
                     float2 cell = floor(float2(p.x / lerp(5.0, 2.0, u), p.y / 2.0));
                     float h = Hash(cell + 17.0);
                     if (h > 0.9) grain += (frac(p.y / 2.0) > 0.4 ? 0.2 : -0.12) * (1.0 - u);
+                    float sunny = _Sunny.x;
+                    if (sunny > 0.001)
+                    {
+                        float3 sf = float3(0.93, 0.84, 0.65), sb = float3(0.47, 0.70, 0.77);
+                        float3 sc2 = lerp(sf, sb, Steps(pow(saturate(u), 0.8), 6, p));
+                        // caustic net lying flat on the sand (squashed), posterised, moving slowly
+                        float2 q = float2(p.x, p.y * 3.0);
+                        float c1 = sin(q.x * 0.11 + 2.0 * sin(q.y * 0.07 + t * 0.8) + t * 0.5);
+                        float c2 = sin(q.y * 0.09 + 2.0 * sin(q.x * 0.06 - t * 0.6) - t * 0.4);
+                        float cn = floor(saturate((c1 * c2 - 0.45) * 3.0) * 3.0) / 3.0;
+                        sc2 += cn * 0.32 * (1.0 - 0.6 * u) * float3(1.0, 1.0, 0.92);
+                        c = lerp(c, sc2, sunny);
+                    }
                     c *= 1.0 + grain * _SandGrain * 1.6;
                     o = half4(c, 1.0);
                     if (OnLine(p, float2(0, 0), float2(L, B)) || OnLine(p, float2(W, 0), float2(R, B)))
@@ -129,7 +143,9 @@ Shader "FishTank/TankBox"
                     if (fmod(hi, 2.0) > 0.5) st.x = int(ts.x) - 1 - st.x;
                     float4 sc = (st.x >= 0 && st.y >= 0 && st.x < ts.x && st.y < ts.y) ? LOAD_TEXTURE2D(_SceneryTex, st) : 0;
                     float sa = sc.a * _SceneryAlpha;
-                    o = half4(sc.rgb * sa * (1.0 - _BackDarken), 1.0 - (1.0 - sa) * (1.0 - _BackDarken));
+                    sc.rgb = lerp(sc.rgb, sc.rgb * 0.45 + float3(0.06, 0.38, 0.62), 0.7 * _Sunny.x);   // far rocks hazed blue in daylight
+                    float bd = _BackDarken * (1.0 - 0.8 * _Sunny.x);
+                    o = half4(sc.rgb * sa * (1.0 - bd), 1.0 - (1.0 - sa) * (1.0 - bd));
                     bool edge = p.x == L || p.x == R || p.y == T;
                     if (p.y == B) o = half4(0, 0, 0, saturate(_BackDarken + 0.25));    // where sand meets the glass
                     else if (edge) o = half4(_LineColor.rgb * _LineAlpha, _LineAlpha);
@@ -140,7 +156,8 @@ Shader "FishTank/TankBox"
                     float v = (p.y - T) / max(H - T, 1.0);
                     float s = sin(p.x * 0.08 + t * 1.3) * sin(p.x * 0.031 - t * 0.7 + p.y * 0.2);
                     float a = _SurfaceAlpha * (0.5 + 0.5 * v) * (0.6 + 0.4 * Steps(saturate(s * 0.5 + 0.5), 3, p));
-                    o = half4(_LineColor.rgb * a, a);
+                    a = saturate(a * (1.0 + 2.0 * _Sunny.x));
+                    o = half4(lerp(_LineColor.rgb, float3(0.92, 1.0, 1.0), _Sunny.x) * a, a);
                 }
                 else
                 {

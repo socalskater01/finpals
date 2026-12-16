@@ -372,9 +372,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 32
-  m_RefResolutionX: 480
-  m_RefResolutionY: 270
+  m_AssetsPPU: 64
+  m_RefResolutionX: 960
+  m_RefResolutionY: 540
   m_CropFrame: 0
   m_GridSnapping: 2
   m_FilterMode: 1
@@ -5633,6 +5633,7 @@ MonoBehaviour:
   - {fileID: 5254504246825376723, guid: 6588cc45f38761c4c9dffa9eadd5cdfe, type: 3}
   - {fileID: 1281772407816072997, guid: e2e746a79fabd554eb9926455d68932f, type: 3}
   - {fileID: 4978865021031744659, guid: 6576557f9a762c2459b81a7838a191b5, type: 3}
+  - {fileID: 5871761039181692138, guid: dc3daff0bc152fe46a34c159488e55ed, type: 3}
   - {fileID: 1100881840399123185, guid: f900a4a02724d8c48b6c66270e7e870e, type: 3}
   - {fileID: 4387010390846357595, guid: b2f1de126823fe84e91dfe76a56b35ba, type: 3}
   - {fileID: 4134805421967198430, guid: ad6837fc4b7ba5a44ae7af18deffdf35, type: 3}
@@ -16186,7 +16187,7 @@ MonoBehaviour:
   hungerMax: 3
   algaeMax: 0.12
   bedHideHeight: 0.6
-  populationCap: 5
+  populationCap: 20
   danceRadius: 0.95
   danceSpeedDeg: 60
   danceDegrees: 360

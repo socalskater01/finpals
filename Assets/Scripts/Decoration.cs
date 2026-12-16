@@ -26,6 +26,8 @@ public class Decoration : ShopItem
     public bool floats;
     [Tooltip("Everyone gets one free: set down on a clear spot on the reef side the first time the tank loads (the satchel's treasure chest).")]
     public bool freeGift;
+    [Tooltip("An EXPEDITION SOUVENIR (see Souvenirs): never sold, it comes home with a find. Listed once you have it.")]
+    public bool souvenir;
 
     [Header("Rarity (toys)")]
     public FishRarity rarity = FishRarity.Normal;

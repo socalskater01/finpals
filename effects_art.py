@@ -608,6 +608,25 @@ def lighting_picture(mood, w, h):
             im[y, x] = (110, 240, 230, 255) if rng.rand() < 0.7 else (170, 140, 255, 255)
         _sand(im, (14, 30, 40))
         return _frame(im, (90, 200, 220, 255), (40, 110, 200, 130))
+    if mood == "tropicsun":                                   # bright "PS2" daylight (SunnyLook)
+        im = _water(w, h, (70, 225, 240), (10, 92, 190), 5)
+        _shafts(im, (225, 255, 250), 0.6, 6, 0.5)
+        for x in range(w):
+            im[0, x] = (250, 255, 255, 255)
+            if BAYER[1][x % 4] < 0.6: im[1, x] = (200, 250, 255, 255)
+        sx, sy = int(w * 0.66), 1
+        r = 4 if w > 40 else 2
+        for dx in range(-r - 2, r + 3):
+            for dy in range(-r, r + 1):
+                if 0 <= sy + dy < h and 0 <= sx + dx < w:
+                    dd = dx * dx + dy * dy * 2
+                    if dd <= r * r: im[sy + dy, sx + dx] = (255, 255, 236, 255)
+                    elif dd <= (r + 2) * (r + 2) and BAYER[dy % 4][dx % 4] < 0.5: im[sy + dy, sx + dx] = (210, 250, 250, 255)
+        _sand(im, (236, 214, 166))
+        hgt = len(im)
+        for x in range(1, w - 1, 3):                           # caustic glints on the sand
+            im[hgt - 2, x] = (255, 250, 225, 255)
+        return _frame(im, (240, 255, 255, 255), (120, 230, 255, 130))
     # livesky: split in four, morning / noon / evening / night
     im = np.zeros((h, w, 4), np.uint8)
     cols = [((250, 200, 150), (60, 110, 120)), ((120, 210, 230), (24, 90, 110)),
@@ -668,7 +687,7 @@ if __name__ == "__main__":
     top, deep, sand, edge, glow = BACKDROP_FRAMES["whalesong"]
     Image.fromarray(backdrop_picture(pic, 24, 16, top, deep, sand, edge, glow)).save(os.path.join(UI, "fx_whalesong.png"))
     Image.fromarray(backdrop_picture(pic, 62, 38, top, deep, sand, edge, glow)).save(os.path.join(FX, "whalesong_art.png"))
-    for mood in ("goldenhour", "moonlight", "deepsea", "livesky"):
+    for mood in ("goldenhour", "moonlight", "deepsea", "livesky", "tropicsun"):
         Image.fromarray(lighting_picture(mood, 24, 16)).save(os.path.join(UI, "fx_" + mood + ".png"))
         Image.fromarray(lighting_picture(mood, 62, 38)).save(os.path.join(FX, mood + "_art.png"))
     print("effects art written")

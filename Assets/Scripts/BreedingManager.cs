@@ -13,7 +13,7 @@ public class BreedingManager : MonoBehaviour
     public float hungerMax = 3f;
     public float algaeMax = 0.12f;       // glass coverage allowed (they won't breed in a grubby tank)
     public float bedHideHeight = 0.6f;
-    public int   populationCap = 5;
+    public int   populationCap = 20;     // was 5: a tank of 5+ fish could never breed (2026-12-14)
 
     [Header("Courtship dance")]
     public float danceRadius = 0.95f;    // wide enough that two ~1.2u fish never overlap while circling
@@ -115,7 +115,7 @@ public class BreedingManager : MonoBehaviour
         a = b = null; bed = null;
         if (!env.LightOn || !env.PlayerActive) return false;
         if (FishController.All.Count >= populationCap) return false;
-        if (up.algae > algaeMax || up.Overgrown) return false;
+        if (up.algae > algaeMax) return false;   // tall grass is shelter, not a reason to stop (only dirty water is)
         bed = up.TallestBed();
         if (bed == null || bed.height < bedHideHeight) return false;
 
@@ -225,6 +225,16 @@ public class BreedingManager : MonoBehaviour
         BeginCourtship(a, b, ((Vector2)a.transform.position + (Vector2)b.transform.position) * 0.5f);
     }
 
+    // In Play mode: right-click -> hatch a fry from the first same-species pair right now (skips the dance).
+    [ContextMenu("Test: hatch a fry now")]
+    public void TestHatch()
+    {
+        var all = FishController.All;
+        for (int i = 0; i < all.Count; i++)
+            for (int j = i + 1; j < all.Count; j++)
+                if (FishSpecies.IdOf(all[i]) == FishSpecies.IdOf(all[j])) { SpawnFry(all[i], all[j], all[i].transform.position); return; }
+    }
+
     void EndCourtship()
     {
         if (pa != null) pa.ExitCourtship();
@@ -281,8 +291,8 @@ public class BreedingManager : MonoBehaviour
 
         AudioManager.Instance?.PlayFryBorn();
 
-        // Invite the player to name the newborn right away.
-        if (FishCardController.Instance != null) FishCardController.Instance.OpenCardFor(babyState);
+        // The big moment: the egg pops up mid-screen, hatches, and the player names the newborn.
+        HatchCelebration.Play(babyState, mum.State.fishName, dad.State.fishName, firstBreeding);
     }
 
     string PickName()

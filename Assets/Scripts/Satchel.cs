@@ -60,10 +60,25 @@ public static class Satchel
         F("chest_key",      "TREASURE KEY",       Dives.WRECK, R,  "A golden key with a ruby on top. What does it open?"),
         F("pirate_crown",   "PIRATE QUEEN'S CROWN",Dives.WRECK, UR, "She ruled the seven seas. Now it's your fish's turn."),
         F("mermaid_locket", "MERMAID'S LOCKET",   Dives.WRECK, M,  "Opens to show a tiny painting of a mermaid. She's waving."),
+        // GLOWSHROOM GROTTO (deep event)
+        F("glow_spore",     "GLOW SPORE",         Dives.GROTTO, C,  "A puff of mushroom dust that glows blue. Don't sneeze!"),
+        F("tiny_cap",       "TINY TOADSTOOL",     Dives.GROTTO, U,  "Small enough for a shrimp's umbrella. It glows when it rains."),
+        F("moon_moss",      "MOON MOSS",          Dives.GROTTO, R,  "Soft green moss with little lights in it, like a sky full of stars."),
+        F("mushroom_crown", "MUSHROOM CROWN",     Dives.GROTTO, UR, "The Mushroom Keepers made it. They said your fish could borrow it."),
+        // SPIRIT POND (deep event)
+        F("pond_lily",      "MOONLIT LILY",       Dives.SPIRIT, C,  "It only opens at night, and it smells like warm honey."),
+        F("spirit_bell",    "LITTLE SPIRIT BELL", Dives.SPIRIT, U,  "Ring it softly and something friendly rings back."),
+        F("wisp_jar",       "WISP IN A JAR",      Dives.SPIRIT, R,  "A tiny spirit that likes the jar. It waves if you wave."),
+        F("ghost_lantern",  "SPIRIT LANTERN",     Dives.SPIRIT, UR, "The spirits use these to find their way home. Now yours glows too."),
+        // CRYSTAL FALLS (deep event)
+        F("falls_pebble",   "FALLS PEBBLE",       Dives.FALLS, C,  "Worn smooth by a waterfall. It still feels a bit wet."),
+        F("bellflower",     "GLOW BELLFLOWER",    Dives.FALLS, U,  "It rings like a tiny bell when the water rushes past it."),
+        F("starlight_scale","STARLIGHT SCALE",    Dives.FALLS, R,  "A scale from the Starlight Koi. It sparkles like a night sky."),
+        F("falls_heart",    "HEART OF THE FALLS", Dives.FALLS, UR, "A crystal heart from behind the waterfall. It hums a little tune."),
     };
 
     public const int ZONE_BONUS = 25;
-    public static readonly int[] ZoneOrder = { Dives.KELP, Dives.TWILIGHT, Dives.ABYSS, Dives.TRENCH, Dives.WRECK };
+    public static readonly int[] ZoneOrder = { Dives.KELP, Dives.TWILIGHT, Dives.ABYSS, Dives.TRENCH, Dives.WRECK, Dives.GROTTO, Dives.SPIRIT, Dives.FALLS };
     static readonly float[] TierWeight = { 60f, 26f, 10f, 3f, 0.8f, 0.2f };     // by FishRarity
 
     public static Find Get(string id) => Array.Find(FINDS, f => f.id == id);
@@ -110,7 +125,8 @@ public static class Satchel
     {
         var got = new List<string>();
         int z = d.zone;
-        int n = z == Dives.KELP || z == Dives.TWILIGHT ? 1 : z == Dives.ABYSS ? (r.NextDouble() < 0.5 ? 2 : 1) : z == Dives.TRENCH ? 2 : 3;
+        int n = z == Dives.KELP || z == Dives.TWILIGHT ? 1 : z == Dives.ABYSS ? (r.NextDouble() < 0.5 ? 2 : 1) : z == Dives.TRENCH ? 2 : z == Dives.WRECK ? 3 : 2;
+        if (Dives.IsEvent(z) && DiveEvent.Current == z) n++;                 // the week's deep event: one more find
         if (d.tooDeep) n = 1;
         var pool = InZone(z);
         if (pool.Count == 0) return got;
@@ -154,6 +170,8 @@ public static class Satchel
         {
             S.zonesDone.Add(f.zone);
             Rewards.Pearls(ZONE_BONUS, at);
+            var sv = Souvenirs.ForPage(f.zone);                        // a deep-event page: its exclusive souvenir
+            if (sv != null) Souvenirs.Give(sv);
         }
         Save();
         return fresh;

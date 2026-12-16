@@ -8,7 +8,7 @@ using UnityEngine;
 public class DiveManager : MonoBehaviour
 {
     public static DiveManager Instance { get; private set; }
-    float checkT = 2.5f, eggT = 6f;
+    float checkT = 2.5f, eggT = 6f, sparkT = 5f;
 
     void Awake() { Instance = this; }
     void OnDestroy() { if (Instance == this) Instance = null; }
@@ -25,12 +25,16 @@ public class DiveManager : MonoBehaviour
             if (id != null && Dives.IsDiving(id)) { f.gameObject.SetActive(false); Destroy(f.gameObject); removed = true; }
         }
         if (removed) TankSave.Save();
+        yield return null;                                   // the decorations are down
+        Souvenirs.Sync();
+        DiveSparkle.Refresh();
     }
 
     void Update()
     {
         float dt = Time.unscaledDeltaTime;
         checkT -= dt; eggT -= dt;
+        if ((sparkT -= dt) <= 0f) { sparkT = 5f; DiveSparkle.Refresh(); }
         bool busy = EconomyHub.TankBusy || EconomyDialog.IsOpen || TankPan.Moving;
         if (checkT <= 0f)
         {
@@ -58,7 +62,11 @@ public class DiveManager : MonoBehaviour
         var haul = Dives.Complete(due, at + Vector2.up * 1.6f);
         TankSave.Save();
         AudioManager.Instance?.PlayGift();
-        EconomyDialog.Show(due.Name + " IS HOME!", Dives.Describe(due, haul), new EconomyDialog.Reward(haul.shells, haul.pearls), "YAY!", null);
+        if (haul.encounter) DiveSparkle.Refresh();
+        var card = haul.card;
+        // a rare encounter: its special postcard opens straight after (anything else waits in the album)
+        EconomyDialog.Show(haul.encounter ? "A RARE ENCOUNTER!" : due.Name + " IS HOME!", Dives.Describe(due, haul), new EconomyDialog.Reward(haul.shells, haul.pearls),
+            haul.encounter ? "SEE POSTCARD" : "YAY!", haul.encounter ? (System.Action)(() => PostcardAlbum.Open(card)) : null);
     }
 
     [ContextMenu("Test: finish every dive now")]

@@ -5,7 +5,7 @@ using System.Collections.Generic;
 // Central input. A press is classified once into exactly one gesture so they never
 // collide:
 //   drag (moved past a threshold)  -> swipe: started on a bed -> trim every bed it crosses, else wipe algae
-//   hold (still, past holdTime)    -> call fish over + soothe
+//   hold (still, past holdTime)    -> soothe + the nearest fish follows the finger (FingerFollow); onto a toy = it plays
 //   hold on a decoration (3 s)     -> pick it up: it follows the finger, floats down when let go
 //   tap  (released, never moved)   -> tap-a-fish (card) / feed (top) / move a decoration / scatter-tap
 public class TankManager : MonoBehaviour
@@ -36,7 +36,7 @@ public class TankManager : MonoBehaviour
     float lastObservedStartle = float.NegativeInfinity;
     public PlayerInteractionObservation ObservePlayer(Vector2 fishPosition)
     {
-        bool menu = (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) ||
+        bool menu = UIPointer.OverUI() ||
             (FishCardController.Instance != null && FishCardController.Instance.MenuOpen) ||
             (DecorationManager.Instance != null && DecorationManager.Instance.Placing);
         bool active = isActiveAndEnabled && Application.isFocused && isDown && Input.GetMouseButton(0);
@@ -77,12 +77,12 @@ public class TankManager : MonoBehaviour
         if (DecorationManager.Instance != null && DecorationManager.Instance.Placing)
         {
             if (Input.GetMouseButtonDown(0) && env != null) env.MarkPlayerActive();
-            isDown = false; g = G.None;
+            isDown = false; g = G.None; FingerFollow.End();
             return;
         }
 
         // two fingers down: the view is sliding (TankPan) — no feeding / wiping / trimming / calling
-        if (TankPan.TwoFinger && g != G.Carry) { isDown = false; g = G.None; HoldMeter.Hide(); return; }   // a carried prop stays in hand
+        if (TankPan.TwoFinger && g != G.Carry) { isDown = false; g = G.None; HoldMeter.Hide(); FingerFollow.End(); return; }   // a carried prop stays in hand
 
         // Light toggle — suppressed while renaming so typing an "L" doesn't flip it.
         bool renaming = FishCardController.Instance != null && FishCardController.Instance.IsEditingName();
@@ -93,7 +93,7 @@ public class TankManager : MonoBehaviour
             if (env != null) env.MarkPlayerActive();   // any tap (incl. UI) counts as activity / wakes lights
 
             // A tap that lands on UI (settings/buttons) must NOT feed / scatter / drag.
-            bool overUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+            bool overUI = UIPointer.OverUI();
             if (overUI) { isDown = false; g = G.None; }
             // The golden visitor darts fast: catch it the moment the finger touches it. Waiting for
             // the release let it dash out from under the finger, so the tap missed (and startled it).
@@ -107,7 +107,7 @@ public class TankManager : MonoBehaviour
                 dragBed = null;
                 g = (FishCardController.Instance != null && FishCardController.Instance.PointerOverOpenCard())
                     ? G.OverCard : G.None;
-                holdDeco = g == G.None && DecorationManager.Instance != null && !(FishCardController.Instance != null && FishCardController.Instance.MenuOpen)
+                holdDeco = g == G.None && DecorationManager.Instance != null && !EconomyHub.TankBusy        // no picking up props while a menu is open
                     ? DecorationManager.Instance.PlacedAt(mouseWorld) : null;
             }
         }
@@ -139,7 +139,7 @@ public class TankManager : MonoBehaviour
                     g = G.Hold;
                     soothedThisHold.Clear();
                     DailyTasks.Report("call");
-                    foreach (FishController f in FishController.All) f.ApproachPoint(mouseWorld);
+                    FingerFollow.Begin(mouseWorld);              // one fish comes over and follows the finger
                 }
             }
 
@@ -152,6 +152,7 @@ public class TankManager : MonoBehaviour
                      && TankUpkeep.Instance != null && TankUpkeep.Instance.BedAt(cam.ScreenToWorldPoint(downScreen)) != null)
             {
                 StartDrag(cam);                                  // rested on the grass a moment, then swiped: still a trim
+                FingerFollow.End();
             }
 
             if (g == G.Drag && TankUpkeep.Instance != null)
@@ -172,6 +173,7 @@ public class TankManager : MonoBehaviour
             }
             else if (g == G.Hold)
             {
+                FingerFollow.Tick(mouseWorld, Time.deltaTime);
                 foreach (FishController f in FishController.All)
                 {
                     f.State.CalmTouch(Time.deltaTime);
@@ -183,6 +185,7 @@ public class TankManager : MonoBehaviour
         if (Input.GetMouseButtonUp(0))
         {
             bool cancelledHold = holdDeco != null && Time.time - pointerDownTime >= holdTime;   // let go before it lifted
+            if (isDown && g == G.None && UIPointer.OverUI()) { isDown = false; }   // let go on a menu (it may have just opened): not a tank tap
             if (isDown && g == G.None && !cancelledHold)
             {
                 // gifts, the golden visitor and Sheldon the merchant come first: they're the rare, exciting things
@@ -192,7 +195,7 @@ public class TankManager : MonoBehaviour
                                 || Starfish.TryTap(mouseWorld) || OctopusDenFx.TryTap(mouseWorld)
                                 || OysterBedFx.TryTap(mouseWorld) || Jellyfish.TryTap(mouseWorld) || Snail.TryTap(mouseWorld)
                                 || CleanerShrimp.TryTap(mouseWorld) || GrowingPlant.TryTap(mouseWorld)
-                                || BabyTurtle.TryTap(mouseWorld) || GardenEels.TryTap(mouseWorld) || SandCritter.TryTap(mouseWorld) || LivingProp.TryTap(mouseWorld) || TreasureChest.TryTap(mouseWorld);
+                                || BabyTurtle.TryTap(mouseWorld) || Stingray.TryTap(mouseWorld) || GardenEels.TryTap(mouseWorld) || SandCritter.TryTap(mouseWorld) || LivingProp.TryTap(mouseWorld) || TreasureChest.TryTap(mouseWorld);
                 if (!consumed)
                     consumed = FishCardController.Instance != null &&
                                FishCardController.Instance.HandleWorldClick(mouseWorld);
@@ -201,7 +204,7 @@ public class TankManager : MonoBehaviour
                     float viewportY = cam.ScreenToViewportPoint(Input.mousePosition).y;
                     var deco = DecorationManager.Instance != null ? DecorationManager.Instance.PlacedAt(mouseWorld) : null;
                     if (viewportY >= feedZoneTop) DropFood(mouseWorld);
-                    else if (deco != null)        DecorationManager.Instance.BeginPlacement(deco);   // tap it to move it
+                    else if (deco != null && !EconomyHub.TankBusy) DecorationManager.Instance.BeginPlacement(deco);   // tap it to move it (never through a menu)
                     else                          { RegisterTap(mouseWorld); AudioManager.Instance?.PlayBubble(); }
                 }
             }
@@ -212,6 +215,7 @@ public class TankManager : MonoBehaviour
             else if (g == G.Carry) DecorationManager.Instance?.Drop();   // let go: it floats to the bottom
             isDown = false; g = G.None; dragBed = null; holdDeco = null;
             HoldMeter.Hide();
+            FingerFollow.End();
         }
 
         if (logStateSentences && Time.time >= nextLogTime)

@@ -52,7 +52,7 @@ public class TaskToast : MonoBehaviour
     {
         if (t < 0f)
         {
-            if (queue.Count == 0 || banner == null) return;
+            if (queue.Count == 0 || banner == null || HatchCelebration.Active) return;   // held while a fry hatch is celebrated
             var (text, ic, amount) = queue.Dequeue();
             icon.sprite = PixelUI.UISprite(ic);
             icon.gameObject.SetActive(amount > 0);

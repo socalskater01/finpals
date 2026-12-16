@@ -39,7 +39,7 @@ public sealed class FishBreedingUI : MonoBehaviour
         pairsText.text=pairs+" same-species "+(pairs==1?"pair":"pairs");
         int count=FishController.All.Count;
         spaceText.text=manager.populationCap>0&&count>=manager.populationCap?"Full · "+count+" fish":count+" / "+manager.populationCap+" fish";
-        status.text="Lights: "+(env.LightOn?"On":"Off")+" · Water: "+(upkeep.algae<=manager.algaeMax&&!upkeep.Overgrown?"Healthy":"Needs care")+"\n"+
+        status.text="Lights: "+(env.LightOn?"On":"Off")+" · Water: "+(upkeep.algae<=manager.algaeMax?"Healthy":"Needs care")+"\n"+
             "Seagrass shelter: "+(bed!=null&&bed.height>=manager.bedHideHeight?"Ready":"Let your grass grow");
     }
 }

@@ -15,16 +15,20 @@ public class Snail : MonoBehaviour, ICritter
     public Sprite slime;
 
     [Header("Crawling")]
-    public float speed = 0.22f;                // world units / second — snail pace
-    public float turnSpeed = 70f;              // degrees / second
+    public float speed = 0.4f;                 // world units / second — snail pace (was 0.22)
+    public float turnSpeed = 110f;              // degrees / second
+    [Header("Personal space")]
+    public float minGap = 0.68f;               // shell-to-shell: two snails' centres never get closer than this
+    public float avoidRange = 1.3f;            // start steering around another snail inside this distance
     [Header("Eating algae")]
-    public float eatRadius = 0.32f;
-    public float eatStrength = 0.12f;          // per bite (a bite every 0.1 s)
+    public float eatRadius = 0.36f;
+    public float eatStrength = 0.35f;          // per bite (a bite every 0.1 s)
 
     SpriteRenderer sr;
     AlgaeLayer algae;
     float heading, travelled, biteT, retargetT, hideT, slimeT, dropY;
     Vector2 pos, target;
+    static readonly List<Vector2> taken = new List<Vector2>();   // where the other snails are headed
     bool dropping;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -40,8 +44,13 @@ public class Snail : MonoBehaviour, ICritter
     {
         var cam = Camera.main;
         Vector2 lo = cam.ViewportToWorldPoint(Vector3.zero), hi = cam.ViewportToWorldPoint(Vector3.one);
-        pos = new Vector2(Random.Range(lo.x + 1f, hi.x - 1f), dropIn ? hi.y + 0.6f : Random.Range(lo.y + 1f, hi.y - 1f));
-        dropY = Random.Range(lo.y + 2f, hi.y - 2f);
+        // pick a spot (and landing height) clear of the other snails
+        for (int tries = 0; tries < 24; tries++)
+        {
+            pos = new Vector2(Random.Range(lo.x + 1f, hi.x - 1f), dropIn ? hi.y + 0.6f : Random.Range(lo.y + 1f, hi.y - 1f));
+            dropY = Random.Range(lo.y + 2f, hi.y - 2f);
+            if (Clear(new Vector2(pos.x, dropIn ? dropY : pos.y), minGap * 1.6f)) break;
+        }
         dropping = dropIn;
         heading = dropIn ? 270f : Random.Range(0f, 360f);
         target = pos;
@@ -57,7 +66,7 @@ public class Snail : MonoBehaviour, ICritter
         if (dropping)
         {
             pos.y = Mathf.MoveTowards(pos.y, dropY, 2.2f * dt);          // slides down onto the glass
-            if (pos.y <= dropY) { dropping = false; AudioManager.Instance?.PlayBubble(); }
+            if (pos.y <= dropY) { dropping = false; pos = Separate(pos); AudioManager.Instance?.PlayBubble(); }
             Draw(0);
             return;
         }
@@ -67,16 +76,29 @@ public class Snail : MonoBehaviour, ICritter
         retargetT -= dt;
         if (retargetT <= 0f || Vector2.Distance(pos, target) < 0.15f)
         {
-            retargetT = Random.Range(2.5f, 5f);
-            if (algae == null || !algae.FindAlgae(pos, out target)) target = Wander();
+            retargetT = Random.Range(1.5f, 3f);
+            taken.Clear();
+            foreach (var o in Active) if (o != this && o != null) taken.Add(o.target);
+            if (algae == null || !algae.FindAlgae(pos, out target, taken)) target = Wander();
         }
-        // turn toward it (slowly), then creep forward
-        float want = Mathf.Atan2(target.y - pos.y, target.x - pos.x) * Mathf.Rad2Deg;
+        // turn toward it (slowly), steering around any snail in the way, then creep forward
+        Vector2 toTarget = target - pos, away = Vector2.zero;
+        foreach (var o in Active)
+        {
+            if (o == this || o == null || o.dropping) continue;
+            Vector2 d = pos - o.pos; float dist = d.magnitude;
+            if (dist < 0.001f || dist > avoidRange) continue;
+            float ahead = Vector2.Dot(-d / dist, toTarget.normalized);        // is it on our way?
+            away += d / dist * (1f - dist / avoidRange) * (ahead > 0f ? 1.6f + ahead : 0.6f);
+            if (dist < minGap * 1.25f && ahead > 0.4f) retargetT -= dt * 4f;   // boxed in: find another way soon
+        }
+        Vector2 dir = toTarget.normalized + away * 1.8f;
+        float want = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         heading = Mathf.MoveTowardsAngle(heading, want, turnSpeed * dt);
         float turnSlow = Mathf.Clamp01(1f - Mathf.Abs(Mathf.DeltaAngle(heading, want)) / 120f);
         var fwd = new Vector2(Mathf.Cos(heading * Mathf.Deg2Rad), Mathf.Sin(heading * Mathf.Deg2Rad));
         float step = speed * (0.35f + 0.65f * turnSlow) * dt;
-        pos = Clamp(pos + fwd * step);
+        pos = Separate(Clamp(pos + fwd * step));
         travelled += step;
 
         // eat as it goes
@@ -88,10 +110,37 @@ public class Snail : MonoBehaviour, ICritter
         Draw((int)(travelled / 0.05f) % 4);
     }
 
+    // hard rule: never overlap another snail - slide back out to minGap if we got too close
+    Vector2 Separate(Vector2 p)
+    {
+        foreach (var o in Active)
+        {
+            if (o == this || o == null || o.dropping) continue;
+            Vector2 d = p - o.pos; float dist = d.magnitude;
+            if (dist >= minGap) continue;
+            Vector2 n = dist > 0.001f ? d / dist : new Vector2(Mathf.Cos(heading * Mathf.Deg2Rad + 1.57f), Mathf.Sin(heading * Mathf.Deg2Rad + 1.57f));
+            p = Clamp(o.pos + n * minGap);
+        }
+        return p;
+    }
+
+    bool Clear(Vector2 p, float gap)
+    {
+        foreach (var o in Active)
+            if (o != this && o != null && Vector2.Distance(p, o.dropping ? new Vector2(o.pos.x, o.dropY) : o.pos) < gap) return false;
+        return true;
+    }
+
     Vector2 Wander()
     {
         Vector2 lo = TankSpace.Lo, hi = TankSpace.Hi;           // the whole glass, both halves
-        return new Vector2(Random.Range(lo.x + 0.8f, hi.x - 0.8f), Random.Range(lo.y + 0.8f, hi.y - 0.8f));
+        Vector2 t = pos;
+        for (int tries = 0; tries < 12; tries++)
+        {
+            t = new Vector2(Random.Range(lo.x + 0.8f, hi.x - 0.8f), Random.Range(lo.y + 0.8f, hi.y - 0.8f));
+            if (Clear(t, minGap * 2f)) break;
+        }
+        return t;
     }
 
     static Vector2 Clamp(Vector2 p)

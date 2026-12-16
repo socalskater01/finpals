@@ -221,7 +221,7 @@ public class HatcheryManager : MonoBehaviour
     {
         var cam = Camera.main;
         Vector2 w = cam.ScreenToWorldPoint(Input.mousePosition);
-        bool overUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+        bool overUI = UIPointer.OverUI();
         if (view.IsModalOpen) down = false;
         if (Input.GetMouseButtonDown(0) && !overUI && !view.IsModalOpen)
         {

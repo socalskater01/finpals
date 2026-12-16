@@ -93,7 +93,7 @@ public class WaterLens : MonoBehaviour
 
     void WatchInput(Camera cam)
     {
-        bool blocked = (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
+        bool blocked = UIPointer.OverUI()
             || (FishCardController.Instance != null && FishCardController.Instance.MenuOpen)
             || (DecorationManager.Instance != null && DecorationManager.Instance.Placing);
         if (Input.GetMouseButtonDown(0))

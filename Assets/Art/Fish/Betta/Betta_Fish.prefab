@@ -201,13 +201,17 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 4b3971388a0a8e947bab636a213d5e60, type: 3}
   - {fileID: 21300000, guid: 587439f5fc6563f439b83745a424bb9c, type: 3}
   - {fileID: 21300000, guid: 3269c88eb2cf9d0479ac264a517c6129, type: 3}
+  - {fileID: 21300000, guid: 42c5adb3624d4746b10c3ee0c35f0947, type: 3}
+  - {fileID: 21300000, guid: c8454b668ae645bea58c8dd3e56593a3, type: 3}
   turnOutFrames:
   - {fileID: 21300000, guid: 34dfd0e30a5a36a4dbcafbb090805352, type: 3}
   - {fileID: 21300000, guid: b25f3aed8a800d443baf969468cb55a6, type: 3}
   - {fileID: 21300000, guid: ee562a8546062184896954edc7972a56, type: 3}
   - {fileID: 21300000, guid: 5e25d2d3f9a97534e9b2b4ef57ce56ff, type: 3}
+  - {fileID: 21300000, guid: 9045484b4fe94d19aef110aa0b2f0bd3, type: 3}
+  - {fileID: 21300000, guid: 1dec5fe1697d446a89f3f862a33e56ff, type: 3}
   turnFor: {fileID: 21300000, guid: 86affeb4e92a47c44b99d2f293a028c7, type: 3}
-  turnFrameTime: 0.05
+  turnFrameTime: 0.042
   depthSizes: []
   sizeLevel: 0
   noTilt: 0
@@ -242,9 +246,12 @@ MonoBehaviour:
   burstGain: 0.7
   coastRate: 0.6
   accelRef: 0.35
-  tiltSmoothTime: 0.22
+  tiltSmoothTime: 0.3
   depthEaseTime: 0.45
   turnNear: 0.05
+  flowFloor: 0.35
+  flowEaseTime: 0.6
+  flowTurnAngle: 55
 --- !u!114 &9209652857119858365
 MonoBehaviour:
   m_ObjectHideFlags: 0

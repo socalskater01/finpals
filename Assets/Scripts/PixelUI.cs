@@ -32,6 +32,20 @@ public static class PixelUI
     public static Button CloseButton(Transform panel, float panelW, System.Action onClick) =>
         Button("Close", panel, panelW - CLOSE - CLOSE_INSET, CLOSE_INSET, CLOSE, CLOSE, "X", onClick);
 
+    // The twin of the X in the top-left corner: a sea-glass arrow pointing back (for screens opened
+    // from another screen - that screen closes, and this takes you back to it).
+    public static Button BackButton(Transform panel, System.Action onClick)
+    {
+        var b = Button("Back", panel, CLOSE_INSET, CLOSE_INSET, CLOSE, CLOSE, "", onClick);
+        var art = Fill("Arrow", b.transform, 0, 0, 10, 13, Color.white);
+        art.sprite = UISprite("page_arrow");
+        var rt = art.rectTransform;
+        rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition = new Vector2(-1, 0);
+        rt.localScale = new Vector3(-1, 1, 1);
+        return b;
+    }
+
     // All caps for every TMP text under root (the game's text is all caps; fish names keep their own case).
     public static void UpperAll(Transform root, params string[] except)
     {

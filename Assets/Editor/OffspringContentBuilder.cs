@@ -49,7 +49,7 @@ public static class OffspringContentBuilder
             {
                 string key=AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(sprite));
                 // HD: K = fine pixels per art pixel (128 PPU art = 4); the outline is EW px deep
-                K=Mathf.Max(1,Mathf.RoundToInt(sprite.pixelsPerUnit/32f));EW=K>=4?2:1;
+                K=Mathf.Max(1,Mathf.RoundToInt(sprite.pixelsPerUnit/32f));EW=K>=4?(species=="seahorse"||species=="pygmy"||species=="seadragon"?4:2):1;   // seahorses: bold 2-pixel outline
                 var source=Read(sprite);int w=source.width,h=source.height;var pixels=source.GetPixels32();
                 var bounds=Bounds(pixels,w,h);var body=new bool[pixels.Length];var eye=new bool[pixels.Length];
                 bool upright=species=="seahorse"||species=="pygmy"||species=="seadragon";
@@ -208,7 +208,7 @@ public static class OffspringContentBuilder
     static Sprite[] Resolve(string[] names,Dictionary<string,Sprite> map)=>names.Select(s=>s==null?null:map[s]).ToArray();
     static string Add(List<Tile> tiles,string key,Sprite source,Texture2D texture)
     {
-        PixelGridSnap.Snap(texture,K);   // 1x pixel grid: layers line up with the pixelized source frames
+        PixelGridSnap.Snap(texture,Mathf.Max(1,K/2));   // style B: 2x pixel grid (layers line up with the style-B source frames)
         var pixels=texture.GetPixels32();int width=texture.width,height=texture.height,x0=width,y0=height,x1=-1,y1=-1;
         for(int y=0;y<height;y++)for(int x=0;x<width;x++)if(pixels[y*width+x].a>0){x0=Mathf.Min(x0,x);y0=Mathf.Min(y0,y);x1=Mathf.Max(x1,x);y1=Mathf.Max(y1,y);}
         if(x1<0){Object.DestroyImmediate(texture);return null;}

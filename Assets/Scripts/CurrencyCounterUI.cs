@@ -67,6 +67,16 @@ public sealed class CurrencyCounterUI : MonoBehaviour
         return icon;
     }
 
+    // up to 99,999 in full; then 123K / 1.2M so it stays clear of the big icon
+    public static string Short(long v)
+    {
+        var c = CultureInfo.InvariantCulture;
+        if (v < 100000) return v.ToString("N0", c);
+        if (v < 1000000) return (v / 1000).ToString(c) + "K";
+        if (v < 10000000) return (Mathf.Floor(v / 100000f) / 10f).ToString("0.#", c) + "M";
+        return (v / 1000000).ToString(c) + "M";
+    }
+
     // cream Nunito Bold with a black pixel outline
     public static void StyleNumber(Text t, int size)
     {
@@ -97,7 +107,7 @@ public sealed class CurrencyCounterUI : MonoBehaviour
     {
         if (lastAmount == value) return;
         lastAmount = value;
-        Amount.text = value.ToString("N0", CultureInfo.InvariantCulture);
+        Amount.text = Short(value);
     }
 
     public void Place(float x, float y) => PixelUI.Place((RectTransform)transform, x, y, Width, Height);

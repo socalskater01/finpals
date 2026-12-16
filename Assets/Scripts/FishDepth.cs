@@ -25,7 +25,8 @@ public class FishDepth : MonoBehaviour
     string overrideLayer, appliedLayer;
     int overrideOrder;
     public bool BehindPlants { get; private set; }
-    public float SpeedFactor => Mathf.Lerp(1f, Cfg != null ? Cfg.farSpeed : 0.7f, depth);
+    // (x the swim flow: a fish eases back up to speed after a stop, a sharp change of course or a turn)
+    public float SpeedFactor => Mathf.Lerp(1f, Cfg != null ? Cfg.farSpeed : 0.7f, depth) * (anim != null ? anim.Flow : 1f);
     public float FloorLift => depth * (Cfg != null ? Cfg.FloorBandWorld : 0.69f);
 
     float target, wanderT, comeForwardUntil;

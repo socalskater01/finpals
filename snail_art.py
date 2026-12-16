@@ -21,6 +21,7 @@ from prop_kit import EMPTY, compose, crop, dot, ellipse, grid, noise, render, ro
 OUT = "Assets/Art/Snail/"
 os.makedirs(OUT, exist_ok=True)
 H, W = 18, 33
+SIZE = 0.85        # in-tank snail drawn a little smaller (2026-12-10); shop icon unchanged
 (E, F0, F1, F2, FR, S0, S1, S2, S3, SL, EY, TE) = range(12)
 PAL = {F0: (226, 218, 200), F1: (196, 186, 166), F2: (160, 150, 132), FR: (140, 128, 112),
        S0: (252, 216, 150), S1: (222, 156, 74), S2: (172, 104, 44), S3: (112, 62, 30), SL: (255, 240, 205),
@@ -88,9 +89,9 @@ def main():
     for d in range(8):
         deg = d * 45
         for k in range(4):
-            b, _ = render(rotate_ids(snail(k), deg, C, C, ss=4 if D > 1 else 8), PAL, OUTLINE)
+            b, _ = render(rotate_ids(snail(k), deg, C, C, scale=SIZE, ss=4 if D > 1 else 8), PAL, OUTLINE)
             put(b, OUT + f"snail_d{d}_f{k}.png")
-        b, _ = render(rotate_ids(snail(0, hide=True), deg, C, C, ss=4 if D > 1 else 8), PAL, OUTLINE)
+        b, _ = render(rotate_ids(snail(0, hide=True), deg, C, C, scale=SIZE, ss=4 if D > 1 else 8), PAL, OUTLINE)
         put(b, OUT + f"snail_d{d}_hide.png")
     if D == 1:
         slime = np.zeros((2, 2, 4), np.uint8); slime[:] = (220, 245, 240, 110); slime[0, 0] = (255, 255, 255, 160)

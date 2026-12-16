@@ -150,7 +150,8 @@ public sealed class FishHatchReveal : MonoBehaviour
 
         {
 
-            if(pending.Count==0)return;if(owned==null)Build();current=pending.Dequeue();ShownCount++;age=0;owned.SetActive(true);
+            while(pending.Count>0&&HatchCelebration.Celebrated(pending.Peek().id))pending.Dequeue();   // already shown by the big hatch celebration
+            if(pending.Count==0||HatchCelebration.Active)return;if(owned==null)Build();   // waits for the big hatch celebrationcurrent=pending.Dequeue();ShownCount++;age=0;owned.SetActive(true);
 
             var theme=FinpalsUITheme.Current;Color accent=FishRarityStyle.Accent(current.rarity);
 

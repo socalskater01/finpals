@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 // Algae on the tank glass. Spores land in random places, thicken into blotches and creep
@@ -261,7 +262,10 @@ public class AlgaeLayer : MonoBehaviour
     }
 
     // The best algae to head for from `from`: thick patches win, nearer ones a little more.
-    public bool FindAlgae(Vector2 from, out Vector2 target)
+    public bool FindAlgae(Vector2 from, out Vector2 target) => FindAlgae(from, out target, null);
+
+    // ...skipping patches near `taken` points (where other snails are headed), so snails split up
+    public bool FindAlgae(Vector2 from, out Vector2 target, List<Vector2> taken)
     {
         target = from;
         if (d == null) return false;
@@ -273,6 +277,7 @@ public class AlgaeLayer : MonoBehaviour
                 if (v < 0.15f) continue;
                 var w = origin + new Vector2((x + 0.5f) * CELL / PPU, (y + 0.5f) * CELL / PPU);
                 float score = v - Vector2.Distance(w, from) * 0.06f;
+                if (taken != null) foreach (var t in taken) if ((w - t).sqrMagnitude < 2.25f) score -= 0.6f;   // within 1.5 units
                 if (score > best) { best = score; target = w; found = true; }
             }
         return found;

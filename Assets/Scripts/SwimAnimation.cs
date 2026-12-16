@@ -86,9 +86,22 @@ public class SwimAnimation : MonoBehaviour
     public float burstGain = 0.7f;      // extra beat rate while accelerating
     public float coastRate = 0.6f;      // beat rate while finishing a stroke before a glide
     public float accelRef = 0.35f;      // units/s^2 that counts as a full burst (the brain eases speed gently)
-    public float tiltSmoothTime = 0.22f;
+    public float tiltSmoothTime = 0.3f;
     public float depthEaseTime = 0.45f;
     public float turnNear = 0.05f;      // mid-turn swell (the head comes toward the viewer)
+
+    // FLOW: real fish don't snap to full speed. After a stop, a sharp change of course or a
+    // turnaround, the swim speed (via FishDepth.SpeedFactor -> FishController) eases back up from
+    // flowFloor over flowEaseTime with a smoothstep, so starts and turns read as a push-off and glide.
+    [Header("Flow (speed easing)")]
+    public float flowFloor = 0.35f;
+    public float flowEaseTime = 0.6f;
+    public float flowTurnAngle = 55f;   // a change of course sharper than this eases again
+    public float Flow { get; private set; } = 1f;
+    // drawn bigger for a moment (the hatch celebration); never part of the fish's real size
+    [System.NonSerialized] public float showcase = 1f;
+    float flowT = 1f, stillT;
+    Vector2 lastDir;
 
     SpriteRenderer body;
     Vector3 lastPos;
@@ -206,6 +219,7 @@ public class SwimAnimation : MonoBehaviour
         vxSmoothed = Mathf.Lerp(vxSmoothed, d.x / dt, Ease(0.08f, dt));
         vySmoothed = Mathf.Lerp(vySmoothed, d.y / dt, Ease(0.14f, dt));
         accel = Mathf.Lerp(accel, (vel - lastVel) / dt, Ease(0.12f, dt)); lastVel = vel;
+        UpdateFlow(d, dt);
 
         // Facing with a deadzone AND a minimum hold time: the fish only turns on a real
         // sustained horizontal move, and never more than once per minFlipInterval — so two
@@ -228,7 +242,7 @@ public class SwimAnimation : MonoBehaviour
         if (turnSet == null) turnStep = -1;
         else
         {
-            if (turnStep < 0 && facingRight != shownRight) { turnStep = 0; turnClock = 0f; }
+            if (turnStep < 0 && facingRight != shownRight) { turnStep = 0; turnClock = 0f; flowT = Mathf.Min(flowT, 0.25f); }
             if (turnStep >= 0)
             {
                 turnClock += dt;
@@ -264,7 +278,7 @@ public class SwimAnimation : MonoBehaviour
             float prog = (turnStep + Mathf.Clamp01(turnClock / Mathf.Max(1e-3f, turnFrameTime))) / (turnSet.Length * 2f);
             near = 1f + turnNear * Mathf.Sin(Mathf.Clamp01(prog) * Mathf.PI);
         }
-        float y = baseY * depthShown * near;
+        float y = baseY * depthShown * near * showcase;
         transform.localScale = new Vector3(Mathf.Abs(y) * squash, y, ls.z);
         writtenY = y;
 
@@ -334,6 +348,23 @@ public class SwimAnimation : MonoBehaviour
         Drive(tail, sf, dir, flip);
         Drive(dorsal, sf, dir, flip);
         Drive(pectoral, sf, dir, flip);
+    }
+
+    void UpdateFlow(Vector3 d, float dt)
+    {
+        float sp = d.magnitude / dt;
+        if (sp < 0.04f) { stillT += dt; if (stillT > 0.25f) flowT = 0f; }
+        else
+        {
+            var dir = new Vector2(d.x, d.y) / Mathf.Max(1e-5f, d.magnitude);
+            if (stillT <= 0.25f && lastDir != Vector2.zero && Vector2.Angle(lastDir, dir) > flowTurnAngle)
+                flowT = Mathf.Min(flowT, 0.2f);
+            lastDir = Vector2.Lerp(lastDir == Vector2.zero ? dir : lastDir, dir, Ease(0.1f, dt)).normalized;
+            stillT = 0f;
+        }
+        flowT = Mathf.Min(1f, flowT + dt / Mathf.Max(0.05f, flowEaseTime));
+        float e = flowT * flowT * (3f - 2f * flowT);
+        Flow = Mathf.Lerp(flowFloor, 1f, e);
     }
 
     // exponential smoothing factor for a time constant tau (seconds)

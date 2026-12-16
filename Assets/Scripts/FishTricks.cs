@@ -6,6 +6,9 @@ using UnityEngine;
 // up to `players` fish at once. Each trick gives the fish a little care XP and you a few shells (the
 // toy's own amount: rarer toys pay more). Steering only (FishController.ApproachPoint, the same call
 // as hold-to-call), so the frozen fish brain is untouched; any touch on the screen cancels it.
+// LED tricks: hold a finger on the tank and the nearest fish follows it (FingerFollow); move the finger
+// onto a toy and that fish plays with it right away (Lead). A touch doesn't cancel those. Leading the
+// same toy again and again is just for fun: it only pays shells / XP once every LED_PAY seconds per toy.
 // Added by EconomyHub (tank only).
 public class FishTricks : MonoBehaviour
 {
@@ -22,13 +25,15 @@ public class FishTricks : MonoBehaviour
     {
         public FishController fish; public FishToy toy;
         public int step, index, taps; public float side, refresh, giveUp, wait;
-        public Transform ring; public Race race;
+        public Transform ring; public Race race; public bool led;
     }
     // two fish racing through the coral arches
     class Race { public bool started; public FishController winner; public float startBy; }
 
     readonly List<Play> plays = new List<Play>();
     float wait;
+    const float LED_PAY = 45f;
+    readonly Dictionary<FishToy, float> ledPaid = new Dictionary<FishToy, float>();
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void ResetStatics() { Instance = null; Played = null; }
@@ -45,12 +50,35 @@ public class FishTricks : MonoBehaviour
 
     bool Playing(FishController f) => plays.Exists(p => p.fish == f);
 
+    // a led fish only needs to be free (not eating, courting, startled or on a route); sleepy is fine, it's just slower
+    static bool LedOk(FishController f) =>
+        f != null && f.isActiveAndEnabled && f.State != null && !f.IsFeeding && !f.IsCourting && !f.IsScattering && !f.OnPath;
+
+    // is this fish doing a trick you led it to?
+    public bool Leading(FishController f) => plays.Exists(p => p.led && p.fish == f);
+
+    // your finger brought `fish` to `toy`: it plays with it now (one fish, one toy). False if it can't.
+    public bool Lead(FishController fish, FishToy toy)
+    {
+        if (fish == null || toy == null || !toy.Ready || !LedOk(fish) || Leading(fish)) return false;
+        for (int i = plays.Count - 1; i >= 0; i--) if (plays[i].fish == fish || !plays[i].led) End(i);
+        var p = new Play { fish = fish, toy = toy, refresh = 0f, giveUp = (toy.kind == FishToy.Kind.Drums ? 16f : 11f) * (fish.IsSleepy ? 2f : 1f), index = 0, led = true };
+        p.side = Mathf.Sign(fish.transform.position.x - toy.Aim.x);
+        if (p.side == 0f) p.side = 1f;
+        if (toy.kind == FishToy.Kind.Race) p.race = new Race { startBy = Time.time };
+        plays.Add(p);
+        return true;
+    }
+
     void Update()
     {
         float dt = Time.unscaledDeltaTime;
-        if (Input.GetMouseButton(0) || Input.touchCount > 0) { EndAll(); return; }   // your own touch wins
+        bool touching = Input.GetMouseButton(0) || Input.touchCount > 0;
+        if (touching)                                                   // your own touch wins...
+            for (int i = plays.Count - 1; i >= 0; i--) if (!plays[i].led) End(i);   // (...except a trick you led it to)
         if (plays.Count == 0)
         {
+            if (touching) return;
             wait -= dt;
             if (wait > 0f || EconomyHub.TankBusy || OrcaVisitor.Passing) return;   // everyone's watching the orca
             wait = Random.Range(every.x, every.y);
@@ -60,7 +88,7 @@ public class FishTricks : MonoBehaviour
         for (int i = plays.Count - 1; i >= 0; i--)
         {
             var p = plays[i];
-            if (!Free(p.fish, 0f) || p.toy == null || !p.toy.Ready) { End(i); continue; }
+            if (!(p.led ? LedOk(p.fish) : Free(p.fish, 0f)) || p.toy == null || !p.toy.Ready) { End(i); continue; }
             p.giveUp -= dt;
             if (p.giveUp <= 0f) { End(i); continue; }
             p.refresh -= dt;
@@ -239,6 +267,7 @@ public class FishTricks : MonoBehaviour
         if (p.refresh > 0f) return;
         p.refresh = 0.35f;
         p.fish.ApproachPoint(spot);
+        if (p.led && p.fish.IsSleepy) SleepySteer.Set(p.fish, spot);    // a sleepy fish you led: drowsy steering
     }
 
     void HarpDone(Play p)
@@ -322,9 +351,18 @@ public class FishTricks : MonoBehaviour
         var f = p.fish; var toy = p.toy;
         plays.Remove(p);
         if (what == null && !lostRace) return;
-        Rewards.Shells(toy.shells, (Vector2)f.transform.position + Vector2.up * 0.5f);
-        FishLevels.AddXp(f, toy.xp);
         AudioManager.Instance?.PlaySparkle();
+        bool pays = true;
+        if (p.led)                                   // led over and over: shells / XP once in a while per toy
+        {
+            pays = !ledPaid.TryGetValue(toy, out var paid) || Time.unscaledTime - paid >= LED_PAY;
+            if (pays) ledPaid[toy] = Time.unscaledTime;
+        }
+        if (pays)
+        {
+            Rewards.Shells(toy.shells, (Vector2)f.transform.position + Vector2.up * 0.5f);
+            FishLevels.AddXp(f, toy.xp);
+        }
         string name = f.State != null ? FishDetailsUI.DisplayName(f.State.fishName).ToUpperInvariant() : "A FISH";
         string key = "pf_trick_toast_" + toy.kind;
         string day = System.DateTime.Now.ToString("yyyyMMdd");

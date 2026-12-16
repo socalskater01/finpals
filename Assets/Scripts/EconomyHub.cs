@@ -71,7 +71,7 @@ public class EconomyHub : MonoBehaviour
         get
         {
             var cards = FishCardController.Instance;
-            return (cards != null && cards.MenuOpen) || (MerchantUI.Instance != null && MerchantUI.Instance.IsOpen) || EconomyDialog.IsOpen || OliveShopUI.IsOpenNow || PhotoMode.IsActive || OnlineScreen.AnyOpen || DiveScreen.AnyOpen
+            return (cards != null && cards.MenuOpen) || (MerchantUI.Instance != null && MerchantUI.Instance.IsOpen) || EconomyDialog.IsOpen || OliveShopUI.IsOpenNow || PhotoMode.IsActive || HatchCelebration.Active || OnlineScreen.AnyOpen || DiveScreen.AnyOpen
                    || (DecorationManager.Instance != null && DecorationManager.Instance.Placing);
         }
     }

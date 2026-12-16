@@ -42,6 +42,9 @@ Shader "FishTank/LagoonWater"
                 float4 _CausticTint;
             CBUFFER_END
             float4 _WaterBreath;     // x sway (px), y speed
+            float4 _Sunny;           // global (SunnyLook.cs): x amount, y sun position across the screen
+
+            float Hash01(float2 q) { return frac(sin(dot(q, float2(127.1, 311.7))) * 43758.5453); }
 
             Varyings vert(Attributes IN)
             {
@@ -72,8 +75,28 @@ Shader "FishTank/LagoonWater"
                 c = floor(c * 3.0) / 3.0;                                 // posterised
                 float depth = IN.uv.y * IN.uv.y;                          // brightest near the surface
 
+                // bright daylight (SunnyLook): turquoise under the surface deepening to cobalt, keeping the
+                // picture's own light and dark; white-hot surface line; the sun glowing through
+                float sunny = _Sunny.x;
+                if (sunny > 0.001)
+                {
+                    float2 size = _MainTex_TexelSize.zw;
+                    float down = saturate(1.0 - (p.y + 0.5) / size.y);                     // 0 at the top
+                    float3 top = float3(0.25, 0.86, 0.93), mid = float3(0.06, 0.62, 0.86), deep = float3(0.03, 0.30, 0.70);
+                    float3 g = down < 0.35 ? lerp(top, mid, down / 0.35) : lerp(mid, deep, (down - 0.35) / 0.65);
+                    float l = dot(col.rgb, float3(0.3, 0.59, 0.11));
+                    g *= lerp(1.0, clamp(l / 0.2, 0.85, 1.2), 0.12);
+                    float2 sd = float2(p.x - _Sunny.y * size.x, (size.y - p.y) * 1.5) / size.y;
+                    float d = length(sd);
+                    float glow = exp(-(d / 0.09) * (d / 0.09)) * 0.8 + exp(-(d / 0.3) * (d / 0.3)) * 0.1;
+                    glow = floor(glow * 24.0 + Hash01(p)) / 24.0;                       // fine steps + dither: no rings
+                    float band = exp(-(down / 0.035) * (down / 0.035)) * 0.5;
+                    g += glow * float3(1.0, 1.0, 0.9) + band * float3(0.9, 1.0, 1.0);
+                    col.rgb = lerp(col.rgb, g, sunny);
+                }
+
                 col.rgb *= 1.0 + m * _Murk * 0.5;
-                col.rgb += c * depth * _Caustics * 0.18 * _CausticTint.rgb;
+                col.rgb += c * depth * _Caustics * (0.18 + 0.3 * sunny) * lerp(_CausticTint.rgb, float3(0.85, 1.0, 1.0), sunny);
                 return col * IN.color;
             }
             ENDHLSL

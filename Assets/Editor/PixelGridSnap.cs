@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// 1x pixel grid (the FINPALS painter style): every k x k block of a frame-sized texture becomes one
+// Pixel grid snap (style B uses the 2x grid: k = PPU/64): every k x k block of a frame-sized texture becomes one
 // solid art pixel. Blocks are counted from the TOP-LEFT of the frame, the same as pixelize.py, so
 // generated layers (gene tones, patterns, eyes, sparkles) line up with the pixelized source art.
 public static class PixelGridSnap

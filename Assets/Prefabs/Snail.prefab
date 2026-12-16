@@ -169,7 +169,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d1b50860c4a4ed8439f1dca0f395fecc, type: 3}
   - {fileID: 21300000, guid: ce7705e2318b6ca4cb717cbbe1faff66, type: 3}
   slime: {fileID: 21300000, guid: bb902c5cef757c347a6502fb05ebfae4, type: 3}
-  speed: 0.22
-  turnSpeed: 70
-  eatRadius: 0.24
-  eatStrength: 0.09
+  speed: 0.4
+  turnSpeed: 110
+  eatRadius: 0.36
+  eatStrength: 0.35

@@ -94,7 +94,7 @@ public class CurrencyManager : MonoBehaviour
 
     void Popup(Vector2 world, string icon, int amount)
     {
-        if (popups == null || Camera.main == null) return;
+        if (popups == null || Camera.main == null || HatchCelebration.Active) return;   // no "+50" over the hatch celebration (the coins still count)
         var crt = (RectTransform)popups.transform;
         Vector2 screen = Camera.main.WorldToScreenPoint(world);
         RectTransformUtility.ScreenPointToLocalPointInRectangle(crt, screen, null, out var local);

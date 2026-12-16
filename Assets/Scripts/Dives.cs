@@ -26,9 +26,13 @@ using UnityEngine;
 public static class Dives
 {
     public const int KELP = 0, TWILIGHT = 1, ABYSS = 2, TRENCH = 3, WRECK = 4;
-    public static readonly string[] ZoneNames = { "KELP FOREST", "TWILIGHT REEF", "THE ABYSS", "THE TRENCH", "SUNKEN WRECK" };
-    public static readonly int[] ZoneMinutes = { 30, 120, 360, 720, 180 };
-    static readonly int[] ZoneXp = { 10, 20, 35, 50, 40 };
+    // the DEEP EVENT zones (see DiveEvent): one is open to everyone each week, and the Explorer's Map
+    // (DiveChart) opens them for good once you find their hidden entrance
+    public const int GROTTO = 5, SPIRIT = 6, FALLS = 7, ZONES = 8;
+    public static bool IsEvent(int zone) => zone >= GROTTO;
+    public static readonly string[] ZoneNames = { "KELP FOREST", "TWILIGHT REEF", "THE ABYSS", "THE TRENCH", "SUNKEN WRECK", "GLOWSHROOM GROTTO", "SPIRIT POND", "CRYSTAL FALLS" };
+    public static readonly int[] ZoneMinutes = { 30, 120, 360, 720, 180, 240, 240, 240 };
+    static readonly int[] ZoneXp = { 10, 20, 35, 50, 40, 30, 30, 30 };
     public static readonly string[] ZoneFinds =
     {
         "SHELLS, SEA GLASS, FOOD",
@@ -36,7 +40,10 @@ public static class Dives
         "+ DEEP-SEA EGGS",
         "+ RARE EGGS, LOTS OF PEARLS",
         "A SURE DEEP-SEA EGG + TREASURE",
+        "GLOWING THINGS", "SPIRIT THINGS", "CRYSTAL THINGS",
     };
+    // can a fish set off for this zone right now?
+    public static bool ZoneOpen(int zone) => zone < WRECK || (zone == WRECK ? MapComplete : DiveEvent.Current == zone || DiveChart.Unlocked(zone));
     public const int MAX_LEVEL = 10, MAP_PIECES = 4, GLASS_PER_PIECE = 8, MAX_SLOTS = 3;
     public static readonly int[] SlotPearls = { 0, 30, 80 };
     public static readonly int[] SlotLevel = { 0, 3, 6 };
@@ -45,6 +52,7 @@ public static class Dives
                  K_MAP = "pf_map_pieces", K_EGGS = "pf_dive_eggs", K_TOTAL = "pf_dive_total";
 
     public static event Action Changed;
+    public static void NotifyChanged() => Changed?.Invoke();
 
     // ---- one dive -------------------------------------------------------------------------------
     [Serializable]
@@ -111,7 +119,7 @@ public static class Dives
     public enum Fit { Home, Good, TooDeep }
     public static Fit FitFor(string species, string fishId, bool brave, int zone)
     {
-        if (zone == WRECK) return Fit.Good;
+        if (zone == WRECK || IsEvent(zone)) return Fit.Good;
         if (zone > Reach(species, fishId, brave)) return Fit.TooDeep;
         return zone == HomeZone(species) ? Fit.Home : Fit.Good;
     }
@@ -212,7 +220,7 @@ public static class Dives
     public static bool Send(FishController f, int zone)
     {
         if (!CanDive(f, out _)) return false;
-        if (zone == WRECK && !MapComplete) return false;
+        if (zone < 0 || zone >= ZONES || !ZoneOpen(zone)) return false;
         var save = TankSave.Capture(f);
         if (save == null) return false;
         save.scale = SwimAnimation.TrueScale(f);                   // its real size, not the depth-shrunk look
@@ -240,6 +248,9 @@ public static class Dives
         public int newFinds;
         public bool levelUp;
         public int newLevel;
+        public bool encounter;                             // a RARE ENCOUNTER (see Encounters)
+        public string souvenir;                            // a souvenir that came with a find (see Souvenirs)
+        public Postcards.Card card;                        // the postcard it sent
     }
 
     public static Haul Roll(Dive d)
@@ -254,12 +265,12 @@ public static class Dives
         float mult = (1f + 0.08f * (Level(fs.fishId) - 1)) * (home ? 1.25f : 1f) * (d.tooDeep ? 0.4f : 1f);
         bool shy = Shy(fs), curious = Curious(fs);
 
-        float[][] shells = { new[] { 20f, 40f }, new[] { 50f, 90f }, new[] { 100f, 160f }, new[] { 200f, 300f }, new[] { 300f, 400f } };
+        float[][] shells = { new[] { 20f, 40f }, new[] { 50f, 90f }, new[] { 100f, 160f }, new[] { 200f, 300f }, new[] { 300f, 400f }, new[] { 120f, 200f }, new[] { 120f, 200f }, new[] { 120f, 200f } };
         h.shells = Mathf.RoundToInt(F(shells[z][0], shells[z][1]) * mult * (shy ? 1.3f : 1f) / 5f) * 5;
-        int pearls = z == KELP ? 0 : z == TWILIGHT ? (Chance(0.4f) ? 1 : 0) : z == ABYSS ? r.Next(1, 3) : z == TRENCH ? r.Next(2, 5) : r.Next(10, 21);
+        int pearls = z == KELP ? 0 : z == TWILIGHT ? (Chance(0.4f) ? 1 : 0) : z == ABYSS ? r.Next(1, 3) : z == TRENCH ? r.Next(2, 5) : z == WRECK ? r.Next(10, 21) : r.Next(2, 4);
         if (curious && z != KELP && Chance(0.3f)) pearls++;
         h.pearls = d.tooDeep ? pearls / 2 : pearls;
-        int[][] glass = { new[] { 1, 2 }, new[] { 2, 3 }, new[] { 3, 4 }, new[] { 4, 6 }, new[] { 6, 6 } };
+        int[][] glass = { new[] { 1, 2 }, new[] { 2, 3 }, new[] { 3, 4 }, new[] { 4, 6 }, new[] { 6, 6 }, new[] { 3, 5 }, new[] { 3, 5 }, new[] { 3, 5 } };
         h.glass = r.Next(glass[z][0], glass[z][1] + 1) + (shy ? 2 : 0);
         if (d.tooDeep) h.glass = Mathf.Max(1, h.glass / 2);
         // food
@@ -271,20 +282,23 @@ public static class Dives
         }
         else h.food = -1;
         // a map piece
-        float[] mapChance = { 0.04f, 0.12f, 0.2f, 0.3f, 0f };
+        float[] mapChance = { 0.04f, 0.12f, 0.2f, 0.3f, 0f, 0.15f, 0.15f, 0.15f };
         if (Chance(mapChance[z] * (curious ? 1.8f : 1f) * (d.tooDeep ? 0.5f : 1f))) h.pieces = 1;
         // a deep-sea egg (never from a dive that went too deep)
-        float[] eggChance = { 0f, 0.05f, 0.25f, 0.45f, 1f };
+        float[] eggChance = { 0f, 0.05f, 0.25f, 0.45f, 1f, 0.2f, 0.2f, 0.2f };
         if (!d.tooDeep && Chance(eggChance[z] * (curious && z != WRECK ? 1.3f : 1f)))
         {
             double e = r.NextDouble();
             h.egg = z == TWILIGHT ? "lanternfin"
                   : z == ABYSS ? (e < 0.5 ? "lanternfin" : "starbelly")
                   : z == TRENCH ? (e < 0.4 ? "ghostwing" : e < 0.7 ? "starbelly" : "lanternfin")
+                  : IsEvent(z) ? (e < 0.15 ? "ghostwing" : e < 0.6 ? "starbelly" : "lanternfin")
                   : (e < 0.5 ? "ghostwing" : e < 0.75 ? "starbelly" : "lanternfin");
         }
         h.xp = d.tooDeep ? ZoneXp[z] / 2 : ZoneXp[z];
         h.finds = Satchel.Roll(d, r, Level(fs.fishId), curious);
+        // a RARE ENCOUNTER (rolled last so the rest of a dive's haul is the same as before)
+        h.encounter = !d.tooDeep && Chance(Encounters.Chance(z) * (curious ? 1.5f : 1f));
         return h;
     }
 
@@ -292,6 +306,8 @@ public static class Dives
     public static Haul Complete(Dive d, Vector2 at)
     {
         var h = Roll(d);
+        if (!h.encounter && !d.tooDeep && Encounters.DueAnyway) h.encounter = true;        // never too long without one
+        if (h.encounter) h.pearls += Encounters.PEARLS;
         S.dives.Remove(d);
         int before = Level(d.Id);
         AddXp(d.Id, h.xp);
@@ -303,6 +319,10 @@ public static class Dives
         if (h.food >= 0 && h.foodCount > 0) FishFood.Add((FishFood.Kind)h.food, h.foodCount);
         foreach (var id in h.finds) if (Satchel.Add(id, d.Name, at + Vector2.up * 0.7f)) h.newFinds++;
         if (h.egg != null) { var l = PendingEggs; l.Add(h.egg); PlayerPrefs.SetString(K_EGGS, string.Join("|", l)); }
+        DiveChart.Charted(d.zone, d.tooDeep);
+        Encounters.Record(d, h.encounter);
+        h.card = Postcards.Add(d, h.encounter);
+        foreach (var id in h.finds) { var sv = Souvenirs.ForFind(id); if (sv != null && Souvenirs.Give(sv)) h.souvenir = sv; }
         SaveStore();
         return h;
     }
@@ -320,9 +340,12 @@ public static class Dives
             if (f != null) l.Add((f.rarity >= FishRarity.Rare ? FishRarityStyle.Label(f.rarity).ToUpperInvariant() + " " : "") + f.name);
         }
         string s = d.Name + " CAME HOME FROM " + The(d.zone) + (d.tooDeep ? " EARLY (IT WAS TOO DEEP)" : "") + ".";
+        if (h.encounter) s += " IT MET " + Encounters.Names[d.zone] + "!";
         if (l.Count > 0) s += " IT FOUND " + string.Join(", ", l) + ".";
         if (h.newFinds > 0) s += h.newFinds == 1 ? " NEW IN YOUR SATCHEL!" : " " + h.newFinds + " NEW IN YOUR SATCHEL!";
         if (h.levelUp) s += " NOW EXPLORER LV " + h.newLevel + "!";
+        if (h.souvenir != null) s += " A SOUVENIR FOR YOUR TANK!";
+        if (!h.encounter) s += " A POSTCARD CAME TOO.";
         return s;
     }
 

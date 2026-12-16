@@ -12,6 +12,7 @@ public class TankUI : MonoBehaviour
     const float NIGHT_ALPHA = 0.5f;
     const float FADE_SECONDS = 1.5f;
     const float NIGHT_SPEED = 0.6f;
+    const float SWIM_PACE = 0.8f;      // overall swim pace: calmer, more aquarium-like (2026-12-10)
 
     Image tint;
     float darkness;
@@ -56,7 +57,7 @@ public class TankUI : MonoBehaviour
 
         // Sleepier fish at night (subtle).
         float dayFactor = 1f - darkness / NIGHT_ALPHA;
-        env.SwimSpeedMultiplier = Mathf.Lerp(NIGHT_SPEED, 1f, dayFactor);
+        env.SwimSpeedMultiplier = Mathf.Lerp(NIGHT_SPEED, 1f, dayFactor) * SWIM_PACE;
     }
 
     // how dark the tank is at this hour with CLOCK lights (0 day .. NIGHT_ALPHA night)

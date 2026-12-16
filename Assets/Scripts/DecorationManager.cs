@@ -109,6 +109,23 @@ public class DecorationManager : MonoBehaviour
         }
     }
 
+    // A present (an expedition SOUVENIR): owned and set down on clear sand, near where you're looking.
+    public void Gift(Decoration item)
+    {
+        if (item == null || Owned(item)) return;
+        float x = ClearSand.Pick(item.floorY, item.halfWidth, item.halfHeight * 2f);
+        PlayerPrefs.SetInt(Key(item, "owned"), 1);
+        PlayerPrefs.SetInt(Key(item, "placed"), 1);
+        PlayerPrefs.SetInt(Key(item, "row"), (int)item.startRow);
+        PlayerPrefs.SetInt(Key(item, "rot"), item.startStep);
+        var d = Instance_(item);
+        d.SetRow(item.startRow);
+        d.SetRotation(item.startStep);
+        d.SetX(x);
+        PlayerPrefs.SetFloat(Key(item, "x"), d.HomeX);
+        PlayerPrefs.Save();
+    }
+
     static string Key(Decoration item, string what) => "pf_deco_" + item.id + "_" + what;
     public bool Owned(Decoration item) => item != null && PlayerPrefs.GetInt(Key(item, "owned"), 0) == 1;
     public bool Placed(Decoration item) => item != null && PlayerPrefs.GetInt(Key(item, "placed"), 0) == 1;

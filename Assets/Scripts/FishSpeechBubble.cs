@@ -63,7 +63,7 @@ public sealed class FishSpeechBubble : MonoBehaviour
         if (rect == null || canvasRect == null) return;
         if (Expired || worldCamera == null) { Destroy(gameObject); return; }
         var point = worldCamera.WorldToScreenPoint(fish.position);
-        if (point.z <= 0) { group.alpha = 0; return; }
+        if (point.z <= 0 || HatchCelebration.Active) { group.alpha = 0; return; }   // hidden during the hatch celebration
         float scale = Mathf.Max(.01f, ownerCanvas.scaleFactor);
         var safe = Screen.safeArea;
         float pad = Mathf.Max(8, settings.edgePadding) * scale;

@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4485652956106010922
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3872974097318142774}
+  - component: {fileID: 5871761039181692138}
+  - component: {fileID: 7717697536625831170}
+  m_Layer: 0
+  m_Name: TropicSun
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3872974097318142774
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4485652956106010922}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5871761039181692138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4485652956106010922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327e71e07db103d469720a141165fd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterEffect
+  id: light_tropicsun
+  displayName: Tropic Sun
+  description: 'Bright tropical daylight: turquoise water, a white-hot surface with
+    the sun shining through, big sun shafts and sparkling sand.'
+  icon: {fileID: 21300000, guid: 692e2ccfae519944d966f650d6618f82, type: 3}
+  shopArt: {fileID: 21300000, guid: 332a92bb1b0499d4f96ddf9a6f6c217d, type: 3}
+  shellCost: 300
+  pearlCost: 1
+  soldByOlive: 0
+  kind: 1
+  fadeSeconds: 2.5
+  rarity: 0
+--- !u!114 &7717697536625831170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4485652956106010922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b81c15cb85403c4aa2411101ed5a47c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SunnyLook
+  strength: 1
+  hazeTop: {r: 0.14117648, g: 0.5882353, b: 0.8039216, a: 1}
+  hazeBottom: {r: 0.047058824, g: 0.28235295, b: 0.6117647, a: 1}
+  sunColor: {r: 1, g: 0.98039216, b: 0.8862745, a: 1}
+  deepColor: {r: 0.15686275, g: 0.47058824, b: 0.8235294, a: 1}
+  causticStrength: 0.5
+  surfaceBrighten: 0.3
+  floorDim: 0.04
+  shaftBoost: 1.5
+  shaftColor: {r: 0.8627451, g: 1, b: 0.98039216, a: 1}
+  sunX: 0.66
+  bloom: 0.6
+  bloomThreshold: 1
+  vignette: 0.18
+  saturation: 8
